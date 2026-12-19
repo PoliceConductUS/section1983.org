@@ -75,11 +75,12 @@ CloudFront bootstrap is idempotent for names:
 
 Bootstrap applies DNS records from `extra_dns_records` in `section1983.auto.tfvars`.
 
-Current default includes Google Workspace MX:
+Current records for Google Workspace mail:
 
 - `@ MX 1 smtp.google.com.`
+- `google._domainkey TXT` (DKIM public key)
 
-Add your domain-specific TXT verification/DKIM records in `section1983.auto.tfvars` under `extra_dns_records` so they are applied with the zone.
+Add other records to `extra_dns_records`, except TXT records at the apex. Route 53 allows one TXT record set per name, so apex TXT values (Google site verification and SPF) belong in `google_domain_verification` in `dns-adoption.tf`.
 
 ## GitHub Environments + Vars
 

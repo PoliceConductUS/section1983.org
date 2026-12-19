@@ -31,7 +31,7 @@ jobs:
       # binary. It reads only the files, so it needs no AWS credentials.
       - uses: hashicorp/setup-terraform@v4
         with:
-          terraform_version: "1.17.2"
+          terraform_version: "1.17.3"
           terraform_wrapper: false
 
       # Formatting, lint, type check, and the unit tests. The type check loads

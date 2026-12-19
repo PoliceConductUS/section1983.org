@@ -37,25 +37,25 @@
     "validate:openspec": "openspec schema validate superpowers-bridge && openspec validate --all"
   },
   "dependencies": {
-    "@astrojs/markdown-satteri": "^0.4.10",
-    "@astrojs/rss": "^4.0.17",
-    "@astrojs/sitemap": "^3.7.1",
-    "@sentry/astro": "^11.12.0",
-    "@tailwindcss/vite": "^4.2.2",
-    "astro": "^7.4.12",
-    "tailwindcss": "^4.2.2"
+    "@astrojs/markdown-satteri": "^0.5.0",
+    "@astrojs/rss": "^4.0.20",
+    "@astrojs/sitemap": "^3.7.8",
+    "@sentry/astro": "^11.28.0",
+    "@tailwindcss/vite": "^4.3.5",
+    "astro": "^7.5.2",
+    "tailwindcss": "^4.3.5"
   },
   "devDependencies": {
     "@astrojs/check": "^0.9.12",
-    "@axe-core/playwright": "^4.14.0",
-    "@fission-ai/openspec": "2.1.0",
+    "@axe-core/playwright": "^4.14.1",
+    "@fission-ai/openspec": "2.4.1",
     "@mermaid-js/mermaid-cli": "^12.2.0",
-    "@playwright/test": "^1.65.1",
-    "@typescript-eslint/parser": "^8.57.1",
-    "eslint": "^10.1.0",
-    "eslint-plugin-astro": "^3.2.1",
-    "playwright-core": "^1.65.1",
-    "prettier": "^3.8.1",
+    "@playwright/test": "^1.66.1",
+    "@typescript-eslint/parser": "^8.76.0",
+    "eslint": "^10.17.0",
+    "eslint-plugin-astro": "^3.2.3",
+    "playwright-core": "^1.66.1",
+    "prettier": "^3.10.3",
     "prettier-plugin-astro": "^1.1.2",
     "typescript": "^6.0.3"
   },
@@ -64,14 +64,18 @@
   },
   "allowScripts": {
     "fsevents@2.3.3": true,
-    "puppeteer@25.17.0": true
+    "puppeteer@25.19.0": true
   },
   "overrides": {
-    "@typescript-eslint/typescript-estree": {
-      "minimatch": "11.0.8"
+    "@fission-ai/openspec": {
+      "skills": "^1.11.0"
     },
     "@zenuml/core": {
       "playwright-core": "$playwright-core"
+    },
+    "svgo": {
+      "css-select": "^7.0.0",
+      "css-what": "^8.1.0"
     }
   }
 }
