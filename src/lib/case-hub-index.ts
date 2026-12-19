@@ -23,7 +23,7 @@ export interface HubIndex {
   caseCircuit: Map<string, string | undefined>;
 }
 
-export const STATE_HUB_MIN = 3;
+export const STATE_HUB_MIN = 10;
 export const CIRCUIT_HUB_MIN = 3;
 
 /**
