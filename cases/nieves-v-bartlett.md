@@ -12,7 +12,6 @@ officers:
 tags:
   - "national"
   - "arrested-for-speech"
-  - "beaten-by-police"
   - "first-amendment"
   - "landmark"
   - "lied-in-report"

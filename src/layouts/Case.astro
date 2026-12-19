@@ -1,5 +1,6 @@
 ---
 import Base from "./Base.astro";
+import { TOPICS } from "../lib/case-hubs";
 import { caseTitle } from "../lib/seo";
 import type { RelatedLink } from "../lib/related";
 import type { HubLink } from "../lib/case-hub-index";
@@ -50,6 +51,13 @@ for (const link of hubLinks) {
     hubHrefByTag.set(link.href.split("/")[3], link.href);
   }
 }
+for (const topic of TOPICS) {
+  for (const tag of topic.tags) {
+    if (!hubHrefByTag.has(tag)) {
+      hubHrefByTag.set(tag, `/cases/topic/${topic.slug}/`);
+    }
+  }
+}
 const topicLinks = hubLinks.filter((l) => l.kind === "topic");
 const circuitLink = hubLinks.find((l) => l.kind === "circuit");
 
@@ -62,23 +70,24 @@ const formattedDate = dateDecided.toLocaleDateString("en-US", {
 
 const pageTitle = caseTitle(title, citation, court, tags);
 
+const institute = {
+  "@type": "Organization",
+  name: "Institute for Police Conduct, Inc.",
+  url: "https://policeconduct.org",
+};
+
 const structuredData = {
   "@context": "https://schema.org",
-  "@type": "LegalCase",
-  name: title,
+  "@type": "Article",
   headline: title,
   description: holding,
+  author: institute,
+  publisher: institute,
+  about: { "@type": "Thing", name: `${title}, ${citation}` },
+  isAccessibleForFree: true,
   url: canonicalUrl,
   mainEntityOfPage: canonicalUrl,
-  datePublished: dateDecided.toISOString(),
-  dateCreated: dateDecided.toISOString(),
   ...(updatedDate && { dateModified: updatedDate.toISOString() }),
-  identifier: citation,
-  sourceOrganization: {
-    "@type": "Organization",
-    name: court,
-  },
-  keywords: tags?.join(", "),
 };
 ---
 
@@ -87,7 +96,6 @@ const structuredData = {
   description={holding}
   canonicalUrl={canonicalUrl}
   ogType="article"
-  ogImageAlt={title}
   structuredData={structuredData}
 >
   <slot name="breadcrumbs" />

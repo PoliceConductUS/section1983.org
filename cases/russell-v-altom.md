@@ -15,7 +15,6 @@ tags:
   - "case-dismissed"
   - "first-amendment"
   - "fourth-amendment"
-  - "plaintiff-won"
   - "probable-cause"
   - "qualified-immunity"
   - "wrongful-arrest"

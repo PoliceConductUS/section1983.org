@@ -23,7 +23,7 @@ const {
   description = "Free, plain-language guide to suing the police under Section 1983 in federal court. Real cases and step-by-step help for people representing themselves.",
   canonicalUrl,
   ogImage = "/og-image.png",
-  ogImageAlt = "section1983.org",
+  ogImageAlt = "section1983.org: plain-language help for suing the police in federal court",
   ogType = "website",
   robots = "index,follow",
   structuredData,
@@ -92,7 +92,9 @@ const commitDisplay =
     <meta name="twitter:image:alt" content={ogImageAlt} />
 
     <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
-    <link rel="canonical" href={canonicalHref} />
+    {!robots.includes("noindex") && (
+      <link rel="canonical" href={canonicalHref} />
+    )}
     <link rel="sitemap" href="/sitemap-index.xml" />
     <link
       rel="alternate"

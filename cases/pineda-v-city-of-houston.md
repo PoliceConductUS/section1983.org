@@ -19,7 +19,6 @@ tags:
   - "case-dismissed"
   - "fourth-amendment"
   - "killed-by-police"
-  - "plaintiff-won"
   - "police-shooting"
   - "suing-the-city"
 cites: []

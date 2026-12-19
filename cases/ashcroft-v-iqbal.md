@@ -8,8 +8,6 @@ courtlistener: "https://www.courtlistener.com/opinion/145875/ashcroft-v-iqbal/"
 holding: "A complaint must plead facts that make a claim plausible, not merely possible — conclusory allegations and legal labels are not enough."
 tags:
   - "national"
-  - "beaten-by-police"
-  - "body-camera"
   - "case-dismissed"
   - "federal-agents"
   - "how-to-plead"

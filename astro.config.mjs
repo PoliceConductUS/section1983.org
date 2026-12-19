@@ -52,8 +52,6 @@ const staticPageSources = {
   "/get-involved/": "src/pages/get-involved.astro",
   "/primer/": "src/pages/primer/index.astro",
   "/process/": "src/pages/process/index.astro",
-  "/search/": "src/pages/search.astro",
-  "/sitemap/": "src/pages/sitemap.astro",
   "/statute-of-limitations/": "src/lib/sol-data.ts",
   "/downloads/": "src/pages/downloads/index.astro",
   "/terms/": "src/pages/terms.astro",
@@ -230,8 +228,11 @@ export default defineConfig({
   integrations: [
     sitemap({
       entryLimit: 45000,
-      // The legal notice is noindex, so it stays out of the sitemap.
-      filter: (page) => new URL(page).pathname !== "/legal-notice/",
+      // These pages are noindex, so they stay out of the sitemap.
+      filter: (page) =>
+        !["/legal-notice/", "/search/", "/sitemap/"].includes(
+          new URL(page).pathname,
+        ),
       serialize(item) {
         return {
           ...item,

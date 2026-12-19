@@ -9,7 +9,6 @@ holding: "A New Orleans ordinance making it unlawful to curse, revile, or use ob
 tags:
   - "national"
   - "arrested-for-speech"
-  - "beaten-by-police"
   - "retaliation"
   - "wrongful-arrest"
 cites: []

@@ -8,8 +8,6 @@ courtlistener: "https://www.courtlistener.com/opinion/145730/bell-atlantic-corp-
 holding: "A complaint must plead enough facts to state a claim that is plausible on its face — bare assertions and conclusory allegations are not enough to survive a motion to dismiss."
 tags:
   - "national"
-  - "beaten-by-police"
-  - "body-camera"
   - "case-dismissed"
   - "how-to-plead"
   - "landmark"

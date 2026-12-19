@@ -8,7 +8,6 @@ courtlistener: "https://www.courtlistener.com/opinion/4376727/ziglar-v-abbasi/"
 holding: "The Court severely limited the Bivens implied damages remedy, holding that courts should not extend it to new contexts — and that post-9/11 detention policy claims present such a new context."
 tags:
   - "national"
-  - "beaten-by-police"
   - "federal-agents"
   - "how-to-plead"
   - "landmark"

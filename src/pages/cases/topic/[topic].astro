@@ -64,7 +64,11 @@ const siblings = {
 
 <CaseHub
   title={topic.title}
-  pageTitle={`${topic.title}: Section 1983 Case Law`}
+  pageTitle={
+    topic.title.includes("1983")
+      ? topic.title
+      : `${topic.title}: Section 1983 Case Law`
+  }
   description={topic.description}
   intro={topic.intro}
   canonicalUrl={canonicalUrl}

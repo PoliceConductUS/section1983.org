@@ -11,7 +11,6 @@ officers:
 tags:
   - "national"
   - "arrested-for-speech"
-  - "beaten-by-police"
   - "fourth-amendment"
   - "held-too-long"
   - "landmark"
