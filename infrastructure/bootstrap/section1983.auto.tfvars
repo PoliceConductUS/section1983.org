@@ -25,6 +25,14 @@ extra_dns_records = [
     records = [
       "1 smtp.google.com."
     ]
+  },
+  {
+    name = "google._domainkey"
+    type = "TXT"
+    ttl  = 3600
+    records = [
+      "v=DKIM1; k=rsa; p=MIGfMA0GCSqGSIb3DQEBAQUAA4GNADCBiQKBgQCYx2I18oUWunYu7aUALsPILhjOWdha1GxexYK+AzqvJUY2P5wm5uquqvdhSmIe2jNkEQnrVAoTMcT0hsyK5z6wzcEdwPqVsJoMtqLkwesOiFjSLGXdy4cErYDC3C0UPy3BPga/T+UN7yQeXZDNf7sOTymJrE5DltynoQk1iIA+6QIDAQAB"
+    ]
   }
 ]
 
