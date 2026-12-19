@@ -48,7 +48,7 @@ const pick = (slugs: string[]) =>
     .map((s) => articles.find((a) => a.id === s))
     .filter(Boolean)
     .map((a) => ({
-      href: `/articles/${a!.id}`,
+      href: `/articles/${a!.id}/`,
       label: a!.data.title,
       description: a!.data.description,
     }));
@@ -68,7 +68,7 @@ const relatedArticles = pick(
 
 const crumbs = [
   { label: "Home", href: "/" },
-  { label: "Case Law Library", href: "/cases" },
+  { label: "Case Law Library", href: "/cases/" },
   { label: meta.label },
 ];
 

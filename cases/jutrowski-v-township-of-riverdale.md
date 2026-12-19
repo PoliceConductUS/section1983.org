@@ -5,24 +5,34 @@ court: "United States Court of Appeals for the Third Circuit"
 dateDecided: 2018-09-12
 docketNumber: "17-2594"
 courtlistener: "https://www.courtlistener.com/opinion/4534544/emil-jutrowski-v-township-of-riverdale/"
-holding: "Where officers committed an undisputed act of excessive force during an arrest, the Third Circuit clarified the standards for qualified immunity in excessive force cases, holding that when force is clearly excessive under the Graham factors, officers are not entitled to qualified immunity even without a prior case involving identical facts, and establishing the framework for analyzing excessive force claims at each stage of litigation."
+holding: "A plaintiff who cannot show which officer kicked him loses his excessive force claim at summary judgment, the Third Circuit held. But it revived his claim that the officers conspired afterward to cover up the kick and deny him access to the courts."
 tags:
   - "new-jersey"
   - "excessive-force"
   - "beaten-by-police"
-  - "qi-defeated"
   - "fourth-amendment"
   - "section-1983"
   - "landmark"
   - "survived-mtd"
+  - "conspiracy"
+  - "lied-in-report"
 officers:
-  - name: "Unknown Officers"
+  - name: "Officer Travis Roemmele"
+  - name: "Officer Christopher Biro"
+  - name: "Trooper Jeffrey Heimbach"
+  - name: "Trooper James Franchino"
 ---
 
-Emil Jutrowski was arrested by officers of the Township of Riverdale, New Jersey, during which he was subjected to what the Third Circuit described as an "undisputed constitutional violation"—an act of excessive force committed during the arrest. Jutrowski filed a § 1983 action alleging that the officers violated his Fourth Amendment right to be free from excessive force.
+Emil Jutrowski crashed his SUV in New Jersey in 2010 after drinking. During his arrest, an officer took him to the ground, and several officers held him down to handcuff him. One of them kicked him in the face, breaking his nose and eye socket. The kick was undisputed, but each of the four officers he sued denied doing it or seeing it. Jutrowski's face was against the pavement, so he could not say who kicked him.
 
-The Third Circuit's decision in _Jutrowski v. Township of Riverdale_ became the most widely cited excessive force opinion in the circuit, with over 929 citations. The court provided a comprehensive framework for analyzing excessive force claims and qualified immunity that has become the standard reference in the Third Circuit. The court reiterated that the _Graham v. Connor_ factors—severity of the crime, immediate threat, and active resistance—must be applied to determine whether force was objectively reasonable, but emphasized that these factors are not exhaustive and courts should consider the totality of the circumstances.
+He sued two Riverdale police officers, two New Jersey state troopers, and their employers under § 1983. The district court granted [summary judgment](/terms-and-concepts/summary-judgment) to all defendants. The Third Circuit affirmed on [excessive force](/terms-and-concepts/excessive-force) but reversed on the claim that the officers conspired afterward to cover it up. The appeal turned on proof of who was responsible, and the court did not decide [qualified immunity](/terms-and-concepts/qualified-immunity).
 
-On qualified immunity, the court held that officers are not entitled to immunity simply because no prior case involved the exact same weapon, technique, or factual scenario. When the _Graham_ analysis clearly shows that the force was excessive—such as when an officer uses significant physical force against a non-threatening, compliant suspect—the constitutional violation is apparent regardless of whether a factually identical case exists. The court emphasized that qualified immunity protects officers who make reasonable mistakes, not those who use clearly disproportionate force.
+**Excessive force: the defendants won.** The court held that a plaintiff must establish the "personal involvement" of each named defendant to survive summary judgment. Being close by is not enough. Jutrowski could prove that one officer kicked him, but he had no evidence showing which one. He also asked the court to infer that a missing dashcam video would have hurt the defense. The court upheld the refusal to do that because he had not shown that the video ever existed.
 
-For pro se litigants in New Jersey, Pennsylvania, and Delaware (the Third Circuit), _Jutrowski_ is the go-to citation for excessive force claims. Its comprehensive analysis of both the merits and qualified immunity provides a roadmap for structuring your complaint and opposing a motion to dismiss or summary judgment. The decision's emphasis on the "undisputed" nature of the constitutional violation also demonstrates that when the facts clearly show excessive force, courts will not allow officers to hide behind qualified immunity.
+**Conspiracy before the kick: the defendants won.** The record had no specific facts showing that the officers agreed in advance to use excessive force.
+
+**Conspiracy after the kick: Jutrowski won the appeal.** Officers who agree to hide a constitutional violation can violate a different right: the due process right of access to the courts. The court found enough evidence for a jury to consider a cover-up. Police reports left out the kick and his significant injuries. Troopers had discussed the arrest before finishing their reports. One officer's report left out the presence of another officer who took part. The federal and state conspiracy claims went back to the district court against all four officers.
+
+If you cannot identify the officer who hurt you, the defense will argue that you are asking the jury to guess. Use discovery to pin down where each officer was, what each one touched, and what each one saw. Formally request dashcam and body camera video, and ask follow-up questions about how the recording system worked at the time. Jutrowski's case suffered because those steps were missed.
+
+Also compare every report, use-of-force form, and deposition. Look for missing injuries, missing officers, conflicting stories, and conversations before the reports were filed. Those facts can support a [§ 1983 conspiracy](/terms-and-concepts/section-1983-conspiracy) claim even when the excessive force claim fails. _Jutrowski_ is binding in federal courts in the Third Circuit, including those in New Jersey, Pennsylvania, and Delaware.

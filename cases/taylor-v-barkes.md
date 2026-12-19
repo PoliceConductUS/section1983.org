@@ -10,6 +10,7 @@ tags:
   - "qualified-immunity"
   - "jail-suicide"
   - "section-1983"
+  - "qi-granted"
 cites: []
 citedBy: []
 ---

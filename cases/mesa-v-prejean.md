@@ -17,6 +17,8 @@ tags:
   - "qualified-immunity"
   - "retaliation"
   - "wrongful-arrest"
+  - "qi-defeated"
+  - "qi-granted"
 cites:
   - "presley-v-city-of-benbrook"
 citedBy: []

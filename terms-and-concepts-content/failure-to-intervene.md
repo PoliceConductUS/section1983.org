@@ -48,4 +48,4 @@ Name each officer who was present. Allege what they saw, how long the violation 
 
 - [Yang v. Hardin, 37 F.3d 282 (7th Cir. 1994)](https://www.courtlistener.com/opinion/666488/xeng-yang-v-michael-hardin/) — Officers have affirmative duty to intervene to prevent constitutional violations
 - [Randall v. Prince George's County, 302 F.3d 188 (4th Cir. 2002)](https://www.courtlistener.com/opinion/776710/dorothy-m-randall-v-prince-georges-county-maryland/) — Failure to intervene during excessive force
-- [Whitley v. Hanna, 726 F.3d 631 (5th Cir. 2013)](https://www.courtlistener.com/opinion/1027560/whitley-v-hanna/) — Officer liability for failure to intervene in Fifth Circuit
+- [Whitley v. Hanna, 726 F.3d 631 (5th Cir. 2013)](/cases/whitley-v-hanna) — States the Fifth Circuit's three-part test for bystander liability, then rejects the claim on its facts

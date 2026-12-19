@@ -16,7 +16,7 @@ tags:
   - "fourteenth-amendment"
   - "fourth-amendment"
   - "mental-health-crisis"
-  - "qi-defeated"
+  - "qi-granted"
   - "qualified-immunity"
 cites: []
 citedBy: []

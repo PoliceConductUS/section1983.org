@@ -16,7 +16,6 @@ tags:
   - "landmark"
   - "plaintiff-won"
   - "police-shooting"
-  - "qi-defeated"
   - "qualified-immunity"
   - "summary-judgment"
 cites:

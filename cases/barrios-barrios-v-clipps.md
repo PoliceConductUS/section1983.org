@@ -5,50 +5,61 @@ court: "United States District Court for the Eastern District of Louisiana"
 dateDecided: 2011-10-20
 docketNumber: "10-837"
 courtlistener: "https://www.courtlistener.com/opinion/2177576/barrios-barrios-v-clipps/"
-holding: "Section 1983 excessive force and unlawful detention claims arising from a police encounter in New Orleans; the court analyzed the claims under the Graham v. Connor objective reasonableness standard and addressed qualified immunity for the individual officers."
+holding: "New Orleans won summary judgment on § 1983 claims over an off-duty officer's sexual assault during a home search, but state-law claims go to trial. The plaintiffs had no evidence of deliberate indifference in hiring, training, or supervision; their claims against the officer himself also remain."
 tags:
-  - "beaten-by-police"
   - "fourth-amendment"
-  - "how-to-plead"
   - "louisiana"
-  - "plaintiff-won"
-  - "qi-defeated"
-  - "qualified-immunity"
+  - "searched-illegally"
   - "section-1983"
+  - "sexual-assault"
+  - "suing-the-city"
+  - "summary-judgment"
 cites:
-  - "graham-v-connor"
-  - "ashcroft-v-iqbal"
+  - "monell-v-dep-t-of-soc-servs"
+  - "connick-v-thompson"
+  - "valle-v-city-of-houston"
+  - "city-of-canton-v-harris"
 citedBy: []
 ---
 
 ## What This Case Is About
 
-_Barrios Barrios v. Clipps_ is a [§ 1983](/terms-and-concepts/section-1983) civil rights action filed in the Southern District of Texas. The plaintiff alleged that law enforcement officers used [excessive force](/terms-and-concepts/excessive-force) and unlawfully detained him in violation of the [Fourth Amendment](/terms-and-concepts/fourth-amendment). The case raises questions about [qualified immunity](/terms-and-concepts/qualified-immunity) and the standards for evaluating force used during encounters between officers and individuals in South Texas.
+Monica and Christopher Barrios-Barrios, a sister and brother, sued over a home invasion by New Orleans police officer Darrius Clipps. Their [§ 1983](/terms-and-concepts/section-1983) claims included unlawful entry, unlawful arrest, sexual assault, and [excessive force](/terms-and-concepts/excessive-force). They also brought Louisiana state-law claims.
+
+The defendants were Clipps, the City of New Orleans, its police department, and former Police Superintendent Warren Riley. This ruling decides the [summary judgment](/terms-and-concepts/summary-judgment) motion filed by the City and Riley. The question was whether they could be held liable for what Clipps did.
 
 ## The Facts
 
-The plaintiff, Barrios Barrios, alleged that officers used unreasonable force during an encounter and detained him without adequate legal justification. The circumstances involved an interaction with law enforcement in the Southern District of Texas, where the plaintiff claimed officers exceeded the bounds of constitutionally permissible force.
+For this motion, the court resolved disputes between Clipps's testimony and the plaintiffs' affidavits in the plaintiffs' favor. On March 15, 2009, Clipps drove to their house in New Orleans. He was off duty but in uniform. Two acquaintances had told him drugs were being sold there, and the house was outside his assigned district.
 
-The complaint alleged that the force used was disproportionate to any threat posed by the plaintiff and that the detention lacked [probable cause](/terms-and-concepts/probable-cause) or [reasonable suspicion](/terms-and-concepts/reasonable-suspicion). The plaintiff sought damages for physical injuries sustained during the encounter as well as for the violation of his constitutional rights.
+Clipps said he was searching for drugs, ordered Monica and a friend inside, and searched the living room. He found no drugs. He then ordered Christopher and the friend to strip and inspected Christopher's anal cavity. When Monica refused to undress, he threatened her with handcuffs and then performed a strip search and body cavity search on her.
+
+Clipps pleaded guilty to sexual battery of Monica, home invasion, and malfeasance in office. He never told anyone at the police department about his visits to this house or to another house he had entered on a similar tip.
 
 ## What the Court Decided
 
-The court addressed threshold issues including whether the plaintiff's claims met the [plausibility pleading](/terms-and-concepts/plausibility-pleading) standard under [_Ashcroft v. Iqbal_](/cases/ashcroft-v-iqbal) and whether the defendant officers were entitled to [qualified immunity](/terms-and-concepts/qualified-immunity).
+The result was split. A magistrate judge, deciding the case with the parties' consent, granted the motion on the § 1983 claims and denied it on the state-law claims.
 
-On the excessive force claim, the court applied the objective reasonableness standard from [_Graham v. Connor_](/cases/graham-v-connor), considering the severity of the crime at issue, whether the plaintiff posed an immediate threat to officers or others, and whether the plaintiff was actively resisting or attempting to flee.
+**The City and Riley won on the § 1983 claims.** Under [_Monell_](/cases/monell-v-dep-t-of-soc-servs) and [_Connick v. Thompson_](/cases/connick-v-thompson), a city is liable under § 1983 only for its own illegal acts, rather than automatically for an employee's acts. The plaintiffs argued that the City was [deliberately indifferent](/terms-and-concepts/deliberate-indifference) in hiring, training, and supervising Clipps. They pointed to three past arrests, 20 traffic charges, failed academy tests, and a reprimand for not reporting a dog bite.
 
-The court analyzed whether the officers' actions violated [clearly established](/terms-and-concepts/clearly-established-law) law—that is, whether existing precedent would have put a reasonable officer on notice that the specific conduct at issue was unconstitutional. This fact-intensive inquiry required examination of the particular circumstances of the encounter.
+The court held that nothing in that record suggested Clipps was likely to commit a home invasion, unlawful detention, sexual assault, or excessive force. The plaintiffs' expert called the City's conduct negligence, which falls short of deliberate indifference. A Justice Department report on the police department described broad problems but did not identify earlier violations similar to this one.
+
+The court also found no evidence of [causation](/terms-and-concepts/moving-force-causation). Clipps decided on his own to enter the home, without telling his superiors.
+
+**The plaintiffs kept their state-law claims against the City and Riley.** Louisiana law makes an employer liable for an employee's wrongful acts within the course and scope of employment. Clipps wore his uniform, was barely off duty, and said he was checking drug tips. The court sent that question to a jury.
+
+**The claims against Clipps also remained.** He was not part of this motion, so the § 1983 and state-law claims against him stayed in the case.
 
 ## Why This Case Matters for Your § 1983 Case
 
-**Fact-specific analysis is essential.** Excessive force and qualified immunity cases turn on the specific facts of each encounter. General principles about the right to be free from excessive force must be applied to the particular circumstances—what the officer knew, what the plaintiff did, and how the force was deployed.
+**An officer's crime does not automatically make the city liable under § 1983.** You need evidence of a city policy, custom, or deliberately indifferent decision that caused the violation. Even a guilty plea by the officer does not supply that evidence.
 
-**Pleading standards matter in the Southern District.** Cases filed in the Southern District of Texas must satisfy the heightened pleading standards established by _Iqbal_ and _Twombly_. Conclusory allegations of excessive force will not survive a motion to dismiss; plaintiffs must plead specific facts showing what the officers did and why it was unreasonable.
+**Match the officer's history to what happened to you.** For a hiring or training claim, look for earlier complaints or violations similar to yours. Old traffic tickets and unrelated discipline were too weak here.
 
-**Qualified immunity is raised early.** Officers typically raise qualified immunity at the earliest opportunity—whether at the motion-to-dismiss stage or summary judgment. Understanding the two-prong analysis (was a right violated, and was it clearly established) is critical for any § 1983 plaintiff.
+**Connect outside reports to specific incidents.** The defense will say a Justice Department report is too general. Look for similar incidents that city leaders knew about before your injury.
 
-**Border region encounters.** Cases from South Texas often involve unique factual circumstances, including encounters near the border, immigration-related stops, and interactions with multiple law enforcement agencies. These contexts can affect the qualified immunity analysis.
+**Check state law for another path to the city.** The [respondeat superior](/terms-and-concepts/respondeat-superior) rule, which makes an employer answer for an employee's acts, is unavailable under § 1983. It kept the City in this case under Louisiana law. Facts such as a uniform, a claimed police purpose, and the timing of a shift mattered.
 
 ## Key Takeaway
 
-_Barrios Barrios v. Clipps_ illustrates the standard process by which excessive force and unlawful detention claims are evaluated in federal court—through the lens of _Graham v. Connor_'s objective reasonableness test and the two-prong qualified immunity analysis. Every § 1983 plaintiff must plead specific facts about the encounter and show that the right violated was clearly established at the time of the officers' conduct.
+The City defeated the § 1983 claims because the plaintiffs could not show deliberate indifference or causation. It still faced trial on whether Louisiana law made it responsible for Clipps's acts. Keep the claims against the officer, the § 1983 claims against the city, and the state-law claims separate, because each requires different proof.

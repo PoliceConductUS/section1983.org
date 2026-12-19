@@ -2,7 +2,7 @@
 title: "Goodman v. Harris County"
 citation: "571 F.3d 388 (5th Cir. 2009)"
 court: "United States Court of Appeals for the Fifth Circuit"
-dateDecided: 2009-07-02
+dateDecided: 2009-06-09
 docketNumber: "07-20816"
 holding: "A jury instruction asking whether an officer's use of force was 'clearly excessive and objectively unreasonable' properly submitted the qualified immunity issue to the jury; the jury's finding of excessive force was affirmed."
 officers:

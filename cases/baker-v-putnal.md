@@ -12,11 +12,10 @@ tags:
   - "mississippi"
   - "texas"
   - "beaten-by-police"
-  - "case-dismissed"
   - "fourth-amendment"
   - "police-shooting"
-  - "qi-defeated"
   - "qualified-immunity"
+  - "qi-defeated"
   - "suing-the-city"
   - "summary-judgment"
 cites:

@@ -2,28 +2,24 @@
 title: "Bevill v. Wheeler"
 citation: "103 F.4th 363 (5th Cir. 2024)"
 court: "United States Court of Appeals for the Fifth Circuit"
-dateDecided: 2024-06-05
-docketNumber: "23-40226"
-holding: "On remand from the initial appeal, the Fifth Circuit addressed additional qualified immunity issues in the First Amendment retaliation conspiracy case, further defining the standards for § 1983 conspiracy claims against public officials who retaliate against government employees for protected speech."
+dateDecided: 2024-05-30
+docketNumber: "23-40321"
+holding: "Affirmed the denial of qualified immunity at summary judgment to officials accused of conspiring to fire a police captain over an affidavit he signed. The court also held that the district attorney lacked absolute prosecutorial immunity."
 officers:
+  - name: "District Attorney James Wheeler"
   - name: "Sheriff Thomas Castloo"
-  - name: "Captain Terry Bevill"
-  - name: "Chief Kelly Cole"
 tags:
   - "louisiana"
   - "mississippi"
   - "texas"
-  - "arrested-for-speech"
+  - "first-amendment"
   - "conspiracy"
-  - "police-shooting"
   - "qi-defeated"
   - "qualified-immunity"
   - "retaliation"
   - "section-1983"
 cites:
-  - "ashcroft-v-iqbal"
-  - "nieves-v-bartlett"
-  - "gonzalez-v-trevino"
+  - "bevill-v-fletcher"
 citedBy: []
 ---
 
@@ -43,11 +39,11 @@ The Fifth Circuit again addressed the qualified immunity defense and the viabili
 
 **On the First Amendment retaliation claim**, the court reaffirmed that Bevill's speech—signing an affidavit about the fairness of local criminal proceedings—addressed a matter of public concern. The court analyzed the claim under the _Pickering-Connick_ framework and found that Bevill's interest in speaking outweighed any government interest in restricting his speech.
 
-**On the conspiracy claim**, the court examined whether the evidence, viewed in the light most favorable to Bevill, plausibly established an agreement among the defendants to retaliate against him. The evidence of a coordinated meeting, joint threats, and the subsequent firing continued to support the conspiracy theory.
+**On the conspiracy claim**, the court held that it lacked jurisdiction at this stage to review the district court's finding of a genuine factual dispute over whether the officials agreed to have Bevill fired.
 
 **On qualified immunity**, the court considered whether the right to be free from retaliatory termination for speech on matters of public concern was clearly established. The court held that it was—long-standing precedent establishes that government officials cannot retaliate against employees for exercising their First Amendment rights on matters of public concern.
 
-The court also addressed the evolving landscape of retaliatory-action claims following [_Nieves v. Bartlett_](/cases/nieves-v-bartlett) and [_Gonzalez v. Trevino_](/cases/gonzalez-v-trevino), noting that the probable-cause defense to retaliatory arrest claims does not extend to retaliatory employment termination cases.
+**On absolute immunity**, the court held that District Attorney Wheeler was not entitled to prosecutorial immunity. The prosecutor has the burden of showing that the challenged conduct is the kind that immunity protects.
 
 ## Why This Case Matters for Your § 1983 Case
 
@@ -55,10 +51,10 @@ The court also addressed the evolving landscape of retaliatory-action claims fol
 
 **Conspiracy evidence must develop over time.** What begins as plausible allegations at the pleading stage must be supported by evidence as the case progresses. Discovery—depositions, documents, communications—is critical to building the conspiracy case.
 
-**The _Nieves_/_Gonzalez_ framework.** The distinction between retaliatory arrest claims (where probable cause is generally a defense) and retaliatory employment claims (where it is not) matters. If your claim involves retaliation through employment action rather than arrest, you do not need to overcome the probable-cause hurdle from _Nieves_.
+**Prosecutors can be sued for conduct outside their advocate role.** Absolute immunity depends on what the prosecutor was doing. The title alone does not supply it.
 
 **Persistence pays.** Bevill's case survived multiple rounds of qualified immunity challenges. This illustrates that § 1983 cases with strong facts can withstand repeated attacks if the constitutional violation and clearly established law are properly established.
 
 ## Key Takeaway
 
-_Bevill v. Wheeler_ demonstrates that First Amendment retaliation claims based on conspiracies among public officials can survive repeated qualified immunity challenges when the plaintiff establishes that the speech addressed a matter of public concern, the officials coordinated retaliatory action, and the right to be free from such retaliation was clearly established. The case also confirms that the probable-cause bar from _Nieves v. Bartlett_ applies to retaliatory arrests, not retaliatory employment actions.
+_Bevill v. Wheeler_ demonstrates that First Amendment retaliation claims based on conspiracies among public officials can survive repeated qualified immunity challenges when the plaintiff establishes that the speech addressed a matter of public concern, the officials coordinated retaliatory action, and the right to be free from such retaliation was clearly established.

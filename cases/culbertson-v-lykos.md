@@ -12,7 +12,7 @@ tags:
   - "arrested-for-speech"
   - "case-dismissed"
   - "first-amendment"
-  - "qi-defeated"
+  - "qi-granted"
   - "qualified-immunity"
   - "retaliation"
   - "suing-the-city"

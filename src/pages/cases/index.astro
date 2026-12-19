@@ -73,6 +73,7 @@ const behaviorTags = [
 const outcomeTags = [
   "qualified-immunity",
   "qi-defeated",
+  "qi-granted",
   "case-dismissed",
   "survived-mtd",
   "plaintiff-won",
@@ -298,14 +299,14 @@ const structuredData = {
   <p class="text-sm text-slate-600 mb-8">
     If a case turns on an unfamiliar doctrine, check the{" "}
     <a
-      href="/terms-and-concepts"
+      href="/terms-and-concepts/"
       class="focus-ring surface-link text-navy underline decoration-gold decoration-2"
     >
       Terms and Concepts
     </a>
     . If you need to place a ruling in the life of a lawsuit, use the{" "}
     <a
-      href="/process"
+      href="/process/"
       class="focus-ring surface-link text-navy underline decoration-gold decoration-2"
     >
       process guide
@@ -394,14 +395,14 @@ const structuredData = {
           <li>
             <strong>State</strong> — where the case is{" "}
             <a
-              href="/terms-and-concepts/binding-precedent"
+              href="/terms-and-concepts/binding-precedent/"
               class="focus-ring surface-link text-navy underline decoration-gold decoration-2"
             >
               binding precedent
             </a>
             .{" "}
             <a
-              href="/terms-and-concepts/federal-circuit-courts"
+              href="/terms-and-concepts/federal-circuit-courts/"
               class="focus-ring surface-link text-navy underline decoration-gold decoration-2"
             >
               Federal circuit court
@@ -437,7 +438,7 @@ const structuredData = {
         <p class="text-sm text-slate-700 mt-2">
           Want to see how hard it is to win pro se? Try filtering by{" "}
           <a
-            href="/cases?tags=plaintiff-won%2Cpro-se"
+            href="/cases/?tags=plaintiff-won%2Cpro-se"
             class="focus-ring surface-link text-navy underline decoration-gold decoration-2"
           >
             plaintiff won + pro se
@@ -601,7 +602,7 @@ const structuredData = {
           {entries.map((c) => (
             <div class="case-card" data-tags={c.data.tags?.join(",") || ""}>
               <a
-                href={`/cases/${c.id}`}
+                href={`/cases/${c.id}/`}
                 class="focus-ring block group rounded p-1 -m-1"
               >
                 <p class="font-semibold text-navy group-hover:text-gold-strong transition-colors italic">

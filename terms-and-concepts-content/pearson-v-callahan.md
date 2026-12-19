@@ -1,5 +1,5 @@
 ---
-title: "Pearson v. Callahan"
+title: "Pearson v. Callahan and the Order of the Qualified Immunity Test"
 term: "Pearson v. Callahan"
 description: "The case that let courts skip the constitutional question and go straight to 'clearly established' — creating the QI ratchet."
 category: "qualified-immunity"

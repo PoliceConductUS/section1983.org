@@ -5,7 +5,7 @@ court: "United States Court of Appeals for the Seventh Circuit"
 dateDecided: 2004-12-02
 docketNumber: "04-1472"
 courtlistener: "https://www.courtlistener.com/opinion/788582/darrick-lawrence-v-kenosha-county-and-louis-vena/"
-holding: "The Seventh Circuit held that an officer's use of a chokehold and other physical force against a compliant arrestee was objectively unreasonable under the Fourth Amendment, and that qualified immunity did not protect the officer because the right to be free from gratuitous force was clearly established."
+holding: "A police captain had probable cause to seize a driver who refused to show his license, and grabbing his arm and pulling his wrist up behind him was reasonable force. The Seventh Circuit affirmed summary judgment for the captain and Kenosha County on all claims."
 tags:
   - "illinois"
   - "indiana"
@@ -14,21 +14,38 @@ tags:
   - "fourth-amendment"
   - "section-1983"
   - "landmark"
-  - "qi-defeated"
   - "beaten-by-police"
+  - "case-dismissed"
+  - "probable-cause"
   - "suing-the-city"
+  - "wrongful-arrest"
 officers:
-  - name: "Officer Louis Vena"
+  - name: "Captain Louis Vena"
 ---
 
 ## What Happened
 
-Darrick Lawrence was arrested by Kenosha County, Wisconsin law enforcement officer Louis Vena. Lawrence alleged that during the arrest, Officer Vena used excessive physical force against him despite his compliance and lack of resistance. The force included a chokehold and other violent physical contact that caused injuries. Lawrence filed a § 1983 action against both Officer Vena and Kenosha County, alleging excessive force in violation of the Fourth Amendment.
+On July 18, 2002, Darrick Lawrence was driving out of a country music concert in Twin Lakes, Wisconsin. Kenosha County Sheriff's Department Captain Louis Vena was directing traffic. He wore plain clothes with a sheriff's department hat, a badge, and an exposed firearm. Lawrence said Vena pounded on the hood of his SUV, and Lawrence called him an "ass."
+
+Vena asked for Lawrence's license to check whether he was impaired. Lawrence refused. With the SUV moving, Vena ordered him to stop, reached in to put it in park, then opened the door and grabbed Lawrence's left arm. Lawrence said he did not know Vena was an officer until a uniformed deputy walked up. He said he then got out voluntarily and cooperated, and that Vena "jerked Lawrence's wrist upward until his wrist was touching his neck," injuring his rotator cuff.
+
+Vena told Lawrence he would receive a citation in the mail. Lawrence sued Vena and the county under § 1983 for an illegal seizure and [excessive force](/terms-and-concepts/excessive-force), and added a state negligence claim. The district court granted [summary judgment](/terms-and-concepts/summary-judgment) to the defendants.
 
 ## What the Court Said
 
-The Seventh Circuit, in an opinion joined by Judges Posner, Kanne, and Williams, held that the force used by Officer Vena was objectively unreasonable under the Graham v. Connor standard. The court emphasized that when a suspect is not resisting, not attempting to flee, and the underlying offense is not severe, the use of significant physical force — particularly a chokehold — is constitutionally excessive. The court denied qualified immunity, finding that the right to be free from gratuitous physical force during an arrest was clearly established at the time of the incident.
+The Seventh Circuit affirmed. Lawrence lost every claim, even with the facts taken in his favor.
+
+- **Seizure**: Vena seized Lawrence when he grabbed his arm. He had [probable cause](/terms-and-concepts/probable-cause) because he could reasonably believe Lawrence was knowingly resisting or obstructing an officer, a Wisconsin misdemeanor, by refusing to show his license. Vena's visible badge, weapon, and hat made it reasonable to think Lawrence knew he was an officer.
+- **Force**: Applying _Graham v. Connor_, the court held that the force was reasonable. Lawrence had refused to show his license, was "combative and irrationally angry," and was in a moving vehicle near pedestrians and stopped traffic.
+- **Kenosha County**: A letter from the sheriff defending Vena's actions was "simply a response to a citizen's complaint." It did not prove a policy or widespread practice under _Monell v. Department of Social Services_.
+- **State negligence claim**: Wisconsin's governmental immunity statute barred it.
+
+The court found no constitutional violation and decided the case without ruling on qualified immunity.
 
 ## Why This Case Matters
 
-Lawrence v. Kenosha County is a key Seventh Circuit precedent for excessive force claims in Wisconsin. With 286 citations, it is frequently cited in cases involving police use of force against compliant individuals. For pro se litigants, this case is valuable because it demonstrates that the Seventh Circuit takes seriously the prohibition against using violent force on people who are cooperating. The involvement of Judge Posner, one of the most influential federal appellate judges, adds weight to the opinion. If you were roughed up by police during an arrest despite not resisting, this case provides strong support for your claim — and its defeat of qualified immunity shows that courts will hold officers accountable.
+The defense will cite this case when you refused an order or your vehicle was moving. Expect the argument that your refusal gave the officer probable cause for obstruction and that arm-grabbing was ordinary force.
+
+Compare your facts closely. Lawrence lost in part because he refused to hand over his license and admitted in his deposition that he was trying to drive away. Your claim is stronger if you complied, your vehicle was stopped, or the officer kept using force after you were under control. If the officer was in plain clothes, record what identification was visible.
+
+The case also shows what will not prove a [Monell](/terms-and-concepts/monell-liability) claim. A letter backing the officer after your complaint was not enough here. Look for a written policy, a widespread practice, or a decision by a [final policymaker](/terms-and-concepts/final-policymaker) that caused your injury.

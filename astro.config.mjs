@@ -9,6 +9,8 @@ import { execFileSync } from "node:child_process";
 import { loadEnv } from "vite";
 
 import sentry from "@sentry/astro";
+import { checkInternalLinks } from "./src/lib/check-internal-links.mjs";
+import { withTrailingSlash } from "./src/lib/trailing-slash.mjs";
 
 /**
  * @param {unknown} value
@@ -48,7 +50,6 @@ const staticPageSources = {
   "/articles/": "src/pages/articles/index.astro",
   "/cases/": "src/pages/cases/index.astro",
   "/get-involved/": "src/pages/get-involved.astro",
-  "/legal-notice/": "src/pages/legal-notice.astro",
   "/primer/": "src/pages/primer/index.astro",
   "/process/": "src/pages/process/index.astro",
   "/search/": "src/pages/search.astro",
@@ -95,6 +96,19 @@ function getFileLastModified(filePath) {
   return result;
 }
 
+// A state, circuit, or topic hub changes when one of its cases does, so it
+// takes the newest date among the cases its built page links to.
+/** @param {string} pathname */
+function getHubLastModified(pathname) {
+  const page = path.join(process.cwd(), "dist", pathname, "index.html");
+  const html = fs.readFileSync(page, "utf8");
+  const dates = [...html.matchAll(/href="\/cases\/([^/"?]+)\/"/g)]
+    .map(([, slug]) => getFileLastModified(`cases/${slug}.md`))
+    .filter((date) => date !== undefined);
+  if (dates.length === 0) return undefined;
+  return new Date(Math.max(...dates.map((date) => date.getTime())));
+}
+
 /** @param {string} url */
 function getSitemapLastModified(url) {
   const pathname = new URL(url).pathname;
@@ -113,6 +127,14 @@ function getSitemapLastModified(url) {
     }
 
     return getFileLastModified(`${section}/${slug}.md`);
+  }
+
+  if (pathname.startsWith("/statute-of-limitations/")) {
+    return getFileLastModified("src/lib/sol-data.ts");
+  }
+
+  if (/^\/cases\/(?:state|circuit|topic)\//.test(pathname)) {
+    return getHubLastModified(pathname);
   }
 
   return undefined;
@@ -186,12 +208,30 @@ const labelTaskListCheckboxes = {
   },
 };
 
+// CloudFront redirects page URLs without a trailing slash. Point internal
+// Markdown links at the final URL so readers and crawlers skip the redirect.
+/** @type {import("satteri").HastPluginDefinition} */
+const addTrailingSlashes = {
+  name: "add-trailing-slashes",
+  element: {
+    filter: ["a"],
+    visit(node, ctx) {
+      const href = node.properties?.href;
+      if (typeof href !== "string") return;
+      const canonical = withTrailingSlash(href);
+      if (canonical !== href) ctx.setProperty(node, "href", canonical);
+    },
+  },
+};
+
 // https://astro.build/config
 export default defineConfig({
   site: process.env.SITE_URL || "https://www.section1983.org",
   integrations: [
     sitemap({
       entryLimit: 45000,
+      // The legal notice is noindex, so it stays out of the sitemap.
+      filter: (page) => new URL(page).pathname !== "/legal-notice/",
       serialize(item) {
         return {
           ...item,
@@ -199,6 +239,7 @@ export default defineConfig({
         };
       },
     }),
+    checkInternalLinks(),
     sentry(),
   ],
   markdown: {
@@ -207,6 +248,7 @@ export default defineConfig({
         markLongTableCells,
         makeTablesFocusable,
         labelTaskListCheckboxes,
+        addTrailingSlashes,
       ],
     }),
   },

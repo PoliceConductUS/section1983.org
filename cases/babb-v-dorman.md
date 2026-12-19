@@ -14,6 +14,7 @@ tags:
   - "qualified-immunity"
   - "suing-the-city"
   - "wrongful-arrest"
+  - "qi-granted"
 cites:
   - "monell-v-dep-t-of-soc-servs"
   - "graham-v-connor"

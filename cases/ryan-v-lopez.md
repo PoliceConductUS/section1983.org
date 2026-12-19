@@ -11,7 +11,6 @@ tags:
   - "texas"
   - "beaten-by-police"
   - "fourth-amendment"
-  - "qi-defeated"
   - "qualified-immunity"
   - "traffic-stop"
 cites:

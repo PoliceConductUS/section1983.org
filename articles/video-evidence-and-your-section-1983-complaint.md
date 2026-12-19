@@ -99,7 +99,7 @@ Second, _Scott_ applies only when the video is so clear that no reasonable jury 
 
 ## Two Fifth Circuit examples
 
-In [_Buehler v. Dear_](/cases/buehler-v-dear), an activist arrested while filming police lost his false-arrest claim at summary judgment because the video, viewed in full, supported the officers' account of the distance and the crowd. In [_Bailey v. Ramos_](/cases/bailey-v-ramos), a man who went downtown to confront officers lost his retaliation claim because the recording supported arguable probable cause. In both, the plaintiff's own footage was central to the defense.
+In [_Buehler v. Dear_](/cases/buehler-v-dear), an activist arrested while filming police lost his false-arrest claim at summary judgment. A magistrate judge had approved the arrest, and the court found probable cause because he kept ignoring clear orders to step back. In [_Bailey v. Ramos_](/cases/bailey-v-ramos), a man who went downtown to confront officers lost his retaliation claim because the recording supported arguable probable cause. In both, the court took the facts as the video showed them.
 
 The lesson is not to hide video. It is to know what it shows before you decide how the court will see it.
 

@@ -15,6 +15,7 @@ tags:
   - "qualified-immunity"
   - "texas"
   - "wrongful-arrest"
+  - "qi-granted"
 cites: []
 citedBy: []
 ---

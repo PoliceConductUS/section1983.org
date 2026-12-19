@@ -14,7 +14,7 @@ tags:
   - "case-dismissed"
   - "malicious-prosecution"
   - "probable-cause"
-  - "qi-defeated"
+  - "qi-granted"
   - "qualified-immunity"
   - "suing-the-city"
   - "wrongful-arrest"

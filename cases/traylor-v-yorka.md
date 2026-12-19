@@ -4,7 +4,7 @@ citation: "No. 22-10783 (5th Cir. 2024)"
 court: "United States Court of Appeals for the Fifth Circuit"
 dateDecided: 2024-01-19
 docketNumber: "22-10783"
-holding: "Affirmed qualified immunity for an off-duty officer on excessive force and unlawful arrest claims arising from a bar altercation, but reversed denial of qualified immunity on a fabrication-of-evidence claim where the officer's account was disputed by video evidence."
+holding: "Off-duty Dallas officer Gideon Yorka had qualified immunity on every claim from a bar altercation. The Fifth Circuit affirmed on excessive force and unlawful arrest, and reversed the denial of immunity on fabrication of evidence because the right was not clearly established on these facts."
 officers:
   - name: "Officer Gideon Yorka"
 tags:
@@ -14,7 +14,7 @@ tags:
   - "beaten-by-police"
   - "fourth-amendment"
   - "lied-in-report"
-  - "qi-defeated"
+  - "qi-granted"
   - "qualified-immunity"
   - "wrongful-arrest"
 cites:
@@ -35,28 +35,28 @@ Officer Yorka and another DPD officer were working off-duty private security at 
 
 Outside the bar, the parties' accounts diverge sharply. According to Traylor, he cooperated as Yorka walked him past a crowd and then shoved him into the street. Traylor says Yorka then struck him in the face without provocation. According to Yorka, Traylor became aggressive, pulled away, and assumed a fighting stance, prompting Yorka to strike him and place him under arrest. Yorka charged Traylor with public intoxication and assault on a peace officer.
 
-Traylor alleged that Yorka fabricated details in his arrest report, including false claims about Traylor's level of intoxication and aggressive behavior, in order to justify the arrest and use of force.
+Traylor alleged that Yorka fabricated evidence of assault by falsely stating that Traylor pushed him.
 
 ## What the Court Decided
 
 The Fifth Circuit affirmed in part and reversed in part.
 
-On the **excessive force claim**, the court granted Yorka qualified immunity. Applying the [Graham v. Connor](/cases/graham-v-connor) factors, the court considered that Yorka had just encountered Traylor involved in a physical altercation inside the bar, that Traylor had been drinking, and that the situation outside was chaotic with a crowd present. Even under Traylor's version of events, the court found that existing precedent did not place the unconstitutionality of Yorka's conduct "beyond debate."
+On the **excessive force claim**, the court affirmed qualified immunity at the first step: Yorka's use of force did not violate the Fourth Amendment. The court weighed the [Graham v. Connor](/cases/graham-v-connor) factors.
 
-On the **unlawful arrest claim**, the court also granted qualified immunity. It found that Yorka had arguable probable cause to arrest Traylor for public intoxication based on Traylor's admitted alcohol consumption, his bloodied appearance from the altercation, and Yorka's detection of alcohol on his breath.
+On the **unlawful arrest claim**, the court affirmed immunity because Yorka had probable cause to arrest Traylor for interfering with public duties under Texas Penal Code § 38.15. Uncontested evidence showed that Traylor failed to comply with Yorka's numerous orders to leave.
 
-On the **fabrication-of-evidence claim**, the court reversed the district court's denial of qualified immunity to Yorka. While acknowledging that fabrication of evidence can support a § 1983 claim, the court found that Traylor had not shown that Yorka's allegedly false statements in the arrest report were the proximate cause of his continued detention, as the grand jury's indictment served as an independent intermediary.
+On the **fabrication-of-evidence claim**, the court reversed the district court's denial of qualified immunity and ordered summary judgment for Yorka. Traylor relied only on [_Cole v. Carson_](/cases/cole-v-carson). The court held that _Cole_ did not clearly establish his right, because _Cole_ involved officers who had time to confer and a felony charge with serious consequences. Traylor's case involved "a quick and chaotic incident," and his charge was reduced to a misdemeanor the same night.
 
 ## Why This Case Matters for Your § 1983 Case
 
 **Off-duty officers in uniform are still state actors.** When police officers work private security in their official uniforms and exercise police powers—making arrests, using force—they act under color of state law and can be sued under § 1983.
 
-**Arguable probable cause defeats unlawful arrest claims.** Even if an officer's stated reason for arrest is disputed, if the totality of circumstances gives the officer "arguable probable cause"—that is, a reasonable officer could have believed probable cause existed—[qualified immunity](/terms-and-concepts/qualified-immunity) applies.
+**Ignoring orders can supply probable cause.** In Texas, refusing an officer's repeated orders can support an arrest for interfering with public duties. Probable cause for that offense defeated the whole unlawful arrest claim.
 
-**Fabrication-of-evidence claims face high hurdles.** To succeed, you must show not only that the officer fabricated evidence but that the fabrication was the proximate cause of your continued detention—the independent intermediary doctrine (such as a grand jury indictment) can break the chain of causation.
+**One general precedent may not be enough.** The Fifth Circuit recognizes a right to be free from police fabricating evidence to bring false charges. You still need a case with facts close to yours to show that the right was [clearly established](/terms-and-concepts/clearly-established-law).
 
 **Chaotic scenes benefit officers on qualified immunity.** When force is used in a fast-moving, confusing situation—like a bar fight with crowds—courts are more likely to find that an officer's split-second judgment was objectively reasonable.
 
 ## Key Takeaway
 
-When off-duty officers in uniform use force and make arrests during chaotic situations like bar altercations, overcoming qualified immunity is difficult. Even if the plaintiff's account differs significantly from the officer's, courts will consider the totality of circumstances—including the plaintiff's apparent intoxication, prior physical altercation, and the volatile environment—in assessing whether the officer acted reasonably. Fabrication-of-evidence claims require showing that fabricated statements, rather than independent judicial processes, caused the plaintiff's harm.
+When off-duty officers in uniform use force and make arrests during chaotic situations like bar altercations, overcoming qualified immunity is difficult. Even if the plaintiff's account differs significantly from the officer's, courts will consider the totality of circumstances—including the plaintiff's apparent intoxication, prior physical altercation, and the volatile environment—in assessing whether the officer acted reasonably. To bring a fabrication-of-evidence claim, find precedent whose facts closely match yours.

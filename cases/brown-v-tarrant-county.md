@@ -15,7 +15,7 @@ tags:
   - "due-process"
   - "jail-conditions"
   - "prisoner-case"
-  - "qi-defeated"
+  - "qi-granted"
   - "qualified-immunity"
   - "suing-the-city"
 cites: []

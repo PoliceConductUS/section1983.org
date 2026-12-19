@@ -13,9 +13,8 @@ tags:
   - "mississippi"
   - "texas"
   - "fourth-amendment"
-  - "plaintiff-won"
-  - "qi-defeated"
   - "qualified-immunity"
+  - "qi-granted"
 cites: []
 citedBy:
   - "mesa-v-prejean"

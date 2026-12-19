@@ -16,6 +16,7 @@ tags:
   - "police-shooting"
   - "qualified-immunity"
   - "summary-judgment"
+  - "qi-granted"
 cites:
   - "scott-v-harris"
   - "graham-v-connor"

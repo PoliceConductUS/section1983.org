@@ -13,7 +13,7 @@ tags:
   - "mississippi"
   - "texas"
   - "beaten-by-police"
-  - "qi-defeated"
+  - "qi-granted"
   - "qualified-immunity"
   - "school-case"
   - "sexual-assault"

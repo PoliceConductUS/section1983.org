@@ -2,19 +2,17 @@
 title: "Morgan v. Swanson"
 citation: "659 F.3d 359 (5th Cir. 2011)"
 court: "United States Court of Appeals for the Fifth Circuit"
-dateDecided: 2011-10-27
-docketNumber: "09-10978"
+dateDecided: 2011-09-27
+docketNumber: "09-40373"
 courtlistener: "https://www.courtlistener.com/opinion/218174/morgan-v-swanson/"
-holding: "Public school officials who prevent students from distributing religious materials during non-instructional time violate clearly established First Amendment rights — schools may not suppress private religious expression solely because of its religious viewpoint."
+holding: "Two elementary school principals won qualified immunity because the law on student religious speech was not clearly established. A separate en banc majority held that, as alleged, blocking students from sharing religious gifts because of their viewpoint violated the First Amendment."
 tags:
   - "louisiana"
   - "mississippi"
   - "texas"
-  - "arrested-for-speech"
   - "first-amendment"
   - "landmark"
-  - "not-resisting"
-  - "qi-defeated"
+  - "qi-granted"
   - "qualified-immunity"
   - "school-case"
 cites:
@@ -24,51 +22,62 @@ citedBy: []
 
 ## What Happened
 
-In December 2003 and January 2004, elementary school students at two Plano, Texas schools — Jonathan Morgan at Thomas Elementary and Zachary Hood at Rasor Elementary — tried to distribute items with religious messages during school events where other students were freely sharing secular materials.
+The case came up on a motion to dismiss, so these facts are the families' allegations, not findings. In December 2003 and January 2004, two elementary school students in Plano, Texas tried to share religious items with classmates.
 
-At Thomas Elementary, students were having a "Winter Break" party where they could give gifts to classmates. Jonathan, a first-grader, brought pencils and candy canes with attached religious messages — including one titled "A Candy Cane Legend" linking the candy cane's shape to Jesus. His teacher, Sharon Swanson, confiscated the items. During a later "Goodie Bag" event, where students placed items in classmates' bags, Jonathan tried to include tickets to a church performance of a play — and Swanson again confiscated them. At an "Express Yourself Day" where students presented items about their heritage, Jonathan's religious-themed presentation was restricted.
+**Jonathan Morgan, Thomas Elementary.** Jonathan, a third-grader, wanted to put candy cane pens in goody bags for his class "winter-break" party. Each pen came with a card, "The Legend of the Candy Cane," linking the candy to Jesus. Principal Lynn Swanson said he could not hand them out at the party. She offered a table in the school library instead. The complaint alleges that the other students were allowed to share their gifts in the classroom.
 
-At Rasor Elementary, Zachary Hood tried to distribute candy cane pens with religious messages during a similar exchange event. His teacher, Lynn Huff, allowed students to hand out secular items but told Zachary he could not distribute items with religious content. Principal Jackie Bomchill backed the decision.
+**Stephanie Versher, Rasor Elementary.** Principal Jackie Bomchill allegedly stopped Stephanie three times:
 
-The children's parents sued under § 1983, alleging First Amendment viewpoint discrimination. The school officials raised [qualified immunity](/terms-and-concepts/qualified-immunity).
+- She had school staff stop Stephanie from giving classmates tickets to a church passion play and collect the tickets already given out.
+- She let Stephanie share brownies and "Moon" pencils at her half-birthday party but barred pencils reading "Jesus loves me this I know for the Bible tells me so."
+- After school, on the school sidewalk and lawn, she stopped Stephanie from giving the "Jesus" pencils to friends and threatened that she would be "kicked out of the school."
+
+The families sued under § 1983 for damages. The principals moved to dismiss based on [qualified immunity](/terms-and-concepts/qualified-immunity). The district court denied the motion, and a three-judge panel affirmed. The full Fifth Circuit then reheard the case.
 
 ## What the Court Decided
 
-The Fifth Circuit, sitting en banc, held that the school officials' conduct violated the students' clearly established First Amendment rights — at least with respect to the pure distribution of materials during non-instructional time. The court denied qualified immunity on those claims.
+The principals won the appeal. The en banc court reversed and ordered the claims against Swanson and Bomchill in their individual capacities dismissed. The claims against the school district and the official-capacity claims were not part of this appeal.
 
-The majority worked through the qualified immunity analysis in two steps:
+Two different majorities decided the two halves of the qualified immunity test.
 
-**Step one — constitutional violation**: The court held that the students' distribution of religious materials during non-instructional time was private speech, not school-sponsored speech. Because students were free to distribute secular items but not religious ones, the officials engaged in viewpoint discrimination — "the most egregious form of content discrimination" and "presumptively unconstitutional."
+**Constitutional violation: the students won.** Parts III.A, III.C, and III.D of Judge Elrod's opinion speak for the court on this question. That majority held that "the First Amendment protects all students from viewpoint discrimination against private, non-disruptive, student-to-student speech." Elementary school students are included. On the facts alleged, all four incidents involved private speech, not school-sponsored speech under _Hazelwood School District v. Kuhlmeier_. Censoring that speech solely for its religious viewpoint was unconstitutional.
 
-The court applied _Tinker v. Des Moines_ (1969): student expression may only be restricted if it "materially and substantially disrupts the work and discipline of the school." There was no evidence of any disruption. The school officials couldn't point to any legitimate pedagogical concern beyond their desire to avoid anything religious.
+**Clearly established law: the principals won.** Judge Benavides wrote for the majority on immunity. The opinion explains that the law "failed to place the constitutionality of the defendants' conduct beyond debate." The majority gave these reasons:
 
-**Step two — clearly established**: The court found that by 2003-2004, it was clearly established that schools could not suppress private religious speech solely because of its viewpoint. The court cited a "robust consensus" of its own and other circuits' precedent dating back to the 1990s.
+- Neither the Supreme Court nor the Fifth Circuit had expressly applied _Tinker v. Des Moines_ student-speech rights in elementary schools.
+- Courts were split on whether _Hazelwood_ allows viewpoint discrimination in school-sponsored speech.
+- The Third Circuit had upheld nearly identical limits on candy cane messages at a classroom party in _Walz v. Egg Harbor Township Board of Education_.
+- Establishment Clause concerns made the law harder to read.
+- The general rule against viewpoint discrimination was "far too general to clearly establish the law in this case."
 
-However, the court **granted** qualified immunity on the "Express Yourself Day" claim, because that event was arguably school-sponsored speech subject to the more deferential _Hazelwood_ standard.
+Judge Elrod and the four judges who joined that opinion in full would have denied immunity on all four incidents. Judge Prado would have denied it on two: the play tickets and the after-school pencils.
 
 ## What It Means in Practice
 
-_Morgan v. Swanson_ is the Fifth Circuit's most thorough en banc treatment of qualified immunity analysis in a First Amendment context. Beyond the religious-speech holding, the opinion is valuable for its detailed methodology:
+_Morgan v. Swanson_ shows how you can establish a constitutional violation and still lose your damages claim.
 
-1. **How to identify clearly established law**: The court surveyed Supreme Court precedent, its own circuit precedent, and a "robust consensus" of other circuits. It shows how to build a "clearly established" argument from multiple sources.
+1. **You need both halves**: To get past qualified immunity, you must show a violation and show that the right was [clearly established](/terms-and-concepts/clearly-established-law) when the defendant acted. The students' complaint met only the first half.
 
-2. **Forum analysis in schools**: The opinion carefully distinguishes between traditional public forums, designated public forums, limited public forums, and school-sponsored speech — each with different First Amendment protections.
+2. **A broad rule is usually too general**: The court required controlling authority, or a "robust 'consensus of persuasive authority,'" that defines the right with a high degree of particularity. Look for cases with facts close to yours.
 
-3. **Viewpoint discrimination is always suspect**: Even in limited or nonpublic forums, the government may not engage in viewpoint discrimination. Religious viewpoints are viewpoints — suppressing them because they are religious is viewpoint discrimination.
+3. **A circuit split helps the defense**: When no controlling case prohibits the conduct and the federal circuits disagree, the court treats the law as unsettled.
+
+4. **The violation ruling still matters**: The court announced the First Amendment rule so that school officials would have guidance going forward.
 
 ## How You Can Use It
 
-- **Viewpoint discrimination claims**: If government officials treated your religious (or political) speech differently from comparable secular speech, cite _Morgan_. "Viewpoint discrimination is presumptively unconstitutional." 659 F.3d at 375.
-- **Qualified immunity analysis**: Use _Morgan_'s methodology to argue clearly established law. The en banc court demonstrated how to aggregate authority from multiple circuits to establish a "robust consensus."
-- **Key quote**: "The Constitution 'forbids a state to hide behind the way it labels its intentions or the way it misdirects its goals.' The Supreme Court has long held that the government may not suppress speech because of its religious viewpoint." 659 F.3d at 376-377.
-- **Template**: "Under _Morgan v. Swanson_, 659 F.3d 359 (5th Cir. 2011) (en banc), [defendant]'s suppression of Plaintiff's [religious/political] expression while permitting comparable [secular/opposing] expression constitutes viewpoint discrimination in violation of clearly established First Amendment law."
-- **School context**: If a student or parent's religious speech is being suppressed during events where secular speech is permitted, _Morgan_ is directly on point.
+- **Viewpoint discrimination claims**: Cite Parts III.A, III.C, and III.D of Judge Elrod's opinion for the rule that public schools may not single out private, non-disruptive student speech because of its religious viewpoint.
+- **Later events**: If the conduct happened in the Fifth Circuit after this 2011 decision, argue that _Morgan_ itself gave school officials fair warning. Match your facts to the four incidents.
+- **Key quote**: "What one child says to another child is within the protection of the First Amendment unless one of the narrow exceptions discussed above applies."
+- **Template**: "Under _Morgan v. Swanson_, 659 F.3d 359 (5th Cir. 2011) (en banc) (Elrod, J., writing for the majority in Part III.D), [defendant] violated the First Amendment by stopping [student]'s private, non-disruptive speech solely because of its religious viewpoint."
+- **Cite the right opinion**: Name the judge and the part. Much of Judge Elrod's opinion, including Part IV on clearly established law, is a dissent.
 
 ## How It Can Be Used Against You
 
-- **School-sponsored speech distinction**: If the expression occurred during an activity that could be characterized as school-sponsored (like a class presentation or school newspaper), the more deferential _Hazelwood_ standard applies and qualified immunity may attach.
-- **Disruption**: If the speech actually caused or was reasonably expected to cause substantial disruption under _Tinker_, restrictions may be justified.
-- **Proselytizing vs. distributing**: Some courts distinguish between passively distributing materials and actively proselytizing to a captive audience. If the speech could be characterized as coercive or disruptive, the analysis changes.
-- **Establishment Clause concerns**: Defendants will argue they were trying to avoid an Establishment Clause violation — that allowing religious materials could appear to be school endorsement of religion.
+- **Qualified immunity**: The defense will cite _Morgan_ because the principals won. Expect the argument that your right was stated too generally and that courts disagreed about it.
+- **School-sponsored speech**: The defense will say the speech happened during a supervised school activity, so the more deferential _Hazelwood_ standard applies.
+- **Disruption**: Under _Tinker_, a school may restrict student speech that materially and substantially disrupts its work.
+- **Early-stage ruling**: The violation ruling rests on the complaint's allegations. The defense can offer a different version of the facts at [summary judgment](/terms-and-concepts/summary-judgment).
+- **Establishment Clause concerns**: Defendants will say they were avoiding the appearance that the school endorsed religion.
 
-**How to counter**: Emphasize that private student speech is not government speech. The Establishment Clause does not require — and cannot justify — viewpoint discrimination against private religious expression. Cite _Board of Education v. Mergens_ and _Good News Club v. Milford Central School_ for the principle that a school's neutral accommodation of private religious speech does not violate the Establishment Clause.
+**How to counter**: Plead facts showing the speech was private: who chose the item, who paid for it, whose name was on it, when and where it was shared, and whether a teacher was running the activity. Show that comparable secular items were allowed. On the Establishment Clause, Judge Elrod's majority relied on _Board of Education v. Mergens_ to separate government speech endorsing religion from private speech endorsing religion, which the First Amendment protects.

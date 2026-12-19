@@ -40,15 +40,15 @@ const updatedDate = getContentUpdatedDate(
 
 const crumbs = [
   { label: "Home", href: "/" },
-  { label: "Case Law Library", href: "/cases" },
+  { label: "Case Law Library", href: "/cases/" },
   { label: entry.data.title },
 ];
 
 const prevLink = prev
-  ? { label: prev.data.title, href: `/cases/${prev.id}` }
+  ? { label: prev.data.title, href: `/cases/${prev.id}/` }
   : null;
 const nextLink = next
-  ? { label: next.data.title, href: `/cases/${next.id}` }
+  ? { label: next.data.title, href: `/cases/${next.id}/` }
   : null;
 
 // ---- Related content -------------------------------------------------------
@@ -96,7 +96,7 @@ const relatedTermsAndConcepts = selectRelatedEntries(
     ),
   { base: 4, max: 6, strongScore: 7 },
 ).map(({ entry: term }) => ({
-  href: `/terms-and-concepts/${term.id}`,
+  href: `/terms-and-concepts/${term.id}/`,
   label: term.data.term,
   description: term.data.description,
 }));
@@ -134,7 +134,7 @@ const relatedArticles = selectRelatedEntries(
     ),
   { base: 4, max: 6, strongScore: 6 },
 ).map(({ entry: article }) => ({
-  href: `/articles/${article.id}`,
+  href: `/articles/${article.id}/`,
   label: article.data.title,
   description: article.data.description,
 }));

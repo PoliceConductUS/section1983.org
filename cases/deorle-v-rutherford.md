@@ -23,6 +23,7 @@ tags:
   - "section-1983"
   - "landmark"
   - "plaintiff-won"
+  - "qualified-immunity"
 officers:
   - name: "Deputy Greg Rutherford"
 ---

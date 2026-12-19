@@ -132,7 +132,9 @@ A review of false-arrest complaints that survived dismissal or were allowed into
 - a direct statement connecting the missing element to the facts, so the court does not have to assemble the theory
 - a short pleading, not a memo
 
-For a Fifth Circuit example, see [_Buehler v. Dear_](/cases/buehler-v-dear), where concrete facts about distance, compliance, and filming negated the elements of the stated offenses at the pleading stage, and [_Mesa v. Prejean_](/cases/mesa-v-prejean), where fact disputes about probable cause for trespass and disturbing the peace defeated qualified immunity at summary judgment.
+For a Fifth Circuit example, see [_Alexander v. City of Round Rock_](/cases/alexander-v-city-of-round-rock). The plaintiff alleged that he refused to answer questions but never used force. The court let his false-arrest claim proceed because the Texas resisting statute requires force.
+
+Compare [_Buehler v. Dear_](/cases/buehler-v-dear), where an activist arrested while filming police lost his false-arrest claim at summary judgment. In [_Mesa v. Prejean_](/cases/mesa-v-prejean), fact disputes about probable cause for trespass and disturbing the peace kept one plaintiff's arrest claim alive.
 
 ## Eleven ways false-arrest complaints fail
 

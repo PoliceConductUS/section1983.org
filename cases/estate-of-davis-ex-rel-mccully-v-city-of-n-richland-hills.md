@@ -16,7 +16,7 @@ tags:
   - "beaten-by-police"
   - "killed-by-police"
   - "police-shooting"
-  - "qi-defeated"
+  - "qi-granted"
   - "qualified-immunity"
 cites:
   - "graham-v-connor"

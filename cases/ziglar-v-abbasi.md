@@ -13,7 +13,7 @@ tags:
   - "how-to-plead"
   - "landmark"
   - "prisoner-case"
-  - "qi-defeated"
+  - "qi-granted"
   - "qualified-immunity"
 cites:
   - "ashcroft-v-iqbal"

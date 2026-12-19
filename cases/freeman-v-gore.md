@@ -15,6 +15,7 @@ tags:
   - "fourth-amendment"
   - "probable-cause"
   - "qi-defeated"
+  - "qi-granted"
   - "qualified-immunity"
   - "wrongful-arrest"
 cites:

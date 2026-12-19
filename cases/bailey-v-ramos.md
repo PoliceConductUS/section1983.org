@@ -19,7 +19,7 @@ tags:
   - "case-dismissed"
   - "fourth-amendment"
   - "probable-cause"
-  - "qi-defeated"
+  - "qi-granted"
   - "qualified-immunity"
   - "retaliation"
   - "wrongful-arrest"

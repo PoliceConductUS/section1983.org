@@ -2,8 +2,8 @@
 title: "Wyatt v. Cole"
 citation: "504 U.S. 158 (1992)"
 court: "U.S. Supreme Court"
-dateDecided: 1992-03-23
-docketNumber: "90-1282"
+dateDecided: 1992-05-18
+docketNumber: "91-126"
 holding: "Private parties who use a state replevin, garnishment, or attachment statute later found unconstitutional do not get qualified immunity in a § 1983 suit."
 tags:
   - "national"

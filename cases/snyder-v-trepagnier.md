@@ -2,8 +2,8 @@
 title: "Snyder v. Trepagnier"
 citation: "142 F.3d 791 (5th Cir. 1998)"
 court: "United States Court of Appeals for the Fifth Circuit"
-dateDecided: 1998-05-08
-docketNumber: "96-30828"
+dateDecided: 1998-05-27
+docketNumber: "96-30935"
 holding: "The city was not liable under Monell for the shooting of a fleeing suspect because the plaintiff failed to establish deliberate indifference or a causal link between the city's hiring, screening, or stress management policies and the constitutional violation; the officer was entitled to qualified immunity because the jury could reconcile findings of excessive force and qualified immunity based on the officer's reasonable but mistaken belief the suspect was armed."
 officers:
   - name: "Officer Sidney Trepagnier"
@@ -15,7 +15,7 @@ tags:
   - "beaten-by-police"
   - "fourth-amendment"
   - "police-shooting"
-  - "qi-defeated"
+  - "qi-granted"
   - "qualified-immunity"
   - "suing-the-city"
 cites:

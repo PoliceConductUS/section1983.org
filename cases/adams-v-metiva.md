@@ -5,27 +5,29 @@ court: "United States Court of Appeals for the Sixth Circuit"
 dateDecided: 1994-08-01
 docketNumber: "93-1615"
 courtlistener: "https://www.courtlistener.com/opinion/675736/gene-autrey-adams-v-paul-metiva/"
-holding: "An officer who used excessive force during an arrest—including beating a suspect who was not resisting—was not entitled to qualified immunity, and the court established that the right to be free from excessive force during an arrest was clearly established in the Sixth Circuit, requiring a fact-intensive inquiry into the totality of the circumstances under Graham v. Connor."
+holding: "The Sixth Circuit reversed summary judgment for an officer accused of macing a blinded, incapacitated passenger and arresting him without probable cause. Disputed facts on the arrest, the force, qualified immunity, and the state-law claims had to go to a jury."
 tags:
   - "kentucky"
   - "michigan"
   - "ohio"
   - "tennessee"
   - "excessive-force"
-  - "beaten-by-police"
   - "qi-defeated"
   - "fourth-amendment"
   - "section-1983"
   - "landmark"
   - "plaintiff-won"
+  - "qualified-immunity"
+  - "wrongful-arrest"
+  - "traffic-stop"
 officers:
   - name: "Officer Paul Metiva"
 ---
 
-Gene Autrey Adams filed a § 1983 action in the Eastern District of Michigan against Officer Paul Metiva, alleging that the officer used excessive force during his arrest. Adams claimed that despite not resisting, he was subjected to a beating that caused significant injuries. The district court granted summary judgment to Officer Metiva on qualified immunity grounds, but the Sixth Circuit reversed.
+Gene Autrey Adams was a passenger in a car that Officer Paul Metiva stopped in Michigan in June 1991 for emitting excessive fumes. Metiva arrested the driver, woke Adams, ordered him out, and patted him down twice. Adams had no identification with him. When Adams walked away, Metiva sprayed mace in his face. Adams and two bystanders said Metiva kept spraying after Adams was back in the car and could not see. Metiva denied that, and said Adams had struck him during the second pat-down. A jury acquitted Adams of all criminal charges, including assaulting an officer and resisting arrest. Adams then sued in the Eastern District of Michigan under § 1983 and state law, and the district court granted Metiva summary judgment.
 
-The Sixth Circuit held that the right to be free from the use of excessive force during an arrest was clearly established under _Graham v. Connor_ and its progeny. The court applied the _Graham_ factors—severity of the crime at issue, whether the suspect posed an immediate threat to officers or others, and whether the suspect was actively resisting or attempting to flee—and found that a reasonable jury could conclude the force was objectively unreasonable. The court emphasized that when the facts are viewed in the light most favorable to the plaintiff, a non-resisting suspect who poses no threat cannot be subjected to significant physical force.
+The Sixth Circuit reversed on every claim. On the arrest, it held that probable cause depended on disputed facts. If Adams was wearing his seat belt, did not hit Metiva, and was not disorderly, there was no lawful reason to keep holding him after the pat-downs found no weapons. On force, the court applied the factors from [_Graham v. Connor_](/cases/graham-v-connor): the severity of the crime, any immediate threat, and any resistance or flight. A jury had to decide whether it was reasonable to mace Adams at all. Even if Adams had pushed or struck Metiva, the claimed macing inside the car still raised a jury question. If the jury believed Adams's version, that macing "would constitute excessive force as a matter of law."
 
-This decision, cited over 580 times, became a cornerstone of excessive force jurisprudence in the Sixth Circuit covering Michigan, Ohio, Kentucky, and Tennessee. It reinforced that qualified immunity does not protect officers when the constitutional violation is apparent under the _Graham_ framework, even without a factually identical prior case. The court made clear that the reasonableness inquiry is fact-intensive and that summary judgment is often inappropriate in excessive force cases where the parties dispute what happened.
+The court also reversed summary judgment on [qualified immunity](/terms-and-concepts/qualified-immunity). The rights to be free from unreasonable seizure and excessive force were clearly established, and immunity was "completely dependent upon which view of the facts is accepted by the jury." The court wrote that a reasonable person would know that "spraying mace on a blinded and incapacitated person" sitting in a car would violate the right to be free from excessive force. The state claims for false arrest, false imprisonment, assault and battery, and malicious prosecution were revived too. The ruling let Adams continue his case; the court did not find Metiva liable.
 
-For pro se litigants in Michigan and the Sixth Circuit, _Adams v. Metiva_ provides strong authority for the proposition that officers cannot use significant force against individuals who are compliant and non-threatening. The case is particularly useful when opposing a qualified immunity defense at summary judgment, as it demonstrates that the general _Graham_ standard can be sufficient to clearly establish the law without requiring a case with identical facts.
+For pro se litigants in the Sixth Circuit, _Adams v. Metiva_ is most useful when you oppose summary judgment. The district court had called the testimony of Adams and the two witnesses implausible. The Sixth Circuit held that direct eyewitness testimony must be accepted as true at that stage, and that the judge may not weigh credibility. Adams won the appeal with sworn testimony from himself and two neutral witnesses. Look for the same kind of evidence in your record, and separate each use of force by time: what the officer did before you were under control, and what the officer did after.

@@ -15,7 +15,7 @@ tags:
   - "texas"
   - "due-process"
   - "first-amendment"
-  - "qi-defeated"
+  - "qi-granted"
   - "qualified-immunity"
   - "suing-the-city"
 cites: []

@@ -19,6 +19,7 @@ tags:
   - "police-shooting"
   - "qualified-immunity"
   - "suing-the-city"
+  - "qi-granted"
 cites: []
 citedBy: []
 ---

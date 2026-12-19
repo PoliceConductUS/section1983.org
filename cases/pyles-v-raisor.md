@@ -5,32 +5,45 @@ court: "United States Court of Appeals for the Sixth Circuit"
 dateDecided: 1995-08-01
 docketNumber: "94-5047"
 courtlistener: "https://www.courtlistener.com/opinion/700474/teresa-a-pyles-v-robert-s-raisor-ray-l-sabbatine/"
-holding: "The Sixth Circuit held that officers who used excessive force during an arrest were not entitled to qualified immunity, finding that the right to be free from gratuitous violence during an arrest was clearly established. The court also held that the plaintiff's failure to file a formal complaint did not preclude her § 1983 claim."
+holding: "An officer who had probable cause for a misdemeanor arrest did not violate the Fourth Amendment, even if the arrest broke a Kentucky law requiring the offense to occur in the officer's presence. The Sixth Circuit reversed a $35,000 judgment for the plaintiff."
 tags:
   - "kentucky"
   - "michigan"
   - "ohio"
   - "tennessee"
-  - "beaten-by-police"
-  - "excessive-force"
   - "fourth-amendment"
   - "section-1983"
-  - "qi-defeated"
-  - "qualified-immunity"
   - "landmark"
+  - "probable-cause"
+  - "wrongful-arrest"
 officers:
   - name: "Officer Robert S. Raisor"
-  - name: "Officer Ray L. Sabbatine"
 ---
 
 ## What This Case Is About
 
-Teresa Pyles brought a § 1983 action against two Kentucky police officers, Robert S. Raisor and Ray L. Sabbatine, alleging they used excessive force during her arrest in Mt. Sterling, Kentucky. Pyles claimed the officers used physical force far beyond what was necessary to effect the arrest, causing her significant injury. The officers moved for summary judgment based on qualified immunity, arguing their actions were objectively reasonable.
+Teresa Pyles sued under § 1983 after Robert Raisor, an enforcement officer for Kentucky's Department of Alcoholic Beverage Control, arrested her at a rock concert in Rupp Arena. He arrested her for supplying alcohol to a minor, a misdemeanor.
+
+Raisor watched Pyles and two other adults carry six glasses of beer to their seats with two German exchange students, then sat behind them. He testified that he saw one of the students, a 17-year-old, sip from a beer-colored glass. She had no identification and tried to move a glass of beer toward Pyles with her foot. Raisor did not see Pyles hand her a beer. The charge was later dismissed.
+
+At trial, the judge rejected Pyles's excessive force claim and dismissed the claims against the other defendants. Pyles did not appeal those rulings. On the arrest claim, the judge ruled for Pyles because Kentucky law allowed this kind of warrantless misdemeanor arrest only when the offense was committed in the officer's presence. A jury awarded her $35,000, and Raisor appealed.
 
 ## What the Court Decided
 
-The Sixth Circuit reversed the district court's grant of qualified immunity to the officers, holding that the right to be free from gratuitous violence during an arrest was clearly established at the time of the incident. Applying the _Graham v. Connor_ framework, the court examined the totality of the circumstances—including the severity of the alleged crime, whether the suspect posed an immediate threat to the safety of officers or others, and whether the suspect was actively resisting arrest. The court found that genuine disputes of material fact existed about whether the force used was objectively reasonable, and that at the summary judgment stage, these disputes must be resolved in favor of the non-moving party.
+The Sixth Circuit reversed, 2 to 1, and ordered judgment for Raisor. Pyles lost the $35,000 award.
+
+- **A state-law violation is not enough**: Section 1983 covers violations of federal rights. Kentucky's in-the-presence rule for misdemeanor arrests is "not grounded in the federal Constitution and will not support a § 1983 claim."
+- **The federal question is [probable cause](/terms-and-concepts/probable-cause)**: The court held that the beer, the student's apparent age, and her attempt to move the glass gave Raisor probable cause to believe Pyles had procured beer for her. It was "immaterial" that he did not see the beer change hands.
+- **A possible exemption did not change the result**: Kentucky's law exempted a minor's parent or guardian. Pyles said the student lived with her but did not say she was the guardian. The court held that this did not erase probable cause.
+
+Because it found no constitutional violation, the court found it "unnecessary to reach the question of immunity."
+
+Judge Jones dissented. The dissent agreed that a violation of Kentucky law was the wrong basis for a ruling in Pyles's favor but would have sent the probable cause question to a jury.
 
 ## Why This Case Matters for Pro Se Litigants
 
-This Sixth Circuit case from Kentucky is significant for anyone who was beaten during an arrest and wants to overcome a qualified immunity defense. The court confirmed that officers cannot claim qualified immunity when their use of force is clearly disproportionate to the situation, because the right to be free from gratuitous physical violence during an arrest has been clearly established for decades. For pro se litigants in Kentucky and the Sixth Circuit (which also covers Ohio, Michigan, and Tennessee), this case provides strong authority that excessive force claims can survive summary judgment when the facts are in dispute, even when officers invoke qualified immunity.
+If your [false arrest](/terms-and-concepts/false-arrest) claim rests on an officer breaking a state arrest rule, the defense will cite _Pyles_ to have it thrown out. You need facts showing a violation of the U.S. Constitution. For an arrest, that usually means facts showing the officer lacked probable cause.
+
+Before you file, list what the officer knew at the moment of arrest. Ask whether those facts would lead a reasonable person to believe you had committed an offense. Include anything you told the officer that undercut that belief, and any proof you offered. If your strongest point is a state-law violation, look at whether state law gives you a separate claim.
+
+_Pyles_ also shows that a trial win can be taken away on appeal. If you win on a state-law theory, your § 1983 judgment is at risk. Make the probable cause argument as well, and back it with evidence.

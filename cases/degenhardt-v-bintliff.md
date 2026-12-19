@@ -16,6 +16,7 @@ tags:
   - "fourth-amendment"
   - "how-to-plead"
   - "qi-defeated"
+  - "qi-granted"
   - "qualified-immunity"
   - "reasonable-suspicion"
   - "retaliation"

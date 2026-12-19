@@ -16,6 +16,7 @@ tags:
   - "police-shooting"
   - "qualified-immunity"
   - "suing-the-city"
+  - "qi-granted"
 cites:
   - "graham-v-connor"
   - "tennessee-v-garner"
