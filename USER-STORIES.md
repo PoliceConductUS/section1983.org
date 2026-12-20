@@ -12,14 +12,14 @@ _These stories start with someone who got hurt by the government and doesn't kno
 
 **Related site.** This site's case library holds court rulings to cite. The Institute's policeconduct.org holds documented incidents and cases about officers and departments. Data about officers and departments belongs there, and this site links to it. A Later story that needs that data covers only what this site adds.
 
-**Status.** Each status is a snapshot from December 20, 2026. The open stories have no set order, and one article or pull request can close several.
+**Status.** Each status is a snapshot from December 20, 2026. Paths name the pages that meet the need or, for a site-wide feature, the evidence. The open stories have no set order, and one article or pull request can close several.
 
 - **Complete**: a page or site-wide feature meets the need.
 - **In progress**: the site meets part of the need, and the gap is listed.
 - **Not started**: nothing on the site meets the need, and the gap is listed.
 - **Later**: the story needs uploads, user accounts, submissions stored by the site, an AI service or a data set. The site is static today, so each one needs a proposal first. The section heading sets this status. It applies even when a page already helps, and a "Today" line names that page or site. No "Today" line means nothing helps yet.
 
-**Ids.** An id is permanent and is never reused. A new story takes the next free number, wherever it is placed. Next free id: US-138.
+**Ids.** An id is permanent and is never reused. A new story takes the next free number, wherever it is placed. Next free id: US-139.
 
 ## The First Visit — "What Just Happened to Me?"
 
@@ -71,9 +71,9 @@ _These stories start with someone who got hurt by the government and doesn't kno
 - **US-022** As someone who was hurt while other officers stood by, I want to know if I can sue them too, so I don't leave out someone responsible.\
   **Complete**: `terms-and-concepts-content/failure-to-intervene.md`.
 - **US-131** As someone who was prosecuted while evidence that helped me was hidden, I want to know whether I can sue and who, so I know if I have a case.\
-  **Complete**: `terms-and-concepts-content/brady-violation.md`.
+  **Complete**: `terms-and-concepts-content/brady-violation.md`, `terms-and-concepts-content/favorable-termination.md`.
 - **US-136** As someone who was targeted because of my race or another protected trait, I want to know what I have to prove, so I can decide whether to sue.\
-  **In progress**: `terms-and-concepts-content/fourteenth-amendment.md`, `terms-and-concepts-content/state-of-mind.md`, `terms-and-concepts-content/section-1985.md`. Gap: short definitions, and a list of proof on the § 1985 conspiracy page only; no guide to proving unequal treatment under § 1983.
+  **In progress**: `terms-and-concepts-content/fourteenth-amendment.md`, `terms-and-concepts-content/state-of-mind.md`, `terms-and-concepts-content/section-1985.md`, `process/foia-and-records-requests.md`. Gap: short definitions, and a list of proof on the § 1985 conspiracy page only; no guide to proving unequal treatment under § 1983.
 
 ## Can I Afford This? — "I Don't Have Money for a Lawyer"
 
@@ -115,9 +115,9 @@ _These stories start with someone who got hurt by the government and doesn't kno
 - **US-130** As someone who won a suppression hearing or other ruling in my criminal case, I want to know whether it helps my civil case, so I don't have to prove the same thing twice.\
   **In progress**: `terms-and-concepts-content/collateral-estoppel.md`. Gap: says a suppression ruling can stop the city from arguing probable cause; does not say that some courts refuse to bind officers or cities that were not parties to the criminal case.
 - **US-134** As someone who is suing or about to sue, I want to know what to keep off social media, so the defense can't use my posts against me.\
-  **Not started**. Gap: nothing on a plaintiff's own posts.
+  **Not started**. Gap: the site terms warn about comments posted on this site; nothing covers a plaintiff's own social media.
 - **US-135** As someone facing years of litigation, I want to know how to keep going without burning out, so I can see my case through.\
-  **Not started**. Gap: nothing on coping with a long case.
+  **Not started**. Gap: pages say how long and draining a case is, but not how to cope with it.
 
 ## Writing My Complaint — "How Do I Say This?"
 
@@ -161,13 +161,13 @@ _These stories start with someone who got hurt by the government and doesn't kno
 - **US-051** As someone who doesn't know what ECF/CM is, I want a walkthrough of the electronic filing system, so I can file my documents without calling the clerk in a panic.\
   **In progress**: `terms-and-concepts-content/pacer.md`, `articles/local-rules-and-standing-orders-in-a-section-1983-case.md`. Gap: a definition, not a walkthrough.
 - **US-052** As someone filing in a specific district, I want the local rules for that district — page limits, font, margins, filing deadlines — so I don't get my filing struck for the wrong font size.\
-  **In progress**: `articles/local-rules-and-standing-orders-in-a-section-1983-case.md`. Gap: gives a worksheet and one N.D. Tex. example; no links to each district's rules page.
+  **In progress**: `articles/local-rules-and-standing-orders-in-a-section-1983-case.md`, `terms-and-concepts-content/venue.md`. Gap: gives a worksheet and one N.D. Tex. example; no links to each district's rules page.
 - **US-053** As someone who needs to serve the City of Irving (or any city), I want to know exactly who to serve and how, so I don't waste my 90-day service window on the wrong person.\
   **In progress**: `process/service.md`, `terms-and-concepts-content/service-of-process.md`. Gap: names who usually accepts service for a city, but gives no state-by-state rule and no way to confirm the right person.
 - **US-054** As someone who filed a complaint, I want to understand what happens next — screening, scheduling order, initial disclosures, the defendant's response deadline — so I'm not blindsided.\
   **Complete**: `articles/what-do-i-file-and-when-section-1983-deadline-map.md`, `articles/in-forma-pauperis-the-ifp-trap-in-a-section-1983-case.md`, `process/answer.md`, `process/discovery.md`, `terms-and-concepts-content/scheduling-order.md`, `terms-and-concepts-content/rule-26-conference.md`.
 - **US-055** As someone who doesn't know what circuit I'm in, I want to find my state and see its circuit and that circuit's rules, so I don't have to figure out the federal court system map.\
-  **In progress**: `src/pages/statute-of-limitations/[state].astro`, `terms-and-concepts-content/federal-circuit-courts.md`, `src/pages/cases/circuit/[circuit].astro`. Gap: the Fifth Circuit page describes how that circuit rules, and one general paragraph covers the 4th, 5th, 9th and 11th Circuits; nothing on the rest.
+  **In progress**: `src/pages/statute-of-limitations/[state].astro`, `terms-and-concepts-content/federal-circuit-courts.md`, `src/pages/cases/circuit/[circuit].astro`. Gap: the Fifth Circuit page describes how that circuit rules, and one general paragraph covers the 4th, 5th, 9th and 11th Circuits; nothing general on the rest; the recording page compares several circuits on that one right.
 - **US-056** As someone with a case underway, I want one list of what gets filed and when, so I don't miss a deadline.\
   **Complete**: `articles/what-do-i-file-and-when-section-1983-deadline-map.md`.
 - **US-057** As someone who needs more time, I want to know how to ask the court for an extension, so I don't lose by missing a deadline.\
@@ -283,6 +283,8 @@ _These stories start with someone who got hurt by the government and doesn't kno
   **Complete**: `process/post-trial-and-appeal.md`.
 - **US-099** As someone whose case revealed a pattern of misconduct, I want to know how to share my evidence with the DOJ, advocacy organizations, and journalists, so my case contributes to broader reform.\
   **In progress**: `terms-and-concepts-content/consent-decree.md`, `articles/you-will-probably-lose-you-might-sue-anyway-heres-why-that-still-matters.md`, `terms-and-concepts-content/protective-order.md`. Gap: names the DOJ and advocacy groups and points to policeconduct.org; gives no steps for sending evidence to the DOJ, advocacy groups or journalists.
+- **US-138** As someone angry about qualified immunity, I want to know who is working to change it and what I can do, so the next person has a better chance.\
+  **Complete**: `terms-and-concepts-content/qualified-immunity-reform.md`, `articles/why-hasnt-qualified-immunity-been-overturned.md`.
 
 ## Using the Site
 
