@@ -81,7 +81,7 @@ When the city fights the expunction, the arrest keeps hurting you after the char
 
 ## Both paths end in the same place
 
-|                            | Plea, deferral, or diversion     | Dismissal with no conditions                |
+| What happens               | Plea, deferral, or diversion     | Dismissal with no conditions                |
 | -------------------------- | -------------------------------- | ------------------------------------------- |
 | What blocks the claim      | The _Heck_ rule                  | Small damages and no lawyer                 |
 | What keeps hurting you     | The conviction or the conditions | The arrest record and the fight to clear it |
