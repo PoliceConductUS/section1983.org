@@ -1,6 +1,6 @@
 # section1983.org — Requirements
 
-> This file is background. [`USER-STORIES.md`](USER-STORIES.md) holds the current status and timing of each need. Where this file disagrees with it or with [`README-STYLE.md`](README-STYLE.md), this file loses.
+> This file is background. [`USER-STORIES.md`](USER-STORIES.md) holds the current status and timing of each need. Where this file disagrees with it, with [`README-STYLE.md`](README-STYLE.md) or with a published page, this file loses.
 
 ## Purpose
 
