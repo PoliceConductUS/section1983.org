@@ -17,9 +17,11 @@ tags:
 cites:
   - "bivens-v-six-unknown-named-agents"
   - "davis-v-passman"
+  - "estelle-v-gamble"
   - "imbler-v-pachtman"
   - "monroe-v-pape"
   - "owen-v-city-of-independence"
+  - "robertson-v-wegmann"
 citedBy:
   - "ziglar-v-abbasi"
 ---
@@ -38,7 +40,7 @@ His mother sued federal prison officials on behalf of his estate. She alleged th
 
 She alleged the officials were deliberately indifferent to his serious medical needs, partly because of racial prejudice. She asked for compensatory and punitive damages.
 
-The District Court agreed she had pleaded an Eighth Amendment violation under _Estelle v. Gamble_. It still dismissed the case. It ruled that Indiana's survival and wrongful-death laws limited the damages too much to meet the federal court's dollar threshold. The Seventh Circuit reversed on that point. It held that federal law lets the claim survive when a state statute would end it.
+The District Court agreed she had pleaded an Eighth Amendment violation under [_Estelle v. Gamble_](/cases/estelle-v-gamble). It still dismissed the case. It ruled that Indiana's survival and wrongful-death laws limited the damages too much to meet the federal court's dollar threshold. The Seventh Circuit reversed on that point. It held that federal law lets the claim survive when a state statute would end it.
 
 ## What the Court Decided
 
@@ -62,7 +64,7 @@ The Court gave four more reasons the FTCA is less effective than _Bivens_:
 
 **Federal law decides whether the claim survives death.** _Bivens_ claims come from federal law, so federal law decides survival. The Court held that "only a uniform federal rule of survivorship will suffice." It adopted the Seventh Circuit's rule. When a state survival statute would end a _Bivens_ claim against defendants whose conduct caused the death, federal law lets it survive.
 
-**Section 1983 is handled differently.** The Court distinguished _Robertson v. Wegmann_, which applied Louisiana survival law to a § 1983 case. In _Robertson_, the defendants' conduct did not cause the death. The Court also explained that 42 U.S.C. § 1988 tells courts to borrow state law in § 1983 cases, and it does not apply to _Bivens_.
+**Section 1983 is handled differently.** The Court distinguished [_Robertson v. Wegmann_](/cases/robertson-v-wegmann), which applied Louisiana survival law to a § 1983 case. In _Robertson_, the defendants' conduct did not cause the death. The Court also explained that 42 U.S.C. § 1988 tells courts to borrow state law in § 1983 cases, and it does not apply to _Bivens_.
 
 The dissents attacked _Bivens_ itself. Chief Justice Burger said the FTCA gave prisoners an adequate remedy. Justice Rehnquist called _Bivens_ a "wrong turn."
 

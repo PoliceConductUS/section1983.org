@@ -11,7 +11,8 @@ tags:
   - "landmark"
   - "due-process"
   - "fifth-amendment"
-cites: []
+cites:
+  - "goldberg-v-kelly"
 citedBy:
   - "kaley-v-united-states"
   - "vincent-v-city-of-sulphur"
@@ -43,7 +44,7 @@ The Supreme Court reversed, 6–2. Justice Powell wrote for the Court. Justice B
 
 **Applying the test, the existing procedures were enough.**
 
-- **Private interest.** Disability benefits are paid regardless of financial need. The Court found the hardship likely smaller than for welfare recipients, who received a pre-termination hearing in _Goldberg v. Kelly_.
+- **Private interest.** Disability benefits are paid regardless of financial need. The Court found the hardship likely smaller than for welfare recipients, who received a pre-termination hearing in [_Goldberg v. Kelly_](/cases/goldberg-v-kelly).
 - **Risk of error.** The decision usually turns on "routine, standard, and unbiased medical reports by physician specialists." Written submissions work well for that. Before the cutoff, the recipient could see the agency's evidence and reasons and could answer them.
 - **Government interest.** A hearing on demand in every case would cost money and staff time. Benefits would also keep flowing to people later found ineligible.
 
