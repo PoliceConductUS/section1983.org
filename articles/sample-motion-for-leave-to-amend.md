@@ -46,7 +46,8 @@ I. WHAT THE AMENDMENT DOES
    ¶¶ [__]–[__]. Second, it identifies Officer [Name], previously sued as
    "Officer John Doe," based on the incident report produced on [date]. Ex. A
    ¶ [__]. [If the deadline to sue has passed, add a section on
-   relation back. See "How to adapt it."] Third, it removes Count [__], which Plaintiff no longer pursues.
+   relation back. See "How to adapt it."] Third, it removes
+   Count [__], which Plaintiff no longer pursues.
 
 2. A redline comparing the proposed pleading to the original Complaint is
    attached as Exhibit B. [Omit if not required by local rule.]
