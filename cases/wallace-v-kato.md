@@ -16,6 +16,8 @@ tags:
 cites:
   - "heck-v-humphrey"
 citedBy:
+  - "deleon-v-city-of-corpus-christi"
+  - "kleinman-v-city-of-cedar-park"
   - "mcdonough-v-smith"
   - "nieves-v-bartlett"
   - "winfrey-v-rogers"

@@ -134,7 +134,7 @@ Less severe harm is even more exposed.
 
 If the charge sticks, if there is a plea, if damages look modest, or if the defense can point to any usable legal barrier, the case can die long before any serious public reckoning.
 
-That is why many constitutional violations never produce meaningful accountability.
+That is why many constitutional violations never produce meaningful accountability. [How Minor Arrests Escape Section 1983](/articles/how-minor-arrests-escape-section-1983) follows one minor arrest down both paths.
 
 ## Courts can narrow your case in real time
 

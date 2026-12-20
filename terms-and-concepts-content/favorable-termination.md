@@ -35,7 +35,8 @@ The Supreme Court clarified in [Thompson v. Clark, 596 U.S. 36 (2022)](/cases/th
 ## What Counts as Favorable Termination?
 
 - **Acquittal** at trial ✅
-- **Dismissal** of all charges ✅
+- **Dismissal** of all charges with no conditions ✅
+- **Dismissal after pretrial diversion** ❌ in the Fifth Circuit, under [_Morris v. Mekdessie_](/cases/morris-v-mekdessie)
 - **Nolle prosequi** (prosecutor drops the case) ✅ (in most circuits)
 - **Conviction reversed** on appeal ✅
 - **Guilty plea** to the charge ❌ (not favorable)

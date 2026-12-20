@@ -26,13 +26,14 @@ The court asks: Would a judgment in the plaintiff's favor **necessarily imply** 
 
 **Barred by Heck:**
 
-- You were convicted of resisting arrest. You sue claiming the arrest was unlawful. If the arrest was unlawful, there was nothing lawful to resist — implying the conviction was invalid. Barred.
-- You were convicted of drug possession. You sue claiming the search was illegal. If the search was illegal, the evidence that convicted you was obtained unlawfully. Barred.
+- You pleaded guilty to public intoxication. You sue claiming the officer had no probable cause to arrest you for public intoxication. Winning would mean the conviction was wrong. Barred.
+- You were convicted of assaulting an officer. You sue claiming you did nothing wrong during the whole encounter. Winning would contradict the conviction. Barred.
 
 **Not barred by Heck:**
 
 - You were convicted of assault. You sue claiming officers used excessive force _during_ the arrest. You can admit you committed assault but still claim the officers beat you beyond what was necessary. Winning doesn't imply the conviction was invalid.
-- Your charges were **dropped or dismissed**. Heck only applies when there's an existing conviction. No conviction = no Heck bar.
+- Some illegal search claims. _Heck_ itself said a search claim can go forward when winning would leave the conviction standing.
+- Your charges were **dropped or dismissed with no conditions**. No conviction means no Heck bar. A dismissal you earned through a deferral or diversion program is different. See [What About Charges That Were Dismissed?](#what-about-charges-that-were-dismissed) below.
 
 ## The Practical Impact
 
@@ -49,7 +50,11 @@ For people who pled guilty (often on bad advice, to get out of jail), Heck is de
 
 ## What About Charges That Were Dismissed?
 
-If your criminal case ended in your favor — acquittal, dismissal, nolle prosequi — Heck doesn't apply. There's no conviction to invalidate. You can sue immediately.
+If you were acquitted, or the charges were dismissed with no conditions, Heck leaves your claim open.
+
+A deal can change that. In [_DeLeon v. City of Corpus Christi_](/cases/deleon-v-city-of-corpus-christi), the Fifth Circuit treated a Texas deferred adjudication order as a conviction. In [_Morris v. Mekdessie_](/cases/morris-v-mekdessie), it applied Heck after charges were dismissed through pretrial diversion.
+
+Your false arrest deadline usually started around the day of the arrest, so count from that day. See [How Minor Arrests Escape Section 1983](/articles/how-minor-arrests-escape-section-1983).
 
 This is why the outcome of the criminal case matters so much for your civil rights claim.
 
@@ -58,3 +63,6 @@ This is why the outcome of the criminal case matters so much for your civil righ
 - [Heck v. Humphrey, 512 U.S. 477 (1994)](/cases/heck-v-humphrey) — Can't sue if success implies invalid conviction
 - [Wallace v. Kato, 549 U.S. 384 (2007)](/cases/wallace-v-kato) — SOL accrual for false arrest claims and Heck interaction
 - [McDonough v. Smith, 588 U.S. 109 (2019)](/cases/mcdonough-v-smith) — Fabricated evidence claim accrues when criminal proceedings terminate favorably
+- [DeLeon v. City of Corpus Christi, 488 F.3d 649 (5th Cir. 2007)](/cases/deleon-v-city-of-corpus-christi) — A Texas deferred adjudication order counts as a conviction under Heck
+- [Morris v. Mekdessie, 768 F. App'x 299 (5th Cir. 2019)](/cases/morris-v-mekdessie) — Heck applied after pretrial diversion
+- [Kleinman v. City of Cedar Park (5th Cir. 2025)](/cases/kleinman-v-city-of-cedar-park) — Heck does not apply while a new trial on appeal is pending

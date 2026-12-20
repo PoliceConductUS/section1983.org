@@ -116,7 +116,7 @@ The government writes the rules. If more lower-damages constitutional cases rout
 
 The practical result is ugly. As long as the case does not involve serious physical injury, death, or unusually strong facts, there are often very few real consequences for constitutional violations. A [wrongful arrest](/terms-and-concepts/false-arrest) that lasts a few hours? An illegal search that turns up nothing? Retaliation for [filming](/terms-and-concepts/right-to-record-police) that does not leave bruises? Those violations are real. They happen often. And they often do not make it through the system.
 
-Cases with low damages often do not make it through the system because they are expensive to litigate and the legal rules make them hard to win, even when the harm is real.
+Cases with low damages often do not make it through the system because they are expensive to litigate and the legal rules make them hard to win, even when the harm is real. [How Minor Arrests Escape Section 1983](/articles/how-minor-arrests-escape-section-1983) shows how that protects the same kind of arrest over and over.
 
 ## What to do when no lawyer will take your § 1983 case
 

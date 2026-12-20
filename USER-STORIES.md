@@ -39,7 +39,7 @@ _These stories start with someone who got hurt by the government and doesn't kno
 - **US-006** As someone who was arrested but charges were dropped, I want to understand what that means for a civil case, so I know my options.\
   **Complete**: `articles/false-arrest-claim-elements-and-defenses-in-a-section-1983-case.md`, `terms-and-concepts-content/favorable-termination.md`, `terms-and-concepts-content/malicious-prosecution.md`.
 - **US-007** As someone who pled guilty or was convicted, I want to know which civil claims I can still bring and which are blocked by the Heck bar, so I don't file something that gets immediately dismissed.\
-  **Complete**: `articles/heck-when-a-section-1983-claim-is-barred.md`.
+  **Complete**: `articles/heck-when-a-section-1983-claim-is-barred.md`, `articles/how-minor-arrests-escape-section-1983.md`.
 - **US-008** As someone whose incident happened over a year ago, I want to know if I've run out of time (statute of limitations) and whether anything tolls the clock, so I can act before it's too late.\
   **Complete**: `articles/statute-of-limitations-and-tolling-in-a-section-1983-case.md`, `src/pages/statute-of-limitations/[state].astro`.
 - **US-009** As someone who was hurt by police but not badly enough for a hospital visit, I want to understand what damages I can claim, so I know if the case is worth the fight.\
@@ -67,7 +67,7 @@ _These stories start with someone who got hurt by the government and doesn't kno
 - **US-020** As someone deciding whether to sue, I want to know what else I can do, so the lawsuit isn't my only path.\
   **Complete**: `articles/wolves-v-sheep-why-section-1983-cannot-be-your-only-strategy.md`, `articles/you-will-probably-lose-you-might-sue-anyway-heres-why-that-still-matters.md`.
 - **US-021** As someone who wants to know why these cases are so hard to win, I want the history in plain language, so I understand the rules I'm up against.\
-  **Complete**: `articles/how-courts-cut-back-section-1983-with-court-made-rules.md`, `articles/section-1983-is-getting-harder-to-win.md`, `articles/why-hasnt-qualified-immunity-been-overturned.md`, `src/pages/about/section-1983.astro`.
+  **Complete**: `articles/how-courts-cut-back-section-1983-with-court-made-rules.md`, `articles/section-1983-is-getting-harder-to-win.md`, `articles/how-minor-arrests-escape-section-1983.md`, `articles/why-hasnt-qualified-immunity-been-overturned.md`, `src/pages/about/section-1983.astro`.
 - **US-022** As someone who was hurt while other officers stood by, I want to know if I can sue them too, so I don't leave out someone responsible.\
   **Complete**: `terms-and-concepts-content/failure-to-intervene.md`.
 - **US-131** As someone who was prosecuted while evidence that helped me was hidden, I want to know whether I can sue and who, so I know if I have a case.\

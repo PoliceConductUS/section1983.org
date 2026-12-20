@@ -21,7 +21,7 @@ After reading this article, you should be able to:
 - spot the criminal-case outcomes that create the most Heck risk
 - gather the facts you need before you spend time drafting the wrong complaint
 
-Read this after [Section 1983 Is Getting Harder to Win](/articles/section-1983-is-getting-harder-to-win) and before [Why No Lawyer Will Take Your § 1983 Case](/articles/why-no-lawyer-will-take-your-section-1983-case). If Heck blocks your claim, that changes everything that comes after.
+Read this after [Section 1983 Is Getting Harder to Win](/articles/section-1983-is-getting-harder-to-win) and before [Why No Lawyer Will Take Your § 1983 Case](/articles/why-no-lawyer-will-take-your-section-1983-case). If Heck blocks your claim, that changes everything that comes after. To see how a plea and a dismissal can both protect a bad arrest, read [How Minor Arrests Escape Section 1983](/articles/how-minor-arrests-escape-section-1983).
 
 ## What the judge is going to ask
 
@@ -111,7 +111,7 @@ If your civil claim depends on saying the conduct behind the plea could not lawf
 
 Deferred prosecution, diversion, and similar programs need separate analysis.
 
-If the case was dismissed after you completed the program and there is no conviction left standing, Heck may not apply the same way.
+If the case was dismissed after you completed the program and there is no conviction left standing, the answer depends on your circuit. In [_Morris v. Mekdessie_](/cases/morris-v-mekdessie), the Fifth Circuit applied Heck to block a false arrest claim after the charges were dismissed through pretrial diversion.
 
 For your case, get the actual paperwork and find out:
 
@@ -129,6 +129,8 @@ This matters because people often use the same everyday words for very different
 Deferred adjudication can create a mess that the defense will try to use against you.
 
 Sometimes it works enough like a conviction, or enough like an unresolved criminal judgment, that the defense will still raise Heck aggressively and ask the judge to dismiss first and sort out the details later.
+
+In Texas, Louisiana, and Mississippi, the Fifth Circuit has already ruled on this. [_DeLeon v. City of Corpus Christi_](/cases/deleon-v-city-of-corpus-christi) treats a Texas deferred adjudication order as a conviction under Heck. It left open what happens after you complete the deferral. Your filing deadline keeps running in the meantime.
 
 That means you need the exact paperwork before you decide whether Heck applies or let the defense define the criminal result for you.
 

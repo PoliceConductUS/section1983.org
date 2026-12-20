@@ -16,10 +16,13 @@ tags:
 cites: []
 citedBy:
   - "curran-v-aleshire"
+  - "deleon-v-city-of-corpus-christi"
   - "hartman-v-moore"
   - "hicks-v-stahl"
   - "hughes-v-lott"
+  - "kleinman-v-city-of-cedar-park"
   - "mcdonough-v-smith"
+  - "morris-v-mekdessie"
   - "nieves-v-bartlett"
   - "thompson-v-city-of-galveston"
   - "thompson-v-clark"
