@@ -13,7 +13,11 @@ That is another place people get misled by TV and casual legal advice.
 
 Some later questions are still allowed. The real question is whether officers were handling booking or safety, or whether they were still trying to get incriminating information.
 
-Read this with [Miranda: When Police Actually Have to Warn You](/articles/miranda-when-police-actually-have-to-warn-you), [Fifth Amendment: Questioning After You Invoke](/articles/fifth-amendment-questioning-after-you-invoke), and [Fifth Amendment: Can Police or Jail Staff Punish You for Staying Silent?](/articles/fifth-amendment-can-police-or-jail-staff-punish-you-for-staying-silent).
+Read this with these articles:
+
+- [Miranda: When Police Actually Have to Warn You](/articles/miranda-when-police-actually-have-to-warn-you)
+- [Fifth Amendment: Questioning After You Invoke](/articles/fifth-amendment-questioning-after-you-invoke)
+- [Fifth Amendment: Can Police or Jail Staff Punish You for Staying Silent?](/articles/fifth-amendment-can-police-or-jail-staff-punish-you-for-staying-silent)
 
 ## Routine booking questions
 

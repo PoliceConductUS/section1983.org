@@ -58,7 +58,7 @@ Those questions can be important for your safety.
 
 Even so, you can still refuse to answer.
 
-The safer response is for staff to note the refusal and keep handling intake as best they can without turning the exchange into pressure or punishment.
+The safer response is for staff to note the refusal and keep handling intake as best they can. They should not turn the exchange into pressure or punishment.
 
 ## Medical questions that start looking like evidence gathering
 

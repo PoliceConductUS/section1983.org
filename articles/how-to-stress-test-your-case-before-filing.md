@@ -26,7 +26,7 @@ Every factual claim in your complaint should be **falsifiable** — meaning it's
 
 "Officer Smith struck Plaintiff in the head with a closed fist three times while Plaintiff was handcuffed and lying face-down" is falsifiable. The defense can challenge it — they can point to body camera footage, testimony, or medical records. But the claim is _specific_ and _testable_, which is exactly what the court wants.
 
-Here's the key insight: **if you can't imagine what evidence would disprove your claim, the claim probably isn't specific enough to survive a motion to dismiss.** Vague claims feel safe because they're hard to disprove — but courts don't reward vagueness. They dismiss it.
+Here's the key insight: **can you imagine what evidence would disprove your claim? If not, the claim probably isn't specific enough to survive a motion to dismiss.** Vague claims feel safe because they're hard to disprove — but courts don't reward vagueness. They dismiss it.
 
 For every factual allegation in your complaint, ask:
 
@@ -38,7 +38,7 @@ For every factual allegation in your complaint, ask:
 
 Go through your complaint paragraph by paragraph. For every factual statement, ask: **what if this isn't true?**
 
-Not "what if the defense lies about it" — what if you're genuinely wrong?
+Ask whether you're genuinely wrong, not whether the defense will lie about it.
 
 - You say the officer had no [probable cause](/terms-and-concepts/probable-cause) to arrest you. **What if the officer can articulate a reason you haven't considered?** Did you say something that could be construed as a threat? Was there a dispatch call you don't know about? Is there a local ordinance you're not aware of?
 
@@ -82,7 +82,13 @@ Go through the encounter moment by moment:
 - Were you denied medical attention?
 - What was said? (Post-arrest statements by officers can be revealing.)
 
-Write out this moment-by-moment analysis. For each moment, document: what the officer did, what the officer _could_ have done instead, and whether the choice to escalate was justified by the circumstances. This analysis becomes the backbone of your excessive force argument — and it's exactly the kind of specificity that survives [qualified immunity](/terms-and-concepts/qualified-immunity) analysis.
+Write out this moment-by-moment analysis. For each moment, document:
+
+- what the officer did
+- what the officer _could_ have done instead
+- whether the choice to escalate was justified by the circumstances
+
+This analysis becomes the backbone of your excessive force argument — and it's exactly the kind of specificity that survives [qualified immunity](/terms-and-concepts/qualified-immunity) analysis.
 
 ## Check the timeline for chronological consistency
 
@@ -143,7 +149,7 @@ Sit down and write the [motion to dismiss](/terms-and-concepts/motion-to-dismiss
 
 Now write your response to that motion. If you can't effectively respond to an argument, your complaint needs to be strengthened in that area before you file.
 
-This exercise typically takes a full day. It's the most important day you'll spend on your case. Everything you discover during this exercise is something you can fix now — in the complaint, where it's easy — instead of fighting about later, in a brief, where it's hard.
+This exercise typically takes a full day. It's the most important day you'll spend on your case. You can fix everything you discover during this exercise now, in the complaint, where it's easy. The alternative is fighting about it later, in a brief, where it's hard.
 
 ## Red flags to fix before filing a § 1983 lawsuit
 
@@ -155,7 +161,7 @@ After stress-testing, look for these common problems:
 
 **Unsupported [Monell](/terms-and-concepts/monell-liability) claims.** "The city had a policy of violating rights" is conclusory. What specific policy? What specific pattern? What specific training failure? If you don't have facts to support Monell yet, look for them now in [public records](/process/foia-and-records-requests) and earlier lawsuits. Saving the claim for an [amended complaint](/terms-and-concepts/amended-complaint) is risky. After a short window you need consent or the court's permission. If the deadline to sue has passed and the city was not a defendant, the new claim must also [relate back](/terms-and-concepts/relation-back), which usually fails.
 
-**Emotional language that doesn't add legal weight.** "The officer's cruel and sadistic behavior terrorized Plaintiff" may be true, but "cruel and sadistic" is a legal standard for Eighth Amendment claims (prisoner cases), not [Fourth Amendment](/terms-and-concepts/fourth-amendment) [excessive force](/terms-and-concepts/excessive-force). Use the right legal framework, not the most dramatic language.
+**Emotional language that doesn't add legal weight.** "The officer's cruel and sadistic behavior terrorized Plaintiff" may be true. But "cruel and sadistic" is a legal standard for Eighth Amendment claims (prisoner cases), not [Fourth Amendment](/terms-and-concepts/fourth-amendment) [excessive force](/terms-and-concepts/excessive-force). Use the right legal framework, not the most dramatic language.
 
 **Facts you can't source.** If you can't point to a document, a recording, or a specific witness for a factual allegation, consider whether you can prove it. Allegations you can't support become credibility problems when the defense challenges them.
 
@@ -170,7 +176,13 @@ Stress-testing can become its own form of procrastination. At some point, you ha
 - Your timeline is internally consistent and matches the documentary record
 - You've verified that your [statute of limitations](/terms-and-concepts/statute-of-limitations) gives you at least 60 days of breathing room
 
-You don't need a perfect complaint. You need one that's strong enough to survive a motion to dismiss, specific enough to put the defense on notice, and honest enough to maintain your credibility throughout the case. Perfection is for amended complaints — after you've seen the defense's hand.
+You don't need a perfect complaint. You need one that is:
+
+- strong enough to survive a motion to dismiss
+- specific enough to put the defense on notice
+- honest enough to maintain your credibility throughout the case
+
+Perfection is for amended complaints — after you've seen the defense's hand.
 
 ---
 
@@ -193,5 +205,5 @@ _Ready to file? Read [Filing Your Case](/process/filing) for the mechanics, then
 3. What is the weakest part of your current case right now: the facts, the records, the legal theory, the defendants, or the expected defense response?
    <details>
      <summary>Show answer</summary>
-     The right answer depends on your case, but a strong answer names one weak point clearly and says what you will do next to strengthen it before filing.
+     The right answer depends on your case. A strong answer names one weak point clearly and says what you will do next to strengthen it before filing.
    </details>

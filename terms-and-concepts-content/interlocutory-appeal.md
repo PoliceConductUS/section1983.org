@@ -25,13 +25,13 @@ Under the [collateral order doctrine](/terms-and-concepts/collateral-order-doctr
 
 The most common interlocutory appeal in § 1983 cases: **denial of qualified immunity**. When a court denies QI at summary judgment, the defendant can immediately appeal that denial to the circuit court. [Mitchell v. Forsyth, 472 U.S. 511 (1985)](https://www.courtlistener.com/c/U.S./472/511/).
 
-This means the case **stops** while the appeal is pending. Discovery halts. Trial dates get pushed. Your case can sit on ice for a year or more while the circuit court decides whether QI should have been granted.
+This means the case **stops** while the appeal is pending. Discovery stops. Trial dates get pushed. Your case can sit on ice for a year or more while the circuit court decides whether QI should have been granted.
 
 For defendants, this is a feature, not a bug. Even if they lose the interlocutory appeal, they've bought themselves a year of delay.
 
 ## The Johnson Stay
 
-Under [Apostol v. Gallion, 870 F.2d 1335 (7th Cir. 1989)](https://www.courtlistener.com/c/F.2d/870/1335/) and its progeny, trial courts generally **must stay all proceedings** during a QI interlocutory appeal — not just as to the appealing defendant, but sometimes as to all defendants if the issues overlap.
+Under [Apostol v. Gallion, 870 F.2d 1335 (7th Cir. 1989)](https://www.courtlistener.com/c/F.2d/870/1335/) and its progeny, trial courts generally **must stay all proceedings** during a QI interlocutory appeal. The stay covers the appealing defendant. Sometimes it covers all defendants if the issues overlap.
 
 ## For Pro Se Plaintiffs
 

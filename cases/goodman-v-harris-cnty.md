@@ -45,7 +45,7 @@ Ashabranner released his police dog, Nero, who chased Michael. Ashabranner said 
 Ashabranner was the only surviving eyewitness. The jury heard evidence that undercut his account:
 
 - Ashabranner said the two struggled in the mud, but forensic evidence indicated his uniform was not muddied.
-- Michael's right arm was "virtually useless" from a gunshot wound three months earlier, which undercut the claims that he pushed Ashabranner, tried to drown the dog, and reached into his right back pocket.
+- Michael's right arm was "virtually useless" from a gunshot wound three months earlier. That undercut the claims that he pushed Ashabranner, tried to drown the dog, and reached into his right back pocket.
 - Michael had severe lesions and bite marks. They were as consistent with protecting himself from the dog as with trying to drown it.
 - The jury heard testimony that Ashabranner could not have seen the object from where he said he stood.
 - An expert testified that correct tactics would have avoided the entire situation.

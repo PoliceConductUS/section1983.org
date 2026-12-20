@@ -12,7 +12,7 @@ tags: ["trial", "jury", "evidence", "testimony"]
 
 If you're reading this, you survived the [motion to dismiss](/process/rule-12-motions), [discovery](/process/discovery), [summary judgment](/process/summary-judgment), and possibly two [interlocutory appeals](/process/interlocutory-appeal). You are now in a place where fewer than 2% of [§ 1983](/terms-and-concepts/section-1983) cases ever arrive: trial.
 
-Trial is where a jury (or judge, in a bench trial) hears the evidence and decides whether your constitutional rights were violated and what you're owed.
+At trial, a jury (or judge, in a bench trial) hears the evidence. It decides whether your constitutional rights were violated and what you're owed.
 
 ## Jury vs. bench trial
 
@@ -29,7 +29,13 @@ Both sides question potential jurors to identify bias. You can challenge jurors:
 - **For cause** — the juror has a demonstrated bias (unlimited challenges)
 - **Peremptory** — you don't need a reason, but you can't strike based on race or gender (_Batson v. Kentucky_). Limited number (typically 3 per side in civil cases).
 
-**What to look for**: jurors who are automatically deferential to police, jurors who believe "if you were arrested, you must have done something," jurors with close law enforcement ties. Ask questions that reveal these attitudes.
+**What to look for**:
+
+- jurors who are automatically deferential to police
+- jurors who believe "if you were arrested, you must have done something"
+- jurors with close law enforcement ties
+
+Ask questions that reveal these attitudes.
 
 **What to avoid**: don't try to be clever. Ask straightforward questions about whether they can be fair. Jurors who say they can't be fair are doing you a favor — challenge them for cause.
 
@@ -65,7 +71,7 @@ For each exhibit:
 
 ### 4. Rule 50 motion (judgment as a matter of law)
 
-After you rest your case, the defendant will move for judgment as a matter of law under Rule 50 — arguing that no reasonable jury could find in your favor based on the evidence you presented.
+After you rest your case, the defendant will move for judgment as a matter of law under Rule 50. The defendant will argue that no reasonable jury could find in your favor based on the evidence you presented.
 
 This is standard. Don't panic. The standard is high — the court must view all evidence in your favor. But if you failed to present evidence on an essential element, the motion may be granted.
 
@@ -106,7 +112,7 @@ The judge reads the agreed-upon instructions to the jury. These tell the jury:
 
 The jury deliberates in private. They can send questions to the judge. When they reach a verdict, they return to the courtroom and announce it.
 
-In most federal civil cases, the verdict must be unanimous (or as the court directs). The jury fills out a verdict form — typically a series of yes/no questions for each claim and each defendant, followed by damages if they find liability.
+In most federal civil cases, the verdict must be unanimous (or as the court directs). The jury fills out a verdict form. It is typically a series of yes/no questions for each claim and each defendant. Damages questions follow if the jury finds liability.
 
 ## Burden of proof
 

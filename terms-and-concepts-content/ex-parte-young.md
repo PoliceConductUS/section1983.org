@@ -16,7 +16,7 @@ tags:
 
 ## What It Is
 
-The Ex parte Young doctrine is a critical workaround to [sovereign immunity](/terms-and-concepts/sovereign-immunity). Under [Ex parte Young, 209 U.S. 123 (1908)](https://www.courtlistener.com/c/U.S./209/123/), the Supreme Court held that when a state official violates the Constitution, they are **"stripped" of their official character** and can be sued in federal court for prospective (forward-looking) injunctive relief.
+The Ex parte Young doctrine is a critical workaround to [sovereign immunity](/terms-and-concepts/sovereign-immunity). Under [Ex parte Young, 209 U.S. 123 (1908)](https://www.courtlistener.com/c/U.S./209/123/), the Supreme Court held that a state official who violates the Constitution is **"stripped" of their official character**. That official can be sued in federal court for prospective (forward-looking) injunctive relief.
 
 The legal fiction: you are not suing the state — you are suing an individual who happens to be a state officer and is acting unconstitutionally.
 
@@ -54,4 +54,4 @@ Ex parte Young is most useful when:
 
 ## Key Takeaway
 
-Ex parte Young lets you get a federal court order stopping a state official from violating your constitutional rights — even though you can't sue the state itself for damages.
+Ex parte Young lets you get a federal court order stopping a state official from violating your constitutional rights. It works even though you can't sue the state itself for damages.

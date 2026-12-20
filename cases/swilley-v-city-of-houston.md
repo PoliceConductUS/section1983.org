@@ -64,4 +64,4 @@ The court marked the opinion as unpublished. Under Fifth Circuit Rule 47.5, it i
 
 ## Key Takeaway
 
-Employees of one city cannot conspire among themselves under _Swilley_, so a conspiracy claim against officers from a single department is likely to be attacked early. Build your case on what each officer did, and plead conspiracy when you have facts showing an agreement that reaches beyond one employer.
+Under _Swilley_, employees of one city cannot conspire among themselves. So a conspiracy claim against officers from a single department is likely to be attacked early. Build your case on what each officer did, and plead conspiracy when you have facts showing an agreement that reaches beyond one employer.

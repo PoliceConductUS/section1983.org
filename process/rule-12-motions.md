@@ -70,7 +70,7 @@ Defense counsel has three goals:
 
 1. **Get the case dismissed entirely** — the ideal outcome for defendants
 2. **Get claims narrowed** — even partial dismissal reduces their exposure
-3. **Force you to reveal your theory** — your opposition brief shows them how you'll argue the case, and they'll use it against you in discovery and summary judgment
+3. **Force you to reveal your theory** — your opposition brief shows them how you'll argue the case. They'll use it against you in discovery and summary judgment
 
 They know the Iqbal standard well. They will argue:
 

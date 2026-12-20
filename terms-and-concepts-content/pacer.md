@@ -1,7 +1,7 @@
 ---
 title: "PACER — Public Access to Court Electronic Records"
 term: "PACER"
-description: "The federal court system's online database where you can look up case filings, dockets, and court records — essential for researching similar cases and monitoring your own."
+description: "The federal court system's online database where you can look up case filings, dockets, and court records. It is essential for researching similar cases and monitoring your own."
 category: "procedure"
 related:
   - "federal-jurisdiction"
@@ -19,7 +19,12 @@ PACER (Public Access to Court Electronic Records) is the federal judiciary's onl
 - **Judge assignments** — who's handling the case
 - **Case outcomes** — how the case ended (dismissed, settled, verdict)
 
-This means you can look up every § 1983 case filed in your district, read the complaints that survived a [motion to dismiss](/terms-and-concepts/motion-to-dismiss), see what arguments worked at [summary judgment](/terms-and-concepts/summary-judgment), and study how your specific judge rules.
+This means you can:
+
+- look up every § 1983 case filed in your district
+- read the complaints that survived a [motion to dismiss](/terms-and-concepts/motion-to-dismiss)
+- see what arguments worked at [summary judgment](/terms-and-concepts/summary-judgment)
+- study how your specific judge rules
 
 ## What It Costs
 
@@ -44,7 +49,7 @@ You don't always need to pay PACER prices:
 
 **[CourtListener](https://www.courtlistener.com){:target="\_blank" rel="noopener"}** — Run by the Free Law Project. Has millions of federal court opinions searchable for free. Also runs the RECAP Archive (see below). This is often the best starting point.
 
-**[RECAP](https://free.law/recap){:target="\_blank" rel="noopener"}** — A free browser extension that automatically saves PACER documents you purchase to a public archive, and shows you when documents are already available for free. Install it before you start using PACER. Every document you pull helps the next person.
+**[RECAP](https://free.law/recap){:target="\_blank" rel="noopener"}** — A free browser extension that automatically saves PACER documents you purchase to a public archive. It also shows you when documents are already available for free. Install it before you start using PACER. Every document you pull helps the next person.
 
 **[Google Scholar](https://scholar.google.com){:target="\_blank" rel="noopener"}** — Has a "Case law" search that covers many federal and state court opinions for free. Good for finding cases, but doesn't have the full docket or non-opinion filings.
 

@@ -11,7 +11,10 @@ related:
 
 ## What It Is
 
-Probable cause exists when the facts and circumstances known to the officer would lead a reasonable person to believe that a crime has been, is being, or is about to be committed (for arrest), or that evidence of a crime will be found in a particular place (for search).
+Probable cause exists when the facts and circumstances known to the officer would lead a reasonable person to believe one of two things:
+
+- for an arrest: that a crime has been, is being, or is about to be committed
+- for a search: that evidence of a crime will be found in a particular place
 
 It's more than a hunch. More than [reasonable suspicion](/terms-and-concepts/reasonable-suspicion). But less than proof beyond a reasonable doubt. Think of it as a "fair probability."
 
@@ -31,4 +34,4 @@ For pro se plaintiffs challenging an arrest, you need to show that the stated ba
 
 - [Illinois v. Gates, 462 U.S. 213 (1983)](/cases/illinois-v-gates) — "Totality of the circumstances" test for probable cause
 - [Maryland v. Pringle, 540 U.S. 366 (2003)](https://www.courtlistener.com/c/U.S./540/366/) — Probable cause is a "practical, nontechnical" standard
-- [Devenpeck v. Alford, 543 U.S. 146 (2004)](/cases/devenpeck-v-alford) — Probable cause assessed objectively; officer's stated reason doesn't matter if objective probable cause existed for any offense
+- [Devenpeck v. Alford, 543 U.S. 146 (2004)](/cases/devenpeck-v-alford) — Probable cause assessed objectively. Officer's stated reason doesn't matter if objective probable cause existed for any offense

@@ -20,7 +20,7 @@ The doctrine comes from [Cohen v. Beneficial Industrial Loan Corp., 337 U.S. 541
 
 ## In Practice
 
-The collateral order doctrine is narrow. Courts apply it sparingly. The most significant application in § 1983 is the [interlocutory appeal](/terms-and-concepts/interlocutory-appeal) of qualified immunity denials — because the right to immunity from _suit_ (not just liability) would be irretrievably lost if the official had to go through trial.
+The collateral order doctrine is narrow. Courts apply it sparingly. The most significant application in § 1983 is the [interlocutory appeal](/terms-and-concepts/interlocutory-appeal) of qualified immunity denials. This is because the right to immunity from _suit_ (not just liability) would be irretrievably lost if the official had to go through trial.
 
 Other recognized applications:
 

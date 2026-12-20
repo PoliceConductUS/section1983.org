@@ -1,6 +1,6 @@
 ---
 title: "How the Defense Will Try to Shrink, Reframe, or Kill Your § 1983 Case"
-description: "Learn the common defense tactics in a Section 1983 case, what those tactics are trying to accomplish, and what facts or habits make them easier or harder to use against you."
+description: "Learn the common defense tactics in a Section 1983 case and what those tactics are trying to accomplish. See what facts or habits make them easier or harder to use against you."
 pubDate: 2026-01-30
 author: "Institute for Police Conduct, Inc."
 tags: ["getting-started", "defense-tactics", "strategy", "pro-se"]
@@ -9,7 +9,13 @@ draft: false
 
 If you file a [Section 1983](/terms-and-concepts/section-1983) case, the defense is rarely going to meet your story on your terms.
 
-Their job is to shrink the facts, rename the problem, cut defendants out of the case, minimize damages, and end the case as early as they can.
+Their job is to:
+
+- shrink the facts
+- rename the problem
+- cut defendants out of the case
+- minimize damages
+- end the case as early as they can
 
 After reading this article, you should be able to:
 
@@ -139,7 +145,7 @@ That framing helps the city argue:
 - no failure to train
 - no city liability
 
-If your case includes a city claim, the defense will push hard to keep the court focused on the single event and away from patterns, prior incidents, or institutional decisions.
+If your case includes a city claim, the defense will push hard to keep the court focused on the single event. The defense wants the court to look away from patterns, prior incidents, or institutional decisions.
 
 ## Tactic 7: minimize the damages
 
@@ -217,7 +223,7 @@ If you can see those moves coming, you can build the complaint and the record ar
 
 ## Check Your Understanding
 
-1. In your case, what is the first label the defense is likely to use to rename your claim: lawful arrest, routine booking, one isolated incident, minor force, or something else?
+1. In your case, what is the first label the defense is likely to use to rename your claim? Is it lawful arrest, routine booking, one isolated incident, minor force, or something else?
    <details>
      <summary>Show answer</summary>
      A strong answer picks the defense label that best fits your facts and names the record that cuts against it. If your claim is false arrest, for example, the defense may try to call it a lawful arrest supported by probable cause.
@@ -229,7 +235,7 @@ If you can see those moves coming, you can build the complaint and the record ar
      The best answer is the record that most directly blocks the defense story. If the defense will say you resisted, video or body-camera footage may matter most. If the defense will raise Heck, the plea paperwork may matter most.
    </details>
 
-3. What is the easiest argument the defense could make against your case right now: wrong defendant, thin complaint, qualified immunity, Heck, weak damages, or your own litigation behavior?
+3. What is the easiest argument the defense could make against your case right now? Is it wrong defendant, thin complaint, qualified immunity, Heck, weak damages, or your own litigation behavior?
    <details>
      <summary>Show answer</summary>
      A strong answer identifies the earliest clean way the defense could narrow or end the case. The point is to name that risk now so you can strengthen the case before the defense uses it.

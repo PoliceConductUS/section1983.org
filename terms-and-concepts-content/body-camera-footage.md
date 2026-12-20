@@ -27,7 +27,7 @@ Without video, it's your word against the officer's — and juries tend to belie
 Body camera footage has a habit of disappearing:
 
 - **"The camera malfunctioned"** — Convenient timing
-- **"The footage was automatically deleted per retention policy"** — Departments often have 60-90 day retention; if you don't request it quickly, it's gone
+- **"The footage was automatically deleted per retention policy"** — Departments often have 60-90 day retention. If you don't request it quickly, it's gone
 - **"The officer forgot to activate the camera"** — Policy violations that are rarely punished
 - **"Only portions of the footage are available"** — Selective preservation
 

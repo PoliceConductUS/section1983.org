@@ -12,9 +12,9 @@ tags: ["interlocutory-appeal", "qualified-immunity", "delay", "critical"]
 
 An interlocutory appeal is an appeal filed in the middle of a case — before final judgment. Normally, you can't appeal until the case is over (the "final judgment rule," 28 U.S.C. § 1291). But [qualified immunity](/terms-and-concepts/qualified-immunity) denials are one of the narrow exceptions.
 
-When a district court denies a defendant's qualified immunity defense, the defendant can immediately appeal to the circuit court of appeals under the [collateral order doctrine](/terms-and-concepts/collateral-order-doctrine) (_Mitchell v. Forsyth_, 1985). The theory: qualified immunity isn't just a defense to liability — it's a right not to stand trial at all. If you have to wait until after trial to appeal, the right is destroyed.
+When a district court denies a defendant's qualified immunity defense, the defendant can immediately appeal to the circuit court of appeals. The [collateral order doctrine](/terms-and-concepts/collateral-order-doctrine) allows this appeal (_Mitchell v. Forsyth_, 1985). The theory: qualified immunity isn't just a defense to liability — it's a right not to stand trial at all. If you have to wait until after trial to appeal, the right is destroyed.
 
-In practice, this means defendants get two bites at the QI apple — one at Rule 12, one at summary judgment — and each bite freezes your case for 6-18 months.
+In practice, this means defendants get two bites at the QI apple: one at Rule 12 and one at summary judgment. Each bite freezes your case for 6-18 months.
 
 ## How it works
 
@@ -77,7 +77,7 @@ File a motion in the circuit court requesting an expedited briefing schedule. Ar
 
 ### 3. Check whether the stay is automatic
 
-In most circuits, an interlocutory QI appeal automatically stays the district court proceedings. But not all circuits treat this the same way, and the stay may be limited to the claims and defendants covered by the appeal. If you have claims that aren't affected (e.g., [Monell](/terms-and-concepts/monell-liability) claims against the city — QI doesn't apply to municipalities), you may be able to continue discovery and proceedings on those claims.
+In most circuits, an interlocutory QI appeal automatically stays the district court proceedings. But not all circuits treat this the same way, and the stay may be limited to the claims and defendants covered by the appeal. If you have claims that aren't affected, you may be able to continue discovery and proceedings on those claims. An example is [Monell](/terms-and-concepts/monell-liability) claims against the city, because QI doesn't apply to municipalities.
 
 ### 4. Continue preparation
 
@@ -89,13 +89,13 @@ If you ultimately prevail, the delay caused by interlocutory appeals is relevant
 
 ### 6. Argue frivolousness
 
-If the interlocutory appeal is clearly frivolous (e.g., it blatantly raises fact disputes or re-argues issues the circuit court already decided), you can ask the court to impose penalties under Federal Rule of Appellate Procedure 38 (including requiring the other side to pay your costs). This is a high bar — courts rarely penalize government defendants for frivolous appeals — but it signals to the court that you recognize the delay tactic.
+If the interlocutory appeal is clearly frivolous, you can ask the court to impose penalties under Federal Rule of Appellate Procedure 38. For example, an appeal may be frivolous if it blatantly raises fact disputes or re-argues issues the circuit court already decided. Penalties can include requiring the other side to pay your costs. This is a high bar. Courts rarely penalize government defendants for frivolous appeals. But the request signals to the court that you recognize the delay tactic.
 
 ## The honest truth
 
-Interlocutory appeals exist for a legitimate reason: officers shouldn't have to endure a full trial if they're legally entitled to immunity. But the mechanism has been weaponized into a delay strategy that disproportionately harms pro se litigants who can't afford the time or resources to fight the same battle twice in two different courts.
+Interlocutory appeals exist for a legitimate reason: officers shouldn't have to endure a full trial if they're legally entitled to immunity. But the mechanism has been weaponized into a delay strategy. That strategy disproportionately harms pro se litigants who can't afford the time or resources to fight the same battle twice in two different courts.
 
-The system knows this. It hasn't fixed it. _Behrens v. Pelletier_ (1996) explicitly confirmed that defendants can file a second interlocutory appeal at summary judgment even if they already appealed at Rule 12. The Court acknowledged the burden but said the right to immunity outweighed it.
+The system knows this. It hasn't fixed it. _Behrens v. Pelletier_ (1996) explicitly held that defendants can file a second interlocutory appeal at summary judgment even if they already appealed at Rule 12. The Court acknowledged the burden but said the right to immunity outweighed it.
 
 Budget for it. Plan for 6-18 months of delay per appeal. Don't let it surprise you, and don't let it break you.
 

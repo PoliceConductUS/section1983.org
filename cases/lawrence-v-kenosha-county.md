@@ -28,7 +28,7 @@ citedBy: []
 
 On July 18, 2002, Darrick Lawrence was driving out of a country music concert in Twin Lakes, Wisconsin. Kenosha County Sheriff's Department Captain Louis Vena was directing traffic. He wore plain clothes with a sheriff's department hat, a badge, and an exposed firearm. Lawrence said Vena pounded on the hood of his SUV, and Lawrence called him an "ass."
 
-Vena asked for Lawrence's license to check whether he was impaired. Lawrence refused. With the SUV moving, Vena ordered him to stop, reached in to put it in park, then opened the door and grabbed Lawrence's left arm. Lawrence said he did not know Vena was an officer until a uniformed deputy walked up. He said he then got out voluntarily and cooperated, and that Vena "jerked Lawrence's wrist upward until his wrist was touching his neck," injuring his rotator cuff.
+Vena asked for Lawrence's license to check whether he was impaired. Lawrence refused. With the SUV moving, Vena ordered him to stop, reached in to put it in park, then opened the door and grabbed Lawrence's left arm. Lawrence said he did not know Vena was an officer until a uniformed deputy walked up. He said he then got out voluntarily and cooperated. He said Vena "jerked Lawrence's wrist upward until his wrist was touching his neck," injuring his rotator cuff.
 
 Vena told Lawrence he would receive a citation in the mail. Lawrence sued Vena and the county under § 1983 for an illegal seizure and [excessive force](/terms-and-concepts/excessive-force), and added a state negligence claim. The district court granted [summary judgment](/terms-and-concepts/summary-judgment) to the defendants.
 
@@ -36,7 +36,7 @@ Vena told Lawrence he would receive a citation in the mail. Lawrence sued Vena a
 
 The Seventh Circuit affirmed. Lawrence lost every claim, even with the facts taken in his favor.
 
-- **Seizure**: Vena seized Lawrence when he grabbed his arm. He had [probable cause](/terms-and-concepts/probable-cause) because he could reasonably believe Lawrence was knowingly resisting or obstructing an officer, a Wisconsin misdemeanor, by refusing to show his license. Vena's visible badge, weapon, and hat made it reasonable to think Lawrence knew he was an officer.
+- **Seizure**: Vena seized Lawrence when he grabbed his arm. He had [probable cause](/terms-and-concepts/probable-cause). He could reasonably believe Lawrence was knowingly resisting or obstructing an officer, a Wisconsin misdemeanor, by refusing to show his license. Vena's visible badge, weapon, and hat made it reasonable to think Lawrence knew he was an officer.
 - **Force**: Applying _Graham v. Connor_, the court held that the force was reasonable. Lawrence had refused to show his license, was "combative and irrationally angry," and was in a moving vehicle near pedestrians and stopped traffic.
 - **Kenosha County**: A letter from the sheriff defending Vena's actions was "simply a response to a citizen's complaint." It did not prove a policy or widespread practice under _Monell v. Department of Social Services_.
 - **State negligence claim**: Wisconsin's governmental immunity statute barred it.

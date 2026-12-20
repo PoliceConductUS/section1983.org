@@ -35,7 +35,7 @@ citedBy: []
 
 ## What This Case Is About
 
-A retired military nurse stopped at a highway accident scene at 2:30 a.m. to render aid. When two San Antonio police officers heading home after their shifts also stopped, an argument ensued about safety at the scene. After the nurse refused repeated orders to leave, shoved an officer, and broke free from the officer's grip, he was arrested for interfering with public duties. The court granted [summary judgment](/terms-and-concepts/summary-judgment) for the officers on all federal and state law claims.
+A retired military nurse stopped at a highway accident scene at 2:30 a.m. to render aid. When two San Antonio police officers heading home after their shifts also stopped, an argument ensued about safety at the scene. The nurse refused repeated orders to leave, shoved an officer, and broke free from the officer's grip. He was then arrested for interfering with public duties. The court granted [summary judgment](/terms-and-concepts/summary-judgment) for the officers on all federal and state law claims.
 
 ## The Facts
 
@@ -47,9 +47,9 @@ Spencer also asked for the officers' names and badge numbers. When Rau yelled at
 
 The court granted summary judgment on all claims:
 
-**False arrest**: [Probable cause](/terms-and-concepts/probable-cause) existed. Spencer violated Texas Penal Code § 38.15 (interfering with public duties) by refusing officers' orders to leave a traffic lane while they were securing an accident scene, and by physically resisting. The court noted an uncharged offense need not be related to the stated arrest charge under [Devenpeck v. Alford](/cases/devenpeck-v-alford).
+**False arrest**: [Probable cause](/terms-and-concepts/probable-cause) existed. Spencer violated Texas Penal Code § 38.15 (interfering with public duties) in two ways. He refused officers' orders to leave a traffic lane while they were securing an accident scene. He also physically resisted. The court noted an uncharged offense need not be related to the stated arrest charge under [Devenpeck v. Alford](/cases/devenpeck-v-alford).
 
-**Excessive force**: Under [Graham v. Connor](/cases/graham-v-connor), the force was proportionate. Spencer admitted to shoving the officer and breaking free. The officers used only enough force to handcuff him and stopped immediately upon success. The court saw no sign that his soft tissue injuries were serious enough to show excessive force, and it held the force reasonable even assuming a sufficient injury.
+**Excessive force**: Under [Graham v. Connor](/cases/graham-v-connor), the force was proportionate. Spencer admitted to shoving the officer and breaking free. The officers used only enough force to handcuff him and stopped immediately upon success. The court saw no sign that his soft tissue injuries were serious enough to show excessive force. It also held the force reasonable even assuming a sufficient injury.
 
 **Failure to intervene**: Because no excessive force occurred, there was nothing for either officer to intervene against. Under [Hale v. Townley](/cases/hale-v-townley), the prerequisite for bystander liability is the existence of unconstitutional force.
 
@@ -59,12 +59,12 @@ The court granted summary judgment on all claims:
 
 ## Why This Case Matters for Your § 1983 Case
 
-**Good intentions don't override lawful orders.** Even if you are a trained professional trying to help, refusing repeated police orders to leave an accident scene can create probable cause for arrest under statutes prohibiting interference with public duties.
+**Good intentions don't override lawful orders.** Refusing repeated police orders to leave an accident scene can create probable cause for arrest under statutes prohibiting interference with public duties. This is true even if you are a trained professional trying to help.
 
 **Physical resistance hurts an excessive force claim.** If you shoved an officer and broke free, the defense will say the force that followed was needed to complete the arrest. That argument is stronger when the force stopped once you were handcuffed.
 
-**Dismissed charges don't prove false arrest.** The fact that charges were later dropped is irrelevant to the probable cause analysis—what matters is whether a reasonable officer had sufficient facts to believe an offense was being committed at the time of arrest.
+**Dismissed charges don't prove false arrest.** What matters is whether a reasonable officer had sufficient facts to believe an offense was being committed at the time of arrest. The fact that charges were later dropped is irrelevant to the probable cause analysis.
 
 ## Key Takeaway
 
-When officers order you to leave a scene for safety reasons and you refuse, argue, and then physically resist when they attempt to arrest you, the defense has a strong argument that probable cause existed and that limited force to complete the arrest was reasonable. Professional qualifications and good intentions did not change that result for Spencer.
+Suppose officers order you to leave a scene for safety reasons. Suppose you refuse, argue, and then physically resist when they attempt to arrest you. Then the defense has a strong argument that probable cause existed and that limited force to complete the arrest was reasonable. Professional qualifications and good intentions did not change that result for Spencer.

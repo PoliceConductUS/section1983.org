@@ -15,9 +15,9 @@ An amended complaint is a revised version of your original complaint. Federal Ru
 
 ## When You Can Amend
 
-**As of right (Rule 15(a)(1))**: You can amend once without the court's permission:
+**As of right (Rule 15(a)(1))**: You can amend once without the court's permission within either of these periods:
 
-- Within **21 days** of serving the original complaint, OR
+- Within **21 days** of serving the original complaint
 - Within **21 days** of the defendant's first responsive pleading or motion to dismiss (whichever is earlier)
 
 **By consent or leave of court (Rule 15(a)(2))**: After the as-of-right period, you need either the opposing party's written consent (unlikely) or the court's permission. Courts should "freely give leave when justice so requires."
@@ -41,8 +41,8 @@ Leave to amend can be denied for:
 ## Pro Se Strategy
 
 - **Ask for leave to amend** if the court is inclined to dismiss. Many courts grant it, at least once.
-- **Have an amended complaint ready** — Don't just ask for permission; show the court what the amended version would look like
-- **Relate back (Rule 15(c))** — If you're adding a new defendant after the statute of limitations has run, the amendment may "relate back" to the original filing date. Within the 90-day service period, the new defendant must have received enough notice of the lawsuit to defend it fairly. That defendant also must have known, or should have known, that you would have sued them but for a mistake about identity
+- **Have an amended complaint ready** — Don't just ask for permission. Show the court what the amended version would look like
+- **Relate back (Rule 15(c))** — You may be adding a new defendant after the statute of limitations has run. If so, the amendment may "relate back" to the original filing date. Within the 90-day service period, the new defendant must have received enough notice of the lawsuit to defend it fairly. That defendant also must have known, or should have known, that you would have sued them but for a mistake about identity
 
 ## The Doe Defendant Problem
 

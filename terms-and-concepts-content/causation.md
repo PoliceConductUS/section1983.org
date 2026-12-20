@@ -84,7 +84,7 @@ Create a mental (or actual) chart:
 
 ### 3. Use body camera footage
 
-If you've obtained [body camera footage](/terms-and-concepts/body-camera-footage), it's your best causation tool. It shows exactly who did what, when, and to whom. Reference specific timestamps in your complaint.
+If you have [body camera footage](/terms-and-concepts/body-camera-footage), it's your best causation tool. It shows exactly who did what, when, and to whom. Reference specific timestamps in your complaint.
 
 ### 4. Name officers by name, not badge number
 
@@ -107,4 +107,4 @@ Sometimes you genuinely can't identify which officer did what — you were face-
 - **Allege joint action** — if officers acted together as a unit, you can argue they're all liable for the collective use of force.
 - **Use discovery** — [interrogatories](/terms-and-concepts/interrogatories) and [requests for production](/terms-and-concepts/requests-for-production) can force the department to identify who was present and what each person did.
 
-Investigate before filing. Get the police report, FOIA the incident records, obtain body camera footage. The more you know before you file, the stronger your causation allegations will be.
+Investigate before filing. Get the police report, FOIA the incident records, get body camera footage. The more you know before you file, the stronger your causation allegations will be.

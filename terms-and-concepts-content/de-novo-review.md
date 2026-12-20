@@ -27,7 +27,7 @@ This is the most favorable standard of review for the party challenging a ruling
 
 This is the most common and most important place you'll see de novo review in a § 1983 case.
 
-Under 28 U.S.C. § 636(b)(1), when a magistrate judge issues a Findings, Conclusions, and Recommendation (FCR) on a dispositive motion — like a [motion to dismiss](/terms-and-concepts/motion-to-dismiss) or [summary judgment](/terms-and-concepts/summary-judgment) — you have **14 days** to file written objections.
+Suppose a magistrate judge issues a Findings, Conclusions, and Recommendation (FCR) on a dispositive motion, like a [motion to dismiss](/terms-and-concepts/motion-to-dismiss) or [summary judgment](/terms-and-concepts/summary-judgment). Under 28 U.S.C. § 636(b)(1), you have **14 days** to file written objections.
 
 If you file **specific** objections, the district judge must review those portions de novo. If you don't file objections, or file only general objections, the district judge can adopt the FCR without independent review.
 
@@ -53,7 +53,7 @@ De novo review is your best shot at getting a wrong decision reversed. But you h
 
 1. **File timely, specific objections to the FCR.** Miss the 14-day deadline or file vague objections, and you've effectively waived de novo review.
 2. **Preserve issues for appeal.** If you didn't raise an argument below, you generally can't raise it for the first time on appeal.
-3. **Know the standard.** When you write objections or an appellate brief, frame your arguments around the de novo standard — the reviewing court owes no deference to the prior ruling.
+3. **Know the standard.** When you write objections or an appellate brief, frame your arguments around the de novo standard. The reviewing court owes no deference to the prior ruling.
 
 ## Key Cases
 

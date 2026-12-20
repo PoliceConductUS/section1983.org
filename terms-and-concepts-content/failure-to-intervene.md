@@ -15,9 +15,9 @@ An officer who witnesses a fellow officer violating someone's constitutional rig
 
 ## Mental State Standard: Knew and Failed to Act
 
-Failure to intervene borrows the mental state standard from the underlying violation, but adds a **knowledge** requirement. The officer must have **known** that a constitutional violation was occurring (or was so obvious that any reasonable officer would have recognized it) and must have had a realistic opportunity to stop it.
+Failure to intervene borrows the mental state standard from the underlying violation, but adds a **knowledge** requirement. The officer must have **known** that a constitutional violation was occurring (or the violation was so obvious that any reasonable officer would have recognized it). The officer also must have had a realistic opportunity to stop it.
 
-This isn't deliberate indifference exactly — it's closer to actual knowledge combined with a failure to act. You don't need to show the bystander officer intended for the violation to happen, but you do need to show they were aware of it and chose not to intervene.
+This standard is closer to actual knowledge combined with a failure to act. It isn't exactly deliberate indifference. You need to show the bystander officer was aware of the violation and chose not to intervene. You don't need to show they intended for the violation to happen.
 
 See [State of Mind Requirements](/terms-and-concepts/state-of-mind) for how this compares to other § 1983 claims.
 
@@ -33,7 +33,7 @@ See [State of Mind Requirements](/terms-and-concepts/state-of-mind) for how this
 Failure to intervene claims are critical because:
 
 - **Multiple officers are usually present** — During arrests, use-of-force incidents, and searches, there are often several officers on scene. The ones who stand by and watch are also liable.
-- **It counters the "I didn't do it" defense** — An officer who says "I didn't use force" can still be liable for not stopping the officer who did.
+- **It counters the "I didn't do it" defense** — An officer who says "I didn't use force" can still be liable. That officer can be liable for not stopping the officer who did.
 - **It exposes the culture** — When multiple officers watch a violation happen and nobody intervenes, that's evidence of a departmental [custom or practice](/terms-and-concepts/monell-liability).
 
 ## The "Realistic Opportunity" Question

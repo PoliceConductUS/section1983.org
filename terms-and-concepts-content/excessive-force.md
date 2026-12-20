@@ -12,7 +12,7 @@ related:
 
 ## What It Is
 
-An excessive force claim alleges that a law enforcement officer used more force than was reasonably necessary under the circumstances. For people who haven't been convicted (most § 1983 plaintiffs), the claim arises under the **Fourth Amendment** and is analyzed under the "objective reasonableness" standard from [Graham v. Connor, 490 U.S. 386 (1989)](/cases/graham-v-connor). For the litigation-focused version, read [excessive force claim elements and Graham factors](/articles/excessive-force-claim-elements-and-graham-factors-in-a-section-1983-case).
+An excessive force claim alleges that a law enforcement officer used more force than was reasonably necessary under the circumstances. For people who haven't been convicted (most § 1983 plaintiffs), the claim arises under the **Fourth Amendment**. Courts analyze it under the "objective reasonableness" standard from [Graham v. Connor, 490 U.S. 386 (1989)](/cases/graham-v-connor). For the litigation-focused version, read [excessive force claim elements and Graham factors](/articles/excessive-force-claim-elements-and-graham-factors-in-a-section-1983-case).
 
 This is the most plaintiff-friendly [mental state standard](/terms-and-concepts/state-of-mind) in § 1983 — you don't need to prove the officer intended to hurt you or acted with malice.
 

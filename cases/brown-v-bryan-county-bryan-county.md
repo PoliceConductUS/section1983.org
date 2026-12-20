@@ -29,7 +29,7 @@ citedBy:
 
 ## What This Case Is About
 
-Jill Brown won this appeal. The Supreme Court had already thrown out her verdict against Bryan County on the theory that the sheriff should not have _hired_ the deputy who hurt her, in [_Board of the County Commissioners of Bryan County v. Brown_](/cases/bd-of-comm-rs-of-bryan-cnty-v-brown-brown). The jury had also found the county liable for failing to _train_ him. In this decision, the Fifth Circuit upheld that second finding and held the county liable under [§ 1983](/terms-and-concepts/section-1983). One judge dissented.
+Jill Brown won this appeal. In [_Board of the County Commissioners of Bryan County v. Brown_](/cases/bd-of-comm-rs-of-bryan-cnty-v-brown-brown), the Supreme Court had thrown out her verdict against Bryan County on one theory. That theory was that the sheriff should not have _hired_ the deputy who hurt her. The jury had also found the county liable for failing to _train_ him. In this decision, the Fifth Circuit upheld that second finding and held the county liable under [§ 1983](/terms-and-concepts/section-1983). One judge dissented.
 
 ## The Facts
 
@@ -54,9 +54,9 @@ The court asked three questions about the sheriff's decision to put Burns on the
 
 **Did it cause the injury?** Yes. Experts testified that Burns broke basic standards taught in any police training. The jury could find that the lack of training, made worse by the lack of supervision, was the "moving force" behind the injury.
 
-The court explained why the training claim could succeed after the hiring claim had failed. The Supreme Court itself had said that the results of failing to train an officer in a specific skill are far easier to predict than the results of a single hiring decision.
+The court explained why the training claim could succeed after the hiring claim had failed. The Supreme Court itself had compared the two. The results of failing to train an officer in a specific skill are far easier to predict than the results of a single hiring decision.
 
-**Damages.** The court restored the jury's awards of $36,000 for lost income and $180,000 for lost earning capacity, which the trial court had struck without being asked. It left in place the cut of a separate $100,000 award to a nominal $1, because the abstract value of a constitutional right cannot support [compensatory damages](/terms-and-concepts/compensatory-damages).
+**Damages.** The court restored the jury's awards of $36,000 for lost income and $180,000 for lost earning capacity. The trial court had struck those awards without being asked. It left in place the cut of a separate $100,000 award to a nominal $1. The abstract value of a constitutional right cannot support [compensatory damages](/terms-and-concepts/compensatory-damages).
 
 Judge DeMoss dissented. He argued that circuit precedent required a pattern of incidents and that the Supreme Court's hiring decision had not changed the rule for training claims.
 
@@ -70,4 +70,4 @@ Judge DeMoss dissented. He argued that circuit precedent required a pattern of i
 
 ## Key Takeaway
 
-A county can be liable for one policymaker's decision to send one officer out without training when the need for training was obvious and the lack of it caused the injury. If you are suing over an untrained officer, use _Brown_ to show what a successful single-incident [failure-to-train](/terms-and-concepts/failure-to-train) claim looks like.
+A county can be liable for one policymaker's decision to send one officer out without training. Two things must be true: the need for training was obvious, and the lack of it caused the injury. If you are suing over an untrained officer, use _Brown_ to show what a successful single-incident [failure-to-train](/terms-and-concepts/failure-to-train) claim looks like.

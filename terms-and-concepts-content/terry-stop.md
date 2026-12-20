@@ -30,7 +30,14 @@ A frisk is limited to:
 
 ## When a Stop Becomes an Arrest
 
-If police exceed the bounds of a Terry stop — detaining you too long, moving you to a new location, using excessive force, or searching beyond a pat-down — it becomes a de facto arrest requiring probable cause. If they don't have probable cause at that point, the arrest is unlawful.
+Police can exceed the bounds of a Terry stop in these ways:
+
+- Detaining you too long
+- Moving you to a new location
+- Using excessive force
+- Searching beyond a pat-down
+
+If they do, the stop becomes a de facto arrest requiring probable cause. If they don't have probable cause at that point, the arrest is unlawful.
 
 [Florida v. Royer, 460 U.S. 491 (1983)](https://www.courtlistener.com/c/U.S./460/491/) — Moving a suspect from a public concourse to a small room exceeded the bounds of a Terry stop.
 

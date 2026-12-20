@@ -69,7 +69,7 @@ The Supreme Court first rejected the aides' claim to blanket absolute immunity. 
 
 The Court then rewrote qualified immunity into a more objective rule.
 
-Instead of asking about the official's subjective good faith, the Court said officials are generally protected from damages liability unless they violated clearly established statutory or constitutional rights of which a reasonable person would have known.
+The Court dropped the test of the official's subjective good faith. Instead, the Court said officials are generally protected from damages liability. The exception is when they violated clearly established statutory or constitutional rights of which a reasonable person would have known.
 
 That change made it much easier to resolve immunity early and without probing the defendant's actual state of mind. The Court said discovery should not be allowed until the judge decides whether the law was clearly established.
 

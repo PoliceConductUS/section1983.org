@@ -1,6 +1,6 @@
 ---
 title: "Filing Your Case"
-description: "You file the complaint, pay the fee or apply for IFP, and get summons issued. This is where your case begins."
+description: "You file the complaint, pay the fee or apply for IFP, and get summons issued. This is where your case starts."
 order: 3
 movant: "Plaintiff (you)"
 respondent: "No opponent yet"
@@ -71,5 +71,5 @@ If the answer is no, rewrite it before you file. You'll likely get one chance to
 ## Cost
 
 - Filing fee: **$405** (or IFP application — no prepayment, but it triggers screening)
-- If you lose: the court can order you to pay the defendants' **court costs**, such as deposition transcripts and copies, even if you were granted IFP. Fed. R. Civ. P. 54(d)(1); 28 U.S.C. § 1915(f).
-- PACER access: **$0.10/page** (capped at $3.00/document, free if under $30/quarter). Install the <a href="https://free.law/recap" target="_blank" rel="noopener">RECAP browser extension ↗</a> — it automatically saves every PACER document you view to the free <a href="https://www.courtlistener.com/" target="_blank" rel="noopener">CourtListener ↗</a> archive, and lets you access documents others have already saved. You'll save money and help make court records accessible to everyone.
+- If you lose: the court can order you to pay the defendants' **court costs**, such as deposition transcripts and copies. This is true even if you were granted IFP. Fed. R. Civ. P. 54(d)(1); 28 U.S.C. § 1915(f).
+- PACER access: **$0.10/page** (capped at $3.00/document, free if under $30/quarter). Install the <a href="https://free.law/recap" target="_blank" rel="noopener">RECAP browser extension ↗</a>. It automatically saves every PACER document you view to the free <a href="https://www.courtlistener.com/" target="_blank" rel="noopener">CourtListener ↗</a> archive. It also lets you access documents others have already saved. You'll save money and help make court records accessible to everyone.

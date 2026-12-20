@@ -39,17 +39,17 @@ The Federal Circuit is different from the others — it handles specialized subj
 
 **Favorable precedent in your circuit is your best weapon.** When a circuit court has already ruled that certain police conduct violates the Constitution, every district court in that circuit must follow that ruling. The defendant can't just disagree with it — the law is settled.
 
-This matters most for [qualified immunity](/terms-and-concepts/qualified-immunity). To defeat QI, you typically need to show the right was "[clearly established](/terms-and-concepts/clearly-established-law)" at the time of the violation. Your circuit's prior decisions are the primary source for establishing that. If the Fifth Circuit has already said "you can't tase a compliant suspect during a traffic stop," then an officer in Texas, Louisiana, or Mississippi is on notice — and can't claim they didn't know.
+This matters most for [qualified immunity](/terms-and-concepts/qualified-immunity). To defeat QI, you typically need to show the right was "[clearly established](/terms-and-concepts/clearly-established-law)" at the time of the violation. Your circuit's prior decisions are the primary source for establishing that. Suppose the Fifth Circuit has already said "you can't tase a compliant suspect during a traffic stop." Then an officer in Texas, Louisiana, or Mississippi is on notice. That officer can't claim they didn't know.
 
-**Some circuits are more favorable to plaintiffs than others.** The Ninth Circuit (West Coast) and Fourth Circuit have historically been more receptive to civil rights claims. The Fifth Circuit and Eleventh Circuit have historically granted qualified immunity more often. This doesn't mean you can't win in a tough circuit — it means you need to know your circuit's tendencies and plan accordingly.
+**Some circuits are more favorable to plaintiffs than others.** The Ninth Circuit (West Coast) and Fourth Circuit have historically been more receptive to civil rights claims. The Fifth Circuit and Eleventh Circuit have historically granted qualified immunity more often. You can still win in a tough circuit. You need to know your circuit's tendencies and plan accordingly.
 
 ## How Circuits Hurt You
 
-**A bad ruling in your circuit is hard to overcome.** If your circuit has said certain conduct doesn't violate the Constitution, or that a right wasn't "clearly established," your district court judge is bound by that decision. You can argue the ruling was wrong, but the judge can't ignore it.
+**A bad ruling in your circuit is hard to overcome.** Suppose your circuit has said certain conduct doesn't violate the Constitution, or that a right wasn't "clearly established." Then your district court judge is bound by that decision. You can argue the ruling was wrong, but the judge can't ignore it.
 
-**Circuit splits can work against you.** If the Ninth Circuit says one thing and your circuit (say, the Fifth) says the opposite, you're stuck with your circuit's rule — even if the other circuit's reasoning is better. The only way to resolve a circuit split is for the Supreme Court to take the case, and that rarely happens.
+**Circuit splits can work against you.** If the Ninth Circuit says one thing and your circuit (say, the Fifth) says the opposite, you're stuck with your circuit's rule. This is true even if the other circuit's reasoning is better. The only way to resolve a circuit split is for the Supreme Court to take the case, and that rarely happens.
 
-**Qualified immunity is circuit-specific.** A right can be "clearly established" in one circuit but not another. Police in the Fourth Circuit might be on notice that certain conduct is unconstitutional, while officers doing the exact same thing in the Eighth Circuit might get qualified immunity because that circuit hasn't addressed the question yet. This is one of the most criticized aspects of the qualified immunity doctrine.
+**Qualified immunity is circuit-specific.** A right can be "clearly established" in one circuit but not another. Police in the Fourth Circuit might be on notice that certain conduct is unconstitutional. Officers doing the exact same thing in the Eighth Circuit might get qualified immunity because that circuit hasn't addressed the question yet. This is one of the most criticized aspects of the qualified immunity doctrine.
 
 ## What Happens at the Circuit Level
 

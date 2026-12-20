@@ -29,7 +29,7 @@ To prove ratification, you must show:
 
 ## What Counts as Ratification?
 
-- A police chief with final authority reviews footage of an officer beating a handcuffed suspect, knows what happened, and **declares the force and the reason for it proper**. This is the stronger kind of case, but some courts limit it to extreme facts ✅
+- A police chief with final authority reviews footage of an officer beating a handcuffed suspect. The chief knows what happened and **declares the force and the reason for it proper**. This is the stronger kind of case, but some courts limit it to extreme facts ✅
 - The city council reviews a complaint about an unconstitutional arrest policy and **votes to keep the policy** ✅
 - A final policymaker **clears the officer without meaningfully reviewing the evidence** — courts are split, and many find this insufficient ⚠️
 

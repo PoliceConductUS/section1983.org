@@ -21,7 +21,7 @@ To overcome qualified immunity, you must show:
 1. The official violated a constitutional right
 2. That right was **"clearly established"** at the time of the violation
 
-"Clearly established" means there must be existing precedent — usually from the Supreme Court or your circuit — with facts sufficiently similar to yours that a reasonable official would have known their conduct was unlawful.
+"Clearly established" means there must be existing precedent with facts sufficiently similar to yours that a reasonable official would have known their conduct was unlawful. That precedent usually comes from the Supreme Court or your circuit.
 
 Not similar in principle. Similar in **specific factual detail**.
 
@@ -46,7 +46,7 @@ Officers get the benefit of the doubt for not knowing the law. You don't.
 
 ## What the Critics Say
 
-Justice Clarence Thomas has questioned whether qualified immunity has any basis in the text of § 1983. In his concurrence in [Ziglar v. Abbasi, 582 U.S. 120 (2017)](/cases/ziglar-v-abbasi), Thomas wrote that the Court's qualified immunity jurisprudence is "no longer grounded in the common-law backdrop against which Congress enacted" the statute.
+Justice Clarence Thomas has questioned whether qualified immunity has any basis in the text of § 1983. Thomas made this point in his concurrence in [Ziglar v. Abbasi, 582 U.S. 120 (2017)](/cases/ziglar-v-abbasi). He wrote that the Court's qualified immunity jurisprudence is "no longer grounded in the common-law backdrop against which Congress enacted" the statute.
 
 Justice Sonia Sotomayor has called it a doctrine that "tells officers that they can shoot first and think later."
 

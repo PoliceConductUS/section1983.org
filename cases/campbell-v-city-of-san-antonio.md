@@ -30,7 +30,7 @@ citedBy:
 
 ## What This Case Is About
 
-Gloria Campbell was arrested for selling crack cocaine after a detective mistakenly concluded that she was the seller, Gloria Smothers. She sued the detective and the City of San Antonio. The Fifth Circuit affirmed dismissal of every claim. Campbell had conceded that she was arrested on a valid warrant based on a grand jury indictment, and she alleged only that the detective was negligent. Negligence does not violate the Due Process Clause.
+Gloria Campbell was arrested for selling crack cocaine after a detective mistakenly concluded that she was the seller, Gloria Smothers. She sued the detective and the City of San Antonio. The Fifth Circuit affirmed dismissal of every claim. Campbell had conceded that she was arrested on a valid warrant based on a grand jury indictment. She alleged only that the detective was negligent. Negligence does not violate the Due Process Clause.
 
 ## The Facts
 

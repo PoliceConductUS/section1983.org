@@ -46,7 +46,7 @@ citedBy: []
 
 ## What This Case Is About
 
-Sergeant Jared Lindsay seized Corey Spiller by the neck and slammed him onto the hood of a parked car at the scene of his girlfriend's minor car accident. Spiller sued under [§ 1983](/terms-and-concepts/section-1983). The Fifth Circuit reversed [qualified immunity](/terms-and-concepts/qualified-immunity) on the [excessive force](/terms-and-concepts/excessive-force) claim and sent that claim back for further proceedings. It affirmed the rulings against Spiller on everything else, including [false arrest](/terms-and-concepts/false-arrest), First Amendment retaliation, and his [Monell](/terms-and-concepts/monell-liability) claim against Harris County.
+Sergeant Jared Lindsay seized Corey Spiller by the neck and slammed him onto the hood of a parked car. It happened at the scene of Spiller's girlfriend's minor car accident. Spiller sued under [§ 1983](/terms-and-concepts/section-1983). The Fifth Circuit reversed [qualified immunity](/terms-and-concepts/qualified-immunity) on the [excessive force](/terms-and-concepts/excessive-force) claim and sent that claim back for further proceedings. It affirmed the rulings against Spiller on everything else, including [false arrest](/terms-and-concepts/false-arrest), First Amendment retaliation, and his [Monell](/terms-and-concepts/monell-liability) claim against Harris County.
 
 ## The Facts
 
@@ -88,4 +88,4 @@ Judge Dennis wrote the opinion. Judge Willett joined and wrote separately about 
 
 ## Key Takeaway
 
-_Spiller_ supports an excessive force claim where an officer used serious force on a person who, on the plaintiff's evidence, was not resisting, and the video does not clearly disprove that account. The ruling sent the dispute back for a jury to resolve. It did not decide that Lindsay was liable.
+_Spiller_ supports an excessive force claim with two features. First, on the plaintiff's evidence, the officer used serious force on a person who was not resisting. Second, the video does not clearly disprove that account. The ruling sent the dispute back for a jury to resolve. It did not decide that Lindsay was liable.

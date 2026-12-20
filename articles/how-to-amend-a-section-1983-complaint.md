@@ -1,6 +1,6 @@
 ---
 title: "How and When to Amend a Section 1983 Complaint"
-description: "The 21-day window to amend without permission, how to ask for leave under Rule 15, the Foman factors, the supersession trap, and why adding a new officer late is so hard."
+description: "The 21-day window to amend without permission and how to ask for leave under Rule 15. Also: the Foman factors, the supersession trap, and why adding a new officer late is so hard."
 pubDate: 2026-09-05
 author: "Institute for Police Conduct, Inc."
 tags: ["amended-complaint", "rule-15", "motions", "filing", "drafting"]
@@ -22,9 +22,9 @@ Read this with [How to Write a Section 1983 Complaint](/articles/how-to-write-a-
 
 ## First question: do you need permission?
 
-Rule 15(a)(1) gives you one amendment as a matter of course, with no motion and no permission, if you file it:
+Rule 15(a)(1) gives you one amendment as a matter of course, with no motion and no permission. You must file it within either of these windows:
 
-- within 21 days after serving the complaint, or
+- within 21 days after serving the complaint
 - within 21 days after the defendant serves an answer or a Rule 12(b), (e), or (f) motion, whichever is earlier.
 
 In practice, this means you can amend once, for free, within 21 days after the motion to dismiss lands. That is the best time to do it. You have seen the defense's arguments, and you can fix the complaint before the court rules on anything.
@@ -53,7 +53,12 @@ Most scheduling orders set a deadline to amend pleadings. Once it passes, Rule 1
 
 1. Caption and title
 2. What the amendment does, in one short paragraph. Adds a defendant, adds facts learned from records, cures a defect the court or the R&R identified.
-3. Why leave should be granted, mapped to the _Foman_ factors: the timing and your diligence, no bad faith, no prior failures to cure or why this one is different, no prejudice to the defendants, and why the amendment is not futile.
+3. Why leave should be granted, mapped to the _Foman_ factors:
+   - the timing and your diligence
+   - no bad faith
+   - no prior failures to cure, or why this one is different
+   - no prejudice to the defendants
+   - why the amendment is not futile
 4. Attachments: the complete proposed amended complaint, and a redline against the current complaint if your district requires one. Check the [local rules](/terms-and-concepts/local-rules).
 5. Conclusion and a proposed order if required.
 
@@ -72,11 +77,11 @@ That means:
 
 ## Ask for leave in the alternative, every time
 
-When you respond to a motion to dismiss, end with an alternative request: if the court finds any defect, grant leave to amend rather than dismiss with prejudice. Say what the amendment would add. A bare request with no description of the cure is routinely denied.
+When you respond to a motion to dismiss, end with an alternative request. Ask that, if the court finds any defect, it grant leave to amend rather than dismiss with prejudice. Say what the amendment would add. A bare request with no description of the cure is routinely denied.
 
 Some districts require a separate motion for leave rather than a request buried in a response. Check the local rules. When in doubt, file both.
 
-Courts in the Fifth Circuit generally give a plaintiff without a lawyer at least one chance to amend before dismissing with prejudice, unless the plaintiff has already pleaded the best case possible. The way to lose that chance is to tell the court you have nothing to add.
+Courts in the Fifth Circuit generally give a plaintiff without a lawyer at least one chance to amend before dismissing with prejudice. The exception is when the plaintiff has already pleaded the best case possible. The way to lose that chance is to tell the court you have nothing to add.
 
 ## Amend once, well
 
@@ -90,7 +95,10 @@ This is the hardest amendment in a Section 1983 case. You sued "Officer John Doe
 
 The answer turns on [relation back](/terms-and-concepts/relation-back) under Rule 15(c). An amendment that relates back is treated as filed on the original filing date.
 
-For a new defendant, Rule 15(c)(1)(C) requires that, within the 90-day service period of [Rule 4(m)](/terms-and-concepts/rule-4m-service-deadline), the new defendant received notice of the suit and knew or should have known that the suit would have been brought against them but for a mistake about identity.
+For a new defendant, Rule 15(c)(1)(C) has a timing requirement. Within the 90-day service period of [Rule 4(m)](/terms-and-concepts/rule-4m-service-deadline), the new defendant must have:
+
+- received notice of the suit
+- known or should have known that the suit would have been brought against them but for a mistake about identity
 
 [_Krupski v. Costa Crociere_](/cases/krupski-v-costa-crociere) makes this test about the defendant's knowledge, not yours. If you misnamed an officer who knew the suit was meant for them, you are in good shape.
 
@@ -133,5 +141,5 @@ If the court dismisses your case with prejudice and enters judgment without givi
 3. Two years and one month after your arrest, a records response reveals the name of the officer you sued as "John Doe." You move to substitute the name. What will the defense argue?
    <details>
      <summary>Show answer</summary>
-     That the claim is time-barred because a Doe substitution is not a "mistake concerning the proper party's identity" under Rule 15(c)(1)(C), so the amendment does not relate back. Your answers are Rule 15(c)(1)(A) if state law allows relation back, and state tolling if the identity was concealed. Have the dates and records ready.
+     That the claim is time-barred. The defense will say a Doe substitution is not a "mistake concerning the proper party's identity" under Rule 15(c)(1)(C). So the amendment does not relate back. Your answers are Rule 15(c)(1)(A) if state law allows relation back, and state tolling if the identity was concealed. Have the dates and records ready.
    </details>

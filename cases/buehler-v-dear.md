@@ -41,7 +41,7 @@ Buehler lost every claim in the Fifth Circuit. The court ruled for the officers 
 
 In the early morning of August 2, 2015, Buehler was filming Austin police officers and arguing with them about how close he could stand. Officer Randy Dear warned him that the next time he interfered, he would be arrested. Another officer asked him to stay at arm's length. Video showed Buehler staying closer than that, probably within a foot or two.
 
-Dear told Buehler, "you're interfering with my space here so I can monitor the crowd," and then told him to turn around because he was under arrest. Buehler stepped backward, turned, and took another step or two away. When Officer Garibay grabbed his wrists from behind, Buehler lurched forward. Aerial video suggested he was probably trying to toss his recording device to someone else.
+Dear told Buehler, "you're interfering with my space here so I can monitor the crowd." Dear then told him to turn around because he was under arrest. Buehler stepped backward, turned, and took another step or two away. When Officer Garibay grabbed his wrists from behind, Buehler lurched forward. Aerial video suggested he was probably trying to toss his recording device to someone else.
 
 Dear, Garibay, and DeVries took Buehler to the ground and handcuffed him. Officer McCoy held his legs. He was on the ground for 40 to 45 seconds and reported bruises, facial abrasions, and mental pain. He was booked for interference with official duties and resisting arrest.
 
@@ -65,7 +65,7 @@ The court recognized that the First Amendment protects a right to film police in
 
 - **Distance and warnings can decide the case.** The defense will say you were arrested for standing too close after being told to move, and that filming had nothing to do with it. Look for video showing how far away you stood, what the officers ordered, and whether you moved back.
 
-- **Probable cause can defeat two claims at once.** It defeats false arrest, and it usually defeats a retaliatory arrest claim too. _Nieves_ has an exception when objective evidence shows that similarly situated people who were not engaged in the same kind of protected speech were not arrested. Buehler pointed to other people who got close, but none had stayed within arm's length after orders to stand back.
+- **Probable cause can defeat two claims at once.** It defeats false arrest, and it usually defeats a retaliatory arrest claim too. _Nieves_ has an exception. It applies when objective evidence shows that similarly situated people who were not engaged in the same kind of protected speech were not arrested. Buehler pointed to other people who got close, but none had stayed within arm's length after orders to stand back.
 
 - **A warrant signed after the arrest can protect the officers.** If the affidavit contains false statements, identify each one in your summary judgment response. Buehler raised most of his too late, so the court treated them as forfeited.
 

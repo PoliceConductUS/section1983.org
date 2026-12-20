@@ -49,7 +49,7 @@ Hudgens's report did not match the video, and he later corrected it. Jeri Rich, 
 
 ## What the Court Decided
 
-**The detention was lawful.** Officers need [probable cause](/terms-and-concepts/probable-cause) to seize a mentally ill person. Texas law lets an officer detain someone without a warrant when the person's mental illness creates a substantial risk of serious harm and there is no time to get a warrant. The officers could rely on credible statements from the group home staff and on what they saw. A suicide threat was unnecessary.
+**The detention was lawful.** Officers need [probable cause](/terms-and-concepts/probable-cause) to seize a mentally ill person. Texas law lets an officer detain someone without a warrant in one situation. The person's mental illness must create a substantial risk of serious harm, and there must be no time to get a warrant. The officers could rely on credible statements from the group home staff and on what they saw. A suicide threat was unnecessary.
 
 **No clearly established law barred the force.** The court went straight to the second part of the qualified immunity test and did not decide whether the force was excessive. The cases Rich cited involved deadly force, repeated strikes, tackles, and slamming a subdued person into a car window. None addressed moving an agitated person who kept spitting at officers to the floor.
 

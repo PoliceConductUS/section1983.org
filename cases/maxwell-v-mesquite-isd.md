@@ -33,11 +33,11 @@ The court identified two separate deficiencies.
 
 First, the complaint inadequately connected the termination to a district policy or a decision attributable to a [final policymaker](/terms-and-concepts/final-policymaker). It referred to a social-media policy without adequately describing it and supplied insufficient facts showing policymakers' knowledge or approval of the challenged decision. That left a gap in [municipal liability](/terms-and-concepts/municipal-liability). See opinion pages 5–9.
 
-Second, the complaint described the posts as political or race-related without giving enough of their content to show that they addressed a matter of public concern. The court needed facts about the speech to evaluate that part of the retaliation claim. See pages 9–11.
+Second, the complaint described the posts as political or race-related. But it did not give enough of their content to show that they addressed a matter of public concern. The court needed facts about the speech to evaluate that part of the retaliation claim. See pages 9–11.
 
 The court granted dismissal with leave to amend by October 11, 2021. That order gave Maxwell an opportunity to file a new complaint addressing those gaps. See page 12.
 
-Maxwell filed a second amended complaint. On July 1, 2022, the court dismissed it with prejudice because it still failed to plead an official policy, which ended the case in the district court.
+Maxwell filed a second amended complaint. On July 1, 2022, the court dismissed it with prejudice because it still failed to plead an official policy. That ended the case in the district court.
 
 ## What the Judge and Defense Will Examine
 

@@ -48,4 +48,4 @@ Iqbal was itself a § 1983 case (technically a Bivens case, but same standard). 
 ## Key Cases
 
 - [Bell Atlantic Corp. v. Twombly, 550 U.S. 544 (2007)](/cases/bell-atlantic-corp-v-twombly) — Plausibility standard replaces "no set of facts"
-- [Ashcroft v. Iqbal, 556 U.S. 662 (2009)](/cases/ashcroft-v-iqbal) — Applied plausibility to § 1983/Bivens; legal conclusions get no presumption of truth
+- [Ashcroft v. Iqbal, 556 U.S. 662 (2009)](/cases/ashcroft-v-iqbal) — Applied plausibility to § 1983/Bivens. Legal conclusions get no presumption of truth

@@ -28,13 +28,13 @@ Injunctions are also the only relief available against state officials in their 
 
 To get an injunction, you must show a **real and immediate threat** of future injury. Past harm alone isn't enough — you need to show the violation is likely to recur and affect you specifically.
 
-[City of Los Angeles v. Lyons, 461 U.S. 95 (1983)](https://www.courtlistener.com/c/U.S./461/95/) — Lyons was choked by LAPD during a traffic stop. He could sue for damages, but the Supreme Court said he lacked standing for an injunction because he couldn't show he'd be choked again in the future.
+[City of Los Angeles v. Lyons, 461 U.S. 95 (1983)](https://www.courtlistener.com/c/U.S./461/95/) — Lyons was choked by LAPD during a traffic stop. He could sue for damages. But the Supreme Court said he lacked standing for an injunction because he couldn't show he'd be choked again in the future.
 
 This creates a catch-22 for individual plaintiffs. You probably won't be targeted by the same officer again, so you lack standing for an injunction. Only if you can show a **pattern or policy** that's likely to affect you in the future will the court grant injunctive relief.
 
 ## Consent Decrees
 
-The most impactful § 1983 injunctions are **consent decrees** — negotiated agreements between plaintiffs and defendants, approved by the court, that impose ongoing oversight of a police department or government institution.
+The most impactful § 1983 injunctions are **consent decrees**. These are negotiated agreements between plaintiffs and defendants, approved by the court, that impose ongoing oversight of a police department or government institution.
 
 DOJ consent decrees have reformed police departments in cities like New Orleans, Ferguson, and Cleveland. Private § 1983 suits can achieve similar results on a smaller scale.
 

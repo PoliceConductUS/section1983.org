@@ -163,7 +163,7 @@ These are the files most pro se litigants never create — and the ones attorney
 
 ### A note on file formats
 
-Your strategy documents can be **Google Docs**, **plain text files (.txt)**, or **Word documents (.docx)** — whatever you're comfortable editing. Google Docs is ideal because it handles version history automatically and you can copy-paste the contents into AI tools when you need help analyzing your case. (For more on using AI effectively, see [How to Use AI in Your § 1983 Case](/articles/how-to-use-ai-in-your-section-1983-case).)
+Your strategy documents can be **Google Docs**, **plain text files (.txt)**, or **Word documents (.docx)** — whatever you're comfortable editing. Google Docs is ideal because it handles version history automatically. You can also copy-paste the contents into AI tools when you need help analyzing your case. (For more on using AI effectively, see [How to Use AI in Your § 1983 Case](/articles/how-to-use-ai-in-your-section-1983-case).)
 
 Plain text files (`.txt`) work well too — they open in any program, on any device, and AI tools read them without issues. Use whatever you'll actually keep updated. The format matters less than the habit.
 

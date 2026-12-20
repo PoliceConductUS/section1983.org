@@ -36,7 +36,7 @@ citedBy:
 
 ## What This Case Is About
 
-Olivia Sligh's partner called 911 to report that she was suicidal, had hurt herself, and had left the house on foot. He requested an ambulance and indicated she was unarmed and not violent. Police responded with a K9 unit and sicced the dog on Sligh after she resisted being physically restrained. The Fifth Circuit found that the decision to sic the dog on her was excessive force but held the officer was entitled to [qualified immunity](/terms-and-concepts/qualified-immunity) because the right was not clearly established under these specific facts.
+Olivia Sligh's partner called 911 to report that she was suicidal, had hurt herself, and had left the house on foot. He requested an ambulance and indicated she was unarmed and not violent. Police responded with a K9 unit and sicced the dog on Sligh after she resisted being physically restrained. The Fifth Circuit found that the decision to sic the dog on her was excessive force. But it held the officer was entitled to [qualified immunity](/terms-and-concepts/qualified-immunity), because the right was not clearly established under these specific facts.
 
 ## The Facts
 
@@ -68,7 +68,7 @@ The court also affirmed dismissal of the other claims:
 
 **The lack of a warning matters.** The court emphasized that Sutton released the dog without a clear warning that a bite would follow if Sligh did not comply. Check the video for what was said immediately before the dog was released.
 
-**Mental health crisis calls shift the Graham analysis.** When officers respond to a mental health crisis rather than a crime report, the first two Graham factors will typically favor the subject, making force harder to justify.
+**Mental health crisis calls shift the Graham analysis.** Suppose officers respond to a mental health crisis rather than a crime report. Then the first two Graham factors will typically favor the subject, which makes force harder to justify.
 
 **Unintentional prolongation of force may be treated differently.** When an officer tries to recall a dog that disobeys, courts may treat the extended duration of force differently than deliberate prolongation.
 
@@ -76,4 +76,4 @@ The court also affirmed dismissal of the other claims:
 
 ## Key Takeaway
 
-Deploying a police dog against a person in a mental health crisis who has not committed a crime and poses no threat to officers will likely be found excessive under Graham v. Connor. However, qualified immunity may still protect the officer if no prior case with sufficiently similar facts—particularly involving active resistance and unintentional prolongation of the bite—clearly established the right. This case highlights both the promise and limitations of excessive force doctrine in the context of mental health crisis response.
+Picture a person in a mental health crisis who has not committed a crime and poses no threat to officers. Deploying a police dog against that person will likely be found excessive under Graham v. Connor. However, qualified immunity may still protect the officer. That happens if no prior case with sufficiently similar facts clearly established the right. The similar facts that matter most here are active resistance and unintentional prolongation of the bite. This case highlights both the promise and limitations of excessive force doctrine in the context of mental health crisis response.

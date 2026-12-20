@@ -40,7 +40,7 @@ The Court of Criminal Appeals unanimously reversed and sent the case back to the
 
 **The officers' knowledge counted together.** Under the "collective knowledge" doctrine, courts may combine what cooperating officers know when deciding whether there was probable cause. Martinez argued that the State had to show the officers communicated before the arrest. The court held that "evidence of communication between officers is not always a necessary requirement to apply the collective knowledge doctrine."
 
-**These facts showed cooperation.** All of the officers responded to the same call, were present at the scene, had some communication with Martinez, and were present when he was arrested. The court contrasted that with cases where officers are in different places at different times and have relatively little communication.
+**These facts showed cooperation.** All of the officers responded to the same call and were present at the scene. All had some communication with Martinez and were present when he was arrested. The court contrasted that with cases where officers are in different places at different times and have relatively little communication.
 
 **There was probable cause.** Guerrero's and Ramirez's testimony showed that Martinez was intoxicated in a public place and was a potential danger to himself. Their knowledge, added to whatever Quinn knew, was enough. The motion to suppress should have been denied.
 
@@ -54,4 +54,4 @@ The Court of Criminal Appeals unanimously reversed and sent the case back to the
 
 ## Key Takeaway
 
-When officers work together at a scene, Texas courts may combine their knowledge to find probable cause, even when there is no direct proof that they shared information with the arresting officer. Find out what each officer there saw, knew, and said before you argue that probable cause was missing.
+When officers work together at a scene, Texas courts may combine their knowledge to find probable cause. They may do so even when there is no direct proof that they shared information with the arresting officer. Find out what each officer there saw, knew, and said before you argue that probable cause was missing.

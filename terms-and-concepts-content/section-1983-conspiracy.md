@@ -11,7 +11,7 @@ related:
 
 ## What It Is
 
-A § 1983 conspiracy claim alleges that two or more people, acting under [color of law](/terms-and-concepts/color-of-law), reached an agreement to deprive you of a constitutional right, and that an overt act in furtherance of the conspiracy caused you injury.
+A § 1983 conspiracy claim alleges that two or more people, acting under [color of law](/terms-and-concepts/color-of-law), reached an agreement to deprive you of a constitutional right. It also alleges that an overt act in furtherance of the conspiracy caused you injury.
 
 ## The Elements
 
@@ -23,11 +23,11 @@ The agreement is the hard part. Conspirators rarely put their plans in writing. 
 
 ## The Intracorporate Conspiracy Doctrine
 
-Here's a trap: many circuits hold that employees of a single government entity **cannot conspire with each other** under § 1983 because they're considered a single legal actor. This is the "intracorporate conspiracy doctrine."
+Here's a trap: many circuits hold that employees of a single government entity **cannot conspire with each other** under § 1983. These courts consider the employees a single legal actor. This is the "intracorporate conspiracy doctrine."
 
 Under this doctrine, three officers from the same police department who coordinate to fabricate a report aren't "conspiring" — they're one entity acting through its agents.
 
-Some circuits have exceptions (especially when officers are acting for personal motives rather than within the scope of employment), but this doctrine kills many conspiracy claims.
+Some circuits have exceptions, especially when officers are acting for personal motives rather than within the scope of employment. But this doctrine kills many conspiracy claims.
 
 ## Pleading Standard
 
@@ -38,7 +38,12 @@ After [Iqbal/Twombly](/terms-and-concepts/plausibility-pleading), you can't just
 - When and how the agreement was formed (or facts from which the agreement can be inferred)
 - What overt acts were taken
 
-Circumstantial evidence that works: unusual coordination, deviation from standard procedures, communications between conspirators around the time of the violation, or conduct that only makes sense if there was a prior agreement.
+Circumstantial evidence that works:
+
+- Unusual coordination
+- Deviation from standard procedures
+- Communications between conspirators around the time of the violation
+- Conduct that only makes sense if there was a prior agreement
 
 ## Why It Matters
 

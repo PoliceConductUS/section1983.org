@@ -33,7 +33,13 @@ citedBy:
 
 ## What Happened
 
-Roy Heck was convicted of voluntary manslaughter for killing his wife in Indiana. While serving a 15-year sentence and appealing his conviction, he filed a § 1983 suit without a lawyer against two county prosecutors and a state police investigator. He alleged that they had engaged in an "unlawful, unreasonable, and arbitrary investigation" leading to his arrest, "knowingly destroyed" evidence that could have proved his innocence, and caused an illegal voice identification procedure to be used at his trial. He sought compensatory and punitive damages, and did not ask to be released.
+Roy Heck was convicted of voluntary manslaughter for killing his wife in Indiana. He was serving a 15-year sentence and appealing his conviction. During that time, he filed a § 1983 suit without a lawyer against two county prosecutors and a state police investigator. He alleged that they had:
+
+- engaged in an "unlawful, unreasonable, and arbitrary investigation" leading to his arrest
+- "knowingly destroyed" evidence that could have proved his innocence
+- caused an illegal voice identification procedure to be used at his trial
+
+He sought compensatory and punitive damages, and did not ask to be released.
 
 The District Court dismissed the suit without prejudice because it directly challenged the legality of Heck's confinement. While he appealed that dismissal, his challenges to the conviction failed too. The Indiana Supreme Court upheld the conviction, one federal habeas petition was dismissed because it included unexhausted claims, and a second was denied.
 
@@ -41,9 +47,9 @@ The Seventh Circuit affirmed the dismissal of the § 1983 suit. It treated the s
 
 ## What the Court Decided
 
-The Supreme Court affirmed on a different ground: the claim does not exist under § 1983 while the conviction stands, even for a prisoner who has exhausted state remedies. Justice Scalia, writing for the majority, held that § 1983 damages claims that would "necessarily imply the invalidity" of an existing conviction or sentence are barred unless the conviction has already been "reversed on direct appeal, expunged by executive order, declared invalid by a state tribunal authorized to make such determination, or called into question by a federal court's issuance of a writ of habeas corpus." 512 U.S. at 486–487.
+The Supreme Court affirmed on a different ground. The claim does not exist under § 1983 while the conviction stands. That is true even for a prisoner who has exhausted state remedies. Justice Scalia wrote for the majority. He held that § 1983 damages claims that would "necessarily imply the invalidity" of an existing conviction or sentence are barred. The bar applies unless the conviction has already been "reversed on direct appeal, expunged by executive order, declared invalid by a state tribunal authorized to make such determination, or called into question by a federal court's issuance of a writ of habeas corpus." 512 U.S. at 486–487.
 
-The Court drew an analogy to the common-law tort of malicious prosecution, which required a "favorable termination" of the criminal proceeding as an element of the claim. Just as a malicious prosecution plaintiff can't sue while still convicted, a § 1983 plaintiff can't recover damages when success would undermine an existing conviction.
+The Court drew an analogy to the common-law tort of malicious prosecution. That tort required a "favorable termination" of the criminal proceeding as an element of the claim. Just as a malicious prosecution plaintiff can't sue while still convicted, a § 1983 plaintiff can't recover damages when success would undermine an existing conviction.
 
 The key question under _Heck_ is whether "a judgment in favor of the plaintiff would necessarily imply the invalidity of his conviction or sentence." 512 U.S. at 487. If yes, the claim doesn't accrue until the conviction is invalidated. If no — if the § 1983 claim and the conviction can coexist — the claim may proceed.
 
@@ -54,13 +60,13 @@ The Court gave two examples in its footnotes:
 
 ## What It Means in Practice
 
-_Heck_ creates what practitioners call the "Heck bar" — a threshold requirement that screens out § 1983 claims that would effectively undo criminal convictions. It's the intersection of § 1983 and habeas corpus, two remedies that serve different purposes: § 1983 provides damages for constitutional violations, while habeas challenges the validity of custody.
+_Heck_ creates what practitioners call the "Heck bar" — a threshold requirement that screens out § 1983 claims that would effectively undo criminal convictions. It's the intersection of § 1983 and habeas corpus, two remedies that serve different purposes. Section 1983 provides damages for constitutional violations, while habeas challenges the validity of custody.
 
 For civil rights plaintiffs, _Heck_ means you can't use a § 1983 damages suit as a backdoor attack on your conviction. If your claim — taken to its logical conclusion — would show that you shouldn't have been convicted, you must first get the conviction overturned. Only then does that § 1983 claim accrue.
 
 This has practical consequences that can be devastating:
 
-- **Statute of limitations.** A claim that _Heck_ bars doesn't accrue until the conviction is invalidated, so years can pass before you can file. Other claims keep their own deadlines. Under [_Wallace v. Kato_](/cases/wallace-v-kato), the clock on a false arrest claim starts when you are released or first held under legal process, such as an arraignment, whichever comes first. It runs even if the charges are still pending. Count from the arrest to be safe.
+- **Statute of limitations.** A claim that _Heck_ bars doesn't accrue until the conviction is invalidated, so years can pass before you can file. Other claims keep their own deadlines. Under [_Wallace v. Kato_](/cases/wallace-v-kato), the clock on a false arrest claim starts at the earlier of two events. One is your release. The other is when you are first held under legal process, such as an arraignment. It runs even if the charges are still pending. Count from the arrest to be safe.
 - **Claims that die with the conviction.** If the conviction is never overturned — because you plead guilty, serve your time, and never appeal — some § 1983 claims may be permanently barred.
 - **Excessive force claims usually survive.** Lower courts applying _Heck_ usually let these claims go forward because most excessive force claims during arrest don't imply the conviction is invalid. A conviction for resisting arrest or assaulting the officer is the common trouble spot. You can sue the officer for breaking your arm during the arrest even if you were validly convicted of the underlying offense.
 
@@ -77,8 +83,8 @@ Understanding _Heck_ helps you frame claims that survive the bar:
 
 _Heck_ is a powerful defense tool:
 
-- **"Your claim attacks your conviction."** If your § 1983 claim alleges that evidence was planted, that the arrest lacked probable cause, or that the prosecution was malicious, the defense will argue that success on these claims would "necessarily imply" the invalidity of your conviction. If you're still convicted, the claim is barred.
+- **"Your claim attacks your conviction."** Your § 1983 claim may allege that evidence was planted, that the arrest lacked probable cause, or that the prosecution was malicious. If so, the defense will argue that success on these claims would "necessarily imply" the invalidity of your conviction. If you're still convicted, the claim is barred.
 - **Guilty pleas as a trap.** If you pled guilty, it's much harder to challenge the arrest or prosecution through § 1983. The plea is treated as an admission of the underlying facts, and any § 1983 claim that contradicts those facts runs into _Heck_.
-- **Broad application.** Courts have applied _Heck_ to bar a wide range of claims — unlawful arrest, fabrication of evidence, Brady violations, malicious prosecution — whenever success on the claim would undermine the conviction.
+- **Broad application.** Courts have applied _Heck_ to bar a wide range of claims whenever success on the claim would undermine the conviction. These include unlawful arrest, fabrication of evidence, Brady violations, and malicious prosecution.
 
-**How to counter**: Frame your claim narrowly. Focus on the specific constitutional violation — the use of force, the conditions of detention, the seizure of property — and explain why a judgment in your favor is fully compatible with the validity of the conviction. If your conviction has been overturned, say so prominently. And if your claim involves conduct that occurred independently of the criminal prosecution (like jail conditions or strip searches), argue that _Heck_ simply doesn't apply.
+**How to counter**: Frame your claim narrowly. Focus on the specific constitutional violation, such as the use of force, the conditions of detention, or the seizure of property. Explain why a judgment in your favor is fully compatible with the validity of the conviction. If your conviction has been overturned, say so prominently. And if your claim involves conduct that occurred independently of the criminal prosecution (like jail conditions or strip searches), argue that _Heck_ simply doesn't apply.

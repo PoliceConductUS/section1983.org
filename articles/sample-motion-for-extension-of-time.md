@@ -1,6 +1,6 @@
 ---
 title: "Sample Motion for Extension of Time"
-description: "A sample federal-court motion for extension of time to respond to a motion to dismiss, with a certificate of conference, certificate of service, and proposed order."
+description: "A sample federal-court motion for extension of time to respond to a motion to dismiss. Includes a certificate of conference, certificate of service, and proposed order."
 pubDate: 2026-09-05
 author: "Institute for Police Conduct, Inc."
 tags: ["sample", "motions", "deadlines", "extension-of-time", "drafting"]
@@ -127,7 +127,14 @@ Dated: ________________               ______________________________
 
 ## How to adapt it
 
-**If the deadline has already passed.** Change the title to "Motion for Extension of Time" and add a paragraph addressing excusable neglect: how long the delay was, why it happened and whether it was in your control, why the other side is not harmed, and that you acted in good faith. File the late document at the same time.
+**If the deadline has already passed.** Change the title to "Motion for Extension of Time" and add a paragraph addressing excusable neglect. The paragraph should cover four points:
+
+- how long the delay was
+- why it happened and whether it was in your control
+- why the other side is not harmed
+- that you acted in good faith
+
+File the late document at the same time.
 
 **If counsel opposes.** Change "Unopposed" to "Opposed" in the title, state counsel's position in paragraph 5, and add one sentence on why the extension should be granted anyway. Do not argue with counsel's reasons at length.
 

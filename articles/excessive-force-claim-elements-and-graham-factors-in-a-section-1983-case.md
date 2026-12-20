@@ -107,7 +107,7 @@ These cases get stronger when you stop calling the force outrageous and start sh
 
 ## Check Your Understanding
 
-1. If you want a judge to take your excessive-force claim seriously, what kind of detail matters more: scene details like handcuffs, position, resistance, and timing, or adjectives like brutal and outrageous?
+1. If you want a judge to take your excessive-force claim seriously, what kind of detail matters more? Is it scene details like handcuffs, position, resistance, and timing? Or is it adjectives like brutal and outrageous?
    <details>
      <summary>Show answer</summary>
      Scene details matter more. The judge needs facts about what happened, when it happened, and what threat or resistance existed, not just emotional descriptions of the force.
@@ -122,5 +122,5 @@ These cases get stronger when you stop calling the force outrageous and start sh
 3. What is the one fact the defense is most likely to emphasize to justify the force, and what record cuts against that?
    <details>
      <summary>Show answer</summary>
-     A strong answer identifies the defense story, such as resistance or threat cues, and then names the record that weakens it, such as video, medical records, or witness statements.
+     A strong answer identifies the defense story, such as resistance or threat cues. Then it names the record that weakens that story, such as video, medical records, or witness statements.
    </details>

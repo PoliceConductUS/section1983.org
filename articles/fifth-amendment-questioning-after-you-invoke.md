@@ -24,7 +24,7 @@ Treat that as its own issue, apart from bedding, phone access, medical care, or 
 
 Read this with [Jail: Due Process After Arrest](/articles/jail-due-process-after-arrest) and [deliberate indifference](/terms-and-concepts/deliberate-indifference).
 
-If your main question is whether officers or jail staff can punish you for refusing to answer, read [Fifth Amendment: Can Police or Jail Staff Punish You for Staying Silent?](/articles/fifth-amendment-can-police-or-jail-staff-punish-you-for-staying-silent).
+Is your main question whether officers or jail staff can punish you for refusing to answer? Read [Fifth Amendment: Can Police or Jail Staff Punish You for Staying Silent?](/articles/fifth-amendment-can-police-or-jail-staff-punish-you-for-staying-silent).
 
 ## The point of this article
 

@@ -46,7 +46,7 @@ citedBy: []
 
 ## What This Case Is About
 
-Degenhardt v. Bintliff is a 2024 Fifth Circuit decision addressing traffic stops, vehicle searches, vehicle impoundment, and First Amendment retaliation. Two brothers were pulled over, searched, cited, and had their car impounded — allegedly in part because they laughed and smirked at the officers. The court found the brothers stated a claim that the initial stop lacked reasonable suspicion but held the search lawful and gave the officers qualified immunity for impounding the car, including on the claim that they took it in retaliation.
+Degenhardt v. Bintliff is a 2024 Fifth Circuit decision addressing traffic stops, vehicle searches, vehicle impoundment, and First Amendment retaliation. Two brothers were pulled over, searched, cited, and had their car impounded — allegedly in part because they laughed and smirked at the officers. The court found the brothers stated a claim that the initial stop lacked reasonable suspicion. But it held the search lawful. It also gave the officers qualified immunity for impounding the car, including on the claim that they took it in retaliation.
 
 ## The Facts
 
@@ -56,19 +56,19 @@ Lt. Phillip Bintliff of the Corpus Christi Police pulled the Challenger over, ac
 
 During the stop, Bintliff shined a flashlight into the vehicle and observed an opened cardboard box containing White Claw Hard Seltzers. After learning the brothers were under 21, the officers ordered the Degenhardts out of the car. Cisneros then conducted a search.
 
-Throughout the encounter, the brothers allegedly laughed and smirked, which frustrated the officers. According to the complaint, Cisneros told Bintliff: "I'll write up the reckless driving... and we'll impound [the vehicle] because they were laughing." The officers impounded the Challenger, cited both brothers for possessing alcohol as minors, gave Marc a reckless driving warning, and dropped them at a convenience store. The charges were later dropped.
+Throughout the encounter, the brothers allegedly laughed and smirked, which frustrated the officers. According to the complaint, Cisneros told Bintliff: "I'll write up the reckless driving... and we'll impound [the vehicle] because they were laughing." The officers impounded the Challenger and cited both brothers for possessing alcohol as minors. They also gave Marc a reckless driving warning and dropped the brothers at a convenience store. The charges were later dropped.
 
 ## What the Court Decided
 
 The Fifth Circuit affirmed in part, reversed in part, and remanded:
 
-**Traffic stop (reversed):** The court found the Degenhardts adequately alleged Bintliff lacked reasonable suspicion. Taking their well-pleaded facts as true — both cars drove normally, neither raced — there was no articulable basis for the stop beyond the Challenger's loudness, which wasn't clearly linked to a muffler violation. Bintliff did not argue qualified immunity for the stop on appeal, so the court left that question to the district court.
+**Traffic stop (reversed):** The court found the Degenhardts adequately alleged Bintliff lacked reasonable suspicion. The court took their well-pleaded facts as true: both cars drove normally, and neither raced. On those facts, there was no articulable basis for the stop beyond the Challenger's loudness. That loudness wasn't clearly linked to a muffler violation. Bintliff did not argue qualified immunity for the stop on appeal, so the court left that question to the district court.
 
 **Vehicle search (affirmed):** The White Claws were in plain view, and after confirming the brothers were underage, officers had probable cause to search. The search was lawful regardless of whether the initial stop was valid.
 
 **Vehicle impoundment (qualified immunity):** Officers failed to articulate a community-caretaker justification for impounding. They didn't arrest the brothers, and probable cause to arrest doesn't automatically authorize seizing property. However, this legal principle wasn't clearly established, so qualified immunity applied.
 
-**First Amendment retaliation (affirmed):** The complaint quoted Cisneros saying they would impound the car "because they were laughing." Even so, the officers had probable cause for the citations, and the brothers pointed to no similar people who were treated differently. That defeated the retaliation claims as to the search, detention, and citations. On the impoundment, while the officers lacked a lawful basis, existing precedent didn't clearly address whether probable cause to arrest defeats a retaliatory seizure of property claim. Qualified immunity applied to that part of the claim.
+**First Amendment retaliation (affirmed):** The complaint quoted Cisneros saying they would impound the car "because they were laughing." Even so, the officers had probable cause for the citations, and the brothers pointed to no similar people who were treated differently. That defeated the retaliation claims as to the search, detention, and citations. On the impoundment, the officers lacked a lawful basis. But existing precedent didn't clearly address whether probable cause to arrest defeats a retaliatory seizure of property claim. Qualified immunity applied to that part of the claim.
 
 Judge Graves dissented on the retaliatory impoundment claim, arguing it was clearly established that officers cannot punish people for disrespectful speech.
 
@@ -88,4 +88,4 @@ This case is rich with lessons:
 
 ## Key Takeaway
 
-Degenhardt v. Bintliff shows that a complaint can survive dismissal when its facts contradict the officer's reason for a traffic stop. However, once contraband is spotted in plain view, the unlawfulness of the stop does not prevent a lawful search. And while officers' candid admissions of retaliatory motive are powerful evidence, qualified immunity may still shield them if the specific legal rule they violated was not yet clearly established.
+Degenhardt v. Bintliff shows that a complaint can survive dismissal when its facts contradict the officer's reason for a traffic stop. However, once contraband is spotted in plain view, the unlawfulness of the stop does not prevent a lawful search. Officers' candid admissions of retaliatory motive are powerful evidence. Even so, qualified immunity may still shield them if the specific legal rule they violated was not yet clearly established.

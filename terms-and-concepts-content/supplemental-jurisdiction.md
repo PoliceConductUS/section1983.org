@@ -10,7 +10,7 @@ related:
 
 ## What It Is
 
-Supplemental jurisdiction (28 U.S.C. § 1367) allows federal courts to hear state law claims that are part of the same "case or controversy" as a federal claim. If you're suing under § 1983 (federal) and also have state law claims for assault, false imprisonment, or intentional infliction of emotional distress arising from the same incident, you can bring everything in one federal case.
+Supplemental jurisdiction (28 U.S.C. § 1367) lets federal courts hear state law claims that are part of the same "case or controversy" as a federal claim. Suppose you're suing under § 1983 (federal). You also have state law claims for assault, false imprisonment, or intentional infliction of emotional distress arising from the same incident. You can bring everything in one federal case.
 
 ## Why Use It
 
@@ -46,7 +46,7 @@ The most common scenario: Your § 1983 claims get dismissed on [qualified immuni
 
 - suing the city and the officer together can end the state claim against the officer
 - suing only the city usually bars a later state claim against the officer
-- suing only the officer for on-duty conduct lets the officer move to be dismissed, and by the 30th day after that motion is filed you must file an amended complaint that drops the state claim against the officer and names the city
+- suing only the officer for on-duty conduct lets the officer move to be dismissed. You then have until the 30th day after that motion is filed to amend. The amended complaint must drop the state claim against the officer and name the city
 
 Texas cities are usually immune from claims for intentional acts. So a Texas assault or false arrest claim over on-duty conduct often fails against both. The state claims that usually can go forward against a Texas city involve negligence, mainly negligent driving. Your § 1983 claim is unaffected.
 

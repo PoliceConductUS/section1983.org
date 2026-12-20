@@ -20,7 +20,7 @@ Texas criminal laws broadly banned abortion except when necessary to save the mo
 
 ## What the Court Decided
 
-The Supreme Court held that the Due Process Clause protected a right broad enough to cover the abortion decision, subject to a framework tied to stages of pregnancy.
+The Supreme Court held that the Due Process Clause protected a right broad enough to cover the abortion decision. That right was subject to a framework tied to stages of pregnancy.
 
 ## What It Means in Practice
 

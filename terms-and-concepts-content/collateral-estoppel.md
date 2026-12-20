@@ -20,7 +20,7 @@ The typical test requires:
 1. **The issue is identical** to one decided in the prior proceeding
 2. **The issue was actually litigated and decided** (not defaulted or stipulated)
 3. **The determination was essential** to the judgment in the prior case
-4. **The party against whom estoppel is asserted** was a party, or closely tied to one, and had a full and fair opportunity to litigate the issue
+4. **The party against whom estoppel is asserted** was a party, or closely tied to one. That party had a full and fair opportunity to litigate the issue
 
 ## Offensive vs. Defensive Use
 
@@ -33,7 +33,7 @@ The typical test requires:
 
 A ruling from your criminal case helps you less than you might expect, and it can hurt you more:
 
-- **Suppression hearing**: If the criminal court suppressed evidence because the officer lacked probable cause, that finding often does not bind the officers or the city in your civil case. The prosecution was brought by the state, and they were not parties to it. Courts disagree, so research the law of the state whose court ruled
+- **Suppression hearing**: Suppose the criminal court suppressed evidence because the officer lacked probable cause. That finding often does not bind the officers or the city in your civil case. The prosecution was brought by the state, and they were not parties to it. Courts disagree, so research the law of the state whose court ruled
 - **A suppression motion you lost**: The defense can use that ruling against you, because you were a party
 - **Acquittal**: A jury acquittal doesn't necessarily establish collateral estoppel (general verdicts don't specify which issues were decided)
 - **Dismissal**: A simple dismissal usually doesn't create collateral estoppel because no issue was "actually litigated"

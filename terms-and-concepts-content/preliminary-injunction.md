@@ -10,7 +10,7 @@ related:
 
 ## What It Is
 
-A preliminary injunction (PI) and temporary restraining order (TRO) are emergency court orders that maintain the status quo while the case is litigated. A TRO can be obtained _ex parte_ (without the other side present) and lasts up to 14 days. A PI requires notice and a hearing and lasts until trial.
+A preliminary injunction (PI) and temporary restraining order (TRO) are emergency court orders that maintain the status quo while the case is litigated. You can get a TRO _ex parte_ (without the other side present) and lasts up to 14 days. A PI requires notice and a hearing and lasts until trial.
 
 ## The Four-Factor Test
 

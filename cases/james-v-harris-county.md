@@ -23,7 +23,7 @@ Wilkinson said Harrison consented to a search, a pistol was found, and Harrison 
 
 The court assumed for its analysis that excessive force occurred and that the challenged investigation practice existed. It resolved the case on [causation](/terms-and-concepts/moving-force-causation): the evidence failed to connect that practice to Wilkinson's decision to shoot.
 
-For the family's theory that lax investigations encouraged force by creating an expectation that excessive force would go unpunished, the missing link was evidence that Wilkinson knew about the practice. Such knowledge might be shown through evidence of widespread departmental awareness, but the record was insufficient. See opinion pages 8–10.
+The family's theory was that lax investigations encouraged force by creating an expectation that excessive force would go unpunished. For that theory, the missing link was evidence that Wilkinson knew about the practice. Such knowledge might be shown through evidence of widespread departmental awareness, but the record was insufficient. See opinion pages 8–10.
 
 ## What the Judge and Defense Will Examine
 

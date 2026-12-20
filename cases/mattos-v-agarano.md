@@ -49,10 +49,10 @@ Both district courts denied the officers [qualified immunity](/terms-and-concept
 
 The court applied [_Graham v. Connor_](/cases/graham-v-connor) and held that both women had alleged excessive force. Taking the facts in their favor, a reasonable fact-finder could rule for either one.
 
-- **Brooks:** Her offenses were minor, and she posed no immediate threat once the car keys were out of the ignition. She did resist arrest. Two facts weighed heavily for her: the officers knew she was pregnant, and three tasings in such quick succession gave her no time to recover and reconsider. The court did not decide what level of force drive-stun mode is.
+- **Brooks:** Her offenses were minor, and she posed no immediate threat once the car keys were out of the ignition. She did resist arrest. Two facts weighed heavily for her. The officers knew she was pregnant. Also, three tasings in such quick succession gave her no time to recover and reconsider. The court did not decide what level of force drive-stun mode is.
 - **Mattos:** Dart mode is an "intermediate, significant level of force." Jayzel posed no threat, her offense was minimal at most, and Aikala gave no warning.
 
-The officers still won both federal excessive force claims. No Supreme Court or Ninth Circuit decision had addressed dart-mode tasers by then, and the three federal appeals court taser cases on the books had all favored the officers. The court therefore reversed and granted qualified immunity.
+The officers still won both federal excessive force claims. No Supreme Court or Ninth Circuit decision had addressed dart-mode tasers by then. The three federal appeals court taser cases on the books had all favored the officers. The court therefore reversed and granted qualified immunity.
 
 Brooks kept part of her case. The court affirmed the denial of Washington state qualified immunity on her assault and battery claims against the officers.
 
@@ -60,8 +60,15 @@ Some judges disagreed in part. Four saw no constitutional violation in Brooks's 
 
 ## Why This Case Matters
 
-_Mattos v. Agarano_ helps you explain why a tasing was excessive in Alaska, Arizona, California, Hawaii, Idaho, Montana, Nevada, Oregon, or Washington. Focus on the facts the court weighed: how minor the offense was, whether you posed an immediate threat, whether you resisted, whether you were warned, how many times you were tased and how quickly, and what the officers knew about your condition.
+_Mattos v. Agarano_ helps you explain why a tasing was excessive in Alaska, Arizona, California, Hawaii, Idaho, Montana, Nevada, Oregon, or Washington. Focus on the facts the court weighed:
 
-The date of your tasing matters. The officers here received immunity because the law was unsettled in 2004 and 2006. For a later tasing, you can cite this 2011 decision as notice to officers, but the defense will argue that your facts are different. The court set no flat ban on tasers; it looked at all the circumstances of each case.
+- how minor the offense was
+- whether you posed an immediate threat
+- whether you resisted
+- whether you were warned
+- how many times you were tased and how quickly
+- what the officers knew about your condition
+
+The date of your tasing matters. The officers here received immunity because the law was unsettled in 2004 and 2006. For a later tasing, you can cite this 2011 decision as notice to officers, but the defense will argue that your facts are different. The court set no flat ban on tasers. It looked at all the circumstances of each case.
 
 Brooks's result also shows why state-law claims matter. Her federal excessive force claim against the officers ended, while her state assault and battery claims survived. Many states require written notice to the government within months, long before the deadline to sue, and missing it can end the state claim. See [supplemental jurisdiction](/terms-and-concepts/supplemental-jurisdiction#before-you-add-a-state-claim).

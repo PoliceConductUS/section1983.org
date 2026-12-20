@@ -25,7 +25,7 @@ Depositions are the most powerful [discovery](/terms-and-concepts/discovery) too
 
 1. You serve a **notice of deposition** identifying the witness, date, time, and location
 2. A **court reporter** swears in the witness and transcribes the testimony
-3. You ask questions; opposing counsel can object (but the witness usually still answers)
+3. You ask questions. Opposing counsel can object (but the witness usually still answers)
 4. The transcript becomes part of the case record
 
 Federal Rule 30 governs depositions. Each side gets 10 depositions (by default) and each deposition is limited to 7 hours in one day.

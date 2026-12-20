@@ -10,7 +10,7 @@ related:
 
 ## What It Is
 
-In forma pauperis (IFP) literally means "in the manner of a pauper." Under 28 U.S.C. § 1915, a person who cannot afford to pay the filing fee ($405 in federal district court as of 2024) can apply to proceed without prepayment.
+In forma pauperis (IFP) literally means "in the manner of a pauper." Under 28 U.S.C. § 1915, a person who cannot afford to pay the filing fee can apply to proceed without prepayment. The fee is $405 in federal district court as of 2024.
 
 ## How to Apply
 
@@ -47,7 +47,7 @@ This screening happens _before_ the defendant is even served. Your complaint has
 
 ## The Practical Reality
 
-IFP screening is a double-edged sword. On one hand, free filing is essential for pro se litigants who can't afford $405. On the other hand, the screening requirement means a judge reviews your complaint with a critical eye before the case even starts — and many pro se complaints get dismissed at screening for failure to state a claim.
+IFP screening is a double-edged sword. On one hand, free filing is essential for pro se litigants who can't afford $405. On the other hand, the screening requirement means a judge reviews your complaint with a critical eye before the case even starts. Many pro se complaints get dismissed at screening for failure to state a claim.
 
 Write a strong complaint. The screening judge is your first audience.
 

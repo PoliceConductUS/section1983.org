@@ -13,7 +13,7 @@ related:
 
 An official capacity suit treats the named officer as a stand-in for the government entity they represent. You're not really suing Officer Smith — you're suing the police department through Officer Smith.
 
-[Kentucky v. Graham, 473 U.S. 159 (1985)](/cases/kentucky-v-graham): Official-capacity suits "generally represent only another way of pleading an action against an entity of which an officer is an agent."
+[Kentucky v. Graham, 473 U.S. 159 (1985)](/cases/kentucky-v-graham) describes official-capacity suits. These suits "generally represent only another way of pleading an action against an entity of which an officer is an agent."
 
 ## When to Use It
 
@@ -23,7 +23,7 @@ An official capacity suit treats the named officer as a stand-in for the governm
 ## When Not to Use It
 
 - **Money damages against state officials**: The [Eleventh Amendment](/terms-and-concepts/eleventh-amendment) blocks it. An official capacity suit against a state trooper for damages is a suit against the state — barred.
-- **When you've already named the municipality**: If you're suing the City of Springfield _and_ Officer Smith in his official capacity, the official capacity claim is duplicative. Courts often dismiss it as redundant.
+- **When you've already named the municipality**: Say you're suing the City of Springfield _and_ Officer Smith in his official capacity. The official capacity claim is then duplicative. Courts often dismiss it as redundant.
 
 ## The Practical Move
 

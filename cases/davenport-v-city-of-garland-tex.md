@@ -26,15 +26,20 @@ citedBy: []
 
 ## What This Case Is About
 
-Davenport v. City of Garland is a textbook example of how municipal liability claims under [§ 1983](/terms-and-concepts/section-1983) fail when a plaintiff does not plead sufficient facts. The court dismissed the claims against the City of Garland because the plaintiff offered nothing more than conclusory allegations about city policies and customs — without identifying the policymaker, prior incidents, or any causal connection.
+Davenport v. City of Garland is a textbook example of how municipal liability claims under [§ 1983](/terms-and-concepts/section-1983) fail when a plaintiff does not plead sufficient facts. The court dismissed the claims against the City of Garland. The plaintiff offered nothing more than conclusory allegations about city policies and customs. He did not identify the policymaker, prior incidents, or any causal connection.
 
 ## The Facts
 
-Randy Davenport filed suit against the City of Garland and several John Doe defendants, claiming that officers used excessive force during his arrest on October 11, 2007. Davenport had pled guilty to attempting to take a weapon from a police officer and was serving his sentence at the time of the lawsuit.
+Randy Davenport filed suit against the City of Garland and several John Doe defendants. He claimed that officers used excessive force during his arrest on October 11, 2007. Davenport had pled guilty to attempting to take a weapon from a police officer and was serving his sentence at the time of the lawsuit.
 
-Davenport made several allegations: that the City had "practices, customs, policies and procedures" that caused his injuries; that the City had a "code of silence" regarding excessive force; that the City's Internal Affairs Division inadequately investigated his complaint; and that the City failed to train officers or discipline those who used excessive force.
+Davenport made several allegations:
 
-After the court required him to file more specific pleadings — giving him multiple opportunities to amend — Davenport filed amended complaints that repeated essentially the same conclusory allegations without adding factual support.
+- the City had "practices, customs, policies and procedures" that caused his injuries
+- the City had a "code of silence" regarding excessive force
+- the City's Internal Affairs Division inadequately investigated his complaint
+- the City failed to train officers or discipline those who used excessive force
+
+The court required him to file more specific pleadings and gave him multiple opportunities to amend. Davenport filed amended complaints that repeated essentially the same conclusory allegations without adding factual support.
 
 ## What the Court Decided
 
@@ -50,7 +55,7 @@ Applying [_Monell v. Department of Social Services_](/cases/monell-v-dep-t-of-so
 
 **No causal link.** Even if a policy existed, Davenport did not show how it was the "moving force" behind the specific force used against him.
 
-The court applied [_Twombly_](/cases/bell-atlantic-corp-v-twombly) and [_Iqbal_](/cases/ashcroft-v-iqbal), emphasizing that conclusory allegations, like the claim that the City has a "code of silence," are not entitled to the assumption of truth. The magistrate judge found that Davenport had already had the chance to state his best case and recommended against a third amended complaint.
+The court applied [_Twombly_](/cases/bell-atlantic-corp-v-twombly) and [_Iqbal_](/cases/ashcroft-v-iqbal). It emphasized that conclusory allegations, like the claim that the City has a "code of silence," are not entitled to the assumption of truth. The magistrate judge found that Davenport had already had the chance to state his best case and recommended against a third amended complaint.
 
 **The officers won later on a deadline.** Davenport named the three arresting officers in January 2010, after the two-year Texas deadline had run. In July 2011, the court granted them summary judgment because he had known who they were in 2007 and had no grounds for more time.
 
@@ -58,7 +63,7 @@ The court applied [_Twombly_](/cases/bell-atlantic-corp-v-twombly) and [_Iqbal_]
 
 Davenport v. City of Garland is a roadmap of what not to do when suing a city:
 
-- **Name the policymaker.** You must identify who in the city has final authority over the relevant policy area — the chief of police, the city council, a civil service commission.
+- **Name the policymaker.** You must identify who in the city has final authority over the relevant policy area. Examples include the chief of police, the city council, or a civil service commission.
 
 - **Allege prior incidents.** A custom requires a pattern. You need to identify prior complaints, lawsuits, or incidents of similar misconduct.
 
@@ -72,4 +77,11 @@ Davenport v. City of Garland is a roadmap of what not to do when suing a city:
 
 ## Key Takeaway
 
-Davenport v. City of Garland demonstrates that suing a city under § 1983 requires far more than alleging that the city has bad policies. You must plead specific facts: who the policymaker is, what the policy or custom is, what prior incidents demonstrate the pattern, and how the policy directly caused your injury. Without these building blocks, your municipal liability claim will be dismissed.
+Davenport v. City of Garland demonstrates that suing a city under § 1983 requires far more than alleging that the city has bad policies. You must plead specific facts:
+
+- who the policymaker is
+- what the policy or custom is
+- what prior incidents demonstrate the pattern
+- how the policy directly caused your injury
+
+Without these building blocks, your municipal liability claim will be dismissed.

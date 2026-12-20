@@ -33,7 +33,11 @@ citedBy: []
 
 ## What This Case Is About
 
-Carlos Chacon called 911 to report a man with a gun. The two Austin officers who responded drew their guns on Chacon, and a struggle followed in which they punched him and used a Taser on him. The Fifth Circuit affirmed the denial of [qualified immunity](/terms-and-concepts/qualified-immunity) because a jury had to resolve disputed facts about what crime the officers could suspect, whether Chacon was a threat, and whether he was resisting.
+Carlos Chacon called 911 to report a man with a gun. The two Austin officers who responded drew their guns on Chacon. In the struggle that followed, they punched him and used a Taser on him. The Fifth Circuit affirmed the denial of [qualified immunity](/terms-and-concepts/qualified-immunity). A jury had to resolve disputed facts about:
+
+- what crime the officers could suspect
+- whether Chacon was a threat
+- whether he was resisting
 
 ## The Facts
 
@@ -61,7 +65,7 @@ The Fifth Circuit affirmed the denial of qualified immunity on [interlocutory ap
 
 ## Why This Case Matters for Your § 1983 Case
 
-- **Some resistance does not automatically end your claim.** The question is whether the force matched what you actually did.
+- **Your claim can survive some resistance.** The question is whether the force matched what you actually did.
 - **Contradictory commands matter.** If officers ordered you to do two things at once, write down each order and its timing. It answers the claim that you disobeyed.
 - **Test what the video actually shows.** Dark, distant, or partial footage may leave your testimony standing.
 - **What dispatch told the officers matters.** Get the 911 calls and dispatch audio. Here they showed that Chacon was the caller.

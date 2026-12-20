@@ -66,7 +66,7 @@ The Seventh Circuit reversed in part and ordered a new trial against Drs. Elazeg
 ## How You Can Use It
 
 - **Ask which test applies.** If you or your family member was a pretrial detainee, this case supports the objective test in the Seventh Circuit. The opinion describes other circuits that limit _Kingsley_ to excessive force, including the Fifth, Eighth, and Eleventh.
-- **Show a deliberate choice.** The court pointed to evidence that the doctors chose a "wait and see" plan while knowing Gomes was not eating, drinking, or competent to care for herself.
+- **Show a deliberate choice.** The court pointed to evidence that the doctors chose a "wait and see" plan. They chose it while knowing Gomes was not eating, drinking, or competent to care for herself.
 - **Use medical records for causation.** Records, autopsy reports, and experts can show that delay reduced the chance of survival.
 - **Sue the contractor's staff.** Private jail doctors can be liable under § 1983.
 

@@ -11,13 +11,13 @@ related:
 
 ## What It Is
 
-"Clearly established" is the second prong of the [qualified immunity](/terms-and-concepts/qualified-immunity) analysis. To overcome QI, you must show not only that the official violated your constitutional rights, but that those rights were **clearly established** at the time of the violation.
+"Clearly established" is the second prong of the [qualified immunity](/terms-and-concepts/qualified-immunity) analysis. To overcome QI, you must show two things. First, the official violated your constitutional rights. Second, those rights were **clearly established** at the time of the violation.
 
-In practice, this means you need to find a prior case — from the Supreme Court or your circuit — with facts similar enough to yours that "every reasonable official" would have understood their conduct was unlawful.
+In practice, this means you need to find a prior case from the Supreme Court or your circuit. Its facts must be similar enough to yours that "every reasonable official" would have understood their conduct was unlawful.
 
 ## How Similar Is Similar Enough?
 
-The Supreme Court has said you don't need a case "directly on point," but "existing precedent must have placed the statutory or constitutional question beyond debate." [Ashcroft v. al-Kidd, 563 U.S. 731, 741 (2011)](/cases/ashcroft-v-al-kidd).
+The Supreme Court has said you don't need a case "directly on point." But "existing precedent must have placed the statutory or constitutional question beyond debate." [Ashcroft v. al-Kidd, 563 U.S. 731, 741 (2011)](/cases/ashcroft-v-al-kidd).
 
 In practice, courts demand high specificity. General principles aren't enough. "Excessive force is unconstitutional" won't defeat QI. You need something like: "Shooting a suspect who was walking away slowly while holding a pen — not a weapon — violates the Fourth Amendment."
 

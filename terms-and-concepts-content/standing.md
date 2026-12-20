@@ -15,7 +15,7 @@ tags:
 
 ## What It Is
 
-Standing is a threshold requirement under Article III of the U.S. Constitution. Before a federal court will hear your § 1983 case, you must show that you are the **right person** to bring the lawsuit. It's not enough that something bad happened — you must show it happened **to you** and that the court can do something about it.
+Standing is a threshold requirement under Article III of the U.S. Constitution. Before a federal court will hear your § 1983 case, you must show that you are the **right person** to bring the lawsuit. You must show that the harm happened **to you** and that the court can do something about it. It's not enough that something bad happened.
 
 ## The Three Requirements
 
@@ -29,13 +29,19 @@ The Supreme Court established the modern standing test in [Lujan v. Defenders of
 
 ## Standing in § 1983 Cases
 
-Most § 1983 cases involve **past injuries** (excessive force, false arrest, illegal search), so standing is usually straightforward — you were hurt, the defendant did it, and money damages would compensate you.
+Most § 1983 cases involve **past injuries** (excessive force, false arrest, illegal search). So standing is usually straightforward: you were hurt, the defendant did it, and money damages would compensate you.
 
-Standing gets trickier when you seek **injunctive relief** (asking the court to order the government to change a policy). You must show a **real and immediate threat** of future injury, not just that you were harmed in the past. [City of Los Angeles v. Lyons, 461 U.S. 95 (1983)](https://www.courtlistener.com/c/U.S./461/95/) — a man who was subjected to a police chokehold lacked standing to seek an injunction against the chokehold policy because he could not show he was likely to be choked again.
+Standing gets trickier when you seek **injunctive relief** (asking the court to order the government to change a policy). You must show a **real and immediate threat** of future injury, not just that you were harmed in the past. [City of Los Angeles v. Lyons, 461 U.S. 95 (1983)](https://www.courtlistener.com/c/U.S./461/95/) shows this rule. A man was subjected to a police chokehold. He lacked standing to seek an injunction against the chokehold policy because he could not show he was likely to be choked again.
 
 ## Organizational Standing
 
-Civil rights organizations can sometimes sue on behalf of their members if: (1) at least one member has standing, (2) the interests are related to the organization's purpose, and (3) individual member participation is not required. [Hunt v. Washington State Apple Advertising Commission, 432 U.S. 333 (1977)](https://www.courtlistener.com/c/U.S./432/333/).
+Civil rights organizations can sometimes sue on behalf of their members if three conditions are met:
+
+1. At least one member has standing.
+2. The interests are related to the organization's purpose.
+3. Individual member participation is not required.
+
+[Hunt v. Washington State Apple Advertising Commission, 432 U.S. 333 (1977)](https://www.courtlistener.com/c/U.S./432/333/).
 
 ## Practical Tips
 

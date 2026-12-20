@@ -38,7 +38,7 @@ After a Ferguson, Missouri police officer killed Michael Brown, Jr. on August 9,
 
 DeWayne Matthews, Jr. said he was walking to his mother's house when he came upon a police skirmish line. Officers told him to turn around, but he kept walking toward them. Detective Derik Jackson fired nonlethal projectiles at him, and Matthews fell into a culvert containing two to three feet of water.
 
-Matthews testified that officers held his head underwater for three to five seconds, slammed him onto the pavement, and punched and kicked him for two to three minutes while using racial slurs. He said they pepper sprayed him after he was handcuffed. None of the officers testified that they punched or kicked him or used slurs.
+Matthews testified that officers held his head underwater for three to five seconds and slammed him onto the pavement. He testified that they punched and kicked him for two to three minutes while using racial slurs. He said they pepper sprayed him after he was handcuffed. None of the officers testified that they punched or kicked him or used slurs.
 
 The district court granted the defendants [summary judgment](/terms-and-concepts/summary-judgment) on every claim, and the plaintiffs appealed.
 
@@ -54,7 +54,7 @@ The Eighth Circuit affirmed most of the ruling and reversed on part of Matthews'
 
 **Officers won on the arrest claims the court reviewed.** They had at least [arguable probable cause](/terms-and-concepts/arguable-probable-cause), meaning a reasonable officer could have believed there were grounds to arrest. For most plaintiffs, the offense was refusal to disperse. For Tracey White and her son William Davis, it was interfering with a police officer, even though they had been charged with refusal to disperse.
 
-**The other plaintiffs' remaining claims failed.** Damon Coleman and Theophilus Green could not show that the officers they sued fired the projectiles that hit them. Coleman's own recording contradicted his account of a beating. Several other claims, including Antawn Harris's claim that he was shot in the face with a projectile, were waived because the opening briefs did not argue them.
+**The other plaintiffs' remaining claims failed.** Damon Coleman and Theophilus Green could not show that the officers they sued fired the projectiles that hit them. Coleman's own recording contradicted his account of a beating. Several other claims were waived because the opening briefs did not argue them. Those included Antawn Harris's claim that he was shot in the face with a projectile.
 
 ## Why This Case Matters
 

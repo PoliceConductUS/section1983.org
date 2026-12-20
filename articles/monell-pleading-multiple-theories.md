@@ -9,26 +9,26 @@ draft: false
 
 Yes, one complaint can contain more than one Monell theory.
 
-The problem is not pleading multiple theories. The problem is pleading them so vaguely that the court treats them as one unsupported slogan.
+The problem is vagueness, not multiple theories. When you plead them vaguely, the court treats them as one unsupported slogan.
 
 Bad Monell pleading sounds like this:
 
 > The City maintained policies, customs, practices, failures to train, failures to supervise, and ratification amounting to deliberate indifference.
 
-That is not a theory. It is a pile of labels.
+That is a pile of labels, not a theory.
 
 ## The six paths
 
 Courts recognize six ways to hold a city liable. Each is a separate path with its own proof:
 
-1. **Formal policy.** A written policy, ordinance, or regulation that caused the violation. You need the policy's source, whether it was in force on the date of the incident, who adopted it, and how it applied to what happened.
-2. **Custom or practice.** Conduct so persistent and widespread that it is the standing operating procedure. You need similar prior incidents, a rule for why they are similar, how many and over what period, and a route to actual or constructive knowledge by policymakers.
+1. **Formal policy.** A written policy, ordinance, or regulation that caused the violation. You need the policy's source and whether it was in force on the date of the incident. You also need who adopted it and how it applied to what happened.
+2. **Custom or practice.** Conduct so persistent and widespread that it is the standing operating procedure. You need similar prior incidents and a rule for why they are similar. You need how many and over what period. You also need a route to actual or constructive knowledge by policymakers.
 3. **Final policymaker decision.** A single decision by someone with final authority over the subject. You need the decision, the decisionmaker, the legal source of their final authority, the timing, and the causal link. See [final policymaker](/terms-and-concepts/final-policymaker).
 4. **Ratification.** A final policymaker approved a subordinate's act and the basis for it. You need the subordinate's act, the policymaker's knowledge, the approval, its timing, and an injury the approval could have caused. See [ratification](/terms-and-concepts/ratification).
 5. **Failure to train.** A specific training deficiency, the authority responsible, notice through a pattern (or the rare obvious single incident), deliberate indifference, and causation. See [_City of Canton v. Harris_](/cases/city-of-canton-v-harris) and [_Connick v. Thompson_](/cases/connick-v-thompson).
 6. **Failure to supervise or discipline.** The same structure as failure to train, aimed at supervision. See [failure to supervise](/terms-and-concepts/failure-to-supervise).
 
-A field-training program, a jail handoff procedure, a complaint-review process, or a "rubber stamp" review is usually a mechanism inside one of these paths, not a seventh path. Plead it as the way the policy or custom was transmitted.
+Some things are usually a mechanism inside one of these paths, not a seventh path. Examples are a field-training program, a jail handoff procedure, a complaint-review process, or a "rubber stamp" review. Plead it as the way the policy or custom was transmitted.
 
 ## Start by deciding which theories are real
 
@@ -68,7 +68,7 @@ If a path is missing a step, the count is missing a step. An omnibus conclusion,
 
 ## Watch the timeline
 
-Sort every fact into the lane it belongs in. Facts from before your incident can show notice, adoption, knowledge, mechanism, and causation. Facts from after your incident can show later notice, ratification, recurrence, or a later injury. What a post-incident fact cannot do is supply notice or causation for the incident itself. A complaint filed after yours, a policy change made after yours, or an investigation that cleared the officer afterward may support ratification or a failure-to-correct theory. It cannot be the moving force behind something that already happened.
+Sort every fact into the lane it belongs in. Facts from before your incident can show notice, adoption, knowledge, mechanism, and causation. Facts from after your incident can show later notice, ratification, recurrence, or a later injury. What a post-incident fact cannot do is supply notice or causation for the incident itself. Some later facts may support ratification or a failure-to-correct theory. Examples are a complaint filed after yours, a policy change made after yours, or an investigation that cleared the officer afterward. None of them can be the moving force behind something that already happened.
 
 Label each fact's date, and say which lane it is in when the point matters.
 
@@ -148,7 +148,7 @@ A focused complaint is more credible.
 
 Better:
 
-> Before Plaintiff's arrest, the City faced at least five public complaints and two federal lawsuits alleging that officers used disorderly-conduct arrests to suppress public recording of police activity. Despite that notice, the City provided no identified training on the First Amendment right to record police in public. Plaintiff therefore alleges a widespread custom of retaliatory arrest and a failure-to-train theory based on the same notice facts, each of which was a moving force behind Plaintiff's arrest.
+> Before Plaintiff's arrest, the City faced at least five public complaints and two federal lawsuits alleging that officers used disorderly-conduct arrests to suppress public recording of police activity. Despite that notice, the City provided no identified training on the First Amendment right to record police in public. Plaintiff therefore alleges a widespread custom of retaliatory arrest and a failure-to-train theory based on the same notice facts. Each was a moving force behind Plaintiff's arrest.
 
 That is still short. But it sounds like a real theory with real facts behind it.
 

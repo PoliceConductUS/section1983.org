@@ -15,7 +15,7 @@ related:
 
 The [Fourth Amendment](/terms-and-concepts/fourth-amendment) governs government searches and seizures. Searching your home or pockets, stopping your car, arresting you, and taking your belongings can involve different intrusions. Identify each one before deciding what justification the officer needed.
 
-A search can involve an intrusion into protected privacy or a physical intrusion into a constitutionally protected place or thing to obtain information. A seizure of a person involves restraint; a seizure of property involves meaningful interference with possession. The amendment requires reasonableness, with the governing rule depending on the particular intrusion. The [U.S. Courts' overview](https://www.uscourts.gov/about-federal-courts/educational-resources/about-educational-outreach/activity-resources/what-does-fourth-amendment-mean) explains common settings.
+A search can involve an intrusion into protected privacy or a physical intrusion into a constitutionally protected place or thing to obtain information. A seizure of a person involves restraint. A seizure of property involves meaningful interference with possession. The amendment requires reasonableness, with the governing rule depending on the particular intrusion. The [U.S. Courts' overview](https://www.uscourts.gov/about-federal-courts/educational-resources/about-educational-outreach/activity-resources/what-does-fourth-amendment-mean) explains common settings.
 
 ## What You Should Be Able to Separate
 
@@ -39,7 +39,7 @@ The same method helps with a longer encounter. An arrest, a vehicle search, and 
 
 The defense may rely on a warrant, consent, an emergency, or another exception suited to the search. Ask which rule it invokes and what facts bring this particular action within that rule. For consent, preserve the exact request, answer, and scope of the permission claimed.
 
-Collect the warrant and supporting affidavit if available, reports, dispatch logs, video, and property records. An **affidavit** is a sworn factual statement; for a warrant, it helps show what information the issuing judge received.
+Collect the warrant and supporting affidavit if available, reports, dispatch logs, video, and property records. An **affidavit** is a sworn factual statement. For a warrant, it helps show what information the issuing judge received.
 
 If you seek damages, the defense may also assert [qualified immunity](/terms-and-concepts/qualified-immunity). If you have an existing conviction, separately examine whether success on your particular civil claim would necessarily show that it is invalid under [Heck v. Humphrey](/cases/heck-v-humphrey). Each question can affect whether the claim proceeds.
 

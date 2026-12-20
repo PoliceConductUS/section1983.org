@@ -7,21 +7,21 @@ tags: ["declarations", "evidence", "summary-judgment", "pro-se"]
 draft: false
 ---
 
-If you are already drafting motions or preparing for [summary judgment](/process/summary-judgment), read this together with [how to write a § 1983 complaint](/articles/how-to-write-a-section-1983-complaint). Your complaint starts the case; your declaration helps keep it alive when facts are disputed.
+If you are already drafting motions or preparing for [summary judgment](/process/summary-judgment), read this together with [how to write a § 1983 complaint](/articles/how-to-write-a-section-1983-complaint). Your complaint starts the case. Your declaration helps keep it alive when facts are disputed.
 
 ## What a declaration is
 
-A declaration is your sworn testimony in written form. Instead of sitting in the witness stand and answering questions, you write down what you know — under penalty of perjury — and submit it to the court as evidence.
+A declaration is your sworn testimony in written form. You write down what you know, under penalty of perjury, and submit it to the court as evidence. You do this instead of sitting in the witness stand and answering questions.
 
-Declarations are how you put facts before a judge when there's no trial happening yet. If the defense files a [motion for summary judgment](/process/summary-judgment) claiming there's no genuine dispute about what happened, your declaration is how you say: _Actually, here's what happened, in my own words, under oath._
+Declarations are how you put facts before a judge when there's no trial happening yet. Say the defense files a [motion for summary judgment](/process/summary-judgment) claiming there's no genuine dispute about what happened. Your declaration is how you say: _Actually, here's what happened, in my own words, under oath._
 
 ## When you need a declaration in federal court
 
 You'll most likely need a declaration when:
 
 - **Opposing [summary judgment](/process/summary-judgment)** — the defense will argue there are no disputed facts. Your declaration creates those disputes by presenting your version of events under oath.
-- **Supporting your own motions** — if you're asking the court for something (a temporary restraining order, a motion to compel [discovery](/terms-and-concepts/discovery)), you may need to establish facts through a declaration.
-- **Responding to the other side's declarations** — if an officer submits a declaration saying you were "actively resisting," your declaration saying you were standing still with your hands up creates a factual dispute the court can't resolve without a trial.
+- **Supporting your own motions** — sometimes you ask the court for something, such as a temporary restraining order or a motion to compel [discovery](/terms-and-concepts/discovery). You may need to establish facts through a declaration.
+- **Responding to the other side's declarations** — say an officer submits a declaration saying you were "actively resisting." Your declaration saying you were standing still with your hands up creates a factual dispute. The court can't resolve that dispute without a trial.
 
 ## The legal basis: 28 U.S.C. § 1746
 
@@ -42,16 +42,25 @@ Before a sentence goes into your declaration, classify it:
 3. **Derived analysis.** A calculation, a count, a comparison across records. Belongs in the brief, with the records attached.
 4. **Inference.** A conclusion drawn from other facts: "the officer must have known." Belongs in the brief.
 5. **Legal conclusion.** "The force was excessive." Belongs in the brief.
-6. **Discovery expectation.** What a recording or record you have not seen would show. Belongs nowhere in a declaration. If a source is missing or unproduced, that is a gap, and the tool for it is a [Rule 56(d) declaration](/terms-and-concepts/rule-56d-declaration) explaining what you need and why you do not have it.
+6. **Discovery expectation.** What a recording or record you have not seen would show. Belongs nowhere in a declaration. If a source is missing or unproduced, that is a gap. The tool for it is a [Rule 56(d) declaration](/terms-and-concepts/rule-56d-declaration) explaining what you need and why you do not have it.
 
-A declaration paragraph survives only if it is type one or type two, and only if you can say, for that specific paragraph, how you know it and why you are competent to say it. A generic "I have personal knowledge of the facts stated herein" at the top does not cover a paragraph you could not actually testify to.
+A declaration paragraph survives only if both of these are true:
+
+- It is type one or type two.
+- For that specific paragraph, you can say how you know it and why you are competent to say it.
+
+A generic "I have personal knowledge of the facts stated herein" at the top does not cover a paragraph you could not actually testify to.
 
 ## Laying the foundation for exhibits
 
 Every exhibit you attach needs a sentence in the declaration that lets the court accept it as what you say it is. For each exhibit, be ready to state:
 
 - what it is and how you recognize it
-- how you came to have it: you created it, you received it from a named source on a date, you downloaded it from a named records portal, or it was produced to you in discovery
+- how you came to have it:
+  - you created it
+  - you received it from a named source on a date
+  - you downloaded it from a named records portal
+  - it was produced to you in discovery
 - how it has been kept since
 - if you claim it is complete or accurate, what supports that
 
@@ -90,7 +99,7 @@ An unsigned declaration has no legal effect. It sounds obvious, but courts have 
 
 ### Put one fact in each paragraph
 
-Number your paragraphs. Put one factual statement in each. This makes it easy for the court to cite specific facts ("Plaintiff's Declaration, ¶ 7") and harder for the defense to attack your entire declaration based on one disputed detail.
+Number your paragraphs. Put one factual statement in each. This makes it easy for the court to cite specific facts ("Plaintiff's Declaration, ¶ 7"). It also makes it harder for the defense to attack your entire declaration based on one disputed detail.
 
 ### Reference exhibits and video
 
@@ -111,7 +120,7 @@ If you didn't see something, say so. "I could not see what was happening behind 
 
 ### Address the defense's likely arguments
 
-If you know the officer claims you were resisting, address it directly: "At no point did I pull away, push, strike, or attempt to flee from the officers. My hands were raised above my head from the moment Officer Smith exited his vehicle until the moment I was handcuffed."
+Do you know the officer claims you were resisting? Address it directly: "At no point did I pull away, push, strike, or attempt to flee from the officers. My hands were raised above my head from the moment Officer Smith exited his vehicle until the moment I was handcuffed."
 
 ## Template for a § 1983 declaration
 
@@ -137,7 +146,7 @@ If you know the officer claims you were resisting, address it directly: "At no p
 
 - One fact per paragraph. This makes it easy for the court to cite specific facts and for opposing counsel to challenge specific statements.
 - Reference evidence. "As shown in Exhibit A, the body camera footage at timestamp 03:12" is stronger than "I believe the officer hit me."
-- No legal conclusions. "The officer used excessive force" is for your brief. Your declaration says what happened; your brief argues what it means.
+- No legal conclusions. "The officer used excessive force" is for your brief. Your declaration says what happened. Your brief argues what it means.
 - Sign and date it. An unsigned declaration has no legal effect.
 - Use the right statutory form. Section 1746 has two. For a declaration signed inside the United States: "I declare under penalty of perjury that the foregoing is true and correct. Executed on (date)." For one signed outside the United States: "I declare under penalty of perjury under the laws of the United States of America that the foregoing is true and correct. Executed on (date)." Pick the one that matches where you actually sign. Do not mix them.
 

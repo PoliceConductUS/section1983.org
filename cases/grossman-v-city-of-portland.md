@@ -47,7 +47,10 @@ Probable cause was no defense for the city, because Grossman was challenging the
 
 **Officer Davis: affirmed.** Davis had [qualified immunity](/terms-and-concepts/qualified-immunity). He had probable cause under the ordinance, and the city council had properly enacted it. The court held that it "was not so obviously unconstitutional as to require a reasonable officer to refuse to enforce it."
 
-The court also described limits on that protection. An officer can lose immunity by enforcing a law that is "patently violative of fundamental constitutional principles," or by enforcing an ordinance in an especially egregious way or beyond its terms.
+The court also described limits on that protection. An officer can lose immunity in two ways:
+
+- by enforcing a law that is "patently violative of fundamental constitutional principles"
+- by enforcing an ordinance in an especially egregious way or beyond its terms
 
 The case returned to the district court for further proceedings.
 

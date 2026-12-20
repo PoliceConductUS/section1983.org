@@ -128,7 +128,9 @@ const structuredData = {
         return;
       }
       if (!matches.length) {
-        setMessage(`No results for “${query.trim()}”. Try different terms.`);
+        setMessage(
+          `No results for “${query.trim()}”. Try fewer or different words.`,
+        );
         return;
       }
       const items = matches.slice(0, maxResults);

@@ -23,23 +23,23 @@ citedBy: []
 
 ## What This Case Is About
 
-Teresa Pyles sued under § 1983 after Robert Raisor, an enforcement officer for Kentucky's Department of Alcoholic Beverage Control, arrested her at a rock concert in Rupp Arena. He arrested her for supplying alcohol to a minor, a misdemeanor.
+Robert Raisor, an enforcement officer for Kentucky's Department of Alcoholic Beverage Control, arrested Teresa Pyles at a rock concert in Rupp Arena. She sued under § 1983. He arrested her for supplying alcohol to a minor, a misdemeanor.
 
 Raisor watched Pyles and two other adults carry six glasses of beer to their seats with two German exchange students, then sat behind them. He testified that he saw one of the students, a 17-year-old, sip from a beer-colored glass. She had no identification and tried to move a glass of beer toward Pyles with her foot. Raisor did not see Pyles hand her a beer. The charge was later dismissed.
 
-At trial, the judge rejected Pyles's excessive force claim and dismissed the claims against the other defendants. Pyles did not appeal those rulings. On the arrest claim, the judge ruled for Pyles because Kentucky law allowed this kind of warrantless misdemeanor arrest only when the offense was committed in the officer's presence. A jury awarded her $35,000, and Raisor appealed.
+At trial, the judge rejected Pyles's excessive force claim and dismissed the claims against the other defendants. Pyles did not appeal those rulings. On the arrest claim, the judge ruled for Pyles. Kentucky law allowed this kind of warrantless misdemeanor arrest only when the offense was committed in the officer's presence. A jury awarded her $35,000, and Raisor appealed.
 
 ## What the Court Decided
 
 The Sixth Circuit reversed, 2 to 1, and ordered judgment for Raisor. Pyles lost the $35,000 award.
 
 - **A state-law violation is not enough**: Section 1983 covers violations of federal rights. Kentucky's in-the-presence rule for misdemeanor arrests is "not grounded in the federal Constitution and will not support a § 1983 claim."
-- **The federal question is [probable cause](/terms-and-concepts/probable-cause)**: The court held that the beer, the student's apparent age, and her attempt to move the glass gave Raisor probable cause to believe Pyles had procured beer for her. It was "immaterial" that he did not see the beer change hands.
+- **The federal question is [probable cause](/terms-and-concepts/probable-cause)**: The court looked at the beer, the student's apparent age, and her attempt to move the glass. It held that these facts gave Raisor probable cause to believe Pyles had procured beer for her. It was "immaterial" that he did not see the beer change hands.
 - **A possible exemption did not change the result**: Kentucky's law exempted a minor's parent or guardian. Pyles said the student lived with her but did not say she was the guardian. The court held that this did not erase probable cause.
 
 Because it found no constitutional violation, the court found it "unnecessary to reach the question of immunity."
 
-Judge Jones dissented. The dissent agreed that a violation of Kentucky law was the wrong basis for a ruling in Pyles's favor but would have sent the probable cause question to a jury.
+Judge Jones dissented. The dissent agreed that a violation of Kentucky law was the wrong basis for a ruling in Pyles's favor. But it would have sent the probable cause question to a jury.
 
 ## Why This Case Matters for Pro Se Litigants
 

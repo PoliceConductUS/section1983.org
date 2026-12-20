@@ -23,11 +23,11 @@ Black schoolchildren in Kansas, South Carolina, Virginia, and Delaware challenge
 
 The Supreme Court unanimously held that segregated public schools are inherently unequal and violate equal protection.
 
-The Court said that "in the field of public education the doctrine of 'separate but equal' has no place," and it rejected any language in _Plessy_ to the contrary. It asked for more argument on how to carry out the ruling.
+The Court said that "in the field of public education the doctrine of 'separate but equal' has no place." It rejected any language in _Plessy_ to the contrary. It asked for more argument on how to carry out the ruling.
 
 ## What It Means in Practice
 
-_Brown_ is one of the clearest examples that the Supreme Court can overrule a major, entrenched precedent when a majority concludes the older case was wrong.
+_Brown_ is one of the clearest examples that the Supreme Court can overrule a major, entrenched precedent. It can do so when a majority concludes the older case was wrong.
 
 That is why it appears in articles asking whether a long-standing doctrine can still be reversed.
 

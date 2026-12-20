@@ -29,7 +29,7 @@ Andrew Lee Jackson, a Texas prisoner, lost a civil lawsuit and wanted to appeal.
 
 On July 12, 1979, Jackson's lawyer notified him that his motion for a new trial had been denied. To appeal, he had to post an $8,000 bond before July 30 or file an affidavit that he could not afford it by July 19. Jackson prepared the affidavit right away and had it notarized the next day by Assistant Warden Jack Garner. Garner refused to let him enter the mailroom or ask a mail officer how much certified mail would cost, and suggested that he guess.
 
-That night Jackson put the affidavit in the prison mailbox with two dollars in postage. He wrote "Attention, Urgent" on the envelope in large red letters. He attached a note saying the papers had to be in court by July 19 and asking the mail officers to send it first class if there was too little postage for certified mail.
+That night Jackson put the affidavit in the prison mailbox with two dollars in postage. He wrote "Attention, Urgent" on the envelope in large red letters. He attached a note saying the papers had to be in court by July 19. The note asked the mail officers to send it first class if there was too little postage for certified mail.
 
 A mail officer collected the envelope on July 14. It came back to Jackson on the evening of July 18 with a note that certified mail required 41 cents more. He mailed it again that night. It reached his lawyer on July 23, four days after the deadline, and the Texas court dismissed his appeal.
 
@@ -45,7 +45,7 @@ The Fifth Circuit reversed and sent the case back.
 
 **Intent is the dividing line.** A merely negligent delay would not have been enough. Jackson alleged that the mail officers deliberately held his mail when they should have known it would cost him his access to the courts.
 
-**He still had to prove it.** The court left room for the defendants to seek summary judgment with evidence that the delay was unintentional. It also left open whether the delay would violate the Constitution if Jackson's appeal was frivolous. Because the record showed that his discovery efforts had been largely fruitless, the court said he might need more court-supervised discovery first: "A plaintiff's inability to obtain evidence under control of the defendants does not justify summary judgment."
+**He still had to prove it.** The court left room for the defendants to seek summary judgment with evidence that the delay was unintentional. It also left open whether the delay would violate the Constitution if Jackson's appeal was frivolous. The record showed that his discovery efforts had been largely fruitless. So the court said he might need more court-supervised discovery first. It explained: "A plaintiff's inability to obtain evidence under control of the defendants does not justify summary judgment."
 
 ## Why This Case Matters for Your § 1983 Case
 

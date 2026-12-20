@@ -45,29 +45,29 @@ Grinalds immediately asked Turner for identification. Turner kept filming and as
 
 Turner refused to provide identification. Grinalds and Dyess "suddenly and without warning" handcuffed Turner, took his camera, and placed him in the back of a patrol car. Grinalds told him, "This is what happens when you don't ID yourself." The officers rolled up the windows and left Turner there "for a while." He banged on the door so they'd roll them down.
 
-Lieutenant Driver eventually arrived, spoke with the officers, then asked Turner what he was doing. Turner explained he was taking pictures from the sidewalk. Driver asked for ID; Turner declined, saying he hadn't been lawfully arrested. Driver responded: "You're right." After more discussion, the officers finally released Turner and returned his camera.
+Lieutenant Driver eventually arrived, spoke with the officers, then asked Turner what he was doing. Turner explained he was taking pictures from the sidewalk. Driver asked for ID. Turner declined, saying he hadn't been lawfully arrested. Driver responded: "You're right." After more discussion, the officers finally released Turner and returned his camera.
 
 ## What the Court Decided
 
 The Fifth Circuit addressed two constitutional questions — the First Amendment right to record police, and the Fourth Amendment right against unlawful arrest.
 
-**First Amendment — Right to Record**: The court held that the First Amendment _does_ protect the right to record the police, joining every other circuit that had ruled on the question. The court grounded this right in basic First Amendment principles: the Amendment "goes beyond protection of the press and the self-expression of individuals to prohibit government from limiting the stock of information from which members of the public may draw." Filming police "contributes to the public's ability to hold the police accountable, ensure that police officers are not abusing their power, and make informed decisions about police policy."
+**First Amendment — Right to Record**: The court held that the First Amendment _does_ protect the right to record the police. It joined every other circuit that had ruled on the question. The court grounded this right in basic First Amendment principles. It wrote that the Amendment "goes beyond protection of the press and the self-expression of individuals to prohibit government from limiting the stock of information from which members of the public may draw." Filming police "contributes to the public's ability to hold the police accountable, ensure that police officers are not abusing their power, and make informed decisions about police policy."
 
-However — and this is the critical qualification — the court held that this right was **not clearly established** at the time of Turner's filming in September 2015. Because no Fifth Circuit or Supreme Court precedent had recognized it, the officers received [qualified immunity](/terms-and-concepts/qualified-immunity) on the First Amendment claim. The court then decided the question for future cases and held that the right exists.
+Here is the critical qualification. The court held that this right was **not clearly established** at the time of Turner's filming in September 2015. Because no Fifth Circuit or Supreme Court precedent had recognized it, the officers received [qualified immunity](/terms-and-concepts/qualified-immunity) on the First Amendment claim. The court then decided the question for future cases and held that the right exists.
 
 **Fourth Amendment — Detention**: All three officers received qualified immunity on the claim that Turner was detained without reasonable suspicion. The court said a reasonable officer could have found filming a police station suspicious enough to justify questions and a brief detention.
 
-**Fourth Amendment — Unlawful Arrest**: Taking Turner's complaint as true, the detention became an arrest when Grinalds and Dyess handcuffed him and placed him in the patrol car without taking steps to investigate. They lacked probable cause. The only reason they gave was Turner's refusal to identify himself, which cannot alone justify an arrest. The court **denied** Grinalds and Dyess qualified immunity at the motion-to-dismiss stage and sent that claim back. Lieutenant Driver kept his immunity because he arrived after the arrest, looked into it, and promptly released Turner.
+**Fourth Amendment — Unlawful Arrest**: The court took Turner's complaint as true. On that account, the detention became an arrest when Grinalds and Dyess handcuffed him and placed him in the patrol car. They did so without taking steps to investigate. They lacked probable cause. The only reason they gave was Turner's refusal to identify himself, which cannot alone justify an arrest. The court **denied** Grinalds and Dyess qualified immunity at the motion-to-dismiss stage and sent that claim back. Lieutenant Driver kept his immunity because he arrived after the arrest, looked into it, and promptly released Turner.
 
-Judge Clement dissented on the unlawful arrest ruling and called the right-to-record discussion dicta, meaning a statement the court did not need to make to decide the case.
+Judge Clement dissented on the unlawful arrest ruling. Judge Clement also called the right-to-record discussion dicta, meaning a statement the court did not need to make to decide the case.
 
 ## What It Means in Practice
 
-_Turner v. Driver_ is the foundational Fifth Circuit case for the right to record police. Use it to argue that officers in Texas, Louisiana, and Mississippi have been on notice since February 2017 that people may record police in public, subject to reasonable restrictions.
+_Turner v. Driver_ is the foundational Fifth Circuit case for the right to record police. Use it to argue that officers in Texas, Louisiana, and Mississippi have been on notice since February 2017. Since then, they have known that people may record police in public, subject to reasonable restrictions.
 
 The case also reinforces that police cannot arrest someone solely for refusing to provide identification when the person has not been lawfully arrested. This is a powerful Fourth Amendment holding for anyone detained while exercising First Amendment rights.
 
-Key limitations: The right to record is "subject to reasonable time, place, and manner restrictions" that must be "narrowly tailored to serve a significant governmental interest." The court did not define what specific restrictions would be reasonable. The court also called its arrest ruling limited. It held only that officers could not prolong an investigative detention without an investigatory purpose, and it left Grinalds and Dyess free to explain their actions with evidence later.
+Key limitations: The right to record is "subject to reasonable time, place, and manner restrictions." Those restrictions must be "narrowly tailored to serve a significant governmental interest." The court did not define what specific restrictions would be reasonable. The court also called its arrest ruling limited. It held only that officers could not prolong an investigative detention without an investigatory purpose. It left Grinalds and Dyess free to explain their actions with evidence later.
 
 ## How You Can Use It
 
@@ -79,9 +79,9 @@ Key limitations: The right to record is "subject to reasonable time, place, and 
 
 ## How It Can Be Used Against You
 
-- **Time, place, and manner restrictions**: Defendants will argue that the recording occurred in a context where restrictions were reasonable — near an active crime scene, inside a restricted area, or in a manner that interfered with police operations. _Turner_ explicitly left these restrictions undefined.
+- **Time, place, and manner restrictions**: Defendants will argue that the recording occurred in a context where restrictions were reasonable. Examples include recording near an active crime scene, inside a restricted area, or in a manner that interfered with police operations. _Turner_ explicitly left these restrictions undefined.
 - **Pre-February 2017 conduct**: For incidents before this opinion, the right was not clearly established in the Fifth Circuit. Officers get qualified immunity for earlier interference with recording.
-- **Dicta and level of detail**: Defendants will point to Judge Clement's dissent, argue that the right-to-record ruling was unnecessary to the result, and say your facts differ from recording officers at work in public.
+- **Dicta and level of detail**: Defendants will point to Judge Clement's dissent. They will argue that the right-to-record ruling was unnecessary to the result. They will also say your facts differ from recording officers at work in public.
 - **Security concerns**: The officers in _Turner_ argued that filming a police station could indicate someone "casing the station for an attack." The court granted QI on the detention claim partly for this reason, and future defendants may raise similar security-based justifications.
 
 **How to counter**: Emphasize that you were on a public sidewalk, not interfering with any police activity, and that the recording was of public conduct. _Turner_ confirms that the right exists, subject only to reasonable time, place, and manner restrictions. If the defendant argues a security concern, demand specific articulable facts — not generalized anxiety about cameras.

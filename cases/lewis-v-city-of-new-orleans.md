@@ -19,15 +19,15 @@ citedBy:
 
 ## What This Case Is About
 
-A woman was arrested and convicted under a New Orleans ordinance that made it illegal "wantonly to curse or revile or to use obscene or opprobrious language toward or with reference to" a city police officer on duty. The Supreme Court reversed her conviction because the ordinance reached speech protected by the First Amendment.
+A woman was arrested and convicted under a New Orleans ordinance. The ordinance made it illegal "wantonly to curse or revile or to use obscene or opprobrious language toward or with reference to" a city police officer on duty. The Supreme Court reversed her conviction because the ordinance reached speech protected by the First Amendment.
 
 ## The Facts
 
-On January 3, 1970, Lewis and her husband were in their pickup truck, following a patrol car that was taking their young son to a police station after his arrest. Another officer stopped the truck. He and Lewis exchanged words, and he arrested her.
+On January 3, 1970, Lewis and her husband were in their pickup truck. They were following a patrol car that was taking their young son to a police station after his arrest. Another officer stopped the truck. He and Lewis exchanged words, and he arrested her.
 
 The two sides gave sharply different accounts. The officer testified that she yelled about her son and called him "you god damn m. f. police." Lewis denied using any profanity toward him. Her husband testified that the officer was the one who swore at them. The municipal judge believed the officer.
 
-The Louisiana Supreme Court upheld the conviction. It said the ordinance was limited to "fighting words," meaning words that by their very utterance cause injury or tend to provoke an immediate breach of the peace.
+The Louisiana Supreme Court upheld the conviction. It said the ordinance was limited to "fighting words." Fighting words are words that by their very utterance cause injury or tend to provoke an immediate breach of the peace.
 
 ## What the Court Decided
 
@@ -41,7 +41,7 @@ Justice Powell agreed with the result and wrote separately. His concurrence made
 
 - **Officers should show more restraint.** He wrote that "a properly trained officer may reasonably be expected to 'exercise a higher degree of restraint' than the average citizen."
 - **The ordinance invited abuse.** It gave police "a virtually unrestrained power to arrest and charge persons with a violation." He noted that many arrests happen when the only witnesses are the officer and the person charged.
-- **It could cover for a missing reason to arrest.** He wrote that this type of ordinance "tends to be invoked only where there is no other valid basis for arresting an objectionable or suspicious person."
+- **It could cover for a missing reason to arrest.** He wrote that such an ordinance "tends to be invoked only where there is no other valid basis for arresting an objectionable or suspicious person."
 
 Justice Blackmun dissented, joined by Chief Justice Burger and Justice Rehnquist. He considered Lewis's words fighting words and would have upheld the conviction.
 
@@ -58,4 +58,4 @@ _Lewis_ was an appeal from a criminal conviction. It did not decide a § 1983 cl
 
 ## Key Takeaway
 
-A law that broadly punishes rude or offensive words to police violates the First Amendment unless it is limited to unprotected speech such as fighting words. If you were arrested only for what you said, start with the text of the law and the exact words.
+A law that broadly punishes rude or offensive words to police violates the First Amendment. The law must be limited to unprotected speech, such as fighting words. If you were arrested only for what you said, start with the text of the law and the exact words.

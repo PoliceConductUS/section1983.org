@@ -16,7 +16,7 @@ tags:
 
 ## What It Is
 
-The [Fourth Amendment](/terms-and-concepts/fourth-amendment) protects you from **unreasonable searches and seizures**. The core rule is simple: police generally need a **warrant** — a court order based on [probable cause](/terms-and-concepts/probable-cause) — before they can search your home, your belongings, or seize your property.
+The [Fourth Amendment](/terms-and-concepts/fourth-amendment) protects you from **unreasonable searches and seizures**. The core rule is simple: police generally need a **warrant** before they can search your home, your belongings, or seize your property. A warrant is a court order based on [probable cause](/terms-and-concepts/probable-cause).
 
 As the Supreme Court stated in [Katz v. United States, 389 U.S. 347 (1967)](https://www.courtlistener.com/c/U.S./389/347/), "searches conducted outside the judicial process, without prior approval by judge or magistrate, are per se unreasonable under the Fourth Amendment — subject only to a few specifically established and well-delineated exceptions."
 

@@ -26,7 +26,7 @@ The district court denied qualified immunity to both officials at summary judgme
 
 The Supreme Court reversed in an unsigned opinion.
 
-The Court held that, even if the screening had the shortcomings the family alleged, no clearly established law in November 2004 recognized the right the Third Circuit relied on: a right to proper implementation of adequate suicide-prevention protocols.
+The Third Circuit relied on a right to proper implementation of adequate suicide-prevention protocols. The Court held that no clearly established law recognized that right in November 2004. That was true even if the screening had the shortcomings the family alleged.
 
 Because the law was not clearly established at that level of specificity, the officials got [qualified immunity](/terms-and-concepts/qualified-immunity).
 

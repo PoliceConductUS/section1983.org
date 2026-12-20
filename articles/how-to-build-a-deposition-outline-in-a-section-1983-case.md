@@ -1,6 +1,6 @@
 ---
 title: "How to Build a Deposition Outline in a Section 1983 Case"
-description: "Build deposition questions from the element gaps in your case, not from curiosity: the target map, the six question modules, foundation and authentication needs, and the rules and costs a pro se plaintiff has to plan around."
+description: "Build deposition questions from the element gaps in your case, not from curiosity. Learn the target map, the six question modules, and foundation and authentication needs. Plan around the rules and costs a pro se plaintiff faces."
 pubDate: 2026-09-05
 author: "Institute for Police Conduct, Inc."
 tags: ["discovery", "deposition", "procedure", "checklist", "evidence"]
@@ -35,15 +35,15 @@ For each witness you decide to depose, list the rows they can address. Those row
 
 Most Section 1983 depositions of officers and supervisors use some combination of these. Include only the ones your gaps require.
 
-**1. Role.** Who the witness is, what their job was on the date, who they reported to, what training they had on the relevant subject, and where they were at each stage of the encounter. Foundation for everything else.
+**1. Role.** Who the witness is and what their job was on the date. Who they reported to and what training they had on the relevant subject. Where they were at each stage of the encounter. Foundation for everything else.
 
 **2. Chronology.** Walk the encounter in order, stage by stage, with time anchors. For each stage: what the witness saw, heard, said, and did, and what the witness knew at that moment. This module produces the facts-known-at-the-time testimony that the probable-cause and force analyses depend on. Do not skip ahead to the moment of arrest. The minutes before it are usually where the case is.
 
 **3. Communications.** Who told the witness what, when, and by what means. Radio traffic, in-person statements, dispatch information, what one officer relayed to another. This is how you establish or negate "collective knowledge" and how you connect one officer's knowledge to another's decision.
 
-**4. Policy.** What the department's written policies required in this situation, whether the witness was trained on them, whether the witness followed them, and who reviewed the witness's conduct afterward. Use the actual policy document, produced and Bates-numbered. Ask about the version in effect on the date.
+**4. Policy.** What the department's written policies required in this situation, and whether the witness was trained on them. Whether the witness followed them, and who reviewed the witness's conduct afterward. Use the actual policy document, produced and Bates-numbered. Ask about the version in effect on the date.
 
-**5. Preservation and records.** What recordings were made, by whom, what happened to them, who reviewed them, what reports were written and when, whether any were revised, and who approved them. This module supports the false-report pattern and any spoliation issue.
+**5. Preservation and records.** What recordings were made, by whom, and what happened to them. Who reviewed them. What reports were written and when, whether any were revised, and who approved them. This module supports the false-report pattern and any spoliation issue.
 
 **6. Contradiction.** Where the witness's report, prior statement, or another officer's account conflicts with the video, the dispatch log, or other evidence. Put the document in front of the witness, establish that they wrote or read it, read the statement, then ask the question the contradiction raises. Do not argue. Get the answer on the record.
 
@@ -78,7 +78,7 @@ For example:
 
 A document is not evidence just because you hand it to a witness. For each exhibit you plan to use, the outline should mark the foundation questions: Do you recognize this? What is it? Who created it? When? Have you seen it before? Is this the version in effect on the date?
 
-Mark separately the documents you have requested and not received. A topic that depends on an unproduced document should say so, so that you either get the document before the deposition or ask the identification questions that set up a later motion.
+Mark separately the documents you have requested and not received. A topic that depends on an unproduced document should say so. Then you either get the document before the deposition or ask the identification questions that set up a later motion.
 
 ## Rules and costs you have to plan around
 
@@ -111,5 +111,5 @@ The outline also does not decide whether to depose a witness, in what order, or 
 3. You have requested the department's use-of-force policy in effect on the date of the incident but received only the current version. How do you handle the Policy module?
    <details>
      <summary>Show answer</summary>
-     Flag the topic as dependent on an unproduced document. Push for the correct version before the deposition. If you do not get it, ask the witness to identify what policy was in effect on the date, whether it differed from the current version, and who would know. Do not treat the current version as the one that governed.
+     Flag the topic as dependent on an unproduced document. Push for the correct version before the deposition. If you do not get it, ask the witness to identify what policy was in effect on the date. Ask whether it differed from the current version, and who would know. Do not treat the current version as the one that governed.
    </details>

@@ -18,7 +18,7 @@ Punitive damages go beyond compensating you for your injuries. They're designed 
 - **Against individual officers**: Yes. Punitive damages are available when the officer's conduct is "motivated by evil motive or intent, or involves reckless or callous indifference to the federally protected rights of others." [Smith v. Wade, 461 U.S. 30 (1983)](https://www.courtlistener.com/c/U.S./461/30/).
 - **Against municipalities**: No. [City of Newport v. Fact Concerts, Inc., 453 U.S. 247 (1981)](/cases/city-of-newport-v-fact-concerts-inc) — Punitive damages are not available against municipal entities under § 1983.
 
-This means punitive damages only come into play in [individual capacity](/terms-and-concepts/individual-capacity) suits. And since most officers are indemnified by their employers, it's unclear how often punitive damages actually come out of the officer's pocket — though the threat of personal liability matters.
+This means punitive damages only come into play in [individual capacity](/terms-and-concepts/individual-capacity) suits. Most officers are indemnified by their employers. So it's unclear how often punitive damages actually come out of the officer's pocket. Still, the threat of personal liability matters.
 
 ## What You Need to Show
 

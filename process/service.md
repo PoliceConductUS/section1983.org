@@ -10,7 +10,7 @@ tags: ["service", "rule-4", "procedure"]
 
 ## What happens at this stage
 
-After filing your complaint and getting summons issued, you must formally deliver (serve) the lawsuit on each defendant. This isn't optional and it isn't a formality — it's a constitutional requirement. A defendant has a [due process](/terms-and-concepts/fourteenth-amendment) right to know they've been sued.
+After filing your complaint and getting summons issued, you must formally deliver (serve) the lawsuit on each defendant. Service is a constitutional requirement. It isn't optional, and it isn't a formality. A defendant has a [due process](/terms-and-concepts/fourteenth-amendment) right to know they've been sued.
 
 Until a defendant is properly served, the court has no power over them.
 
@@ -31,7 +31,7 @@ You **cannot** serve the defendant yourself. A process server, the [U.S. Marshal
 
 ### Municipal defendants (the city)
 
-Under Rule 4(j), you serve a municipality by delivering the summons and complaint to the city's chief executive officer **or** by serving the city in the manner prescribed by state law. State law decides whether the city attorney, city secretary, or clerk can accept for the city, so find your state's rule before you serve.
+Under Rule 4(j), you serve a municipality in one of two ways. You can deliver the summons and complaint to the city's chief executive officer. **Or** you can serve the city in the manner prescribed by state law. State law decides whether the city attorney, city secretary, or clerk can accept for the city. Find your state's rule before you serve.
 
 Check your local rules — some municipalities have specific requirements.
 
@@ -66,11 +66,11 @@ If you're proceeding [IFP](/terms-and-concepts/in-forma-pauperis), the court typ
 - They may not prioritize your case
 - You're still responsible for the 90-day deadline
 
-**Follow up.** Call the Marshals office. Confirm service was completed. Get proof of service filed on the docket. Don't assume it happened.
+**Follow up.** Call the Marshals office. Check that service was completed. Get proof of service filed on the docket. Don't assume it happened.
 
 ## Proof of service
 
-After service is complete, you (or whoever served) must file proof of service with the court — typically an affidavit or declaration describing how and when each defendant was served.
+After service is complete, you (or whoever served) must file proof of service with the court. This is typically an affidavit or declaration that describes how and when each defendant was served.
 
 Without proof of service on the docket, the court may treat the defendant as unserved.
 

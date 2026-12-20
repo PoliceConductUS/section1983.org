@@ -49,7 +49,7 @@ The Sixth Circuit reversed and gave both officers [qualified immunity](/terms-an
 
 **Two earlier cases marked the ends of the range.** _Campbell v. City of Springboro_ held that officers could not use an inadequately trained dog, without warning, on two suspects who were not fleeing. _Robinette v. Barnes_ upheld using a well-trained dog on a fleeing suspect in a dark, unfamiliar place. The court said Baxter's case looked closer to _Robinette_: he fled a serious crime, hid, ignored the warnings, and faced a trained dog.
 
-**Raised hands were not enough.** The court said Baxter pointed to no case holding that raising his hands, on its own, put Harris on notice that using the dog was unlawful in these circumstances.
+**Raised hands were not enough.** The question was whether raising his hands, on its own, put Harris on notice that using the dog was unlawful in these circumstances. The court said Baxter pointed to no case holding that it did.
 
 **Bracey won for the same reason.** If it was not clearly established that Harris used excessive force, Bracey had no reason to know that excessive force would be used.
 

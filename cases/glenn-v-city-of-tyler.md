@@ -35,7 +35,7 @@ The officers won all of those federal claims on appeal. The Fifth Circuit revers
 
 On September 29, 1998, Glenn's daughter, Jennifer Clark, went to Glenn's home to pick up clothes. The two had argued the day before, and police had told Clark to call so officers could escort her. They began fighting, and Clark called the police. Officers Kyle Rhodes and Brian Tomlin responded, along with an ambulance.
 
-Clark had red splotches and blood on her. She told police that her mother had pushed her and pulled her earring out, though she later said she had described the earring as an accident. Glenn told Rhodes that an earring fell out while her hand was on Clark's face and that the two had gotten "into it." Glenn was arrested, and the assault charge was later dismissed.
+Clark had red splotches and blood on her. She told police that her mother had pushed her and pulled her earring out. She later said she had described the earring as an accident. Glenn told Rhodes that an earring fell out while her hand was on Clark's face and that the two had gotten "into it." Glenn was arrested, and the assault charge was later dismissed.
 
 Glenn said Rhodes handcuffed her so tightly that her right hand swelled. She also said she was left for almost an hour in a hot, unventilated police car despite her multiple sclerosis. At her deposition, her times put the wait at about half an hour. She also testified that Rhodes asked if she wanted to go to the hospital and she said no.
 
@@ -67,4 +67,4 @@ The case also shows that officers can appeal a denial of qualified immunity befo
 
 ## Key Takeaway
 
-_Glenn_ is a win for the officers. Disputed details do not save a false arrest claim when the undisputed facts reasonably support probable cause, and tight handcuffing alone does not prove [excessive force](/terms-and-concepts/excessive-force) in the Fifth Circuit. If your claim involves handcuffs, document the injury, the treatment, what you told the officer, and how the officer responded.
+_Glenn_ is a win for the officers. Disputed details do not save a false arrest claim when the undisputed facts reasonably support probable cause. Tight handcuffing alone does not prove [excessive force](/terms-and-concepts/excessive-force) in the Fifth Circuit. If your claim involves handcuffs, document the injury, the treatment, what you told the officer, and how the officer responded.

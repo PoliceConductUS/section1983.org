@@ -16,9 +16,9 @@ They are trained for the fight. You are usually seeing it for the first time.
 
 They know what the law says officers are supposed to do. They also know what to say after the fact to make bad conduct sound reasonable, split-second, necessary, or protected.
 
-They know the barriers that can kill your case before a jury ever hears it: [qualified immunity](/terms-and-concepts/qualified-immunity), the [Heck bar](/terms-and-concepts/heck-doctrine), thin pleading, weak access to evidence, low damages, delay, and cost.
+They know the barriers that can kill your case before a jury ever hears it. Those barriers are [qualified immunity](/terms-and-concepts/qualified-immunity), the [Heck bar](/terms-and-concepts/heck-doctrine), thin pleading, weak access to evidence, low damages, delay, and cost.
 
-They know how to write reports, how to prepare for depositions, how to sound credible in court, and how to frame you as confused, emotional, dangerous, or unreliable.
+They know how to write reports, how to prepare for depositions, and how to sound credible in court. They know how to frame you as confused, emotional, dangerous, or unreliable.
 
 You are expected to learn that whole system while recovering from what happened to you.
 
@@ -132,7 +132,12 @@ Severe injury can still lose on immunity, deference, causation, fact framing, or
 
 Less severe harm is even more exposed.
 
-If the charge sticks, if there is a plea, if damages look modest, or if the defense can point to any usable legal barrier, the case can die long before any serious public reckoning.
+The case can die long before any serious public reckoning if any of these happen:
+
+- The charge sticks.
+- There is a plea.
+- Damages look modest.
+- The defense can point to any usable legal barrier.
 
 That is why many constitutional violations never produce meaningful accountability. [How Minor Arrests Escape Section 1983](/articles/how-minor-arrests-escape-section-1983) follows one minor arrest down both paths.
 
@@ -191,9 +196,7 @@ That means pushing for rules such as:
 - stronger consequences for destroyed, hidden, or delayed evidence
 - liability rules that do not let obvious violations disappear behind procedural shields
 
-You do not have to pretend the current balance is neutral.
-
-It is not.
+The current balance is not neutral, and you do not have to pretend it is.
 
 ## And yes, that includes lawmakers
 
@@ -203,7 +206,7 @@ So be clear about the political demand.
 
 They can keep their own immunity if they want.
 
-Then they should also take the shields away from the rest of the system: police, prosecutors, judges, witnesses, and the rest of the government machinery that now treats accountability as optional.
+Then they should also take the shields away from the rest of the system. That means police, prosecutors, judges, witnesses, and the rest of the government machinery that now treats accountability as optional.
 
 If they will not do that, then readers should understand what the current system is actually designed to protect.
 
@@ -230,13 +233,13 @@ But also document, organize, report, pressure, and push to change the rules that
 1. This article says `wolves v. sheep` to describe what?
    <details>
      <summary>Show answer</summary>
-     It describes the mismatch between a trained, protected, repeat-player government system and a usually untrained plaintiff who is trying to fight that system after the harm already happened.
+     It describes a mismatch. On one side is a trained, protected, repeat-player government system. On the other is a usually untrained plaintiff who is trying to fight that system after the harm already happened.
    </details>
 
 2. Why is a Section 1983 lawsuit usually not enough by itself?
    <details>
      <summary>Show answer</summary>
-     Because the case still has to survive stacked barriers such as pleading rules, qualified immunity, Heck, record access problems, cost, delay, and summary judgment. Even strong facts may not be enough on their own.
+     Because the case still has to survive stacked barriers. These include pleading rules, qualified immunity, Heck, record access problems, cost, delay, and summary judgment. Even strong facts may not be enough on their own.
    </details>
 
 3. If litigation is only one path, what is the second track this article tells you to build?

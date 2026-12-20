@@ -28,18 +28,18 @@ citedBy:
 
 John Brady and a companion, Charles Boblit, were prosecuted separately for murder committed during a robbery. Brady admitted taking part in the crime but argued that Boblit did the actual killing. Before trial, Brady's lawyer asked to inspect Boblit's statements.
 
-The prosecution turned over some of Boblit's statements but withheld one in which Boblit admitted committing the homicide himself. That statement did not erase Brady's own involvement in the robbery, but it mattered to punishment because Maryland law allowed the jury to choose between life imprisonment and death.
+The prosecution turned over some of Boblit's statements but withheld one in which Boblit admitted committing the homicide himself. That statement mattered to punishment. Maryland law allowed the jury to choose between life imprisonment and death. The statement did not erase Brady's own involvement in the robbery.
 
 After Brady was convicted and sentenced to death, the suppressed statement surfaced. Maryland's highest court held that the suppression violated due process, but it limited the remedy to a new trial on punishment rather than guilt. Brady asked the Supreme Court for a new trial on guilt as well.
 
 ## What the Court Decided
 
-The Supreme Court held that due process is violated when the prosecution, after a defense request, suppresses evidence favorable to the accused and material to guilt or punishment. The Court made two points that still define Brady doctrine:
+The Supreme Court's holding covers a case where the defense asked for the evidence. If the prosecution then suppresses evidence favorable to the accused and material to guilt or punishment, due process is violated. The Court made two points that still define Brady doctrine:
 
 1. **Favorable evidence must be disclosed.** The State cannot keep back evidence that helps the defense on guilt or punishment.
 2. **Good faith does not save the suppression.** The constitutional problem turns on the effect of withholding favorable evidence, not on whether the prosecutor acted maliciously or innocently.
 
-The Court agreed that withholding the confession violated due process. But because the withheld statement went only to punishment under the Maryland court's view of the case, the Court affirmed the order limiting the new trial to punishment.
+The Court agreed that withholding the confession violated due process. Under the Maryland court's view of the case, the withheld statement went only to punishment. So the Court affirmed the order limiting the new trial to punishment.
 
 ## What It Means in Practice
 

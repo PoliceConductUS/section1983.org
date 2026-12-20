@@ -22,7 +22,7 @@ citedBy: []
 
 Kevin Strickler was convicted of capital murder and sentenced to death in Virginia. A key eyewitness, Anne Stoltzfus, gave detailed testimony about the crime and Strickler's role in it.
 
-Years later, defense counsel discovered police notes and letters that had not been disclosed before trial. Those materials could have been used to impeach Stoltzfus because they cast doubt on parts of her account and on how stable her recollection really was.
+Years later, defense counsel discovered police notes and letters that had not been disclosed before trial. Those materials could have been used to impeach Stoltzfus. They cast doubt on parts of her account and on how stable her recollection really was.
 
 Strickler argued that the Commonwealth's failure to disclose those materials violated Brady and that the suppression also excused his procedural default in habeas.
 
@@ -34,9 +34,15 @@ The Supreme Court used the case to state the Brady framework clearly. A Brady cl
 2. **Suppression by the State**: The evidence must have been withheld from the defense, either on purpose or by accident.
 3. **Materiality**: There must be a reasonable probability that disclosure would have produced a different result.
 
-The Court held that Strickler satisfied the first two components but lost on the third. The withheld evidence was favorable and suppressed, but the Court concluded it was not material enough to undermine confidence in the outcome of his conviction or sentence.
+The Court held that Strickler satisfied the first two components but lost on the third. The withheld evidence was favorable and suppressed. But the Court concluded it was not material enough to undermine confidence in the outcome of his conviction or sentence.
 
-The same failure decided the habeas question. Strickler showed good cause for raising the claim late, because the State withheld the documents, his lawyers reasonably relied on the prosecutor's open-file policy, and the State later said he had received everything. Without materiality he could not show prejudice, so the Court affirmed the ruling against him.
+The same failure decided the habeas question. Strickler showed good cause for raising the claim late, for three reasons:
+
+- The State withheld the documents.
+- His lawyers reasonably relied on the prosecutor's open-file policy.
+- The State later said he had received everything.
+
+Without materiality he could not show prejudice, so the Court affirmed the ruling against him.
 
 ## What It Means in Practice
 
@@ -59,7 +65,12 @@ That structure is central to both criminal Brady litigation and Section 1983 cla
 ## How It Can Be Used Against You
 
 - **Materiality is demanding.** Defendants will accept that something was hidden and then argue it was too weak to matter.
-- **Open-file practices can complicate the record.** The State may argue defense counsel had enough access or could have found the material with diligence. _Strickler_ gives you an answer: when a prosecutor claims to comply with _Brady_ through an open file, defense counsel may reasonably rely on that file to be complete.
+- **Open-file practices can complicate the record.** The State may argue defense counsel had enough access or could have found the material with diligence. _Strickler_ gives you an answer. When a prosecutor claims to comply with _Brady_ through an open file, defense counsel may reasonably rely on that file to be complete.
 - **The remedy question can be separate from the violation question.** Especially in later collateral litigation, courts may focus on prejudice and procedural posture.
 
-**How to counter**: Describe the hidden evidence concretely and tie it to a specific trial function: impeachment of the key witness, alternative suspect theory, reduced confidence in forensic proof, or a different plea and trial strategy.
+**How to counter**: Describe the hidden evidence concretely. Tie it to a specific trial function:
+
+- impeachment of the key witness
+- alternative suspect theory
+- reduced confidence in forensic proof
+- a different plea and trial strategy

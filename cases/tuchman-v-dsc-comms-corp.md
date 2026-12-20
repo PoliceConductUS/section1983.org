@@ -19,11 +19,14 @@ Shareholders sued DSC Communications Corporation and its executives for securiti
 
 ## The Facts
 
-DSC made telephone switching systems used by five of the seven regional Bell companies. In March 1991 it shipped upgraded software to those customers. That June and July, networks using the new software failed in Los Angeles, the San Francisco area, the District of Columbia, Maryland, Virginia, West Virginia, and western Pennsylvania. A DSC vice president told Congress that the company's equipment had contributed to the outages and that shipping the upgrade without DSC's usual 13-week test had been a mistake.
+DSC made telephone switching systems used by five of the seven regional Bell companies. In March 1991 it shipped upgraded software to those customers. That June and July, networks using the new software failed. The failures hit Los Angeles, the San Francisco area, the District of Columbia, Maryland, Virginia, West Virginia, and western Pennsylvania. A DSC vice president told Congress that the company's equipment had contributed to the outages. The vice president also said that shipping the upgrade without DSC's usual 13-week test had been a mistake.
 
 One day after that testimony ended, shareholder Bruce Tuchman filed a class action. The combined complaint said DSC had misled investors about its quality, market position, and finances. It relied heavily on the contrast between the company president's statement of a "total commitment to quality" and the later testimony to Congress. Most of it was pleaded on [information and belief](/terms-and-concepts/information-and-belief).
 
-The district court dismissed without prejudice on two grounds: the complaint did not adequately allege scienter, meaning an intent to deceive or severe recklessness, and it did not plead fraud with particularity.
+The district court dismissed without prejudice on two grounds:
+
+- The complaint did not adequately allege scienter, meaning an intent to deceive or severe recklessness.
+- It did not plead fraud with particularity.
 
 ## What the Court Decided
 
@@ -31,7 +34,11 @@ The Fifth Circuit affirmed.
 
 **General pleading.** The court accepts well-pleaded facts as true. It does not accept conclusory allegations or unwarranted deductions of fact.
 
-**Fraud under Rule 9(b).** A fraud claim must give the "time, place, and contents of the false representations," the identity of the person who made them, and what that person gained.
+**Fraud under Rule 9(b).** A fraud claim must give:
+
+- the "time, place, and contents of the false representations"
+- the identity of the person who made them
+- what that person gained
 
 **State of mind.** Rule 9(b) lets a plaintiff allege intent or knowledge generally, but the plaintiff must still "set forth specific facts that support an inference of fraud." A plaintiff can do that with facts showing a motive, or with circumstances indicating conscious behavior. If the motive is not apparent, the circumstances must be correspondingly stronger.
 
@@ -39,7 +46,7 @@ The complaint fell short. Executives' wish to keep their jobs and pay was not en
 
 ## Why This Case Matters for Your § 1983 Case
 
-**Give facts that show what the officer knew.** If your claim depends on a lie, such as a false statement in a warrant affidavit or report, identify the statement, who made it, when, and why it was false. Then add facts showing the officer knew it was false at that moment, such as what the officer had just seen on video or been told by a witness.
+**Give facts that show what the officer knew.** Your claim may depend on a lie, such as a false statement in a warrant affidavit or report. If so, identify the statement, who made it, when, and why it was false. Then add facts showing the officer knew it was false at that moment. For example, show what the officer had just seen on video or been told by a witness.
 
 **Contradictions alone may fall short.** Two conflicting statements raise a question. Explain which one was false and how you know the speaker knew it.
 

@@ -50,7 +50,7 @@ Police came to Constance Westfall's home at 2:00 a.m. to ask about a report that
 
 ## The Facts
 
-In January 2014, a young woman reported that two teenage boys had come into her home without permission and then walked to the house next door. Officers Trevino and Anderson went to that house, where Westfall lived with her husband, Monte, and her son, A.A. Westfall answered the door, then closed it because it was cold and went to look for her glasses. Officers kept knocking, and a dispatcher called the house. The boys came outside, and the officers questioned them.
+In January 2014, a young woman reported that two teenage boys had come into her home without permission. She said they then walked to the house next door. Officers Trevino and Anderson went to that house, where Westfall lived with her husband, Monte, and her son, A.A. Westfall answered the door, then closed it because it was cold and went to look for her glasses. Officers kept knocking, and a dispatcher called the house. The boys came outside, and the officers questioned them.
 
 Westfall went outside too. Luna twice told her to stop talking. The boys eventually admitted there was marijuana in the house. Anderson told Monte that, with his permission, officers would go upstairs and get it. Westfall told her son to "go get it." A.A., Monte, and Anderson went inside.
 
@@ -64,7 +64,7 @@ Westfall landed on her back on the corner of the porch. Luna and Trevino held he
 
 **Excessive force against Luna – REVERSED.** Taking the facts in Westfall's favor, the offense was minor, she was not an immediate threat, and she was not fleeing. The audio recordings did not show how, or whether, she resisted. A jury could find that slamming her onto a brick porch did not match any need for force. Her spinal injury also supported the claim.
 
-**Excessive force against Trevino – AFFIRMED.** Trevino only helped hold Westfall down after the body slam. The injuries that may have come from that, including abrasions, bruises, bloody urine, and high blood pressure, were _de minimis_, meaning too minor under Fifth Circuit case law.
+**Excessive force against Trevino – AFFIRMED.** Trevino only helped hold Westfall down after the body slam. Some injuries may have come from that, including abrasions, bruises, bloody urine, and high blood pressure. Those injuries were _de minimis_, meaning too minor under Fifth Circuit case law.
 
 **First Amendment retaliation – AFFIRMED.** Under either side's account, Luna reacted to Westfall's attempt to enter the house. His comments telling her to be quiet came earlier, before anyone went inside. She did not show that her speech substantially motivated him.
 
@@ -86,4 +86,4 @@ Westfall landed on her back on the corner of the porch. Luna and Trevino held he
 
 ## Key Takeaway
 
-Claims from one incident can come out differently. Westfall's false arrest claims survived because the officers' authority to enter her home was disputed, and her force claim against Luna survived because a jury could find the body slam unnecessary. Her other claims failed for lack of evidence on motive, harm from delay, serious injury from the second officer, or City policy.
+Claims from one incident can come out differently. Westfall's false arrest claims survived because the officers' authority to enter her home was disputed. Her force claim against Luna survived because a jury could find the body slam unnecessary. Her other claims failed for lack of evidence on motive, harm from delay, serious injury from the second officer, or City policy.

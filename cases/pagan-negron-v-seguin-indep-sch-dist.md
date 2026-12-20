@@ -20,29 +20,32 @@ citedBy: []
 
 ## What This Case Is About
 
-_Pagan-Negron v. Seguin Independent School District_ involves a parent's claims against a school district for alleged disability-based discrimination and a [§ 1983](/terms-and-concepts/section-1983) substantive due process violation arising from a disciplinary incident. The court granted summary judgment to the school district on all claims.
+_Pagan-Negron v. Seguin Independent School District_ involves a parent's claims against a school district after a disciplinary incident. The parent alleged disability-based discrimination and a [§ 1983](/terms-and-concepts/section-1983) substantive due process violation. The court granted summary judgment to the school district on all claims.
 
 ## The Facts
 
-C.M.P. was a student at Seguin Independent School District (SISD) who received special education services from 2006 until he withdrew in January 2012. He was initially identified as having a speech impairment. A disciplinary incident on January 14, 2010 is the underlying cause of this lawsuit. Plaintiffs contend that Principal Yomeida Guerra publicly humiliated C.M.P. by bringing him before his class and asking for a show of hands of students who were tired of C.M.P. and his behavior. The principal and the teacher both denied this occurred.
+C.M.P. was a student at Seguin Independent School District (SISD) who received special education services from 2006 until he withdrew in January 2012. He was initially identified as having a speech impairment. A disciplinary incident on January 14, 2010 is the underlying cause of this lawsuit. Plaintiffs contend that Principal Yomeida Guerra publicly humiliated C.M.P. They say she brought him before his class and asked for a show of hands of students who were tired of C.M.P. and his behavior. The principal and the teacher both denied this occurred.
 
-C.M.P. was not diagnosed with Asperger's Disorder until August 2010 — almost eight months after the incident. Pagan-Negron filed claims under Section 504 of the Rehabilitation Act, the ADA, and [§ 1983](/terms-and-concepts/section-1983), alleging disability-based discrimination and a violation of C.M.P.'s substantive due process rights. Pagan-Negron also brought an individual ADA accessibility claim regarding SISD's facilities.
+C.M.P. was diagnosed with Asperger's Disorder in August 2010, almost eight months after the incident. Pagan-Negron filed claims under Section 504 of the Rehabilitation Act, the ADA, and [§ 1983](/terms-and-concepts/section-1983). The claims alleged disability-based discrimination and a violation of C.M.P.'s substantive due process rights. Pagan-Negron also brought an individual ADA accessibility claim regarding SISD's facilities.
 
 ## What the Court Decided
 
-The court granted summary judgment to SISD on all claims. It first rejected two of the district's arguments: an earlier settlement under the Individuals with Disabilities Education Act (IDEA) did not release these claims, and the plaintiffs did not have to exhaust IDEA procedures because they brought no IDEA claim.
+The court granted summary judgment to SISD on all claims. It first rejected two of the district's arguments:
 
-**ADA and Section 504 claims**: The court found that Pagan-Negron could not demonstrate intentional discrimination because C.M.P.'s behavior-related disability (Asperger's) was not known to exist at the time of the incident. The court relied on _D.A. v. Houston Independent School District_, noting that a student "cannot be discriminated against because of his disability until it has been demonstrated to exist."
+- An earlier settlement under the Individuals with Disabilities Education Act (IDEA) did not release these claims.
+- The plaintiffs did not have to exhaust IDEA procedures because they brought no IDEA claim.
 
-**Section 1983 claim**: The court found that Principal Guerra's alleged disciplinary actions, even if true, did not rise to the level of a substantive due process violation. The test is whether the conduct "shock[s] the conscience." The principal was responding to a teacher's complaint about behavior, so the conduct was not "wholly unrelated" to maintaining an atmosphere conducive to learning, and it was not so "irrational" and "abusive" as to violate the Constitution. The court also found that the plaintiffs' assertions, even if supported by evidence, did not show a [policy or custom](/terms-and-concepts/municipal-liability) of intimidation, and that the failure-to-train claim was conclusory.
+**ADA and Section 504 claims**: The court found that Pagan-Negron could not demonstrate intentional discrimination. The reason was that C.M.P.'s behavior-related disability (Asperger's) was not known to exist at the time of the incident. The court relied on _D.A. v. Houston Independent School District_, noting that a student "cannot be discriminated against because of his disability until it has been demonstrated to exist."
 
-**Pagan-Negron's individual ADA claim**: The court found this claim time-barred under the two-year statute of limitations because the accessibility violations she identified occurred outside the limitations period.
+**Section 1983 claim**: The court found that Principal Guerra's alleged disciplinary actions did not rise to the level of a substantive due process violation. That held even if the allegations were true. The test is whether the conduct "shock[s] the conscience." The principal was responding to a teacher's complaint about behavior. For that reason, the conduct was not "wholly unrelated" to maintaining an atmosphere conducive to learning. It also was not so "irrational" and "abusive" as to violate the Constitution. The court also found that the plaintiffs' assertions did not show a [policy or custom](/terms-and-concepts/municipal-liability) of intimidation, even if evidence supported them. It found the failure-to-train claim conclusory.
+
+**Pagan-Negron's individual ADA claim**: The court found this claim time-barred under the two-year statute of limitations. The accessibility violations she identified occurred outside the limitations period.
 
 ## Why This Case Matters for Your § 1983 Case
 
-- **[Municipal liability](/terms-and-concepts/municipal-liability) requires a policy or custom**: Calling one principal's conduct a policy of "intimidation," or alleging poor training without evidence about the training, is insufficient to survive summary judgment under [§ 1983](/terms-and-concepts/section-1983).
+- **[Municipal liability](/terms-and-concepts/municipal-liability) requires a policy or custom**: Calling one principal's conduct a policy of "intimidation" is insufficient to survive summary judgment under [§ 1983](/terms-and-concepts/section-1983). So is alleging poor training without evidence about the training.
 - **Substantive due process has a high bar**: School disciplinary actions, even if inappropriate, must "shock the conscience" to rise to a constitutional violation. Conduct related to maintaining classroom order will not meet this standard.
-- **Disability discrimination requires knowledge of the disability**: A claim that an entity discriminated based on a disability that was not yet diagnosed will fail because intentional discrimination cannot be shown.
+- **Disability discrimination requires knowledge of the disability**: Suppose you claim an entity discriminated based on a disability that was not yet diagnosed. That claim will fail because intentional discrimination cannot be shown.
 
 ## Key Takeaway
 

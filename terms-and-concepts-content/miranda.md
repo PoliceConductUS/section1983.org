@@ -10,7 +10,7 @@ related:
 
 ## What the Rule Does
 
-Miranda warnings protect the [Fifth Amendment](/terms-and-concepts/fifth-amendment) privilege against self-incrimination during custodial interrogation. Before that questioning, officers generally must explain your right to remain silent, the possible use of your statements, and your right to a lawyer, including an appointed lawyer if you cannot afford one. [Miranda v. Arizona](/cases/miranda-v-arizona) established these safeguards.
+Miranda warnings protect the [Fifth Amendment](/terms-and-concepts/fifth-amendment) privilege against self-incrimination during custodial interrogation. Before that questioning, officers generally must explain your right to remain silent, the possible use of your statements, and your right to a lawyer. That includes an appointed lawyer if you cannot afford one. [Miranda v. Arizona](/cases/miranda-v-arizona) established these safeguards.
 
 For your case, distinguish a request to **suppress** a statement—keep it out of the prosecution's evidence—from a civil claim seeking damages. The requirements and remedies differ.
 
@@ -28,7 +28,7 @@ Build a timeline showing custody, each question, warnings, any agreement to answ
 
 The defense may argue that you were outside custody, volunteered the statement, or knowingly and voluntarily waived your rights after warnings. Compare each position with the recording and the sequence of events.
 
-It may also rely on an exception. [New York v. Quarles](/cases/new-york-v-quarles) permits limited unwarned questions reasonably prompted by a public-safety danger. Identify the danger that existed at that moment and how the question addressed it. Routine booking questions require their own analysis; [Muniz](/cases/pennsylvania-v-muniz) explains why a question's content and purpose matter.
+It may also rely on an exception. [New York v. Quarles](/cases/new-york-v-quarles) permits limited unwarned questions reasonably prompted by a public-safety danger. Identify the danger that existed at that moment and how the question addressed it. Routine booking questions require their own analysis. [Muniz](/cases/pennsylvania-v-muniz) explains why a question's content and purpose matter.
 
 ## How This Affects a § 1983 Claim
 

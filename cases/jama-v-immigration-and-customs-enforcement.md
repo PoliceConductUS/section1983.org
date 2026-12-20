@@ -24,7 +24,7 @@ The statutory text required acceptance in some places, but not in the specific p
 
 The Supreme Court ruled for the government, 5-4, and enforced the text as written. The statute let the government remove Jama to the country where he was born without that country's advance consent.
 
-The Court said that when Congress includes language in one section of a statute but leaves it out of another, courts should not casually assume the missing language still applies. In other words, if Congress wanted the extra requirement there too, Congress could have written it there.
+Sometimes Congress includes language in one section of a statute but leaves it out of another. The Court said courts should not casually assume the missing language still applies. In other words, if Congress wanted the extra requirement there too, Congress could have written it there.
 
 ## What It Means in Practice
 
@@ -51,4 +51,4 @@ That is especially helpful when criticizing immunity doctrines and other court-m
 
 Defendants will say _Jama_ is not a § 1983 case and does not directly decide any immunity doctrine.
 
-That is fair. _Jama_ is not a holding about § 1983 liability. It is useful because it shows the Court using a more straightforward textual rule in another statutory setting, which makes the § 1983 cases look more like policy choice than inevitable interpretation.
+That is fair. _Jama_ is not a holding about § 1983 liability. It is useful because it shows the Court using a more straightforward textual rule in another statutory setting. That contrast makes the § 1983 cases look more like policy choice than inevitable interpretation.

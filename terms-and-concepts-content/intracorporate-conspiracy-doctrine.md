@@ -1,7 +1,7 @@
 ---
 title: "Intracorporate Conspiracy Doctrine"
 term: "Intracorporate Conspiracy Doctrine"
-description: "A legal rule that says employees of the same organization can't 'conspire' with each other — and a major obstacle when suing multiple officers from the same department."
+description: "A legal rule that says employees of the same organization can't 'conspire' with each other. It is a major obstacle when suing multiple officers from the same department."
 category: "doctrine"
 related:
   - "section-1983-conspiracy"
@@ -10,11 +10,11 @@ related:
   - "supervisory-liability"
 ---
 
-The intracorporate conspiracy doctrine says that employees of a single entity are legally incapable of conspiring with each other when they're acting within the scope of their employment. The theory is that a corporation — or a police department — is one legal "person," and a person can't conspire with itself.
+The intracorporate conspiracy doctrine says that employees of a single entity are legally incapable of conspiring with each other. The rule applies when they're acting within the scope of their employment. The theory is that a corporation — or a police department — is one legal "person," and a person can't conspire with itself.
 
 ## Why This Matters for § 1983 Cases
 
-Many police misconduct cases involve multiple officers from the same department coordinating to violate someone's rights. You'd think that's a textbook conspiracy. But under this doctrine, defendants will argue that officers in the same department can't form a conspiracy because they're all agents of the same municipal employer.
+Many police misconduct cases involve multiple officers from the same department coordinating to violate someone's rights. You'd think that's a textbook conspiracy. But under this doctrine, defendants will argue that officers in the same department can't form a conspiracy. Their reason is that the officers are all agents of the same municipal employer.
 
 This defense comes up in both [§ 1983 conspiracy claims](/terms-and-concepts/section-1983-conspiracy) and [§ 1985(3) claims](/terms-and-concepts/section-1985).
 
@@ -29,7 +29,7 @@ Not every circuit applies this doctrine the same way, and some have carved out i
 
 **Circuits that limit or reject it:**
 
-- Several circuits recognize a **personal stake exception** — if an officer had an independent personal motivation (like covering up their own misconduct), they can be treated as acting outside their employment role and thus capable of conspiring.
+- Several circuits recognize a **personal stake exception**. Suppose an officer had an independent personal motivation, like covering up their own misconduct. Then the officer can be treated as acting outside their employment role and thus capable of conspiring.
 - Some circuits hold the doctrine doesn't apply to § 1983 conspiracy claims at all, only to § 1985(3).
 - The scope exception: officers acting **outside** the scope of their employment can conspire even under the doctrine.
 
@@ -39,17 +39,17 @@ If defendants raise the intracorporate conspiracy doctrine, you have several arg
 
 **1. The personal stake exception.** Argue that the officers had independent personal motivations — protecting themselves from discipline, covering up their own excessive force, retaliating for personal reasons. When officers act to serve their own interests rather than the department's, many courts hold the doctrine doesn't apply.
 
-**2. Officers acted outside their scope.** If the conduct itself was unauthorized — the department didn't sanction falsifying reports, planting evidence, or using excessive force — then the officers weren't acting within the scope of employment when they conspired. Illegal acts aren't part of anyone's job description.
+**2. Officers acted outside their scope.** Suppose the conduct itself was unauthorized, meaning the department didn't sanction falsifying reports, planting evidence, or using excessive force. Then the officers weren't acting within the scope of employment when they conspired. Illegal acts aren't part of anyone's job description.
 
-**3. Mixed actors.** If your conspiracy involves anyone outside the department — officers from a different agency, private individuals, prosecutors acting outside their role — the doctrine doesn't apply because the conspirators aren't all part of the same entity.
+**3. Mixed actors.** Your conspiracy may involve anyone outside the department, such as officers from a different agency, private individuals, or prosecutors acting outside their role. Then the doctrine doesn't apply because the conspirators aren't all part of the same entity.
 
 **4. Challenge the doctrine itself.** Argue that applying it to civil rights conspiracies defeats the purpose of §§ 1983 and 1985. These statutes were specifically designed to address coordinated government misconduct. Letting a police department shield its officers from conspiracy liability by saying "they're all one entity" undermines the statutes' core function.
 
-**5. Pursue the Monell claim instead.** If the conspiracy doctrine blocks your claim against individual officers, the coordinated conduct itself may support a [Monell claim](/terms-and-concepts/monell-liability) against the municipality — arguing the department had a custom or policy of tolerating this kind of coordinated misconduct.
+**5. Pursue the Monell claim instead.** If the conspiracy doctrine blocks your claim against individual officers, the coordinated conduct itself may support a [Monell claim](/terms-and-concepts/monell-liability) against the municipality. You would argue the department had a custom or policy of tolerating this kind of coordinated misconduct.
 
 ## Do Cities Structure Departments to Exploit This?
 
-Yes — and it's worth understanding how. Some municipalities place the police department, jail, city attorney's office, and other departments under a single organizational umbrella. Whether this is intentional or just how city government naturally works, the effect is the same: when all the actors involved in your case are employees of the same entity (the City), defendants will argue the intracorporate conspiracy doctrine bars any conspiracy claim.
+Yes — and it's worth understanding how. Some municipalities place the police department, jail, city attorney's office, and other departments under a single organizational umbrella. Whether this is intentional or just how city government naturally works, the effect is the same. Suppose all the actors in your case are employees of the same entity (the City). Then defendants will argue the intracorporate conspiracy doctrine bars any conspiracy claim.
 
 Think about what this means in practice. A police officer arrests you. A jail supervisor holds you in abusive conditions. The city attorney's office makes litigation decisions that look like a cover-up. They're all "the City." Under the doctrine, they can't conspire with each other because they're all one legal person.
 
@@ -57,7 +57,7 @@ Think about what this means in practice. A police officer arrests you. A jail su
 
 If you suspect the city's organizational structure is shielding coordinated misconduct, look for:
 
-**Org charts and municipal codes.** Request the city's organizational chart through [FOIA/public records requests](/process/foia-and-records-requests). Review the municipal code to see how departments are legally structured. Some cities keep departments as separate legal entities (which defeats the doctrine); others consolidate everything under the city manager.
+**Org charts and municipal codes.** Request the city's organizational chart through [FOIA/public records requests](/process/foia-and-records-requests). Review the municipal code to see how departments are legally structured. Some cities keep departments as separate legal entities, which defeats the doctrine. Others consolidate everything under the city manager.
 
 **Interagency coordination that looks like conspiracy.** If the police department and city attorney's office are coordinating to suppress evidence, coach witnesses, or delay your case — document the pattern. Emails, meeting records, and internal communications between departments can reveal coordination that goes beyond normal governmental function.
 

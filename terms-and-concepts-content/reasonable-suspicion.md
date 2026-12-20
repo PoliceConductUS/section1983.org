@@ -18,18 +18,18 @@ An officer has reasonable suspicion when they can point to "specific and articul
 ## What It Allows
 
 - **Brief detention**: Police can stop you and ask questions
-- **Pat-down frisk**: If the officer also has reasonable suspicion that you're armed and dangerous, they can conduct a limited pat-down of your outer clothing for weapons
+- **Pat-down frisk**: The officer may also have reasonable suspicion that you're armed and dangerous. Then they can conduct a limited pat-down of your outer clothing for weapons
 - **Traffic stops**: Reasonable suspicion of a traffic violation justifies a stop
 
 ## What It Doesn't Allow
 
 - **Arrest** — requires probable cause
 - **Full search** — requires probable cause, a warrant, or a warrant exception
-- **Extended detention** — the stop must be brief and limited in scope; prolonging it beyond what's reasonable converts it to a de facto arrest
+- **Extended detention** — the stop must be brief and limited in scope. Prolonging it beyond what's reasonable converts it to a de facto arrest
 
 ## The Line Between Stop and Arrest
 
-A Terry stop that lasts too long, involves too much force, or moves you to a different location starts looking like an arrest — which requires probable cause. If police detained you for 45 minutes in handcuffs in the back of a squad car based on a "suspicious person" call, that's probably an arrest, not a stop.
+A Terry stop starts looking like an arrest if it lasts too long, involves too much force, or moves you to a different location. An arrest requires probable cause. Suppose police detained you for 45 minutes in handcuffs in the back of a squad car based on a "suspicious person" call. That's probably an arrest, not a stop.
 
 ## Key Cases
 

@@ -45,9 +45,9 @@ Not every item will be available in every case. Some agencies will deny requests
 
 Plan for **6 months or more** before you're ready to file. That sounds like a long time. It isn't.
 
-You're not just collecting records during this period — you're learning an entirely new field. Constitutional law, civil procedure, [qualified immunity](/terms-and-concepts/qualified-immunity), [Monell liability](/terms-and-concepts/monell-liability), the [plausibility pleading](/terms-and-concepts/plausibility-pleading) standard. The more you learn, the more clearly you see your own evidence. Facts that seemed minor when you started — the officer's tone of voice, the sequence of commands, the backup officer who stood and watched — become significant once you understand the legal frameworks they fit into.
+During this period you're collecting records and learning an entirely new field. Constitutional law, civil procedure, [qualified immunity](/terms-and-concepts/qualified-immunity), [Monell liability](/terms-and-concepts/monell-liability), the [plausibility pleading](/terms-and-concepts/plausibility-pleading) standard. The more you learn, the more clearly you see your own evidence. Some facts seemed minor when you started: the officer's tone of voice, the sequence of commands, the backup officer who stood and watched. They become significant once you understand the legal frameworks they fit into.
 
-A complaint written after two weeks of preparation reads like a victim's account. A complaint written after six months of preparation reads like a lawyer's. The judge can tell the difference, and so can the defense attorneys deciding whether to take your case seriously or steamroll you at the [motion to dismiss](/process/rule-12-motions).
+A complaint written after two weeks of preparation reads like a victim's account. A complaint written after six months of preparation reads like a lawyer's. The judge can tell the difference. So can the defense attorneys who decide whether to take your case seriously or steamroll you at the [motion to dismiss](/process/rule-12-motions).
 
 **What changes with more preparation time:**
 
@@ -57,7 +57,7 @@ A complaint written after two weeks of preparation reads like a victim's account
 - You identify your own weaknesses before opposing counsel exploits them
 - You write a complaint that's harder to dismiss, harder to attack, and harder to ignore
 
-Use this time. Every fact you nail down now is a fact the defense can't muddy later. Every document you obtain now is one you won't have to fight for in [discovery](/process/discovery). Every statistical pattern you identify now is one that transforms a conclusory allegation into a plausible claim.
+Use this time. Every fact you nail down now is a fact the defense can't muddy later. Every document you get now is one you won't have to fight for in [discovery](/process/discovery). Every statistical pattern you identify now is one that transforms a conclusory allegation into a plausible claim.
 
 ## The [statute of limitations](/terms-and-concepts/statute-of-limitations) clock
 

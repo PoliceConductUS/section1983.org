@@ -25,9 +25,9 @@ A union member sued the Allied Pilots Association (APA) for copies of audiotapes
 
 The APA taped its meetings to help prepare minutes, which went to all members. Members could listen to the tapes at the union's offices. Manuel Fernandez-Montes wanted his own copies or transcripts at his own expense. He said he had trouble following the meetings because English was not his first language. The union refused.
 
-He sued under the Labor Management Reporting and Disclosure Act (LMRDA). One section, 29 U.S.C. § 431(c), lets a member examine union records for "just cause" to verify the reports the union files with the Secretary of Labor. After the first judge denied the union's motion to dismiss, Fernandez-Montes added a claim under 29 U.S.C. § 411, which protects a member's right to participate in union affairs.
+He sued under the Labor Management Reporting and Disclosure Act (LMRDA). One section, 29 U.S.C. § 431(c), lets a member examine union records for "just cause." The examination is to verify the reports the union files with the Secretary of Labor. After the first judge denied the union's motion to dismiss, Fernandez-Montes added a claim under 29 U.S.C. § 411. That section protects a member's right to participate in union affairs.
 
-About two years into the case, the new judge held a pretrial conference, announced that he was withdrawing the earlier ruling, and dismissed the whole amended complaint that day. He also denied a request to amend again. Fernandez-Montes argued that this was really a [summary judgment](/terms-and-concepts/summary-judgment) entered without the notice Rule 56 requires.
+About two years into the case, the new judge held a pretrial conference. He announced that he was withdrawing the earlier ruling and dismissed the whole amended complaint that day. He also denied a request to amend again. Fernandez-Montes argued that this was really a [summary judgment](/terms-and-concepts/summary-judgment) entered without the notice Rule 56 requires.
 
 ## What the Court Decided
 

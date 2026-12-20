@@ -77,4 +77,7 @@ The court also refused to apply the narrow single-incident exception. It said a 
 
 ## Key Takeaway
 
-Burge proved that his fair-trial right was violated and still lost against the sheriff. To hold an agency liable for hidden evidence, you need proof of a pattern of similar violations, or facts showing that the violation was a highly predictable result of its policies or training.
+Burge proved that his fair-trial right was violated and still lost against the sheriff. To hold an agency liable for hidden evidence, you need one of these:
+
+- proof of a pattern of similar violations
+- facts showing that the violation was a highly predictable result of its policies or training

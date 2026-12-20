@@ -26,17 +26,24 @@ Rule 11 applies to "an attorney or unrepresented party." A pro se plaintiff who 
 
 ## The "Will Likely Have Support" Clause
 
-Rule 11(b)(3) lets you plead a fact you cannot yet prove, but only if you specifically identify it as one that will likely have evidentiary support after discovery. This is the foundation of proper [information-and-belief](/terms-and-concepts/information-and-belief) pleading. You must have a reasonable basis for the belief and be able to say what discovery is expected to show.
+Rule 11(b)(3) lets you plead a fact you cannot yet prove. You can do this only if you specifically identify it as one that will likely have evidentiary support after discovery. This is the foundation of proper [information-and-belief](/terms-and-concepts/information-and-belief) pleading. You must have a reasonable basis for the belief and be able to say what discovery is expected to show.
 
 ## Sanctions
 
-A party who believes a filing violates Rule 11 must first serve a motion on the other side and wait 21 days before filing it with the court. Fed. R. Civ. P. 11(c)(2). That "safe harbor" gives you a chance to withdraw or correct the filing. If you fix it in time, the motion cannot be filed.
+A party who believes a filing violates Rule 11 must first serve a motion on the other side. That party must then wait 21 days before filing it with the court. Fed. R. Civ. P. 11(c)(2). That "safe harbor" gives you a chance to withdraw or correct the filing. If you withdraw or correct it in time, the motion cannot be filed.
 
 Sanctions can include a warning, an order to pay the other side's fees, or dismissal. Courts also may impose sanctions on their own initiative after notice and a chance to respond.
 
 ## Why It Matters in a Section 1983 Case
 
-Defendants sometimes threaten Rule 11 to intimidate a pro se plaintiff. A complaint that pleads facts you personally observed, attributes record facts to their source, labels inferences as inferences, and identifies information-and-belief allegations properly is not a Rule 11 problem. Read the [complaint-writing guide](/articles/how-to-write-a-section-1983-complaint) for how to keep those four kinds of sentences separate.
+Defendants sometimes threaten Rule 11 to intimidate a pro se plaintiff. A complaint that does these four things is not a Rule 11 problem:
+
+- It pleads facts you personally observed.
+- It attributes record facts to their source.
+- It labels inferences as inferences.
+- It identifies information-and-belief allegations properly.
+
+Read the [complaint-writing guide](/articles/how-to-write-a-section-1983-complaint) for how to keep those four kinds of sentences separate.
 
 The rule also cuts the other way. If the defense files a motion built on a false account of the record, you can serve your own Rule 11 motion. Serving the motion itself starts the 21 days. A warning letter usually does not, although the Seventh Circuit has sometimes accepted one. Use this rarely. Pointing out the error in your response is usually the stronger move.
 

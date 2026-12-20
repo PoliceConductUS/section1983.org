@@ -1,6 +1,6 @@
 ---
 title: "Retaliation: Probable Cause, Arguable Probable Cause, and Nieves"
-description: "Why probable cause usually kills a retaliatory-arrest claim, how arguable probable cause adds a second wall, and the narrow Nieves exception that can get you past both."
+description: "Why probable cause usually kills a retaliatory-arrest claim, how arguable probable cause adds a second wall. Learn the narrow Nieves exception that can get you past both."
 pubDate: 2026-09-05
 author: "Institute for Police Conduct, Inc."
 tags:
@@ -51,7 +51,7 @@ Three rules make this wall taller than it looks.
 
 **Minor offenses count.** Under [_Atwater v. City of Lago Vista_](/cases/atwater-v-city-of-lago-vista), an officer may arrest you for a fine-only misdemeanor. Disorderly conduct, obstruction, failure to identify, and jaywalking are all enough.
 
-**An indictment counts.** In the Fifth Circuit, a grand jury indictment establishes probable cause and defeats the retaliation claim, unless you can show officers tainted the grand jury by withholding or faking evidence. See [_Russell v. Altom_](/cases/russell-v-altom).
+**An indictment counts.** In the Fifth Circuit, a grand jury indictment establishes probable cause and defeats the retaliation claim. The exception is when you can show officers tainted the grand jury by withholding or faking evidence. See [_Russell v. Altom_](/cases/russell-v-altom).
 
 ## Wall two: arguable probable cause
 
@@ -70,7 +70,7 @@ The false-arrest article walks through [how to attack the elements of the charge
 
 ## The way around both walls: the _Nieves_ exception
 
-_Nieves_ carved out one exception. The probable-cause rule does not apply when you present objective evidence that you were arrested while similarly situated people who were not engaged in the same kind of speech were not.
+_Nieves_ carved out one exception. The probable-cause rule does not apply when you present a certain kind of objective evidence. That evidence shows you were arrested while similarly situated people who were not engaged in the same kind of speech were not.
 
 The Court's own example was jaywalking. Officers almost never arrest jaywalkers. If an officer arrests the one jaywalker who was criticizing police, probable cause should not save that arrest.
 

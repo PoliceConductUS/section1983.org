@@ -22,7 +22,7 @@ citedBy: []
 
 ## What Happened
 
-Police in Shelbyville, Indiana got a warrant to search an industrial park for a 1937 Lincoln Zephyr owned by Joe Baird. An officer believed its vehicle identification number (VIN) had been altered. No officer had reported any suspicion that anyone there was armed or dangerous. Officer John Renbarger still slung a 9-millimeter submachine gun around his neck. Pointing the gun, he rounded up people in the shops and warehouse, including a group of Amish men working nearby, and held them for around two hours. Everyone complied. The search ended when an inspector concluded that the VIN had not been altered.
+Police in Shelbyville, Indiana got a warrant to search an industrial park for a 1937 Lincoln Zephyr owned by Joe Baird. An officer believed its vehicle identification number (VIN) had been altered. No officer had reported any suspicion that anyone there was armed or dangerous. Officer John Renbarger still slung a 9-millimeter submachine gun around his neck. Pointing the gun, he rounded up people in the shops and warehouse. They included a group of Amish men working nearby. He held them for around two hours. Everyone complied. The search ended when an inspector concluded that the VIN had not been altered.
 
 Baird and others sued under 42 U.S.C. § 1983 and state law. The district court granted the defendants summary judgment on many of the claims but denied Renbarger [qualified immunity](/terms-and-concepts/qualified-immunity) on excessive force. Renbarger appealed that ruling before trial.
 
@@ -36,6 +36,18 @@ The right was clearly established. The court relied on its own earlier decisions
 
 ## Why This Case Matters
 
-_Baird v. Renbarger_ is strong authority in Illinois, Indiana, and Wisconsin if an officer pointed a gun at you while you were compliant and there was no sign of danger. It is especially useful if you were never struck or physically hurt.
+_Baird v. Renbarger_ is strong authority in Illinois, Indiana, and Wisconsin. Use it if an officer pointed a gun at you while you were compliant and there was no sign of danger. It is especially useful if you were never struck or physically hurt.
 
-The defense will point to danger. The court explained that officers may point guns "when there is reason to fear danger," and it distinguished cases involving a suspected gun owner, a weapons search, a recent robbery, and a suspect who refused to stop. Look in your record for the facts that mattered here: the crime being investigated, what officers knew about weapons or violence beforehand, whether you complied, and how long the gun was pointed at you.
+The defense will point to danger. The court explained that officers may point guns "when there is reason to fear danger." It distinguished cases that involved:
+
+- a suspected gun owner
+- a weapons search
+- a recent robbery
+- a suspect who refused to stop
+
+Look in your record for the facts that mattered here:
+
+- the crime being investigated
+- what officers knew about weapons or violence beforehand
+- whether you complied
+- how long the gun was pointed at you

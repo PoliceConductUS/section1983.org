@@ -58,7 +58,7 @@ Written questions the other side must answer under oath. Limited to **25 per par
 
 **Watch out for:**
 
-- Objections — defendants will object to scope, relevance, and burden. Some objections are legitimate; many are obstruction.
+- Objections — defendants will object to scope, relevance, and burden. Some objections are legitimate. Many are obstruction.
 - Vague answers — "Defendant refers Plaintiff to the body camera footage" is not an answer. Press for specifics.
 
 ### [Requests for production](/terms-and-concepts/requests-for-production) (Rule 34)
@@ -91,7 +91,7 @@ If they admit, the fact is established. If they deny something that's obviously 
 
 ### [Depositions](/terms-and-concepts/deposition) (Rule 30)
 
-Live testimony under oath, recorded by a court reporter. You ask questions; the witness answers. Their testimony is locked in — if they change their story at trial, you impeach them with the deposition transcript.
+Live testimony under oath, recorded by a court reporter. You ask questions. The witness answers. Their testimony is locked in — if they change their story at trial, you impeach them with the deposition transcript.
 
 **Deposition targets in a § 1983 case:**
 
@@ -129,17 +129,17 @@ Government defendants have lawyers whose full-time job is litigation. You have y
 
 ### What you can do
 
-- **Audit the responses request by request** — before you argue about anything, record for each request what was answered, what was objected to, what was produced, and what was withheld. Read [How to Audit Discovery Responses](/articles/how-to-audit-discovery-responses-in-a-section-1983-case).
+- **Audit the responses request by request** — do this before you argue about anything. For each request, record what was answered, what was objected to, what was produced, and what was withheld. Read [How to Audit Discovery Responses](/articles/how-to-audit-discovery-responses-in-a-section-1983-case).
 - **Meet and confer first** — before filing any discovery motion, you must attempt to resolve the dispute directly with opposing counsel (Rule 37(a)(1)). Do it in writing and keep the record. See the [sample meet-and-confer letter](/articles/sample-meet-and-confer-letter-discovery) and the term page on [meet and confer](/terms-and-concepts/meet-and-confer).
 - **Demand a real privilege log** — a privilege claim without a log that identifies each withheld document is not a valid withholding. Read [Privilege Logs in a Section 1983 Case](/articles/privilege-logs-in-a-section-1983-case).
 - **Build deposition outlines from element gaps** — not from curiosity. Read [How to Build a Deposition Outline](/articles/how-to-build-a-deposition-outline-in-a-section-1983-case).
 - **File [motions to compel](/terms-and-concepts/motion-to-compel)** — if they won't produce, ask the court to order it (Rule 37)
-- **Ask the court to penalize them** — if their obstruction is egregious, ask for court-imposed penalties including fees, adverse inference instructions (the jury is told to assume the hidden evidence was bad for the defendant), or evidence preclusion
+- **Ask the court to penalize them** — if their obstruction is egregious, ask for court-imposed penalties. These include fees, adverse inference instructions (the jury is told to assume the hidden evidence was bad for the defendant), or evidence preclusion
 - **Be specific** — vague requests get vague objections. Ask for specific documents by name, date range, and custodian.
 
 ## Spoliation
 
-If defendants destroy, alter, or fail to preserve evidence they knew was relevant, that's [spoliation](/terms-and-concepts/spoliation). Body camera footage that was "automatically deleted." Emails that were "purged per retention policy." Radio transmissions that "weren't recorded."
+If defendants destroy, change, or fail to preserve evidence they knew was relevant, that's [spoliation](/terms-and-concepts/spoliation). Body camera footage that was "automatically deleted." Emails that were "purged per retention policy." Radio transmissions that "weren't recorded."
 
 Courts can penalize spoliation in several ways:
 

@@ -107,7 +107,7 @@ _Piotrowski_ is a leading Fifth Circuit case on [_Monell_](/terms-and-concepts/m
 
 - **"Isolated incident"**: Defendants will quote the court's statement that "[a] customary municipal policy cannot ordinarily be inferred from single constitutional violations." 237 F.3d at 581.
 - **"Moving force" gap**: Even if you prove a pattern, defendants will argue that it did not cause your specific injury.
-- **Rogue officers**: The City blamed the misconduct on rogue officers, and the court found that the evidence pointed to Fincher and Wells, not to a general custom.
+- **Rogue officers**: The City blamed the misconduct on rogue officers. The court found that the evidence pointed to Fincher and Wells, not to a general custom.
 - **Too late**: Defendants will argue that you knew enough to investigate years earlier.
 
 **How to counter**: Show other victims, not only your own complaints. Tie each policy to the specific harm you suffered. If the city has a good written policy, show that officers routinely broke it, that policymakers knew, and that nothing changed.

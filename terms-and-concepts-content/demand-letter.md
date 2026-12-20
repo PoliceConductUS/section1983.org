@@ -11,7 +11,7 @@ related:
 
 ## What It Is
 
-A demand letter is a formal letter sent to the potential defendant before filing suit, describing what happened, what constitutional rights were violated, and what you want (usually money, policy changes, or both).
+A demand letter is a formal letter sent to the potential defendant before filing suit. It describes what happened, what constitutional rights were violated, and what you want (usually money, policy changes, or both).
 
 ## Is It Required?
 

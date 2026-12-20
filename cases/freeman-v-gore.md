@@ -35,17 +35,22 @@ citedBy:
 
 ## What This Case Is About
 
-Linda Freeman was at home when Smith County deputies came to serve a felony arrest warrant on her son, Kevin. Kevin lived in a mobile home next door. The deputies asked to search Freeman's own house, she refused without a warrant, and they arrested her. She sued under [§ 1983](/terms-and-concepts/section-1983) for [unlawful arrest](/terms-and-concepts/false-arrest) and [excessive force](/terms-and-concepts/excessive-force). The Fifth Circuit split the result: the deputies were denied [qualified immunity](/terms-and-concepts/qualified-immunity) on the unlawful arrest claim but won summary judgment on the excessive force claim.
+Linda Freeman was at home when Smith County deputies came to serve a felony arrest warrant on her son, Kevin. Kevin lived in a mobile home next door. The deputies asked to search Freeman's own house, she refused without a warrant, and they arrested her. She sued under [§ 1983](/terms-and-concepts/section-1983) for [unlawful arrest](/terms-and-concepts/false-arrest) and [excessive force](/terms-and-concepts/excessive-force). The Fifth Circuit split the result. The deputies were denied [qualified immunity](/terms-and-concepts/qualified-immunity) on the unlawful arrest claim. They won summary judgment on the excessive force claim.
 
 ## The Facts
 
-On October 4, 2004, Deputies Jason Gore, Jeff Bragg, and Brian Allison of the Smith County Sheriff's Department went to serve a felony arrest warrant on Kevin Freeman at his mobile home at 16449 County Road 15. Nobody answered. The deputies called a phone number on file for Kevin; the phone rang inside the mobile home, and Kevin's sister Sheila answered from the house next door — their mother Linda Freeman's home at 16447 County Road 15.
+On October 4, 2004, three deputies of the Smith County Sheriff's Department went to serve a felony arrest warrant on Kevin Freeman. They were Jason Gore, Jeff Bragg, and Brian Allison. Kevin's mobile home was at 16449 County Road 15. Nobody answered. The deputies called a phone number on file for Kevin. The phone rang inside the mobile home. Kevin's sister Sheila answered from the house next door, which was their mother Linda Freeman's home at 16447 County Road 15.
 
 The deputies noticed wires and cables running between the two residences. Sheila explained she answered Kevin's cordless phone, which could pick up calls next door. She told them Kevin wasn't home.
 
 While Deputy Gore spoke with Sheila, Linda Freeman emerged from her house and began yelling at the deputies. They asked to search her home for Kevin. She said deputies had trashed her house in an earlier search and that they needed a search warrant for her address.
 
-Gore told Freeman he could arrest her if she did not allow the search. She said they would just have to arrest her. Gore told her to put her hands behind her back, and Allison handcuffed her and put her in his patrol car. Freeman said the deputies twisted her arms, "jerked her all over the carport," bruised her wrists and arms with tight handcuffs, and left her in the car without air conditioning for 30 to 45 minutes.
+Gore told Freeman he could arrest her if she did not allow the search. She said they would just have to arrest her. Gore told her to put her hands behind her back, and Allison handcuffed her and put her in his patrol car. Freeman said the deputies:
+
+- twisted her arms
+- "jerked her all over the carport"
+- bruised her wrists and arms with tight handcuffs
+- left her in the car without air conditioning for 30 to 45 minutes
 
 Gore called his superiors and said he had arrested Freeman for Hindering Apprehension. They told him he could not search the house without a warrant, and one told him he could not arrest her. He then released her.
 
@@ -60,7 +65,7 @@ The Fifth Circuit affirmed the district court's denial of summary judgment on th
 
 The court concluded that no reasonable officer could have believed there was probable cause to arrest her.
 
-The court reversed on the [excessive force](/terms-and-concepts/excessive-force) claim. Even accepting Freeman's account, the claim failed. Minor bruising from tight handcuffs does not support an excessive force claim, and leaving her in the car for 30 to 45 minutes was not excessive force. The court analyzed force separately from the arrest: an unlawful arrest does not automatically make the force used excessive.
+The court reversed on the [excessive force](/terms-and-concepts/excessive-force) claim. Even accepting Freeman's account, the claim failed. Minor bruising from tight handcuffs does not support an excessive force claim. Leaving her in the car for 30 to 45 minutes was not excessive force. The court analyzed force separately from the arrest: an unlawful arrest does not automatically make the force used excessive.
 
 ## Why This Case Matters for Your § 1983 Case
 
@@ -72,4 +77,4 @@ Third, the split outcome — no immunity on unlawful arrest, immunity on excessi
 
 ## Key Takeaway
 
-Police officers cannot arrest you for refusing to let them search your home without a warrant, even if you yell while refusing. Speech alone under the Texas interference statute does not establish [probable cause](/terms-and-concepts/probable-cause). If you were arrested under circumstances like these — because you refused a warrantless search or argued with officers — this case supports a [false arrest](/terms-and-concepts/false-arrest) claim under § 1983.
+Police officers cannot arrest you for refusing to let them search your home without a warrant, even if you yell while refusing. Speech alone under the Texas interference statute does not establish [probable cause](/terms-and-concepts/probable-cause). Were you arrested under circumstances like these, such as for refusing a warrantless search or arguing with officers? If so, this case supports a [false arrest](/terms-and-concepts/false-arrest) claim under § 1983.

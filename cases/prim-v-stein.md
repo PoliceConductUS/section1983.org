@@ -60,4 +60,4 @@ The Prims sued the officers and Montgomery County under [§ 1983](/terms-and-con
 
 ## Key Takeaway
 
-_Prim_ is a defense case. The Fifth Circuit upheld the arrest of a woman with MS because she appeared intoxicated and admitted drinking, and officers did not have to rule out her medical explanation first. If you were arrested because of medical symptoms, build your [false arrest](/terms-and-concepts/false-arrest) claim on facts that made the innocent explanation obvious to the officer at the time.
+_Prim_ is a defense case. The Fifth Circuit upheld the arrest of a woman with MS because she appeared intoxicated and admitted drinking. The officers did not have to rule out her medical explanation first. Suppose you were arrested because of medical symptoms. Build your [false arrest](/terms-and-concepts/false-arrest) claim on facts that made the innocent explanation obvious to the officer at the time.

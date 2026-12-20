@@ -16,7 +16,7 @@ The trial is over. A verdict has been entered. But the case isn't necessarily do
 
 ### Rule 50(b) — Renewed judgment as a matter of law
 
-If the defendant moved for judgment as a matter of law during trial (Rule 50(a)) and was denied, they can renew the motion after the verdict. The argument: no reasonable jury could have reached this verdict.
+Suppose the defendant moved for judgment as a matter of law during trial (Rule 50(a)), and the court denied the motion. The defendant can then renew it after the verdict. The argument: no reasonable jury could have reached this verdict.
 
 **Deadline**: 28 days after entry of judgment.
 
@@ -33,7 +33,7 @@ Either side can move for a new trial within **28 days** of judgment. Grounds inc
 - **Newly discovered evidence** — evidence you couldn't have found during the case with reasonable diligence
 - **Misconduct** — jury misconduct, attorney misconduct, witness perjury discovered after trial
 
-Courts grant new trials more readily than they grant Rule 50(b) motions, because a new trial gives both sides another chance rather than taking the decision away from the jury entirely.
+Courts grant new trials more readily than they grant Rule 50(b) motions. A new trial gives both sides another chance instead of taking the decision away from the jury entirely.
 
 ### Rule 59(e) — Alter or amend judgment
 
@@ -99,13 +99,13 @@ If you want to appeal the judgment (or any final order), you must file a notice 
 
 The notice of appeal is a simple document — typically one page — filed in the district court. It states that you are appealing [specific orders/judgment] to the [circuit] court of appeals.
 
-**Some post-trial motions move the appeal deadline.** If you file a timely Rule 50(b), Rule 52(b), or Rule 59 motion, the 30-day appeal clock starts when the court rules on the last such motion. A Rule 60 motion has the same effect only if you file it within 28 days after judgment. Fed. R. App. P. 4(a)(4)(A).
+**Some post-trial motions move the appeal deadline.** If you file a timely Rule 50(b), Rule 52(b), or Rule 59 motion, the 30-day appeal clock starts later. It starts when the court rules on the last such motion. A Rule 60 motion has the same effect only if you file it within 28 days after judgment. Fed. R. App. P. 4(a)(4)(A).
 
 A Rule 60(b) motion filed on day 29 can still be a valid motion, but the appeal clock keeps running while it is pending. File the notice of appeal within 30 days of the judgment.
 
 ### The appellate process
 
-1. **Record on appeal** — the district court clerk transmits the trial record to the circuit court
+1. **Record on appeal** — the district court clerk sends the trial record to the circuit court
 2. **Briefing**: Opening brief (appellant) → Response brief (appellee) → Reply brief (appellant)
 3. **Oral argument** — not guaranteed. The court may decide on the briefs alone.
 4. **Decision** — the circuit court issues an opinion
@@ -118,7 +118,7 @@ The circuit court doesn't retry your case. It reviews the district court's decis
 - **Clear error**: factual findings by the judge (in bench trials)
 - **Abuse of discretion**: procedural rulings — discovery decisions, evidentiary rulings, penalties for misconduct
 
-**Why this matters**: if the trial judge made a factual finding you disagree with, you need "clear error" — a much harder standard than "the judge got it wrong." But if the judge applied the wrong legal standard, de novo review means the circuit court decides the legal question fresh.
+**Why this matters**: if the trial judge made a factual finding you disagree with, you need "clear error." That is a much harder standard than "the judge got it wrong." But if the judge applied the wrong legal standard, de novo review means the circuit court decides the legal question fresh.
 
 ### Preserving issues for appeal
 

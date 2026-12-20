@@ -27,7 +27,7 @@ Common final policymakers in § 1983 cases:
 
 ## The Single-Decision Theory
 
-Under [Pembaur v. City of Cincinnati, 475 U.S. 469 (1986)](https://www.courtlistener.com/c/U.S./475/469/), a single decision by a final policymaker can establish Monell liability. You don't always need a pattern or formal written policy. If the county prosecutor ordered deputies to break down a door to serve a summons — and the prosecutor was the final policymaker on that decision — the county is liable.
+Under [Pembaur v. City of Cincinnati, 475 U.S. 469 (1986)](https://www.courtlistener.com/c/U.S./475/469/), a single decision by a final policymaker can establish Monell liability. You don't always need a pattern or formal written policy. Suppose the county prosecutor ordered deputies to break down a door to serve a summons, and the prosecutor was the final policymaker on that decision. Then the county is liable.
 
 ## Why It Matters for Pro Se Litigants
 

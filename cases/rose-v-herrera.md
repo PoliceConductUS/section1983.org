@@ -35,7 +35,7 @@ The rule comes from the Supreme Court's decision in [_Devenpeck v. Alford_](/cas
 
 ## Key Takeaway
 
-To keep a false arrest claim, show that the officer lacked probable cause for every crime the defense names, including crimes no one mentioned at the scene.
+To keep a false arrest claim, show that the officer lacked probable cause for every crime the defense names. That includes crimes no one mentioned at the scene.
 
 ## Source
 

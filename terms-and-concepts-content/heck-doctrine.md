@@ -13,7 +13,7 @@ related:
 
 Under [Heck v. Humphrey, 512 U.S. 477 (1994)](/cases/heck-v-humphrey), a § 1983 claim is barred if success on the claim would necessarily **imply the invalidity** of an existing criminal conviction or sentence.
 
-In plain terms: if you were convicted, and winning your § 1983 case would mean the conviction was wrongful, you have to get the conviction overturned first (through appeal, habeas corpus, or executive clemency) before you can sue.
+In plain terms: suppose you were convicted, and winning your § 1983 case would mean the conviction was wrongful. Then you have to get the conviction overturned first (through appeal, habeas corpus, or executive clemency) before you can sue.
 
 ## How It Works
 

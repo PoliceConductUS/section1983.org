@@ -31,7 +31,7 @@ This subjective component is what makes deliberate indifference claims hard. You
 
 ## The Practical Problem
 
-Defendants typically argue they didn't know. Your job is to show the risk was so obvious they had to know, or to find evidence (emails, reports, grievances, prior incidents) proving actual knowledge.
+Defendants typically argue they didn't know. Your job is to show the risk was so obvious they had to know. Or you can find evidence (emails, reports, grievances, prior incidents) proving actual knowledge.
 
 ## Key Cases
 

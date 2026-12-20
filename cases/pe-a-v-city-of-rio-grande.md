@@ -85,7 +85,7 @@ The Fifth Circuit affirmed in part, vacated in part, and remanded.
 ## How It Can Be Used Against You
 
 - **Fleeing hurts a taser claim.** The defense will point out that the court called the first shot a closer question and cited an earlier decision, _Zimmerman v. Cutler_, granting immunity for a single taser shot at a fleeing misdemeanor suspect.
-- **The ruling is about pleading.** The court did not decide that the officers violated the Constitution or that they lose qualified immunity.
+- **The ruling is about pleading.** The court left open whether the officers violated the Constitution and whether they lose qualified immunity.
 - **City claims.** Expect the city to cite this case against any claim built on one incident.
 
 ## Key Takeaway

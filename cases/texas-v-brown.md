@@ -41,7 +41,7 @@ The plurality described probable cause as "a flexible, common-sense standard." I
 
 Maples met that standard. He knew how drug balloons were tied, and he could see the contents of the glove compartment. The plurality also said that shining the flashlight into the car and changing position to see inside were not searches.
 
-**The separate opinions:** Justice Powell, joined by Justice Blackmun, agreed that probable cause was clear but objected that the plurality gave too little weight to the Warrant Clause. Justice Stevens, joined by Justices Brennan and Marshall, agreed that the seizure was proper but stressed that opening the balloon was a separate question. A closed container generally may not be opened without a warrant, even when it is in plain view.
+**The separate opinions:** Justice Powell, joined by Justice Blackmun, agreed that probable cause was clear. He objected that the plurality gave too little weight to the Warrant Clause. Justice Stevens, joined by Justices Brennan and Marshall, agreed that the seizure was proper but stressed that opening the balloon was a separate question. A closed container generally may not be opened without a warrant, even when it is in plain view.
 
 ## Why This Case Matters for Your § 1983 Case
 
@@ -55,4 +55,8 @@ Maples met that standard. He knew how drug balloons were tied, and he could see 
 
 ## Key Takeaway
 
-An officer who is lawfully in position to see and reach an item may seize it with probable cause to connect it to a crime. To challenge the seizure, focus on how the officer got there, what the officer knew before taking the item, and whether opening it needed its own justification.
+An officer who is lawfully in position to see and reach an item may seize it with probable cause to connect it to a crime. To challenge the seizure, focus on three questions:
+
+- How did the officer get there?
+- What did the officer know before taking the item?
+- Did opening it need its own justification?

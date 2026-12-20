@@ -21,7 +21,7 @@ Color of law includes:
 - **On-duty conduct** — Officer making a traffic stop, arrest, or search
 - **Off-duty conduct with state authority** — Officer flashing a badge, using a service weapon, or invoking police power while off duty
 - **State-created authority** — Private actors deputized by the state, private prison operators, court-appointed guardians
-- **Misuse of authority** — An officer who fabricates evidence is acting under color of law _because_ they're using their position to do it — even though it's illegal
+- **Misuse of authority** — An officer who fabricates evidence is acting under color of law _because_ they're using their position to do it. This is true even though it's illegal
 
 ## What It Doesn't Cover
 
@@ -37,9 +37,9 @@ The test isn't whether the official was _authorized_ to do what they did. It's w
 
 ## The Historical Foundation
 
-The phrase "under color of" law wasn't an accident. When the Forty-Second Congress drafted § 1983 (originally Section 1 of the Ku Klux Act of 1871), Senator Frederick Frelinghuysen wrote an earlier draft that Representative Samuel Shellabarger then deliberately revised to use the broader "under color of" language. The choice was intentional: the statute was meant to reach officials who _abuse_ their state-granted authority, not just those who _follow_ state-authorized instructions.
+The phrase "under color of" law wasn't an accident. When the Forty-Second Congress drafted § 1983 (originally Section 1 of the Ku Klux Act of 1871), Senator Frederick Frelinghuysen wrote an earlier draft. Representative Samuel Shellabarger then deliberately revised it to use the broader "under color of" language. The choice was intentional: the statute was meant to reach officials who _abuse_ their state-granted authority, not just those who _follow_ state-authorized instructions.
 
-This matters because defendants sometimes argue that if their conduct violated state law or department policy, they weren't acting "under color of" state law. The history shows the opposite — covering unauthorized abuses of authority was the _entire purpose_ of the statute. The Ku Klux Act was enacted to address Southern officials who used their positions to terrorize citizens in ways that state law never authorized. _See_ David Achtenberg, _A "Milder Measure of Villainy": The Unknown History of 42 U.S.C. § 1983 and the Meaning of "Under Color of" Law_, 1999 Utah L. Rev. 1 (1999).
+This matters because defendants sometimes argue that if their conduct violated state law or department policy, they weren't acting "under color of" state law. The history shows the opposite — covering unauthorized abuses of authority was the _entire purpose_ of the statute. The Ku Klux Act was enacted to address Southern officials who used their positions to terrorize citizens. Those officials acted in ways that state law never authorized. _See_ David Achtenberg, _A "Milder Measure of Villainy": The Unknown History of 42 U.S.C. § 1983 and the Meaning of "Under Color of" Law_, 1999 Utah L. Rev. 1 (1999).
 
 ## Key Cases
 

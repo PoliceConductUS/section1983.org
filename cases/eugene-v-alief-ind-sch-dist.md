@@ -36,7 +36,7 @@ During the meeting, Eugene decided to withdraw her son, and a counselor left to 
 
 Principal Paula Conley told security officer R.F. Griffin to stop Eugene, and then pushed her. Griffin pushed Eugene, and she pushed back. Griffin tripped her, pushed her to the ground, and tried to handcuff her. When she resisted, he began to choke her, and she bit his hand to make him let go. Griffin told her she was under arrest, and she allowed him to handcuff her. Eugene did not know during the confrontation that Griffin was a police officer.
 
-A jury found Eugene guilty of assault on a police officer, but the state district judge entered a verdict of not guilty as a matter of law.
+A jury found Eugene guilty of assault on a police officer. However, the state district judge entered a verdict of not guilty as a matter of law.
 
 ## What the Court Decided
 

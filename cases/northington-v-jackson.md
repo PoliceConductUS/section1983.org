@@ -38,7 +38,7 @@ citedBy: []
 
 Craig Bryant Northington was serving a community corrections sentence in Denver and leaving the county jail each day for a work assignment. He filed a [pro se](/terms-and-concepts/pro-se) civil rights complaint against the Denver County Sheriff's Department and several of its officers.
 
-He alleged that Captain Carlos Jackson, dressed in street clothes, surprised him on his way to work, put a revolver to his head without identifying himself, and threatened to kill him. He said Jackson and Sergeant Motley then took him back to the jail and forced him, verbally and physically, to make a phone call to entrap Deputy Dee Badley.
+He alleged that Captain Carlos Jackson, dressed in street clothes, surprised him on his way to work. Jackson put a revolver to his head without identifying himself and threatened to kill him. He said Jackson and Sergeant Motley then took him back to the jail. There they forced him, verbally and physically, to make a phone call to entrap Deputy Dee Badley.
 
 He also alleged that Deputy Marin told other inmates he was a "snitch," and that groups of inmates severely beat him twice as a result.
 

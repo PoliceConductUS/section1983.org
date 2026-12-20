@@ -35,7 +35,7 @@ citedBy:
 
 ## What This Case Is About
 
-Houston police officers shot and killed Roland Carnaby as he got out of his car after a chase. His widow, Susan Carnaby, sued the officers and the city under [§ 1983](/terms-and-concepts/section-1983). The Fifth Circuit affirmed summary judgment for all of them. It held that the officers reasonably believed he was about to point a gun at them, even though he had no weapon on him when he was shot.
+Houston police officers shot and killed Roland Carnaby as he got out of his car after a chase. His widow, Susan Carnaby, sued the officers and the city under [§ 1983](/terms-and-concepts/section-1983). The Fifth Circuit affirmed summary judgment for all of them. It held that the officers reasonably believed he was about to point a gun at them. That belief was reasonable even though he had no weapon on him when he was shot.
 
 ## The Facts
 
@@ -57,7 +57,7 @@ Officers found a cell phone on the ground near his body. They recovered three gu
 
 **Supervision.** The claim that Washington failed to supervise the other officers also failed. Under [_Ashcroft v. Iqbal_](/cases/ashcroft-v-iqbal), an official answers only for his own misconduct.
 
-**Failure to train.** The claim against the city rested on its training for approaching high-risk vehicles. The court assumed without deciding that a city could be liable even when its officers did not violate the Constitution. The claim still failed because Mrs. Carnaby could not show [deliberate indifference](/terms-and-concepts/deliberate-indifference). Houston had given mandatory training in 2004, after a similar 1998 shooting. Only two later reports described comparable violations, and two in four years was too few to show a pattern in a city the size of Houston.
+**Failure to train.** The claim against the city rested on its training for approaching high-risk vehicles. The court assumed without deciding that a city could be liable even when its officers did not violate the Constitution. The claim still failed because Mrs. Carnaby could not show [deliberate indifference](/terms-and-concepts/deliberate-indifference). Houston had given mandatory training in 2004, after a similar 1998 shooting. Only two later reports described comparable violations. Two in four years was too few to show a pattern in a city the size of Houston.
 
 ## Why This Case Matters for Your § 1983 Case
 
@@ -68,4 +68,4 @@ Officers found a cell phone on the ground near his body. They recovered three gu
 
 ## Key Takeaway
 
-_Carnaby_ upheld a fatal shooting because the officers reasonably, though apparently mistakenly, believed that a fleeing driver was about to point a gun at them. If you are challenging a shooting, focus on what the officers could see in the seconds before they fired and on any video that shows it.
+_Carnaby_ upheld a fatal shooting because the officers reasonably, though apparently mistakenly, believed that a fleeing driver was about to point a gun at them. If you are challenging a shooting, focus on what the officers could see in the seconds before they fired. Also focus on any video that shows it.

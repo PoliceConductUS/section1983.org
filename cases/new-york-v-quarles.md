@@ -17,7 +17,7 @@ citedBy: []
 
 ## What Happened
 
-A woman told two officers that she had just been raped and that the man, who was carrying a gun, had gone into a nearby supermarket. An officer chased Benjamin Quarles through the store, caught him, frisked him, and found an empty shoulder holster. At least four officers surrounded Quarles, and he was in handcuffs. Before giving [Miranda](/terms-and-concepts/miranda) warnings, the officer asked where the gun was.
+A woman told two officers that she had just been raped. She said the man was carrying a gun and had gone into a nearby supermarket. An officer chased Benjamin Quarles through the store, caught him, frisked him, and found an empty shoulder holster. At least four officers surrounded Quarles, and he was in handcuffs. Before giving [Miranda](/terms-and-concepts/miranda) warnings, the officer asked where the gun was.
 
 Quarles nodded toward some cartons and answered, "the gun is over there." The officer recovered a loaded revolver, then read the warnings. New York courts suppressed the statement and the gun.
 
@@ -25,7 +25,7 @@ Quarles nodded toward some cartons and answered, "the gun is over there." The of
 
 The Supreme Court held that the officer's question fell within a narrow public-safety exception to Miranda.
 
-When officers face an immediate danger to themselves or the public, they may ask the questions needed to neutralize that danger before giving warnings. The Court treated the missing gun in a public supermarket as exactly that kind of emergency, because an accomplice, customer, or employee could have found it. It reversed and allowed the statement and the gun into evidence.
+When officers face an immediate danger to themselves or the public, they may ask the questions needed to neutralize that danger before giving warnings. The Court treated the missing gun in a public supermarket as exactly that kind of emergency. An accomplice, customer, or employee could have found it. It reversed and allowed the statement and the gun into evidence.
 
 The test is objective. The exception "does not depend upon the motivation of the individual officers involved." The question is whether the officer's questions were "reasonably prompted by a concern for the public safety."
 
@@ -45,4 +45,4 @@ If officers were asking about a weapon, a hidden person, or some other urgent da
 
 Defendants will often try to stretch _Quarles_ beyond true emergencies. They may label ordinary investigative questions as "public safety" questions to avoid a Miranda problem.
 
-Your response is to focus on timing, setting, and actual danger. Handcuffs alone do not end the emergency: Quarles was handcuffed and surrounded, and the Court still found a danger because the gun was loose in a public place. Show that no weapon or other hazard remained unaccounted for, or that the questions were about proving a crime. The Court itself contrasted _Orozco v. Texas_, where officers questioned a man in his bedroom four hours after a shooting and faced no immediate danger.
+Your response is to focus on timing, setting, and actual danger. Handcuffs alone do not end the emergency. Quarles was handcuffed and surrounded. The Court still found a danger because the gun was loose in a public place. Show that no weapon or other hazard remained unaccounted for, or that the questions were about proving a crime. The Court itself contrasted _Orozco v. Texas_, where officers questioned a man in his bedroom four hours after a shooting and faced no immediate danger.

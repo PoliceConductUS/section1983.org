@@ -24,7 +24,7 @@ Most pro se litigants glance at the answer and move on. Don't. The answer is a g
 
 Anything the defendant admits in the answer is **established for the rest of the case**. They can't later dispute it at summary judgment or trial. Read every admission carefully. Some will seem trivial but may establish elements of your claim.
 
-For example, if your complaint says "Defendant Markham arrested Plaintiff at approximately 1:46 AM" and the answer says "Admitted," the fact of the arrest is established. You don't need to prove it.
+For example, suppose your complaint says "Defendant Markham arrested Plaintiff at approximately 1:46 AM" and the answer says "Admitted." Then the fact of the arrest is established. You don't need to prove it.
 
 ### Denials tell you what's contested
 
@@ -52,7 +52,7 @@ The answer typically includes a section of affirmative defenses — legal argume
 
 Defense counsel routinely includes 15-20 affirmative defenses, many of which are boilerplate that don't apply to your case. They do this to preserve every possible argument. Don't panic at the volume — most won't be pursued.
 
-That said, if a defense is clearly inapplicable (e.g., "failure to exhaust" when there's no exhaustion requirement for your claim), you can move to strike under Rule 12(f). This is optional and tactical — sometimes it's not worth the effort, but it can narrow the issues early.
+That said, you can move to strike a defense under Rule 12(f) if it is clearly inapplicable. An example is "failure to exhaust" when there's no exhaustion requirement for your claim. This is optional and tactical. Sometimes it's not worth the effort, but it can narrow the issues early.
 
 ## Counterclaims
 

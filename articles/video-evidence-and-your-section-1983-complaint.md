@@ -50,9 +50,9 @@ Then ask whether the benefit of incorporating outweighs the risk that the whole 
 
 ## Three options
 
-**Describe.** Plead what happened as facts from your own knowledge. "Officer Martinez grabbed Plaintiff's left arm within two seconds of reaching him. Plaintiff had not moved toward Officer Martinez." You may add that a body-camera recording exists and that you expect it to confirm these facts, without making the recording part of the complaint. This keeps the court on your allegations at the pleading stage.
+**Describe.** Plead what happened as facts from your own knowledge. "Officer Martinez grabbed Plaintiff's left arm within two seconds of reaching him. Plaintiff had not moved toward Officer Martinez." You may add that a body-camera recording exists and that you expect it to show these facts, without making the recording part of the complaint. This keeps the court on your allegations at the pleading stage.
 
-**Quote.** Quote a specific statement from the recording when the words themselves matter. "On the body-camera audio, Officer Martinez says, 'That's what you get for filming.'" Quoting one statement risks incorporation of the whole recording in some courts, so quote only when the words do decisive work and the rest of the recording survived your audit.
+**Quote.** Quote a specific statement from the recording when the words themselves matter. "On the body-camera audio, Officer Martinez says, 'That's what you get for filming.'" In some courts, quoting one statement risks incorporating the whole recording. Quote only when the words do decisive work and the rest of the recording survived your audit.
 
 **Attach.** Attach the recording only when the complete recording, viewed by a skeptical judge, helps you on every count and answers the defense's likely characterizations. This is rare.
 
@@ -83,7 +83,7 @@ Your response has three parts:
 
 1. **Object.** The recording is outside the pleadings. It is not attached to the complaint, and if you did not rely on it, it is not incorporated.
 2. **Ask the court to exclude it.** Decide the motion on the complaint's allegations, which are taken as true.
-3. **In the alternative, demand conversion.** If the court is going to consider the recording, Rule 12(d) requires that the motion be treated as one for summary judgment and that you be given a reasonable opportunity to present your own evidence, including discovery under Rule 56(d).
+3. **In the alternative, demand conversion.** The court may decide to consider the recording. If it does, Rule 12(d) requires that the motion be treated as one for summary judgment. You must also be given a reasonable opportunity to present your own evidence, including discovery under Rule 56(d).
 
 Do not respond to their video with your own declaration about what it shows unless you want the motion converted. Submitting evidence can waive the objection.
 
@@ -95,7 +95,7 @@ The defense will cite [_Scott v. Harris_](/cases/scott-v-harris) for the rule th
 
 First, _Scott_ was decided at summary judgment, on a full record, with the video authenticated and both sides' evidence before the court. It did not hold that video can override a complaint on a motion to dismiss.
 
-Second, _Scott_ applies only when the video is so clear that no reasonable jury could believe the plaintiff. [_Tolan v. Cotton_](/cases/tolan-v-cotton) reminds courts that even at summary judgment, they must view the evidence in the plaintiff's favor and may not resolve genuine disputes about what the record shows. Most police video is partial, shaky, and silent at the wrong moments. Say precisely what yours does not resolve.
+Second, _Scott_ applies only when the video is so clear that no reasonable jury could believe the plaintiff. [_Tolan v. Cotton_](/cases/tolan-v-cotton) reminds courts that even at summary judgment, they must view the evidence in the plaintiff's favor. They may not resolve genuine disputes about what the record shows. Most police video is partial, shaky, and silent at the wrong moments. Say precisely what yours does not resolve.
 
 ## Two Fifth Circuit examples
 
@@ -112,13 +112,13 @@ None of this matters if the recording disappears. Send a preservation demand for
 1. Your body-camera copy shows the officer shove you without warning at 02:40. It also shows you shouting profanity at the officer from 01:50 to 02:35. Do you attach it?
    <details>
      <summary>Show answer</summary>
-     Probably not. Attaching it puts the profanity before the court as part of your complaint, and the defense will argue it supplied probable cause for disorderly conduct or a threat justifying force. Describe the shove as a fact from your knowledge, plead that you were standing still with your hands visible, and address the speech honestly in the facts. Save the video for summary judgment, where you can put it in context with a declaration.
+     Probably not. Attaching it puts the profanity before the court as part of your complaint. The defense will argue it supplied probable cause for disorderly conduct or a threat justifying force. Describe the shove as a fact from your knowledge. Plead that you were standing still with your hands visible, and address the speech honestly in the facts. Save the video for summary judgment, where you can put it in context with a declaration.
    </details>
 
 2. Defendants attach the video to their motion to dismiss. Your complaint never mentioned it. What do you do?
    <details>
      <summary>Show answer</summary>
-     Object that it is outside the pleadings and not incorporated, ask the court to exclude it and rule on the complaint, and in the alternative ask for conversion under Rule 12(d) with time for discovery. Do not submit your own evidence about the video unless you want conversion.
+     Object that it is outside the pleadings and not incorporated. Ask the court to exclude it and rule on the complaint. In the alternative, ask for conversion under Rule 12(d) with time for discovery. Do not submit your own evidence about the video unless you want conversion.
    </details>
 
 3. The officer's camera is blocked by his own arm from 03:12 to 03:19, the seconds when the report says you "pulled away." How do you plead that?

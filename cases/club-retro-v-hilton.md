@@ -54,8 +54,8 @@ The defendants obtained immunity on the First Amendment and equal-protection cla
 
 For an arrest claim, separate facts known before the arrest from facts discovered afterward. For a search claim, identify the authority the defense invokes and compare its limits with what the officers allegedly did.
 
-The defense may describe a mistake as reasonable or characterize a search as a permitted inspection. Your complaint should explain the specific facts that make those descriptions inadequate. [Club Retro](/cases/club-retro-v-hilton) illustrates how allegations can defeat an early immunity motion; proving those allegations remains a later task.
+The defense may describe a mistake as reasonable or characterize a search as a permitted inspection. Your complaint should explain the specific facts that make those descriptions inadequate. [Club Retro](/cases/club-retro-v-hilton) illustrates how allegations can defeat an early immunity motion. Proving those allegations remains a later task.
 
 ## Limits of the Decision
 
-The ruling produced different outcomes for different claims. Treat the Fourth Amendment analysis as a pleading-stage decision under the law governing that encounter, and research the controlling cases for your own facts and date.
+The ruling produced different outcomes for different claims. Treat the Fourth Amendment analysis as a pleading-stage decision under the law governing that encounter. Also research the controlling cases for your own facts and date.

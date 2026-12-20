@@ -27,7 +27,7 @@ citedBy:
 
 ## What This Case Is About
 
-The family of Juanita Hermosillo, a Tarrant County courthouse clerk who was taken hostage and killed by her estranged husband, sued Sheriff Don Carpenter under [§ 1983](/terms-and-concepts/section-1983) for the failed rescue operation. The Fifth Circuit reversed the denial of summary judgment, holding that no constitutional claim had been stated and that the sheriff was entitled to [qualified immunity](/terms-and-concepts/qualified-immunity).
+Juanita Hermosillo was a Tarrant County courthouse clerk. Her estranged husband took her hostage and killed her. Her family sued Sheriff Don Carpenter under [§ 1983](/terms-and-concepts/section-1983) for the failed rescue operation. The Fifth Circuit reversed the denial of summary judgment. It held that no constitutional claim had been stated and that the sheriff was entitled to [qualified immunity](/terms-and-concepts/qualified-immunity).
 
 ## The Facts
 
@@ -41,13 +41,17 @@ Around 9:40 p.m., Cabano shot and killed Hermosillo, then himself.
 
 ## What the Court Decided
 
-The Fifth Circuit reversed the district court's denial of Carpenter's motions to dismiss and for summary judgment. The court found that no claim for deprivation of constitutional rights had been stated. The [Fourteenth Amendment's](/terms-and-concepts/fourteenth-amendment) Due Process Clause does not generally impose an affirmative duty on the government to protect individuals from harm inflicted by private actors. While there are narrow exceptions—such as when the state has a special relationship with the victim (like a prisoner) or has created the danger—the court found that neither exception applied here.
+The Fifth Circuit reversed the district court's denial of Carpenter's motions to dismiss and for summary judgment. The court found that no claim for deprivation of constitutional rights had been stated. The [Fourteenth Amendment's](/terms-and-concepts/fourteenth-amendment) Due Process Clause does not generally impose an affirmative duty on the government to protect individuals from harm inflicted by private actors. There are narrow exceptions. One applies when the state has a special relationship with the victim (like a prisoner). Another applies when the state has created the danger. The court found that neither exception applied here.
 
-**Cutting off rescue.** The court accepted that officials who arbitrarily block the rescue of someone in known danger can violate due process if they act with the required mental state. Carpenter's deputies were present and negotiating when he sent the city police away. The court said he "exercised his authority to replace one rescue effort with another."
+**Cutting off rescue.** The court accepted that officials can violate due process if they arbitrarily block the rescue of someone in known danger. They must act with the required mental state. Carpenter's deputies were present and negotiating when he sent the city police away. The court said he "exercised his authority to replace one rescue effort with another."
 
 **Training and equipment.** The Constitution did not require Carpenter to train or equip his department for SWAT or hostage negotiation work.
 
-**Qualified immunity.** As a second ground, the court held that Carpenter was immune even if a right had been violated. The law on state-created danger and gross negligence was unsettled in August 1989, the plaintiffs had no admissible evidence of deliberate indifference, and a reasonable official would not have known that relying on sheriff's personnel was unlawful.
+**Qualified immunity.** As a second ground, the court held that Carpenter was immune even if a right had been violated. The court gave three reasons:
+
+- The law on state-created danger and gross negligence was unsettled in August 1989.
+- The plaintiffs had no admissible evidence of deliberate indifference.
+- A reasonable official would not have known that relying on sheriff's personnel was unlawful.
 
 The court added: "We do not say that this crisis was properly handled or that Sheriff Carpenter made no mistakes." Tarrant County remained a defendant in the district court.
 
@@ -59,8 +63,13 @@ The court added: "We do not say that this crisis was properly handled or that Sh
 
 **Expert opinions about state of mind do not count.** The plaintiffs' expert could explain what good hostage negotiation looks like. The court refused to consider his statements that Carpenter acted with deliberate indifference. You need facts showing what the official knew and did.
 
-**State-created danger is narrow.** To establish a constitutional claim when the government fails to protect you, you typically must show either a special custodial relationship or that the state affirmatively created or increased the danger you faced—a high bar that failed rescue efforts generally do not meet.
+**State-created danger is narrow.** To establish a constitutional claim when the government fails to protect you, you typically must show one of two things:
+
+- a special custodial relationship
+- that the state affirmatively created or increased the danger you faced
+
+This is a high bar that failed rescue efforts generally do not meet.
 
 ## Key Takeaway
 
-The Constitution does not guarantee that police rescue operations will succeed. When law enforcement officers make tactical decisions during a crisis—even decisions that prove tragically wrong—those judgments are generally protected by qualified immunity unless the officers' conduct shocks the conscience or violates a clearly established constitutional right. The Due Process Clause limits government power; it does not require the government to protect every citizen from every private act of violence.
+Police rescue operations can fail without violating the Constitution. Law enforcement officers make tactical decisions during a crisis, and some of those decisions prove tragically wrong. Qualified immunity generally protects those judgments. The exception is conduct that shocks the conscience or violates a clearly established constitutional right. The Due Process Clause limits government power. It does not require the government to protect every citizen from every private act of violence.

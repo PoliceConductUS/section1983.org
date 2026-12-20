@@ -12,7 +12,7 @@ related:
 
 ## What It Is
 
-A report and recommendation, usually called an R&R or, in some districts, "findings, conclusions, and recommendation," is the [magistrate judge](/terms-and-concepts/magistrate-judge)'s written proposal on a dispositive motion. It reads like an opinion. It states the facts as the magistrate judge understood them, applies the law, and recommends a result: grant the motion to dismiss, deny it in part, grant summary judgment, and so on.
+A report and recommendation is the [magistrate judge](/terms-and-concepts/magistrate-judge)'s written proposal on a dispositive motion. It is usually called an R&R or, in some districts, "findings, conclusions, and recommendation." It reads like an opinion. It states the facts as the magistrate judge understood them and applies the law. Then it recommends a result: grant the motion to dismiss, deny it in part, grant summary judgment, and so on.
 
 The R&R is not a final ruling. The district judge decides whether to adopt it. 28 U.S.C. § 636(b)(1)(C).
 

@@ -13,7 +13,7 @@ related:
 
 42 U.S.C. § 1988 is the fee-shifting statute that accompanies [§ 1983](/terms-and-concepts/section-1983). It authorizes federal courts to award reasonable [attorney fees](/terms-and-concepts/attorneys-fees) to the "prevailing party" in civil rights cases.
 
-Congress enacted § 1988 because it recognized that without fee-shifting, most civil rights violations would go unremedied — the damages are often too small to justify the cost of litigation.
+Congress enacted § 1988 because it recognized a problem: without fee-shifting, most civil rights violations would go unremedied. The damages are often too small to justify the cost of litigation.
 
 ## How It Works
 

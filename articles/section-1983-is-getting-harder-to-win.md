@@ -7,7 +7,7 @@ tags: ["getting-started", "history", "qualified-immunity", "pleading"]
 draft: false
 ---
 
-If you are trying to understand why § 1983 cases are so hard to win, one major reason is that courts added barriers over time that are not written into the statute itself.
+Why are § 1983 cases so hard to win? One major reason is that courts added barriers over time that are not written into the statute itself.
 
 Section 1983 started much earlier than most of today's major barriers. Courts added those barriers in layers. That matters because it helps you see that you are not walking into a neutral system that simply asks what happened. You are walking into a system that has spent decades creating extra reasons to narrow, block, or dismiss these cases.
 
@@ -47,8 +47,8 @@ Use the chart numbers to match each point to the case below:
 - `3.` `1976` — [_Imbler v. Pachtman_](/cases/imbler-v-pachtman): the Court adds broad absolute immunity for prosecutors acting as advocates
 - `4.` `1982` — [_Harlow v. Fitzgerald_](/cases/harlow-v-fitzgerald): the Court reshapes qualified immunity into a stronger court-created defense
 - `5.` `1992` — [_Farrar v. Hobby_](/cases/farrar-v-hobby): the victim recovered only $1, and the Supreme Court agreed that the $280,000 fee award should be zero, making some low-dollar wins economically hollow
-- `6.` `1994` — [_Heck v. Humphrey_](/cases/heck-v-humphrey): the Court says some Section 1983 damages claims cannot go forward unless the conviction or sentence has already been reversed, vacated, expunged, or otherwise set aside
-- `7.` `2004` — [_Devenpeck v. Alford_](/cases/devenpeck-v-alford): the Court says probable cause for any offense, even if the officer gave a different reason at the time, will usually defeat a false-arrest claim
+- `6.` `1994` — [_Heck v. Humphrey_](/cases/heck-v-humphrey): the Court says some Section 1983 damages claims cannot go forward while the conviction or sentence stands. It must first be reversed, vacated, expunged, or otherwise set aside
+- `7.` `2004` — [_Devenpeck v. Alford_](/cases/devenpeck-v-alford): the Court says probable cause for any offense will usually defeat a false-arrest claim. This is true even if the officer gave a different reason at the time
 - `8.` `2007` — [_Twombly_](/cases/bell-atlantic-corp-v-twombly): the Court makes it easier to dismiss thin complaints before you can get discovery
 - `9.` `2009` — [_Iqbal_](/cases/ashcroft-v-iqbal): the Court makes early dismissal easier in civil-rights cases
 - `10.` `2009` — [_Pearson v. Callahan_](/cases/pearson-v-callahan): the Court lets judges grant qualified immunity without first deciding whether what happened was unconstitutional
@@ -119,7 +119,7 @@ That is why [You Will Probably Lose. You Might Sue Anyway. Here's Why That Still
 
 Courts also made probable cause much more useful to the defense.
 
-In [_Devenpeck v. Alford_](/cases/devenpeck-v-alford), the Court said probable cause for any offense can still defeat a false-arrest claim, even if the officer gave a different reason at the time.
+In [_Devenpeck v. Alford_](/cases/devenpeck-v-alford), the Court said probable cause for any offense can still defeat a false-arrest claim. This is true even if the officer gave a different reason at the time.
 
 That means the defense may say:
 
@@ -209,7 +209,7 @@ Those questions will help you more than treating the case as one giant all-or-no
 
 ## The bottom line
 
-Section 1983 became hard to win through a long series of court-created immunity rules, pleading rules, procedural bars, and economic barriers that make it easier to dismiss cases early and protect the government from the burdens of litigation, including discovery and trial.
+Section 1983 became hard to win through a long series of court-created immunity rules, pleading rules, procedural bars, and economic barriers. These barriers make it easier to dismiss cases early. They also protect the government from the burdens of litigation, including discovery and trial.
 
 If you understand that history, you can evaluate your own case more realistically. You can also see why so much of this site is focused on surviving early barriers instead of just proving that something bad happened.
 
@@ -224,10 +224,10 @@ If you understand that history, you can evaluate your own case more realisticall
 2. Why does it matter that courts added these barriers over time instead of starting with all of them in place?
    <details>
      <summary>Show answer</summary>
-     It matters because it shows these barriers are not simply the natural text of Section 1983. Courts added them later, which helps you understand why a real violation can still get filtered out before a judge or jury ever fully deals with what happened.
+     It matters because it shows these barriers are not simply the natural text of Section 1983. Courts added them later. That helps you understand why a real violation can still get filtered out before a judge or jury ever fully deals with what happened.
    </details>
 
-3. Based on your own case, what is the first issue you should research next: who you can sue, probable cause, how to draft the complaint, Heck, clearly established law, or damages?
+3. Based on your own case, what is the first issue you should research next? Choose from who you can sue, probable cause, how to draft the complaint, Heck, clearly established law, or damages.
    <details>
      <summary>Show answer</summary>
      A strong answer picks the next issue that could stop the case earliest. If you are unsure who belongs in the case, start there. If the defense will claim probable cause, that may be first. If you have a conviction or plea, Heck may come first. If those are not the problem, complaint drafting, clearly established law, or damages may be next.

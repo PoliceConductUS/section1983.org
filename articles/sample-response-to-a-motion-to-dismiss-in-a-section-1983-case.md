@@ -9,7 +9,11 @@ draft: false
 
 If the defense files a [motion to dismiss](/terms-and-concepts/motion-to-dismiss), your job is to show the judge exactly which facts in your complaint make each claim plausible.
 
-This is often the first real fight in a [Section 1983](/terms-and-concepts/section-1983) case. The defense will say your complaint is too vague, your [Monell](/terms-and-concepts/monell-liability) allegations are conclusory, and the officers should get [qualified immunity](/terms-and-concepts/qualified-immunity) before any evidence is exchanged.
+This is often the first real fight in a [Section 1983](/terms-and-concepts/section-1983) case. The defense will make three arguments:
+
+- your complaint is too vague
+- your [Monell](/terms-and-concepts/monell-liability) allegations are conclusory
+- the officers should get [qualified immunity](/terms-and-concepts/qualified-immunity) before any evidence is exchanged
 
 This sample is a model for structure, not a document to copy word for word. Use it with [how to write your complaint](/articles/how-to-write-a-section-1983-complaint), [sample false arrest complaint](/articles/sample-section-1983-complaint-for-a-false-arrest-case), and [how to research clearly established law](/articles/how-to-research-clearly-established-law-in-a-section-1983-case).
 

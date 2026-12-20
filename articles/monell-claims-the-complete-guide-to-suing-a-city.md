@@ -1,6 +1,6 @@
 ---
 title: "Monell Claims: The Complete Guide to Suing a City Under Section 1983"
-description: "Everything in one place on holding a city or county liable for police misconduct: what Monell requires, the six paths to municipal liability, the six steps each path must complete, the evidence to gather before filing, how to structure the count, and why most Monell claims are dismissed."
+description: "Everything in one place on holding a city or county liable for police misconduct. Learn what Monell requires, the six paths to municipal liability, and the six steps each path must complete. See the evidence to gather before filing, how to structure the count, and why most Monell claims are dismissed."
 pubDate: 2026-09-06
 author: "Institute for Police Conduct, Inc."
 tags: ["monell", "municipal-liability", "pillar", "guide", "drafting"]
@@ -9,7 +9,7 @@ draft: false
 
 The officer did it. But the department trained the officer, wrote the policy the officer followed or ignored, reviewed the report, and decided whether anything would happen afterward. Sometimes the officer is the whole problem. Often the officer is the visible part of it.
 
-A Monell claim is how a Section 1983 plaintiff sues the city or county itself. It is the part of the case with the highest stakes, because it puts the institution's own practices on trial, and it is the part most often dismissed, because plaintiffs plead it in labels. This guide is the complete version: what the law requires, the six paths, how to gather evidence before discovery, how to write the count, and how to keep it alive at Rule 12.
+A Monell claim is how a Section 1983 plaintiff sues the city or county itself. It is the part of the case with the highest stakes, because it puts the institution's own practices on trial. It is also the part most often dismissed, because plaintiffs plead it in labels. This guide is the complete version. It covers what the law requires and the six paths. It shows how to gather evidence before discovery, how to write the count, and how to keep it alive at Rule 12.
 
 After reading this guide, you should be able to:
 
@@ -47,7 +47,7 @@ Courts recognize six ways to attribute a violation to the municipality. Each is 
 
 ### 1. Formal policy
 
-A written policy, ordinance, or regulation that caused the violation. This is the cleanest path when it exists. You need the policy's text, the fact that it was in force on your incident date, who adopted it, and how it applied to what happened. A policy that is unconstitutional on its face is rare. A policy that authorizes the conduct in your case, or omits a constitutional limit, is more common.
+A written policy, ordinance, or regulation that caused the violation. This is the cleanest path when it exists. You need the policy's text and the fact that it was in force on your incident date. You also need who adopted it and how it applied to what happened. A policy that is unconstitutional on its face is rare. A policy that authorizes the conduct in your case, or omits a constitutional limit, is more common.
 
 Version matters. Get the policy in force on your date, not the current one.
 
@@ -55,7 +55,7 @@ Version matters. Get the policy in force on your date, not the current one.
 
 Conduct so persistent and widespread that it is the standard operating procedure, even though no one wrote it down. This is the closest thing Section 1983 gives you to institutional accountability, and the Fifth Circuit's cases on it are demanding. See [_Piotrowski v. City of Houston_](/cases/piotrowski-v-city-of-houston) and [_Peterson v. City of Fort Worth_](/cases/peterson-v-city-of-fort-worth) for how the court measures a pattern.
 
-You need similar prior incidents, a reason they are similar to yours, how many and over what period, and a route to the policymakers' actual or constructive knowledge. There is no magic number. Three closely similar incidents in the same unit do more than ten unrelated complaints. Read [Monell: Custom or Practice Claims](/articles/monell-custom-or-practice-claims).
+You need similar prior incidents and a reason they are similar to yours. You need how many and over what period. You also need a route to the policymakers' actual or constructive knowledge. There is no magic number. Three closely similar incidents in the same unit do more than ten unrelated complaints. Read [Monell: Custom or Practice Claims](/articles/monell-custom-or-practice-claims).
 
 ### 3. Final policymaker decision
 
@@ -65,11 +65,18 @@ You need the decision, the decisionmaker, the legal source of final authority ov
 
 ### 4. Ratification
 
-A final policymaker approved a subordinate's act and the basis for it. This is the path plaintiffs reach for when the city cleared the officer afterward. Standing alone, a failure to discipline one incident is usually not enough. Ratification works when the policymaker knew the basis for the conduct and expressly approved it, and when the approval can be tied to an injury it could have caused. See [ratification](/terms-and-concepts/ratification).
+A final policymaker approved a subordinate's act and the basis for it. This is the path plaintiffs reach for when the city cleared the officer afterward. Standing alone, a failure to discipline one incident is usually not enough. Ratification works when the policymaker knew the basis for the conduct and expressly approved it. You must also tie the approval to an injury it could have caused. See [ratification](/terms-and-concepts/ratification).
 
 ### 5. Failure to train
 
-The city's training was deficient in a specific way, the city was on notice of the deficiency, its failure to fix it amounted to deliberate indifference, and the deficiency caused your injury. [_City of Canton v. Harris_](/cases/city-of-canton-v-harris) set the standard, and [_Connick v. Thompson_](/cases/connick-v-thompson) made clear that a single incident almost never proves it. You need a pattern of similar violations that put the city on notice, or the rare case where the need for training was so obvious that one incident suffices.
+This path has four parts:
+
+- The city's training was deficient in a specific way.
+- The city was on notice of the deficiency.
+- Its failure to fix it amounted to deliberate indifference.
+- The deficiency caused your injury.
+
+[_City of Canton v. Harris_](/cases/city-of-canton-v-harris) set the standard, and [_Connick v. Thompson_](/cases/connick-v-thompson) made clear that a single incident almost never proves it. You need a pattern of similar violations that put the city on notice. The alternative is the rare case where the need for training was so obvious that one incident suffices.
 
 This is the most popular Monell theory and the easiest to lose. Read [Monell: Failure-to-Train Claims](/articles/monell-failure-to-train-claims) and [failure to train](/terms-and-concepts/failure-to-train).
 
@@ -77,7 +84,7 @@ This is the most popular Monell theory and the easiest to lose. Read [Monell: Fa
 
 The same structure as failure to train, aimed at supervision: a specific deficiency, the responsible authority, notice, deliberate indifference, and causation. Hiring decisions fall here too, and [_Board of County Commissioners v. Brown_](/cases/bd-of-comm-rs-of-bryan-cnty-v-brown-brown) shows how hard the causal showing is for a single hiring decision. See [failure to supervise](/terms-and-concepts/failure-to-supervise).
 
-A field-training program, a jail handoff procedure, a complaint-review process, or a rubber-stamp review is usually a mechanism inside one of these six paths, not a seventh path. Plead it as the way the policy or custom was transmitted.
+Some things are usually a mechanism inside one of these six paths, not a seventh path. Examples are a field-training program, a jail handoff procedure, a complaint-review process, or a rubber-stamp review. Plead it as the way the policy or custom was transmitted.
 
 ## The six steps every path must complete
 
@@ -115,13 +122,13 @@ What to gather, and where:
 - **The charter, ordinances, and civil-service rules** that say who has final authority over training, discipline, and use of force.
 - **Council minutes and budget documents** showing known staffing or training problems.
 
-Three cautions. A model policy from a national association, an accreditation standard, or a training slide is not department policy unless the department adopted it. The version in force on your date is the one that counts. And an empty records response proves nothing; record the request and the gap, then plead what you know with a properly framed [information-and-belief](/terms-and-concepts/information-and-belief) allegation for what the city controls.
+Three cautions. A model policy from a national association, an accreditation standard, or a training slide is not department policy unless the department adopted it. The version in force on your date is the one that counts. And an empty records response proves nothing. Record the request and the gap. Then plead what you know with a properly framed [information-and-belief](/terms-and-concepts/information-and-belief) allegation for what the city controls.
 
 Read [Monell: Finding Evidence Before Discovery](/articles/monell-finding-evidence-before-discovery) and the process step on [records requests](/process/foia-and-records-requests).
 
 ## Choosing the theories
 
-Not every case should plead every path. Ask which sentence describes your facts:
+Plead the paths that fit your case, not every path. Ask which sentence describes your facts:
 
 - "The written policy itself is the problem." Plead formal policy.
 - "The city keeps doing this." Plead custom, with the pattern.
@@ -184,7 +191,7 @@ If the honest answer is that you have one officer's bad act and nothing else, th
 1. The officer who arrested you has eleven prior complaints, all for similar conduct, and the department never disciplined him. Which path, and what is still missing?
    <details>
      <summary>Show answer</summary>
-     Failure to supervise or discipline, and possibly custom if other officers did the same. What is missing is attribution and notice: facts showing that a final policymaker, or the structure the policymaker delegated to, knew of the complaints and chose not to act, and a causal link between that inaction and your arrest. Get the complaint dates and dispositions, and identify who had authority over discipline.
+     Failure to supervise or discipline, and possibly custom if other officers did the same. What is missing is attribution and notice. You need facts showing that a final policymaker, or the structure the policymaker delegated to, knew of the complaints and chose not to act. You also need a causal link between that inaction and your arrest. Get the complaint dates and dispositions, and identify who had authority over discipline.
    </details>
 
 2. After your arrest, the chief reviewed the incident and found the officer acted within policy. Does that prove the city caused the arrest?
@@ -196,5 +203,5 @@ If the honest answer is that you have one officer's bad act and nothing else, th
 3. You plead "the City maintained policies, customs, and practices, and failed to train and supervise its officers, amounting to deliberate indifference." What will the defense say?
    <details>
      <summary>Show answer</summary>
-     That the paragraph is a list of labels with no facts, no path, no notice, and no causation, and that it fails under Iqbal. They will be right. Rewrite it as one or two paths, each with its own facts, inference, notice, injury, and moving-force allegation.
+     The defense will say the paragraph is a list of labels with no facts, no path, no notice, and no causation. They will also say it fails under Iqbal. They will be right. Rewrite it as one or two paths, each with its own facts, inference, notice, injury, and moving-force allegation.
    </details>

@@ -1,13 +1,13 @@
 ---
 title: "In Forma Pauperis: The IFP Trap in a § 1983 Case"
-description: "Learn what in forma pauperis means, what screening it triggers, how the IFP trap can kill a Section 1983 case before service, and what to get right before you file."
+description: "Learn what in forma pauperis means and what screening it triggers. See how the IFP trap can kill a Section 1983 case before service, and what to get right before you file."
 pubDate: 2026-01-31
 author: "Institute for Police Conduct, Inc."
 tags: ["ifp", "filing", "getting-started", "pro-se"]
 draft: false
 ---
 
-If you cannot afford the federal filing fee, one of the first choices you may face is whether to apply to proceed [in forma pauperis](/terms-and-concepts/in-forma-pauperis), usually shortened to `IFP`.
+If you cannot afford the federal filing fee, one of the first choices you may face is whether to apply to proceed [in forma pauperis](/terms-and-concepts/in-forma-pauperis). The term is usually shortened to `IFP`.
 
 That choice can get you into court without paying the fee up front. It can also get your case screened and dismissed before the defendants are even served.
 
@@ -86,11 +86,11 @@ The defense gets help from this part of the process without doing anything.
 
 If your complaint is weak, the court may do the early narrowing or dismissal work for them.
 
-That is one reason `IFP` fits the broader theme of this site: the system has filters that can kill a case before it becomes a real fight.
+That is one reason `IFP` fits the broader theme of this site. The system has filters that can kill a case before it becomes a real fight.
 
 ## You can still owe costs if you lose
 
-`IFP` waives paying the filing fee up front. If you lose, the court can order you to pay the defendants' court costs, such as deposition transcripts and copies, and `IFP` status does not protect you from that order. Fed. R. Civ. P. 54(d)(1); 28 U.S.C. § 1915(f).
+`IFP` waives paying the filing fee up front. If you lose, the court can order you to pay the defendants' court costs, such as deposition transcripts and copies. `IFP` status does not protect you from that order. Fed. R. Civ. P. 54(d)(1); 28 U.S.C. § 1915(f).
 
 A deposition transcript alone can cost hundreds of dollars or more. Count that risk before you file. If the clerk taxes costs against you, you have 7 days to serve a motion asking the judge to review them. Fed. R. Civ. P. 54(d)(1).
 
@@ -98,7 +98,7 @@ A deposition transcript alone can cost hundreds of dollars or more. Count that r
 
 If you are a prisoner, there is another serious risk.
 
-Under `28 U.S.C. § 1915(g)`, if you have had three prior `IFP` cases dismissed as frivolous, malicious, or for failure to state a claim, you usually cannot proceed `IFP` anymore unless you are in imminent danger of serious physical injury.
+Under `28 U.S.C. § 1915(g)`, count your prior `IFP` cases dismissed as frivolous, malicious, or for failure to state a claim. If there are three, you usually cannot proceed `IFP` anymore. The exception is if you are in imminent danger of serious physical injury.
 
 That makes bad filings expensive in a different way. You may not pay money up front, but repeated weak filings can cost you future access to `IFP`.
 
@@ -154,13 +154,13 @@ So ask two questions before you file:
 
 ## Check Your Understanding
 
-1. If you file `IFP`, what is the first extra risk you take that a paying plaintiff usually does not: early judicial screening, a jury trial, or mandatory settlement?
+1. If you file `IFP`, what is the first extra risk you take that a paying plaintiff usually does not? Is it early judicial screening, a jury trial, or mandatory settlement?
    <details>
      <summary>Show answer</summary>
      Early judicial screening. That is the main `IFP` trap this article is trying to teach.
    </details>
 
-2. If your complaint still groups all defendants together and does not explain who did what, what is the smarter move before filing `IFP`: file now and hope the judge sorts it out, or fix the complaint first?
+2. Your complaint still groups all defendants together and does not explain who did what. What is the smarter move before filing `IFP`: file now and hope the judge sorts it out, or fix the complaint first?
    <details>
      <summary>Show answer</summary>
      Fix the complaint first. `IFP` screening is exactly the wrong time to hand the court a vague complaint.

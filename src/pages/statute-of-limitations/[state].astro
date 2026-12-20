@@ -154,14 +154,14 @@ const structuredData = {
       period. <em>Wilson v. Garcia</em>, 471 U.S. 261 (1985);{" "}
       <em>Owens v. Okure</em>, 488 U.S. 235 (1989). For a violation that
       happened {inState}, that period is {period} under {s.statute}. It applies
-      to every Section 1983 claim from the incident, whether the theory is
-      excessive force, false arrest, unlawful search, retaliation, or a Monell
-      claim against the city.
+      to every Section 1983 claim from the incident. That includes excessive
+      force, false arrest, unlawful search, retaliation, and a Monell claim
+      against the city.
     </p>
     <p>
-      If {s.name} has a shorter deadline for a specific tort such as assault or
-      false imprisonment, that shorter deadline does not control. Section 1983
-      uses the general period.
+      Section 1983 uses the general period. If {s.name} has a shorter deadline
+      for a specific tort such as assault or false imprisonment, that shorter
+      deadline does not control.
     </p>
 
     <h2>When the clock starts</h2>
@@ -220,13 +220,22 @@ const structuredData = {
     <p>
       Rules that pause the period also come from {s.name} law, unless they
       conflict with federal policy. The doctrines most often raised in Section
-      1983 cases are tolling for minority, tolling for legal incapacity, and
-      equitable tolling where the defendant concealed facts that prevented you
-      from knowing you had a claim. Some states toll during imprisonment; many
-      do not. If your case depends on tolling, research the {s.name} rule and
-      the {circuit ? circuit.label : "governing circuit"}'s treatment of it
-      before you file. Tolling is fact-specific and is denied more often than it
-      is granted.
+      1983 cases are:
+    </p>
+    <ul>
+      <li>tolling for minority</li>
+      <li>tolling for legal incapacity</li>
+      <li>
+        equitable tolling where the defendant concealed facts that prevented you
+        from knowing you had a claim
+      </li>
+    </ul>
+    <p>
+      Some states toll during imprisonment. Many do not. If your case depends on
+      tolling, research the {s.name} rule and the{" "}
+      {circuit ? circuit.label : "governing circuit"}'s treatment of it before
+      you file. Tolling is fact-specific and is denied more often than it is
+      granted.
     </p>
     <p>
       Filing the complaint stops the clock. A pending records request, a

@@ -12,7 +12,7 @@ related:
 
 A Bivens action allows individuals to sue **federal** officials for constitutional violations. It's the judicially created counterpart to [§ 1983](/terms-and-concepts/section-1983), which only covers **state** actors.
 
-Named after [Bivens v. Six Unknown Named Agents, 403 U.S. 388 (1971)](https://www.courtlistener.com/c/U.S./403/388/), where the Supreme Court recognized an implied cause of action for a Fourth Amendment violation by federal narcotics agents.
+Named after [Bivens v. Six Unknown Named Agents, 403 U.S. 388 (1971)](https://www.courtlistener.com/c/U.S./403/388/). In that case, the Supreme Court recognized an implied cause of action for a Fourth Amendment violation by federal narcotics agents.
 
 ## Why It Matters Less Than You'd Think
 
@@ -31,7 +31,7 @@ Since 1980, the Court has **refused to extend Bivens to any new context**. Every
 1. Is this a "new context" — meaning it differs in any meaningful way from the three recognized Bivens scenarios?
 2. If yes, are there "special factors counseling hesitation" against extending Bivens?
 
-The answer to both questions is almost always yes. If your claim involves different officials, different constitutional provisions, different factual circumstances, or national security — it's a "new context," and the Court won't create a new Bivens remedy.
+The answer to both questions is almost always yes. Your claim is a "new context" if it involves different officials, different constitutional provisions, different factual circumstances, or national security. In a new context, the Court won't create a new Bivens remedy.
 
 ## The Practical Reality
 
@@ -48,4 +48,4 @@ Justice Thomas's concurrence in Ziglar questioned whether Bivens should exist at
 
 - [Bivens v. Six Unknown Named Agents, 403 U.S. 388 (1971)](https://www.courtlistener.com/c/U.S./403/388/) — Created the implied cause of action
 - [Ziglar v. Abbasi, 582 U.S. 120 (2017)](/cases/ziglar-v-abbasi) — Effectively froze Bivens expansion
-- [Egbert v. Boule, 596 U.S. 482 (2022)](https://www.courtlistener.com/c/U.S./596/482/) — Further narrowed Bivens; no claim for First Amendment retaliation or Fourth Amendment excessive force by border agent
+- [Egbert v. Boule, 596 U.S. 482 (2022)](https://www.courtlistener.com/c/U.S./596/482/) — Further narrowed Bivens and allowed no claim for First Amendment retaliation or Fourth Amendment excessive force by a border agent

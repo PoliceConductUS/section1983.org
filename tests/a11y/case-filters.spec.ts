@@ -23,7 +23,9 @@ test("removing a case filter keeps keyboard focus in the filters", async ({
 
 test("clearing case filters returns focus to All", async ({ page }) => {
   await page.goto("/cases/?tags=texas%2Cqi-defeated");
-  await page.getByRole("button", { name: "clear all", exact: true }).focus();
+  await page
+    .getByRole("button", { name: "Clear all filters", exact: true })
+    .focus();
   await page.keyboard.press("Enter");
   await expect(page.locator('[data-tag="all"]')).toBeFocused();
 });
@@ -64,7 +66,9 @@ test("shared case filters retain their selections", async ({ page }) => {
     );
   }
 
-  await page.getByRole("button", { name: "clear all", exact: true }).click();
+  await page
+    .getByRole("button", { name: "Clear all filters", exact: true })
+    .click();
   await expect(page).toHaveURL(/\/cases\/$/);
   await expect(page.locator('[data-tag="all"]')).toHaveAttribute(
     "aria-pressed",

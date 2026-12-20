@@ -1,6 +1,6 @@
 ---
 title: "What Do I File, and By When? A Section 1983 Deadline Map"
-description: "One table that maps every common docket event in a Section 1983 case to the document you file in response and the federal deadline for filing it."
+description: "One table that maps every common docket event in a Section 1983 case to the document you file in response. It also gives the federal deadline for filing it."
 pubDate: 2026-09-05
 author: "Institute for Police Conduct, Inc."
 tags: ["deadlines", "procedure", "filing", "getting-started", "reference"]
@@ -30,7 +30,7 @@ After reading this article, you should be able to:
 | ------------------------------------------------------------------------------- | ----------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ---------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
 | You are ready to sue                                                            | Complaint                                                                                 | Statute of limitations. Usually the state's personal-injury period, often two years. Accrual is federal law and differs by claim.                                                                                   | [Statute of limitations by state](/statute-of-limitations/), [Statute of limitations and tolling](/articles/statute-of-limitations-and-tolling-in-a-section-1983-case) |
 | You filed the complaint                                                         | Summons and service on each defendant                                                     | 90 days from filing. Fed. R. Civ. P. 4(m).                                                                                                                                                                          | [Service of process](/process/service)                                                                                                                                 |
-| Defendant was served                                                            | Nothing yet. Defendant answers or moves.                                                  | Defendant has 21 days to answer or file a Rule 12 motion; 60 days if the defendant waived service. Fed. R. Civ. P. 12(a)(1).                                                                                        | [Answer and affirmative defenses](/process/answer)                                                                                                                     |
+| Defendant was served                                                            | Nothing yet. Defendant answers or moves.                                                  | Defendant has 21 days to answer or file a Rule 12 motion. The deadline is 60 days if the defendant waived service. Fed. R. Civ. P. 12(a)(1).                                                                        | [Answer and affirmative defenses](/process/answer)                                                                                                                     |
 | Defendant files a motion to dismiss                                             | Response to the motion                                                                    | Set by local rule, often 14 to 21 days. Check it.                                                                                                                                                                   | [Rule 12 motions](/process/rule-12-motions), [sample response](/articles/sample-response-to-a-motion-to-dismiss-in-a-section-1983-case)                                |
 | You need to fix or expand the complaint                                         | Amended complaint, or motion for leave to amend                                           | As of right within 21 days after serving it, or within 21 days after the answer or Rule 12 motion, whichever is earlier. Fed. R. Civ. P. 15(a)(1). After that, leave is required.                                   | [How and when to amend](/articles/how-to-amend-a-section-1983-complaint)                                                                                               |
 | Any deadline is too close                                                       | Motion for extension of time                                                              | Before the deadline runs, good cause. After it runs, also excusable neglect. Fed. R. Civ. P. 6(b)(1). Some deadlines cannot be extended at all. Fed. R. Civ. P. 6(b)(2).                                            | [How to ask for more time](/articles/how-to-ask-for-more-time-in-a-section-1983-case)                                                                                  |
@@ -64,7 +64,7 @@ A filing is timely if it is filed by 11:59 p.m. in the court's time zone on the 
 
 ## Deadlines that do not move
 
-Rule 6(b)(2) says the court may not extend the time to act under Rules 50(b), 50(d), 52(b), 59(b), 59(d), 59(e), and 60(b). The 28 days for a Rule 59(e) motion is fixed. The 30 days for a notice of appeal is set by statute and by Appellate Rule 4, which has its own narrow extension provisions for excusable neglect or good cause if you move within 30 days after the deadline.
+Rule 6(b)(2) says the court may not extend the time to act under Rules 50(b), 50(d), 52(b), 59(b), 59(d), 59(e), and 60(b). The 28 days for a Rule 59(e) motion is fixed. The 30 days for a notice of appeal is set by statute and by Appellate Rule 4. Rule 4 has its own narrow extension provisions for excusable neglect or good cause. They apply if you move within 30 days after the deadline.
 
 Treat every other deadline as extendable only if you ask before it runs.
 
@@ -72,7 +72,7 @@ Treat every other deadline as extendable only if you ask before it runs.
 
 Every district has its own response times for motions. The Northern District of Texas gives 21 days. Other districts give 14. Some count from the filing date and others from service. Find the rule for your district, write the number in the margin of this page, and use that number.
 
-The same is true for summary judgment. The format of the fact statement and the response to it is the most district-specific document in the case, and getting it wrong can result in the other side's facts being deemed admitted. Read [Before You File Anything: Local Rules and Your Judge's Standing Orders](/articles/local-rules-and-standing-orders-in-a-section-1983-case).
+The same is true for summary judgment. The format of the fact statement and the response to it is the most district-specific document in the case. Getting it wrong can result in the other side's facts being deemed admitted. Read [Before You File Anything: Local Rules and Your Judge's Standing Orders](/articles/local-rules-and-standing-orders-in-a-section-1983-case).
 
 ## Check Your Understanding
 
@@ -91,5 +91,5 @@ The same is true for summary judgment. The format of the fact statement and the 
 3. Defendants served requests for admission 35 days ago. You have not responded. What happened?
    <details>
      <summary>Show answer</summary>
-     Each request is deemed admitted under Rule 36(a)(3). You can move under Rule 36(b) to withdraw or amend the admissions, and courts often allow it when the merits would be served and the other side is not prejudiced. Do it immediately.
+     Each request is deemed admitted under Rule 36(a)(3). You can move under Rule 36(b) to withdraw or amend the admissions. Courts often allow it when the merits would be served and the other side is not prejudiced. Do it immediately.
    </details>

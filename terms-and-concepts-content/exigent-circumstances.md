@@ -15,7 +15,7 @@ tags:
 
 ## What It Is
 
-Exigent circumstances are **emergency situations** where requiring police to get a [warrant](/terms-and-concepts/warrant-requirement) would be impractical or dangerous. When true exigent circumstances exist, officers can conduct a search or seizure without a warrant and the action is still considered reasonable under the [Fourth Amendment](/terms-and-concepts/fourth-amendment).
+Exigent circumstances are **emergency situations** where requiring police to get a [warrant](/terms-and-concepts/warrant-requirement) would be impractical or dangerous. When true exigent circumstances exist, officers can conduct a search or seizure without a warrant. The action is still considered reasonable under the [Fourth Amendment](/terms-and-concepts/fourth-amendment).
 
 ## Recognized Categories
 
@@ -27,7 +27,7 @@ Police may enter without a warrant when they reasonably believe someone inside i
 
 ### Imminent Destruction of Evidence
 
-If police reasonably believe evidence is about to be **destroyed**, they may act without a warrant. However, police **cannot create the exigency themselves**. [Kentucky v. King, 563 U.S. 452 (2011)](https://www.courtlistener.com/c/U.S./563/452/) held that police knocking on a door and hearing movement inside could justify entry — but only because they didn't create the emergency through actual or threatened Fourth Amendment violations.
+If police reasonably believe evidence is about to be **destroyed**, they may act without a warrant. However, police **cannot create the exigency themselves**. [Kentucky v. King, 563 U.S. 452 (2011)](https://www.courtlistener.com/c/U.S./563/452/) held that police knocking on a door and hearing movement inside could justify entry. But that holding applied only because the police didn't create the emergency through actual or threatened Fourth Amendment violations.
 
 ### Hot Pursuit
 

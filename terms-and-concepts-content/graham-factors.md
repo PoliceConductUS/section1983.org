@@ -31,7 +31,7 @@ These aren't a mechanical checklist — they're guideposts for the "totality of 
 
 Courts evaluate force "from the perspective of a reasonable officer on the scene, rather than with the 20/20 vision of hindsight." Graham, 490 U.S. at 396. This deference makes it hard to second-guess officers.
 
-But deference has limits. In [Tolan v. Cotton, 572 U.S. 650 (2014)](/cases/tolan-v-cotton), the Supreme Court vacated a summary-judgment ruling for the officer because the lower court failed to view the facts in the plaintiff's favor — crediting the officer's account over the plaintiff's.
+But deference has limits. In [Tolan v. Cotton, 572 U.S. 650 (2014)](/cases/tolan-v-cotton), the Supreme Court vacated a summary-judgment ruling for the officer. The lower court had failed to view the facts in the plaintiff's favor. It credited the officer's account over the plaintiff's.
 
 ## Key Cases
 

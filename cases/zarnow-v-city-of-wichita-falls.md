@@ -35,7 +35,7 @@ citedBy:
 
 ## What This Case Is About
 
-Dr. Allen Zarnow was a physician and licensed firearms dealer. Clinic employees found a gun, ammunition, and blasting caps in his office (none were active explosive devices). Police obtained a search warrant for his home, and during the search, officers seized items the warrant did not cover under an expansive and incorrect interpretation of the "plain view" doctrine. Zarnow sued the City of Wichita Falls, its police chief, and officers under [§ 1983](/terms-and-concepts/section-1983), and the claim against the City was one for [municipal liability](/terms-and-concepts/monell-liability). An earlier appeal gave the individual officers qualified immunity. In this appeal, the Fifth Circuit affirmed summary judgment for the City, finding that while the police chief was a policymaker, Zarnow failed to establish a custom or policy.
+Dr. Allen Zarnow was a physician and licensed firearms dealer. Clinic employees found a gun, ammunition, and blasting caps in his office (none were active explosive devices). Police obtained a search warrant for his home. During the search, officers seized items the warrant did not cover. They relied on an expansive and incorrect interpretation of the "plain view" doctrine. Zarnow sued the City of Wichita Falls, its police chief, and officers under [§ 1983](/terms-and-concepts/section-1983). The claim against the City was one for [municipal liability](/terms-and-concepts/monell-liability). An earlier appeal gave the individual officers qualified immunity. In this appeal, the Fifth Circuit affirmed summary judgment for the City. It found that the police chief was a policymaker, but Zarnow failed to establish a custom or policy.
 
 ## The Facts
 
@@ -45,7 +45,7 @@ Police applied for a warrant to search Zarnow's home based on an affidavit alleg
 
 Officers accompanied Zarnow inside, where he produced papers proving he was licensed to possess the materials. As he showed the documents to an ATF agent, officers began a consensual search. When they found a box marked "explosives" in plain view, Zarnow withdrew consent and asked officers to leave. They informed him they had a warrant.
 
-During the searches, officers seized weapons, ammunition, currency, bonds, silver, band-aids, books, prescription medicines, and over-the-counter medications. The warrant did not cover a number of these items. Officers testified they believed "plain view" permitted seizing any item that might be evidence of any crime. Chief Coughlin testified that it was his practice to seize more than necessary during an initial search, so that he could later "rule things in or out."
+During the searches, officers seized weapons, ammunition, currency, bonds, silver, band-aids, books, prescription medicines, and over-the-counter medications. The warrant did not cover a number of these items. Officers testified they believed "plain view" permitted seizing any item that might be evidence of any crime. Chief Coughlin testified that his practice was to seize more than necessary during an initial search. That way he could later "rule things in or out."
 
 The next morning, Chief Coughlin assembled all seized firearms and ammunition and laid them out for the news media to photograph. Zarnow was jailed for possession of prohibited weapons. A grand jury refused to indict, and no charges were ever brought.
 
@@ -53,9 +53,9 @@ The next morning, Chief Coughlin assembled all seized firearms and ammunition an
 
 The Fifth Circuit affirmed summary judgment for the City.
 
-**Policymaker status – Found.** The court agreed that Chief Coughlin was a policymaker. While the City Charter placed the police department under the city manager's supervision, the court found no evidence that the city council had ever commented authoritatively on internal police procedures. The chief's power to issue binding "General Orders" establishing police policy, combined with the marginal involvement of others in internal police operations, demonstrated that the City impliedly delegated policymaking authority to the chief.
+**Policymaker status – Found.** The court agreed that Chief Coughlin was a policymaker. The City Charter placed the police department under the city manager's supervision. But the court found no evidence that the city council had ever commented authoritatively on internal police procedures. The chief had power to issue binding "General Orders" establishing police policy. Others had only marginal involvement in internal police operations. Together, these facts showed that the City impliedly delegated policymaking authority to the chief.
 
-**Pattern of unconstitutional conduct – Not established.** Zarnow failed to show a pattern. The only evidence of the improper plain-view interpretation came from this single incident. Zarnow invited the court to infer that because officers testified about the doctrine years later, many similar searches must have occurred—but the court rejected this as the kind of "improbable inferences" and "unsupported speculation" that cannot defeat summary judgment.
+**Pattern of unconstitutional conduct – Not established.** Zarnow failed to show a pattern. The only evidence of the improper plain-view interpretation came from this single incident. Officers testified about the doctrine years later. Zarnow invited the court to infer from this that many similar searches must have occurred. The court rejected this as the kind of "improbable inferences" and "unsupported speculation" that cannot defeat summary judgment.
 
 **Single policymaker act – Waived.** Zarnow's lawyer argued for the first time on appeal that the chief personally seized prohibited items. Because this argument was not raised below, it was waived.
 
@@ -75,7 +75,7 @@ The Fifth Circuit affirmed summary judgment for the City.
 
 **Raise all arguments in the trial court.** The court refused to consider Zarnow's argument that the chief personally committed the violation because it was raised for the first time on appeal. Preserve all arguments below.
 
-**Defending litigation is not ratification.** A city's defense of its officers in litigation—even when the officers' conduct was later found unconstitutional—does not constitute ratification of the unconstitutional conduct for Monell purposes.
+**Defending litigation is not ratification.** A city's defense of its officers in litigation does not ratify the unconstitutional conduct for Monell purposes. That holds even when the officers' conduct was later found unconstitutional.
 
 ## Key Takeaway
 

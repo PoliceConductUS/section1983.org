@@ -11,7 +11,7 @@ related:
 
 ## What It Is
 
-Pro se (Latin: "for oneself") means representing yourself in a legal proceeding without an attorney. In § 1983 cases, the vast majority of plaintiffs are pro se — either because they can't find an attorney willing to take the case or can't afford one.
+Pro se (Latin: "for oneself") means representing yourself in a legal proceeding without an attorney. In § 1983 cases, the vast majority of plaintiffs are pro se. Either they can't find an attorney willing to take the case, or they can't afford one.
 
 ## Liberal Construction
 

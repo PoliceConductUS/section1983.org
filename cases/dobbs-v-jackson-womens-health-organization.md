@@ -28,7 +28,7 @@ The Court held that the Constitution does not protect a right to abortion and re
 
 _Dobbs_ matters in this project because it is another modern example of the Court overruling a major precedent that had been in place for decades.
 
-Whatever someone thinks about the merits, the case proves that long-standing precedent can be dismantled when a majority of the Court is willing to do it.
+Whatever someone thinks about the merits, the case proves one thing. Long-standing precedent can be dismantled when a majority of the Court is willing to do it.
 
 ## How You Can Use It
 

@@ -1,7 +1,7 @@
 ---
 title: "Younger Abstention"
 term: "Younger Abstention"
-description: "If you have a pending state criminal case, the federal court will almost certainly refuse to hear your § 1983 case until it's over — a trap that catches many pro se plaintiffs."
+description: "If you have a pending state criminal case, the federal court will almost certainly refuse to hear your § 1983 case until it's over. This trap catches many pro se plaintiffs."
 category: "doctrine"
 related:
   - "heck-doctrine"
@@ -28,7 +28,7 @@ A federal court will abstain when three conditions are met:
 
 2. **The state proceeding involves important state interests** — Criminal prosecutions almost always qualify. So do some civil enforcement proceedings and certain administrative proceedings.
 
-3. **You have an adequate opportunity to raise your federal claims in the state proceeding** — You can raise constitutional defenses (like an illegal arrest or coerced confession) in the criminal case itself.
+3. **You have an adequate opportunity to raise your federal claims in the state proceeding** — You can raise constitutional defenses in the criminal case itself. Examples are an illegal arrest or a coerced confession.
 
 ## The Timing Trap
 
@@ -52,7 +52,7 @@ Some states [toll](/terms-and-concepts/tolling) the limitations period while cri
 
 ### File and accept a stay
 
-If the statute of limitations is about to expire, you can file the § 1983 case to preserve your claims and accept that the court will likely stay (pause) it until the criminal case resolves. This protects your claims without running afoul of Younger. Make sure to tell the court you understand Younger may apply and request a stay rather than dismissal.
+Suppose the statute of limitations is about to expire. You can file the § 1983 case to preserve your claims. Accept that the court will likely stay (pause) it until the criminal case resolves. This protects your claims without running afoul of Younger. Make sure to tell the court you understand Younger may apply and request a stay rather than dismissal.
 
 ### The narrow exceptions
 

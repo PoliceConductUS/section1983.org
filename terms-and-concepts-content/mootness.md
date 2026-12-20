@@ -15,7 +15,7 @@ tags:
 
 ## What It Is
 
-Under Article III of the Constitution, federal courts can only decide **live controversies**. If the dispute has been resolved or the plaintiff no longer has a stake in the outcome, the case is **moot** and the court must dismiss it.
+Under Article III of the Constitution, federal courts can only decide **live controversies**. If the dispute has been resolved or the plaintiff no longer has a stake in the outcome, the case is **moot**. The court must then dismiss it.
 
 ## How Mootness Arises in § 1983 Cases
 
@@ -35,7 +35,12 @@ A defendant can't moot a case just by stopping the challenged conduct. The court
 
 ### Capable of Repetition, Yet Evading Review
 
-If the challenged action is too short in duration to be fully litigated before it ends, and there is a reasonable expectation it will happen again, the case survives. [Roe v. Wade, 410 U.S. 113 (1973)](/cases/roe-v-wade) applied this doctrine.
+The case survives if both of these are true:
+
+- The challenged action is too short in duration to be fully litigated before it ends.
+- There is a reasonable expectation it will happen again.
+
+[Roe v. Wade, 410 U.S. 113 (1973)](/cases/roe-v-wade) applied this doctrine.
 
 ### Class Actions
 

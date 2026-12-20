@@ -11,7 +11,7 @@ related:
 
 ## Mental State Standard: Deliberate Indifference (for Failure to Train/Supervise)
 
-The mental state standard for Monell depends on which theory you're using. For **official policy** or **final policymaker** claims, no separate mental state is required — the policy itself is the violation. But for **failure to train** or **failure to supervise** claims, you must show **[deliberate indifference](/terms-and-concepts/deliberate-indifference)**: the municipality knew its training or supervision was inadequate and that the deficiency was likely to result in constitutional violations, yet chose to do nothing. _[City of Canton v. Harris](/cases/city-of-canton-v-harris)_, 489 U.S. 378 (1989).
+The mental state standard for Monell depends on which theory you're using. For **official policy** or **final policymaker** claims, no separate mental state is required — the policy itself is the violation. But for **failure to train** or **failure to supervise** claims, you must show **[deliberate indifference](/terms-and-concepts/deliberate-indifference)**. That means the municipality knew two things: its training or supervision was inadequate, and the deficiency was likely to result in constitutional violations. It still chose to do nothing. _[City of Canton v. Harris](/cases/city-of-canton-v-harris)_, 489 U.S. 378 (1989).
 
 See [State of Mind Requirements](/terms-and-concepts/state-of-mind) for how this compares to other § 1983 claims.
 
@@ -58,4 +58,4 @@ Your counter: plead specific facts. Name the policymakers. Reference prior incid
 - [Monell v. Dep't of Social Services, 436 U.S. 658 (1978)](/cases/monell-v-dep-t-of-soc-servs) — Municipalities are "persons" under § 1983
 - [City of Canton v. Harris, 489 U.S. 378 (1989)](/cases/city-of-canton-v-harris) — Failure to train requires deliberate indifference
 - [Pembaur v. City of Cincinnati, 475 U.S. 469 (1986)](https://www.courtlistener.com/c/U.S./475/469/) — Single decision by final policymaker can establish Monell
-- [Connick v. Thompson, 563 U.S. 51 (2011)](/cases/connick-v-thompson) — Narrowed failure-to-train liability; single Brady violation insufficient
+- [Connick v. Thompson, 563 U.S. 51 (2011)](/cases/connick-v-thompson) — Narrowed failure-to-train liability. A single Brady violation is not enough.

@@ -1,7 +1,7 @@
 ---
 title: "Affirmative Defenses"
 term: "Affirmative Defenses"
-description: "Legal defenses that the defendant must raise and prove — including qualified immunity, statute of limitations, and others that can defeat your claim even if the facts are on your side."
+description: "Legal defenses that the defendant must raise and prove, such as qualified immunity and the statute of limitations. These defenses can defeat your claim even if the facts are on your side."
 category: "procedure"
 related:
   - "qualified-immunity"
@@ -16,7 +16,7 @@ tags:
 
 ## What It Is
 
-An affirmative defense is a legal argument that says, in effect: "Even if everything you say is true, I still win because of [some additional legal reason]." Unlike a regular defense (which attacks your facts or legal theory), an affirmative defense introduces **new matter** that defeats your claim.
+An affirmative defense is a legal argument. In effect, it says: "Even if everything you say is true, I still win because of [some additional legal reason]." Unlike a regular defense (which attacks your facts or legal theory), an affirmative defense introduces **new matter** that defeats your claim.
 
 In § 1983 cases, affirmative defenses are powerful tools defendants use to avoid liability — and several of them are case-killers if you're not prepared.
 
@@ -38,11 +38,11 @@ Your claim must be filed within the applicable [statute of limitations](/terms-a
 
 ### Heck Doctrine
 
-Under [Heck v. Humphrey, 512 U.S. 477 (1994)](/cases/heck-v-humphrey), if winning your § 1983 case would imply that your criminal conviction was invalid, your claim is barred until the conviction is reversed. See [Heck doctrine](/terms-and-concepts/heck-doctrine).
+Under [Heck v. Humphrey, 512 U.S. 477 (1994)](/cases/heck-v-humphrey), your § 1983 claim is barred if winning it would imply that your criminal conviction was invalid. The bar lasts until the conviction is reversed. See [Heck doctrine](/terms-and-concepts/heck-doctrine).
 
 ### Absolute Immunity
 
-Certain officials — judges, prosecutors acting in their prosecutorial capacity, legislators — have [absolute immunity](/terms-and-concepts/absolute-immunity) and cannot be sued under § 1983 for actions within their official functions, no matter how egregious.
+Certain officials have [absolute immunity](/terms-and-concepts/absolute-immunity): judges, prosecutors acting in their prosecutorial capacity, and legislators. These officials cannot be sued under § 1983 for actions within their official functions, no matter how egregious.
 
 ### Failure to Exhaust (Prisoners)
 
@@ -65,4 +65,4 @@ When the defendant raises affirmative defenses:
 
 - [Heck v. Humphrey, 512 U.S. 477 (1994)](/cases/heck-v-humphrey) — Favorable-termination requirement when § 1983 claim challenges conviction
 - [Harlow v. Fitzgerald, 457 U.S. 800 (1982)](/cases/harlow-v-fitzgerald) — Established the modern qualified immunity standard
-- [Gomez v. Toledo, 446 U.S. 635 (1980)](https://www.courtlistener.com/c/U.S./446/635/) — Qualified immunity is an affirmative defense; defendant bears the burden
+- [Gomez v. Toledo, 446 U.S. 635 (1980)](https://www.courtlistener.com/c/U.S./446/635/) — Qualified immunity is an affirmative defense, and the defendant bears the burden

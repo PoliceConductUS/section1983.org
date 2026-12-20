@@ -56,10 +56,10 @@ Avoid grouping defendants together with phrases like "the defendants seized plai
 - **Body camera footage** can identify who did what
 - **Discovery** (especially [depositions](/terms-and-concepts/deposition)) can establish which officers were involved
 - **Find every name before you file.** In most circuits, replacing a "John Doe" after the deadline to sue usually fails. Read [how to find the names](/articles/how-to-name-defendants-in-a-section-1983-lawsuit#avoid-john-doe-defendants).
-- If you know who was there but not which officer did a specific act, name the officers, say what you could and could not see, and explain why. If a name is still missing, ask the court right away for limited discovery to identify the officer
+- If you know who was there but not which officer did a specific act, name the officers. Say what you could and could not see, and explain why. If a name is still missing, ask the court right away for limited discovery to identify the officer
 
 ## Key Cases
 
-- [Ashcroft v. Iqbal, 556 U.S. 662 (2009)](/cases/ashcroft-v-iqbal) — Each defendant must have personally participated; no vicarious § 1983 liability
+- [Ashcroft v. Iqbal, 556 U.S. 662 (2009)](/cases/ashcroft-v-iqbal) — Each defendant must have personally participated. No vicarious § 1983 liability
 - [Rizzo v. Goode, 423 U.S. 362 (1976)](https://www.courtlistener.com/c/U.S./423/362/) — Supervisory officials need a direct link to the alleged violation
 - [Polk County v. Dodson, 454 U.S. 312 (1981)](https://www.courtlistener.com/c/U.S./454/312/) — Personal involvement required for § 1983 liability

@@ -35,7 +35,7 @@ The [mental state standard](/terms-and-concepts/state-of-mind) under the Fourtee
 
 ## Equal Protection
 
-Equal protection claims in § 1983 allege that the government treated you differently from similarly situated people without a rational basis — or, if a protected class is involved (race, religion, national origin), without a compelling interest.
+Equal protection claims in § 1983 allege that the government treated you differently from similarly situated people without a rational basis. If a protected class is involved (race, religion, national origin), the claim is that the government acted without a compelling interest.
 
 **Selective enforcement**: Police arrested you for something they routinely ignore when others do it. If the selective enforcement is based on race or another protected characteristic, it's an equal protection violation.
 

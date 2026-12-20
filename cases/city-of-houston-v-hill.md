@@ -22,7 +22,7 @@ citedBy:
 
 ## What This Case Is About
 
-City of Houston v. Hill is a landmark Supreme Court decision establishing that people have a First Amendment right to verbally challenge and criticize police officers. The Court struck down a Houston ordinance that made it unlawful to "interrupt" a police officer, holding that the ordinance was substantially overbroad and gave police unconstitutional discretion to arrest people for protected speech.
+City of Houston v. Hill is a landmark Supreme Court decision establishing that people have a First Amendment right to verbally challenge and criticize police officers. The Court struck down a Houston ordinance that made it unlawful to "interrupt" a police officer. It held that the ordinance was substantially overbroad. It also held that the ordinance gave police unconstitutional discretion to arrest people for protected speech.
 
 ## The Facts
 
@@ -30,7 +30,15 @@ Raymond Hill shouted at Houston police officers in an attempt to divert their at
 
 The ordinance made it unlawful for any person "to assault, strike or in any manner oppose, molest, abuse or interrupt any policeman in the execution of his duty." Hill was acquitted in Municipal Court.
 
-After his acquittal, Hill filed suit in federal district court challenging the ordinance's constitutionality, seeking a declaratory judgment, an injunction, expungement of his arrest records, damages, and attorney's fees. The district court upheld the ordinance, but the Fifth Circuit reversed, finding it substantially overbroad. The City appealed to the Supreme Court.
+After his acquittal, Hill filed suit in federal district court to challenge the ordinance's constitutionality. He sought:
+
+- a declaratory judgment
+- an injunction
+- expungement of his arrest records
+- damages
+- attorney's fees
+
+The district court upheld the ordinance, but the Fifth Circuit reversed, finding it substantially overbroad. The City appealed to the Supreme Court.
 
 ## What the Court Decided
 
@@ -38,11 +46,11 @@ The Supreme Court affirmed the Fifth Circuit, striking down the ordinance as sub
 
 Justice Brennan, writing for the majority, made several key findings:
 
-**The ordinance criminalized protected speech.** The Court found that the ordinance's enforceable portion — the part about verbal interruptions, as the "assault" and "strike" language was preempted by the Texas Penal Code — broadly prohibited speech directed at police officers. The First Amendment protects "a significant amount of verbal criticism and challenge directed at police officers," and the ordinance swept far too broadly.
+**The ordinance criminalized protected speech.** The Texas Penal Code preempted the ordinance's "assault" and "strike" language. That left the part about verbal interruptions as the enforceable portion. The Court found that this portion broadly prohibited speech directed at police officers. The First Amendment protects "a significant amount of verbal criticism and challenge directed at police officers," and the ordinance swept far too broadly.
 
 **The ordinance gave police unconstitutional discretion.** Evidence showed that while the ordinance was violated "scores of times daily," only individuals chosen by police in their unguided discretion were actually arrested. This kind of selective enforcement is constitutionally impermissible.
 
-**The ordinance was not limited to "fighting words."** The City argued the ordinance only targeted unprotected "core criminal conduct," but the Court disagreed. While speech consisting of "fighting words" — words that by their very utterance inflict injury or tend to incite an immediate breach of the peace — may be prohibited, this ordinance was not limited to such expressions. It broadly applied to any speech that "in any manner" interrupted an officer.
+**The ordinance was not limited to "fighting words."** The City argued the ordinance only targeted unprotected "core criminal conduct," but the Court disagreed. "Fighting words" are words that by their very utterance inflict injury or tend to incite an immediate breach of the peace. Speech of that kind may be prohibited. But this ordinance was not limited to such expressions. It broadly applied to any speech that "in any manner" interrupted an officer.
 
 **Abstention was inappropriate.** The Court rejected the City's argument that the federal courts should abstain to allow state courts to adopt a narrowing construction. The ordinance was plain and unambiguous, leaving no room for a limiting interpretation.
 
@@ -66,4 +74,4 @@ City of Houston v. Hill is essential reading for anyone whose § 1983 case invol
 
 ## Key Takeaway
 
-City of Houston v. Hill stands for the principle that the First Amendment requires police to tolerate verbal criticism and challenges from the public. A certain amount of "expressive disorder" is the price of living in a free society. If you were arrested for words alone — for criticizing, questioning, or verbally challenging police — this case is powerful authority that the First Amendment protected what you said.
+City of Houston v. Hill stands for the principle that the First Amendment requires police to tolerate verbal criticism and challenges from the public. A certain amount of "expressive disorder" is the price of living in a free society. Were you arrested for words alone, such as for criticizing, questioning, or verbally challenging police? If so, this case is powerful authority that the First Amendment protected what you said.

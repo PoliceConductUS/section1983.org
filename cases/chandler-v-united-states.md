@@ -25,17 +25,17 @@ citedBy: []
 
 ## What This Case Is About
 
-Chandler v. United States is a criminal appeal addressing evidentiary and procedural issues in a federal prison escape prosecution. The Ninth Circuit affirmed the convictions of two prisoners who escaped from a minimum security federal prison camp, holding that evidence they were found driving a stolen truck away from the camp was properly admitted to prove intent to escape.
+Chandler v. United States is a criminal appeal addressing evidentiary and procedural issues in a federal prison escape prosecution. The Ninth Circuit affirmed the convictions of two prisoners who escaped from a minimum security federal prison camp. It held that evidence they were found driving a stolen truck away from the camp was properly admitted. The purpose of the evidence was to prove intent to escape.
 
 ## The Facts
 
-Edward Howard Chandler and Henry May were prisoners at a minimum security federal prison camp near Safford, Arizona. A bed check at 2:45 a.m. on August 27, 1966, revealed they were missing. That same evening, at approximately 11:50 p.m., a highway patrolman stopped a dump truck heading away from the prison because one headlight was out. He found Chandler and May inside. The truck had disappeared that day from a local business. The officer also found two blankets, two jackets, and a sleeping bag; the bedding and one jacket had been taken from a hut a few miles from the camp. Chandler testified that he had been drinking "brew" and did not remember leaving the camp.
+Edward Howard Chandler and Henry May were prisoners at a minimum security federal prison camp near Safford, Arizona. A bed check at 2:45 a.m. on August 27, 1966, revealed they were missing. That same evening, at approximately 11:50 p.m., a highway patrolman stopped a dump truck heading away from the prison because one headlight was out. He found Chandler and May inside. The truck had disappeared that day from a local business. The officer also found two blankets, two jackets, and a sleeping bag. The bedding and one jacket had been taken from a hut a few miles from the camp. Chandler testified that he had been drinking "brew" and did not remember leaving the camp.
 
 ## What the Court Decided
 
-The Ninth Circuit affirmed the convictions. The court held that evidence of the stolen truck was properly admitted to show the defendants' intent to escape, even though the theft was a separate crime. The court reasoned that proof the defendants were driving away from the prison in a stolen vehicle tended to show they intended to escape — whether or not they originally left the camp voluntarily. The importance of this evidence in proving a necessary element of the crime outweighed any possible prejudice from suggesting another offense.
+The Ninth Circuit affirmed the convictions. The court held that evidence of the stolen truck was properly admitted to show the defendants' intent to escape. This was true even though the theft was a separate crime. The court reasoned that proof the defendants were driving away from the prison in a stolen vehicle tended to show they intended to escape. This held whether or not they originally left the camp voluntarily. The importance of this evidence in proving a necessary element of the crime outweighed any possible prejudice from suggesting another offense.
 
-The court also upheld the trial court's judicial notice of its own records to establish May's prior conviction, even though the copy lacked the custody certificate that Rule 44(a) requires. It declined to consider authentication challenges to three other exhibits because the defendants raised them for the first time on appeal.
+The court also upheld the trial court's judicial notice of its own records to establish May's prior conviction. The court upheld it even though the copy lacked the custody certificate that Rule 44(a) requires. It declined to consider authentication challenges to three other exhibits because the defendants raised them for the first time on appeal.
 
 ## Why This Case Matters for Your § 1983 Case
 
@@ -49,4 +49,4 @@ While Chandler v. United States is a criminal case, it touches on principles rel
 
 ## Key Takeaway
 
-Chandler v. United States illustrates how courts assess intent through circumstantial evidence and how evidence of related conduct may be admitted when it bears on a necessary element of the case, even if it also suggests other wrongdoing.
+Chandler v. United States illustrates how courts assess intent through circumstantial evidence. It also shows that a court may admit evidence of related conduct that bears on a necessary element of the case. The court may do so even if the evidence also suggests other wrongdoing.

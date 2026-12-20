@@ -10,7 +10,7 @@ tags: ["summary-judgment", "rule-56", "qualified-immunity", "critical"]
 
 ## What happens at this stage
 
-After [discovery](/terms-and-concepts/discovery) closes, defendants file a motion for [summary judgment](/terms-and-concepts/summary-judgment) under Federal Rule of Civil Procedure 56. They're asking the court to decide the case without a trial — arguing that even with all the evidence gathered, there's no genuine dispute of material fact and they're entitled to judgment as a matter of law.
+After [discovery](/terms-and-concepts/discovery) closes, defendants file a motion for [summary judgment](/terms-and-concepts/summary-judgment) under Federal Rule of Civil Procedure 56. They're asking the court to decide the case without a trial. They argue that, even with all the evidence gathered, there's no genuine dispute of material fact. They also argue that they're entitled to judgment as a matter of law.
 
 If Rule 12 was the first gate, summary judgment is the second. Most § 1983 cases that survive Rule 12 die here.
 
@@ -18,7 +18,7 @@ If Rule 12 was the first gate, summary judgment is the second. Most § 1983 case
 
 Summary judgment is appropriate when:
 
-1. **No genuine dispute of material fact** — the evidence, viewed in the light most favorable to you (the non-movant), doesn't create a real factual conflict on an issue that matters
+1. **No genuine dispute of material fact** — the evidence doesn't create a real factual conflict on an issue that matters. The court views the evidence in the light most favorable to you (the non-movant).
 2. **The movant is entitled to judgment as a matter of law** — even accepting your version of disputed facts, the law doesn't support your claim
 
 The critical difference from Rule 12: at summary judgment, the court looks at **evidence**, not just allegations. Your complaint isn't enough anymore. You need affidavits, deposition transcripts, documents, video footage — actual evidence supporting your claims.
@@ -35,7 +35,7 @@ The defendant must show that the evidence, viewed in your favor, doesn't support
 
 ### Your burden (non-movant)
 
-Once the defendant meets their initial burden, you must respond with **specific evidence** — not arguments, not complaint allegations, but actual record citations — showing a genuine factual dispute.
+Once the defendant meets their initial burden, you must respond with **specific evidence** that shows a genuine factual dispute. That evidence must be actual record citations. Arguments and complaint allegations are not enough.
 
 Under Rule 56(c)(1), you must cite:
 

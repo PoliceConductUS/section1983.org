@@ -52,9 +52,15 @@ The officers then pushed Brooks against the garage door, forced him to the groun
 
 The Fifth Circuit affirmed in part, reversed in part, and remanded.
 
-**False arrest: Brooks won the appeal.** Arrest without [probable cause](/terms-and-concepts/probable-cause) violates a [clearly established](/terms-and-concepts/clearly-established-law) right. Taking the facts in Brooks's favor, the court held that "no reasonable officer could have believed that he could arrest Brooks solely because of the words he used during his first encounter with Birchfield." Those words were neither "fighting words" nor disorderly conduct under Mississippi law. The officers' version might support probable cause for simple assault or resisting arrest, but the family's testimony did not, and the court had to credit the family at this stage.
+**False arrest: Brooks won the appeal.** Arrest without [probable cause](/terms-and-concepts/probable-cause) violates a [clearly established](/terms-and-concepts/clearly-established-law) right. The court took the facts in Brooks's favor. It held that "no reasonable officer could have believed that he could arrest Brooks solely because of the words he used during his first encounter with Birchfield." Those words were neither "fighting words" nor disorderly conduct under Mississippi law. The officers' version might support probable cause for simple assault or resisting arrest. The family's testimony did not. The court had to credit the family at this stage.
 
-**First Amendment retaliation: Brooks won the appeal.** This claim was against Birchfield only. A jury could find that Brooks's speech was protected, that an arrest for cursing an officer would chill an ordinary person's speech, and that the speech motivated the arrest. Whether Birchfield had a legitimate ground for the arrest was disputed, so qualified immunity could not be decided yet.
+**First Amendment retaliation: Brooks won the appeal.** This claim was against Birchfield only. A jury could find that:
+
+- Brooks's speech was protected.
+- An arrest for cursing an officer would chill an ordinary person's speech.
+- The speech motivated the arrest.
+
+Whether Birchfield had a legitimate ground for the arrest was disputed, so qualified immunity could not be decided yet.
 
 **Excessive force: the officers won.** A plaintiff needs an injury that is more than _de minimis_, meaning more than trivial. The court held that abrasions, some back and neck pain, and unspecified asthma problems fell below that line. Brooks had no medical evidence for the PTSD claim, and nothing showed the officers knew or should have known he had PTSD. Citing [_Graham v. Connor_](/cases/graham-v-connor), the court judged the force from the viewpoint of a reasonable officer on the scene.
 
@@ -74,4 +80,4 @@ Judge Dennis agreed with the result on all three claims and wrote separately to 
 
 ## Key Takeaway
 
-If you were arrested for cursing at an officer, _Brooks_ shows how false arrest and retaliation claims can survive summary judgment when your evidence says words were all the officer had. It also shows the limit: the excessive force claim failed because the injuries were treated as too minor. The ruling sent two claims back for further proceedings and left the question of who was telling the truth undecided.
+_Brooks_ matters if you were arrested for cursing at an officer. It shows how false arrest and retaliation claims can survive summary judgment when your evidence says words were all the officer had. It also shows the limit: the excessive force claim failed because the injuries were treated as too minor. The ruling sent two claims back for further proceedings and left the question of who was telling the truth undecided.

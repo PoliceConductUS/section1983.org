@@ -12,7 +12,7 @@ If police stopped you, questioned you, frisked you, or held you for a while but 
 
 - `Was the stop lawful under Terry v. Ohio?`
 
-This article is for the in-between encounter: more than a casual conversation, less than a booked arrest. That matters because police need [reasonable suspicion](/terms-and-concepts/reasonable-suspicion) for that kind of stop, not full [probable cause](/terms-and-concepts/probable-cause). But courts also give officers a lot of room in this area, which is why these claims can look strong to you and still get attacked hard in court.
+This article is for the in-between encounter: more than a casual conversation, less than a booked arrest. That matters because police need [reasonable suspicion](/terms-and-concepts/reasonable-suspicion) for that kind of stop, not full [probable cause](/terms-and-concepts/probable-cause). But courts also give officers a lot of room in this area. That is why these claims can look strong to you and still get attacked hard in court.
 
 After reading this article, you should be able to:
 
@@ -90,7 +90,7 @@ For your case, ask:
 - did the officer pat down outer clothing only, or go straight into pockets or bags
 - did the officer feel something weapon-like first, or start searching for drugs or evidence
 
-If the officer reached straight into your pockets, searched a bag, or used the frisk as a fishing expedition for evidence, that can be a different Fourth Amendment problem from the stop itself.
+Did the officer reach straight into your pockets, search a bag, or use the frisk as a fishing expedition for evidence? That can be a different Fourth Amendment problem from the stop itself.
 
 Read [Terry v. Ohio](/cases/terry-v-ohio) together with [Sibron v. New York](/cases/sibron-v-new-york). _Terry_ approved a limited pat-down for weapons. _Sibron_ shows what it looks like when an officer goes too far.
 
@@ -106,7 +106,7 @@ A stop can start looking like an arrest if the police:
 - use handcuffs without a real safety reason
 - draw weapons and keep the scene locked down after any immediate danger has passed
 
-There is no magic minute mark, but the longer and more intrusive the detention becomes, the harder it is to call it a simple Terry stop.
+The longer and more intrusive the detention becomes, the harder it is to call it a simple Terry stop. There is no magic minute mark.
 
 That matters because once the encounter becomes an arrest, police need probable cause. If they did not have it, the claim may stop being just a Terry-stop claim and start looking like a [false arrest](/terms-and-concepts/false-arrest) claim too.
 
@@ -173,7 +173,7 @@ These cases often turn on:
 
 Video matters a lot here. So do timestamps.
 
-If the officer says the stop was brief but the body camera shows twenty minutes of detention after the reason for the stop ran out, that matters.
+Suppose the officer says the stop was brief. The body camera shows twenty minutes of detention after the reason for the stop ran out. That gap matters.
 
 ## How these claims usually fail
 
@@ -230,7 +230,7 @@ Break the encounter apart that way. If you lump everything together, the defense
      No. The frisk is a separate question. The officer should have a real reason to think you were armed and dangerous, not just a reason to stop and question you.
    </details>
 
-2. If police handcuffed you, held you for a long time, and put you in a patrol car, what extra question should you ask besides whether the stop had reasonable suspicion?
+2. Police handcuffed you, held you for a long time, and put you in a patrol car. Besides whether the stop had reasonable suspicion, what extra question should you ask?
    <details>
      <summary>Show answer</summary>
      Ask whether the stop became an arrest requiring probable cause. The longer and more intrusive the detention becomes, the harder it is to call it a simple Terry stop.
@@ -239,5 +239,5 @@ Break the encounter apart that way. If you lump everything together, the defense
 3. What is the strongest record in your own case on the stop issue: body camera, dash camera, dispatch audio, a witness, or a timestamped timeline?
    <details>
      <summary>Show answer</summary>
-     The right answer depends on your case, but a strong answer picks the record that best shows what the officer knew, what the officer did, and how long the detention actually lasted.
+     The right answer depends on your case. A strong answer picks the record that best shows what the officer knew, what the officer did, and how long the detention actually lasted.
    </details>

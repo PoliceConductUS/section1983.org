@@ -26,7 +26,7 @@ citedBy:
 
 ## What This Case Is About
 
-Devenpeck v. Alford is a Supreme Court decision establishing that the legal justification for an arrest does not have to match the reason the officer gives at the time. If probable cause exists for any offense — even one the officer never mentions — the arrest is constitutional under the Fourth Amendment. The Court rejected the Ninth Circuit's "closely related offense" doctrine.
+Devenpeck v. Alford is a Supreme Court decision about the legal justification for an arrest. It held that the justification does not have to match the reason the officer gives at the time. If probable cause exists for any offense — even one the officer never mentions — the arrest is constitutional under the Fourth Amendment. The Court rejected the Ninth Circuit's "closely related offense" doctrine.
 
 ## The Facts
 
@@ -36,13 +36,13 @@ While Officer Haner's supervisor, Devenpeck, was questioning Alford at the scene
 
 The state trial court subsequently dismissed the Privacy Act charge. Alford then filed a § 1983 suit claiming his arrest violated the Fourth and Fourteenth Amendments. The case went to trial, where the jury was instructed that taping police at a traffic stop was not a crime in Washington. The jury found for the officers.
 
-The Ninth Circuit reversed. It rejected the officers' argument that there was probable cause to arrest Alford for impersonating a police officer or obstructing an officer because those offenses were not "closely related" to the Privacy Act offense that Devenpeck cited at the time of arrest.
+The Ninth Circuit reversed. The officers argued there was probable cause to arrest Alford for impersonating a police officer or obstructing an officer. The Ninth Circuit rejected that argument. It said those offenses were not "closely related" to the Privacy Act offense that Devenpeck cited at the time of arrest.
 
 ## What the Court Decided
 
 The Supreme Court unanimously reversed the Ninth Circuit (Chief Justice Rehnquist not participating).
 
-Justice Scalia, writing for the Court, held that a warrantless arrest is reasonable under the Fourth Amendment where, given the facts known to the officer, there is probable cause to believe any crime has been or is being committed. The officer's subjective reason for the arrest — or the offense he announces — is irrelevant.
+Writing for the Court, Justice Scalia held that a warrantless arrest is reasonable under the Fourth Amendment if one condition is met. Given the facts known to the officer, there must be probable cause to believe any crime has been or is being committed. The officer's subjective reason for the arrest — or the offense he announces — is irrelevant.
 
 The Court made several key points:
 
@@ -50,7 +50,7 @@ The Court made several key points:
 
 **The "closely related" rule has perverse consequences.** Rather than eliminating sham arrests, the rule would cause officers to stop providing reasons for arrests altogether — or to cite every conceivable offense. Neither outcome serves constitutional values.
 
-**Remand for probable cause determination.** The Court did not decide whether officers actually had probable cause to arrest for impersonating or obstructing an officer, since the Ninth Circuit had found those offenses irrelevant and never analyzed them. The case was remanded for that determination.
+**Remand for probable cause determination.** The Court left open whether officers actually had probable cause to arrest for impersonating or obstructing an officer. The Ninth Circuit had found those offenses irrelevant and never analyzed them. The case was remanded for that determination.
 
 ## Why This Case Matters for Your § 1983 Case
 
@@ -58,12 +58,12 @@ Devenpeck v. Alford has major implications for false arrest claims:
 
 - **The stated reason for arrest doesn't matter.** If your arrest was supported by probable cause for any offense — even one the officer never mentioned — the arrest is constitutional. This makes it harder to challenge arrests where some arguable basis exists.
 
-- **Officers benefit from hindsight justifications.** In defending against a false arrest claim, officers and their lawyers can point to any offense supported by the facts known at the time, even if the arresting officer was unaware of that legal theory.
+- **Officers benefit from hindsight justifications.** In defending against a false arrest claim, officers and their lawyers can point to any offense supported by the facts known at the time. They can do this even if the arresting officer was unaware of that legal theory.
 
-- **Focus on the facts, not the label.** When evaluating whether your arrest was lawful, what matters is the totality of facts known to the officer — not the charge that was filed or the reason given verbally.
+- **Focus on the facts, not the label.** To decide whether your arrest was lawful, look at the totality of facts known to the officer. The charge that was filed and the reason given verbally do not decide it.
 
-- **This cuts both ways.** While _Devenpeck_ helps officers, it also means that if no probable cause exists for any offense based on the facts known to the officer, the arrest is unlawful — regardless of what the officer believed.
+- **This cuts both ways.** _Devenpeck_ helps officers, but it also works against them. If the facts known to the officer give no probable cause for any offense, the arrest is unlawful. That is true regardless of what the officer believed.
 
 ## Key Takeaway
 
-Devenpeck v. Alford means that in a false arrest case, you must show that the officer lacked probable cause to arrest you for _any_ criminal offense — not just the one stated at the time. If the facts known to the officer at the moment of arrest supported probable cause for any crime, the arrest stands, even if the officer's stated reason was entirely wrong.
+Devenpeck v. Alford means that in a false arrest case, you must show that the officer lacked probable cause to arrest you for _any_ criminal offense. Showing no probable cause for the offense stated at the time is not enough. Suppose the facts known to the officer at the moment of arrest supported probable cause for any crime. Then the arrest stands, even if the officer's stated reason was entirely wrong.

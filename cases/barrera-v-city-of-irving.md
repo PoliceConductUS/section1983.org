@@ -21,7 +21,7 @@ Maribel Barrera, representing herself, sued the City of Irving and others in fed
 
 The court's rulings lay out this timeline:
 
-- **November 18, 2025:** Barrera filed her complaint in Spanish, along with an incomplete motion to proceed [in forma pauperis](/terms-and-concepts/in-forma-pauperis), which asks the court to excuse the filing fee.
+- **November 18, 2025:** Barrera filed her complaint in Spanish. She also filed an incomplete motion to proceed [in forma pauperis](/terms-and-concepts/in-forma-pauperis), which asks the court to excuse the filing fee.
 - **November 21, 2025:** The court ordered her to fix both problems by December 22, 2025.
 - **After that order:** She filed an amended fee motion and more attachments to support her complaint.
 - **December 16, 2025:** The court told her that the attachments did not satisfy the order. She still had to file an amended complaint in English or with an English translation. The court reminded her of the deadline.
@@ -38,7 +38,7 @@ The court dismissed the case under Federal Rule of Civil Procedure 41(b). That r
 
 The magistrate judge recommended dismissal without prejudice, which means the dismissal itself does not bar filing again. The report explained that the missing translation had "prevented this action from proceeding."
 
-Representing yourself does not excuse you from the rules. The report quoted a Fifth Circuit case: "[t]he right to self-representation does not exempt a party from compliance with relevant rules of procedural and substantive law."
+The rules apply to you even when you represent yourself. The report quoted a Fifth Circuit case: "[t]he right to self-representation does not exempt a party from compliance with relevant rules of procedural and substantive law."
 
 ## Why This Case Matters for Your § 1983 Case
 

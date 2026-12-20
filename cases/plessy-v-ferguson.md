@@ -39,4 +39,4 @@ Use _Plessy_ when you need a stark example that the age of a precedent does not 
 
 Defendants may say _Plessy_ is such an extreme example that it does not tell you much about modern civil-rights procedure.
 
-That is fair. Its value is not doctrinal detail. Its value is showing how badly the Court can get the law wrong and how long a bad rule can survive.
+That is fair. Its value is showing how badly the Court can get the law wrong and how long a bad rule can survive. It offers little doctrinal detail.

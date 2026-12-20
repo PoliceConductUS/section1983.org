@@ -20,7 +20,7 @@ A "seizure" under the [Fourth Amendment](/terms-and-concepts/fourth-amendment) h
 
 ## The Legal Test
 
-The Supreme Court established the standard in [United States v. Mendenhall, 446 U.S. 544 (1980)](https://www.courtlistener.com/c/U.S./446/544/): a seizure occurs when, considering all the circumstances, **a reasonable person would not feel free to leave or to decline the officer's requests**.
+The Supreme Court established the standard in [United States v. Mendenhall, 446 U.S. 544 (1980)](https://www.courtlistener.com/c/U.S./446/544/). A seizure occurs when, considering all the circumstances, **a reasonable person would not feel free to leave or to decline the officer's requests**.
 
 Factors that indicate a seizure include:
 
@@ -37,7 +37,7 @@ A friendly conversation where you're free to walk away is **not** a seizure. But
 
 In [Torres v. Madrid, 592 U.S. 306 (2021)](https://www.courtlistener.com/c/U.S./592/306/), the Supreme Court held that shooting someone is a seizure — even if the person escapes and isn't actually stopped. The application of **physical force with intent to restrain** is enough, regardless of whether it succeeds.
 
-This is important for [excessive force](/terms-and-concepts/excessive-force) claims: you don't need to prove the officer successfully detained you to argue the Fourth Amendment applies.
+This is important for [excessive force](/terms-and-concepts/excessive-force) claims: you can argue the Fourth Amendment applies without showing that the officer successfully detained you.
 
 ## Types of Seizures
 
@@ -50,7 +50,7 @@ Seizures exist on a spectrum:
 
 ## Why It Matters in § 1983 Cases
 
-Before you can bring a Fourth Amendment claim — whether for [false arrest](/terms-and-concepts/false-arrest), excessive force, or unlawful detention — you generally need to show that a seizure occurred. If the government argues you were "free to leave," they're trying to avoid Fourth Amendment scrutiny entirely.
+You generally need to show that a seizure occurred before you can bring a Fourth Amendment claim. This applies whether the claim is for [false arrest](/terms-and-concepts/false-arrest), excessive force, or unlawful detention. If the government argues you were "free to leave," they're trying to avoid Fourth Amendment scrutiny entirely.
 
 Key questions to ask:
 

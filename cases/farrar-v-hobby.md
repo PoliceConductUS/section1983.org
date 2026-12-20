@@ -31,7 +31,7 @@ Farrar had died by then, and his estate sought attorney fees under [Section 1988
 
 The Supreme Court unanimously agreed that a plaintiff who wins nominal damages is still a prevailing party.
 
-But the Court also said that when the plaintiff wins only nominal damages because they failed to prove actual compensable injury, the reasonable attorney-fee award may be very small. In the Court's words, "the only reasonable fee is usually no fee at all." 506 U.S. at 115.
+But the Court also addressed a plaintiff who wins only nominal damages because they failed to prove actual compensable injury. For that plaintiff, the reasonable attorney-fee award may be very small. In the Court's words, "the only reasonable fee is usually no fee at all." 506 U.S. at 115.
 
 In _Farrar_ itself, that meant the estate got no fees. By a 5-4 vote, the Court affirmed the Fifth Circuit's reversal of the $280,000 award. The four dissenters would have sent the fee question back to the lower courts.
 

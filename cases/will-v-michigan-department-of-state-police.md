@@ -34,19 +34,19 @@ The trial judge ruled that both defendants were "persons" who could be sued unde
 
 ## What the Court Decided
 
-In a 5-4 decision by Justice White, the Supreme Court affirmed. The Court held that **states are not "persons"** within the meaning of § 1983 and therefore cannot be sued under the statute. The Court also held that **state officials acting in their official capacity** are not "persons" for purposes of § 1983 damages actions, because an official-capacity suit is simply another way of suing the state itself.
+In a 5-4 decision by Justice White, the Supreme Court affirmed. The Court held that **states are not "persons"** within the meaning of § 1983 and therefore cannot be sued under the statute. The Court also held that **state officials acting in their official capacity** are not "persons" for purposes of § 1983 damages actions. The reason is that an official-capacity suit is simply another way of suing the state itself.
 
 The case came from state court, where the Eleventh Amendment does not apply. That forced the Court to decide what the word "person" in § 1983 means. The result is that filing in state court does not get around the rule.
 
 The Court gave these reasons:
 
-1. **The text**: In ordinary usage, "person" does not include the sovereign. Congress must be "unmistakably clear in the language of the statute" when it changes the balance between the states and the federal government, and § 1983 has no such language.
+1. **The text**: In ordinary usage, "person" does not include the sovereign. Congress must be "unmistakably clear in the language of the statute" when it changes the balance between the states and the federal government. Section 1983 has no such language.
 
-2. **The purpose and history**: Congress passed § 1983 to open the federal courts to civil rights claims, and it left the states' Eleventh Amendment immunity in place. The Court found nothing substantial in the 1871 debates showing that Congress meant to make the states themselves liable.
+2. **The purpose and history**: Congress passed § 1983 to open the federal courts to civil rights claims. It left the states' Eleventh Amendment immunity in place. The Court found nothing substantial in the 1871 debates showing that Congress meant to make the states themselves liable.
 
 3. **Official-capacity suits**: A suit against a state official in an official capacity "is no different from a suit against the State itself" (citing [_Kentucky v. Graham_](/cases/kentucky-v-graham)). Allowing it would let a plaintiff get around the rule "by a mere pleading device."
 
-**Injunctions are different.** In a footnote, the Court said a state official sued in an official capacity for **injunctive relief** is a "person" under § 1983, citing _Ex parte Young_.
+**Injunctions are different.** In a footnote, the Court said a state official sued in an official capacity for **injunctive relief** is a "person" under § 1983. The Court cited _Ex parte Young_ for this point.
 
 **Cities are different too.** The Court said its holding "does not cast any doubt on _Monell_" and covers only states and entities considered "arms of the State."
 
@@ -74,10 +74,10 @@ For § 1983 plaintiffs, the practical implications are stark:
 
 ## How You Can Use It
 
-- **Know the boundary**: If your claim involves state actors (state troopers, state agency employees, state university officials), sue them in their **individual capacity** for damages and in their **official capacity** only for injunctive relief.
+- **Know the boundary**: Does your claim involve state actors, such as state troopers, state agency employees, or state university officials? Sue them in their **individual capacity** for damages. Sue them in their **official capacity** only for injunctive relief.
 - **Distinguish local from state**: City police officers are _local_ officials, and _Monell_ governs claims against their city. State highway patrol, state prison guards, and state agency employees fall under _Will_. Sheriffs are usually local officials, but in some states they act for the state in law enforcement, so check your state's law.
 - **Template**: "Plaintiff sues [State Official] in [his/her] individual capacity for money damages under 42 U.S.C. § 1983. Plaintiff does not seek damages from the State of [State] or from [Official] in [his/her] official capacity, consistent with _Will v. Michigan Dep't of State Police_, 491 U.S. 58 (1989)."
-- **Injunctive relief**: If you need the state to change a policy, sue a state official in official capacity for prospective injunctive relief under _Ex parte Young_, 209 U.S. 123 (1908).
+- **Injunctive relief**: To make the state change a policy, sue a state official in official capacity. Ask for prospective injunctive relief under _Ex parte Young_, 209 U.S. 123 (1908).
 
 ## How It Can Be Used Against You
 

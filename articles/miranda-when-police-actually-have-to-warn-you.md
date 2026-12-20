@@ -27,13 +27,17 @@ If one of those is missing, the warning rule often does not apply yet.
 
 This matters because many people think, "They never Mirandized me, so the whole arrest is invalid." That is usually not how it works.
 
-Read this with [Fifth Amendment: What Counts as a Clear Invocation](/articles/fifth-amendment-what-counts-as-a-clear-invocation), [Fifth Amendment: Questioning After You Invoke](/articles/fifth-amendment-questioning-after-you-invoke), and [Silence: When It Can Still Be Used Against You](/articles/silence-when-it-can-still-be-used-against-you).
+Read this with three other articles:
+
+- [Fifth Amendment: What Counts as a Clear Invocation](/articles/fifth-amendment-what-counts-as-a-clear-invocation)
+- [Fifth Amendment: Questioning After You Invoke](/articles/fifth-amendment-questioning-after-you-invoke)
+- [Silence: When It Can Still Be Used Against You](/articles/silence-when-it-can-still-be-used-against-you)
 
 ## What Miranda actually does
 
 Miranda is mainly a rule about statements.
 
-If police question you while you are in custody without giving the required warnings, the issue is usually whether your statements can be used against you in a criminal case.
+Say police question you while you are in custody without giving the required warnings. The issue is usually whether your statements can be used against you in a criminal case.
 
 Miranda is not a rule that automatically:
 
@@ -45,7 +49,7 @@ That is why you should think of Miranda as a questioning rule, not a general arr
 
 ## What "in custody" means
 
-You are in custody when a reasonable person in your position would not feel free to leave and the situation is restraint-heavy enough to function like formal arrest.
+You are in custody when two things are true. A reasonable person in your position would not feel free to leave. And the situation is restraint-heavy enough to function like formal arrest.
 
 Sometimes that is obvious:
 

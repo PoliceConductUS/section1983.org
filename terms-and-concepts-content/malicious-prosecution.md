@@ -12,15 +12,15 @@ related:
 
 ## What It Is
 
-A § 1983 malicious prosecution claim alleges that the defendant initiated or continued criminal proceedings against you **without probable cause** and with **malice**, causing you to suffer a seizure of your person (arrest, pretrial detention, restrictions on liberty).
+A § 1983 malicious prosecution claim alleges that the defendant initiated or continued criminal proceedings against you **without probable cause** and with **malice**. The claim also alleges that those proceedings caused a seizure of your person (arrest, pretrial detention, restrictions on liberty).
 
 After [Thompson v. Clark, 596 U.S. 36 (2022)](/cases/thompson-v-clark), malicious prosecution claims under § 1983 are grounded in the **Fourth Amendment**.
 
 ## Mental State Standard: Objective (Plus Malice in Some Circuits)
 
-Malicious prosecution is grounded in the **Fourth Amendment** after _Thompson v. Clark_, so the probable cause analysis uses an **objective reasonableness** standard — would a reasonable officer have believed probable cause existed to initiate or continue the prosecution?
+Malicious prosecution is grounded in the **Fourth Amendment** after _Thompson v. Clark_, so the probable cause analysis uses an **objective reasonableness** standard. The question is: would a reasonable officer have believed probable cause existed to initiate or continue the prosecution?
 
-However, some circuits also require **malice** — meaning the officer brought or continued the charges with an improper purpose (to harass, retaliate, or punish) rather than a legitimate law enforcement motive. Not all circuits require malice as a separate element, so check your [circuit's case law](/terms-and-concepts/federal-circuit-courts).
+However, some circuits also require **malice**. Malice means the officer brought or continued the charges with an improper purpose (to harass, retaliate, or punish) rather than a legitimate law enforcement motive. Check your [circuit's case law](/terms-and-concepts/federal-circuit-courts), because some circuits do not require malice as a separate element.
 
 See [State of Mind Requirements](/terms-and-concepts/state-of-mind) for how this compares to other § 1983 claims.
 
@@ -29,7 +29,7 @@ See [State of Mind Requirements](/terms-and-concepts/state-of-mind) for how this
 After Thompson v. Clark and circuit precedent:
 
 1. **The defendant initiated or continued a criminal proceeding against you**
-2. **The proceeding terminated in your favor** — but you don't need an affirmative indication of innocence; a dismissal is enough (Thompson v. Clark)
+2. **The proceeding terminated in your favor** — a dismissal is enough. You don't need an affirmative indication of innocence (Thompson v. Clark)
 3. **There was no probable cause**
 4. **The proceeding was brought with malice** (some circuits don't require this separately)
 5. **You suffered a Fourth Amendment seizure** as a result
