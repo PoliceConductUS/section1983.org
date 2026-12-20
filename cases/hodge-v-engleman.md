@@ -16,6 +16,7 @@ tags:
   - "qualified-immunity"
   - "suing-the-city"
   - "summary-judgment"
+  - "qi-granted"
 cites:
   - "graham-v-connor"
   - "tennessee-v-garner"

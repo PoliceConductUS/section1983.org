@@ -12,11 +12,10 @@ tags:
   - "mississippi"
   - "texas"
   - "beaten-by-police"
-  - "case-dismissed"
   - "fourth-amendment"
   - "not-resisting"
-  - "qi-defeated"
   - "qualified-immunity"
+  - "qi-defeated"
   - "school-case"
 cites:
   - "graham-v-connor"

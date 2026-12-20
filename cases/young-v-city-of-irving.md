@@ -27,6 +27,7 @@ tags:
   - "traffic-stop"
   - "video-evidence"
   - "wrongful-arrest"
+  - "qi-granted"
 cites:
   - "graham-v-connor"
   - "ashcroft-v-iqbal"

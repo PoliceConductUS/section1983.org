@@ -4,7 +4,7 @@ citation: "918 F.2d 1178 (5th Cir. 1990)"
 court: "United States Court of Appeals for the Fifth Circuit"
 dateDecided: 1990-12-12
 docketNumber: "89-5619"
-holding: "Officers were not entitled to qualified immunity where genuine issues of material fact existed regarding whether they used excessive force and conducted unlawful searches during a confrontation with citizens in Marion, Texas."
+holding: "The Fifth Circuit granted qualified immunity to five officers on false arrest, excessive force, and denial of medical care claims because their actions were objectively reasonable under 1985 law. The related conspiracy claim failed too, and the claims against them were dismissed."
 officers:
   - name: "Chief of Police Michael Earl"
   - name: "Officer Harvey Faulkner"
@@ -14,45 +14,57 @@ tags:
   - "mississippi"
   - "texas"
   - "arrested-for-speech"
+  - "wrongful-arrest"
   - "beaten-by-police"
+  - "case-dismissed"
+  - "conspiracy"
   - "fourth-amendment"
-  - "plaintiff-won"
+  - "ignored-medical-needs"
   - "prisoner-case"
-  - "qi-defeated"
   - "qualified-immunity"
-  - "searched-illegally"
+  - "qi-granted"
 cites: []
 citedBy: []
 ---
 
 ## What This Case Is About
 
-_Pfannstiel v. City of Marion_ involves a civil rights action arising from a confrontation between law enforcement officers and citizens in Marion, Texas. The Fifth Circuit reversed the district court's denial of [qualified immunity](/terms-and-concepts/qualified-immunity), holding that the district court had erroneously applied a subjective standard to the immunity analysis rather than the objective standard required by _Harlow v. Fitzgerald_.
+_Pfannstiel v. City of Marion_ arose from four arrests at and around a vacant lot in Marion, Texas. Samuel Pfannstiel, David Vizza, Roy Vizza, and Victor Garza, Jr. sued under § 1983 for [false arrest](/terms-and-concepts/false-arrest), [excessive force](/terms-and-concepts/excessive-force), denial of medical care, and [conspiracy](/terms-and-concepts/section-1983-conspiracy).
+
+The district court denied [qualified immunity](/terms-and-concepts/qualified-immunity) to three Marion police officers and two state alcohol officials. The Fifth Circuit reversed and dismissed the complaint against all five.
 
 ## The Facts
 
-On July 31, 1985, a group of between thirty and sixty people were socializing at a vacant lot in Marion, Texas. Chief of Police Earl, several police officers, TABC representatives, and railroad security agents approached the group, announced that the lot was private property, and asked the group to leave. Plaintiff David Vizza, who was seated in a chair, requested identification from the officials and protested. He was pulled out of his chair and arrested for criminal trespass.
+On July 31, 1985, between thirty and sixty people were socializing at a vacant lot owned by a railroad. Police Chief Michael Earl, other officers, Texas Alcoholic Beverage Commission (TABC) representatives, and railroad agents announced that the lot was private property and asked the group to leave. David Vizza, seated in a chair, asked for identification and protested. He was pulled from his chair and arrested for criminal trespass.
 
-Plaintiff Roy Vizza became upset upon seeing his brother arrested and expressed his feelings. He was instructed to leave but moved to the center of the highway and continued protesting. Officers chased and arrested him in an alley.
+His brother Roy Vizza became upset. Told to leave the lot, he moved to the center of the highway and kept expressing his feelings. He ran when officers moved toward him, and they arrested him in an alley.
 
-Plaintiff Pfannstiel heard about Roy Vizza's arrest and went to investigate. Words were exchanged with defendants Elliot and Earl. Earl allegedly "backhanded" Pfannstiel across the face. Earl and Pearce put Pfannstiel in a headlock and arrested him. Plaintiff Garza confronted the arresting officers and was also arrested.
+Pfannstiel went to see what was happening and exchanged words with TABC supervisor Doyle Elliot. He claimed that Earl "backhanded" him across the face. Earl and TABC agent James Pearce later put him in a headlock and arrested him. Garza confronted the arresting officers and was arrested too.
 
-Earl drove the arrested plaintiffs to the Guadalupe County jail at approximately seventy miles per hour, braking suddenly and causing Pfannstiel to strike his face against the metal screen. Upon arrival, the plaintiffs requested medical attention, which was denied. They were released after posting bond approximately three hours later.
+Earl drove Pfannstiel and Garza to the Guadalupe County jail. They claimed he drove about seventy miles per hour and braked suddenly for no reason, throwing Pfannstiel's face against the metal screen. At the jail, Pfannstiel, Garza, and Roy Vizza asked for medical attention and were refused. All four were released on bond about three hours later.
 
 ## What the Court Decided
 
-The Fifth Circuit reversed the district court's denial of summary judgment on qualified immunity grounds.
+The five officers who appealed won on every claim.
 
-The district court had denied the officers' motions for summary judgment because plaintiffs alleged that defendants acted with intent to injure, reasoning that this allegation raised a disputed issue of material fact. The Fifth Circuit held this was error.
+**The standard.** The district court had denied immunity because the plaintiffs alleged an intent to injure. The Fifth Circuit held that this was the wrong test. Under _Harlow v. Fitzgerald_, the question is "the objective reasonableness of an official's conduct, as measured by reference to clearly established law."
 
-The court explained that under _Harlow v. Fitzgerald_, the Supreme Court eliminated the subjective component of qualified immunity in cases involving intentional conduct by public officials. The appropriate standard is "the objective reasonableness of an official's conduct, as measured by reference to clearly established law." An allegation of malice is not sufficient to defeat immunity if the defendant acted in an objectively reasonable manner. The district court erroneously applied a subjective standard to the qualified immunity issue.
+**False arrest.** The officers acted reasonably in making all four arrests. Pfannstiel and David Vizza were convicted of disorderly conduct. Roy Vizza and Garza were acquitted, but the court held that an acquittal does not show that [probable cause](/terms-and-concepts/probable-cause) was missing. Probable cause for a related offense was enough, even if it was missing for the offense charged.
+
+**Excessive force.** The court applied the law as it stood in 1985, which required a "severe" injury. A slap, a strained neck, scratches, and handcuff marks fell short of that standard.
+
+**Medical care.** Pretrial detainees have a right to reasonable medical care. Given the minor injuries and the three-hour detention, the court held that the refusals were reasonable. David Vizza had never asked for care.
+
+**Conspiracy.** The court agreed that the evidence of an agreement to harass was disputed. It still dismissed the claim because each act that allegedly harmed the plaintiffs was covered by qualified immunity.
 
 ## Why This Case Matters for Your § 1983 Case
 
-- **Qualified immunity uses an objective standard**: Even if you allege that officers acted with malice or intent to injure, this does not defeat qualified immunity if their conduct was objectively reasonable under clearly established law.
-- **The subjective motivations of officers are irrelevant**: After _Harlow v. Fitzgerald_, courts do not inquire into the officer's actual state of mind when evaluating qualified immunity — only whether a reasonable officer could have believed the conduct was lawful.
-- **Interlocutory appeal is available for qualified immunity denials**: When a district court denies qualified immunity on summary judgment, the denial is immediately appealable under the collateral order doctrine to the extent it turns on an issue of law.
+- **Malice alone will not defeat qualified immunity**: The judge will ask whether a reasonable officer could have believed the conduct was lawful. Build your complaint around what the officer did and knew.
+- **The date of the incident controls the law**: The court used the 1985 "severe injury" rule even though a 1989 decision had changed the test. Research the law in force on the day you were hurt.
+- **An acquittal does not prove a false arrest**: You still need facts showing that no reasonable officer could have found probable cause for any related offense.
+- **A conspiracy claim needs an underlying violation**: If the officers have immunity for each act that harmed you, the conspiracy claim falls with it.
+- **Officers can appeal early**: A denial of qualified immunity can be appealed before trial to the extent it turns on an issue of law.
 
 ## Key Takeaway
 
-Alleging that officers acted with malice or intent to injure does not defeat [qualified immunity](/terms-and-concepts/qualified-immunity) if the officers' conduct was objectively reasonable under [clearly established law](/terms-and-concepts/clearly-established-law). The Fifth Circuit applies a purely objective standard — what matters is whether a reasonable officer could have believed the conduct was lawful, not whether the officer actually harbored ill intent.
+An allegation that officers meant to hurt you is not enough to defeat [qualified immunity](/terms-and-concepts/qualified-immunity). The Fifth Circuit looked at each arrest, each use of force, and each refusal of medical care, asked whether it was objectively reasonable under the [clearly established law](/terms-and-concepts/clearly-established-law) of 1985, and dismissed every claim against the five officers.

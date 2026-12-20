@@ -11,7 +11,6 @@ officers:
 tags:
   - "national"
   - "arrested-for-speech"
-  - "case-dismissed"
   - "first-amendment"
   - "landmark"
   - "plaintiff-won"

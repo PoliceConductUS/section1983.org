@@ -18,7 +18,7 @@ tags:
   - "failure-to-intervene"
   - "fourth-amendment"
   - "mental-health-crisis"
-  - "qi-defeated"
+  - "qi-granted"
   - "qualified-immunity"
   - "suing-the-city"
 cites:

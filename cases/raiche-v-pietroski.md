@@ -3,33 +3,46 @@ title: "Raiche v. Pietroski"
 citation: "623 F.3d 30 (1st Cir. 2010)"
 court: "United States Court of Appeals for the First Circuit"
 dateDecided: 2010-10-25
-docketNumber: "10-1023"
+docketNumber: "09-1910"
 courtlistener: "https://www.courtlistener.com/opinion/177847/raiche-v-pietroski/"
-holding: "The First Circuit held that a police officer who conducted an invasive strip search at a police station without reasonable suspicion that the arrestee was concealing weapons or contraband violated the Fourth Amendment, and that this right was clearly established — defeating qualified immunity."
+holding: "The First Circuit upheld a jury verdict and denied qualified immunity to an officer who tackled a compliant motorcyclist off his stopped bike. The jury awarded $2,500 for excessive force but ruled for the officer on the claims that he arrested without probable cause."
 tags:
   - "maine"
   - "massachusetts"
   - "new-hampshire"
   - "puerto-rico"
   - "rhode-island"
-  - "searched-illegally"
+  - "excessive-force"
+  - "not-resisting"
+  - "traffic-stop"
   - "fourth-amendment"
   - "section-1983"
   - "qi-defeated"
   - "landmark"
   - "plaintiff-won"
+  - "qualified-immunity"
 officers:
   - name: "Officer Jamie Pietroski"
 ---
 
 ## What Happened
 
-Matthew Raiche was arrested on a misdemeanor charge in Springfield, Massachusetts. At the police station, Officer Jamie Pietroski conducted an invasive visual strip search of Raiche — ordering him to remove all clothing, bend over, and spread — despite having no reason to believe Raiche was hiding weapons or contraband. The charge was a minor offense that did not typically warrant such an intrusive search. Raiche filed a § 1983 action alleging the strip search violated his Fourth Amendment rights.
+At 2:50 a.m. on August 17, 2002, Boston police officers Jamie Pietroski and James Coyne tried to stop Matthew Raiche, who was riding a motorcycle without a helmet. The officers said he led them on a chase. Raiche said he pulled over as soon as he safely could after seeing the cruiser's lights, shut off the engine, and waited on the bike.
+
+Raiche testified that Pietroski then tackled him "football-style" to the ground. His forehead hit the sidewalk and the motorcycle landed on his leg. During handcuffing, his left shoulder was partially dislocated and his head hit the pavement again. The motorcycle was a total loss. He was charged with failing to stop for a police officer.
+
+Raiche sued both officers under § 1983 and Massachusetts law. The jury split its verdict. It cleared Coyne on all claims and ruled for Pietroski on the claims that he arrested Raiche without [probable cause](/terms-and-concepts/probable-cause). It ruled for Raiche on his excessive force claims against Pietroski and awarded $2,500 in compensatory damages, with no punitive damages. Pietroski asked the trial judge to overturn the verdict or order a new trial, lost, and appealed.
 
 ## What the Court Said
 
-The First Circuit ruled that the strip search was unconstitutional under the Fourth Amendment. The court held that strip searches of arrestees at a police station require at least reasonable suspicion that the individual is concealing weapons or contraband, particularly for minor offenses. Critically, the court also found that this right was clearly established at the time of the search, meaning Officer Pietroski could not hide behind qualified immunity. The case was allowed to proceed to trial.
+The First Circuit affirmed. Viewing the evidence in favor of the jury's verdict, the court applied the [_Graham v. Connor_](/cases/graham-v-connor) factors. The offenses were minor, Raiche showed no weapon and made no threats, and he was sitting on a stopped motorcycle. Coyne's testimony also helped Raiche: he said Boston officers were trained to use the least force necessary and to stop using force once a person has pulled over and stopped.
+
+The court also denied [qualified immunity](/terms-and-concepts/qualified-immunity), the defense that protects officers unless the law was clearly established. It did not require an earlier case with matching facts. It called the tackle "such an obvious violation of the Fourth Amendment's general prohibition on unreasonable force that a reasonable officer would not have required prior case law on point to be on notice that his conduct was unlawful."
+
+The same reasoning upheld the verdict on Raiche's state civil rights and assault and battery claims. The court also refused to order a new trial.
 
 ## Why This Case Matters
 
-Raiche v. Pietroski is an important First Circuit precedent for anyone who has been subjected to a degrading strip search by police. With 148 citations, it establishes a clear rule: police cannot strip search someone arrested for a minor offense without specific reason to believe they're hiding something. For pro se litigants in Massachusetts and the First Circuit, this case is especially valuable because the court defeated qualified immunity — showing that courts take illegal strip searches seriously and that officers should know better. If you were strip-searched at a police station without justification, this case is strong authority for your § 1983 claim.
+Raiche v. Pietroski shows that a lawful arrest can still be carried out with unlawful force. The jury could find probable cause for the arrest and excessive force in how it was made. If the defense argues that probable cause ends your force claim, this case answers that argument.
+
+It also helps when you have no earlier case with nearly identical facts. The court relied on how obvious the violation was and on the officer's own training. For your claim, look for the department's use-of-force policy, training records, and testimony from other officers at the scene. Then focus on the facts that mattered here: how minor the offense was, whether you had stopped, and whether you threatened anyone or resisted.

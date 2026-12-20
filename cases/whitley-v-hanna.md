@@ -2,9 +2,9 @@
 title: "Whitley v. Hanna"
 citation: "726 F.3d 631 (5th Cir. 2013)"
 court: "United States Court of Appeals for the Fifth Circuit"
-dateDecided: 2013-08-12
-docketNumber: "12-10181"
-holding: "Recognized that a Brady violation—withholding material exculpatory evidence—can support a § 1983 claim where the plaintiff can show the evidence was suppressed, it was favorable to the accused, and the suppression resulted in prejudice; reversed summary judgment for defendants on fabrication-of-evidence and Brady claims."
+dateDecided: 2013-08-08
+docketNumber: "12-10312"
+holding: "The Fifth Circuit affirmed dismissal of a suit against officials who kept gathering evidence while a police sergeant was sexually abusing a teenager. It held that she stated no deliberate indifference or bystander liability claim, and that amending her complaint would be futile."
 officers:
   - name: "Sergeant Vincent Ariaz"
   - name: "Texas Ranger John Hanna"
@@ -13,50 +13,57 @@ tags:
   - "louisiana"
   - "mississippi"
   - "texas"
-  - "brady-violation"
+  - "sexual-assault"
+  - "failure-to-intervene"
   - "due-process"
   - "fourteenth-amendment"
-  - "lied-in-report"
-  - "malicious-prosecution"
-  - "plaintiff-won"
-  - "qi-defeated"
   - "qualified-immunity"
+  - "qi-granted"
+  - "case-dismissed"
 cites: []
 citedBy: []
 ---
 
 ## What This Case Is About
 
-Whitley v. Hanna involves a [§ 1983](/terms-and-concepts/section-1983) lawsuit brought by a plaintiff who was wrongfully prosecuted based on fabricated evidence and the suppression of exculpatory material. The case addresses the intersection of [_Brady v. Maryland_](/cases/brady-v-maryland) obligations and § 1983 liability, specifically when law enforcement officers can be held personally liable for withholding evidence favorable to the accused that could have changed the outcome of a prosecution. The Fifth Circuit reversed summary judgment for the defendants, finding genuine fact issues about whether officers fabricated evidence and suppressed material exculpatory information.
+Whitley v. Hanna is a [§ 1983](/terms-and-concepts/section-1983) lawsuit about whether investigators can be held liable for letting abuse continue while they built a criminal case. Natasha Whitley was fifteen when Brownwood, Texas police sergeant Vincent Ariaz began sexually abusing her. She sued a Texas Ranger, his lieutenant, the district attorney, and the sheriff involved in investigating him, saying they used her as "sexual bait" to strengthen their case.
+
+The defendants won. The Fifth Circuit affirmed the dismissal of every claim and the denial of her request to amend the complaint.
 
 ## The Facts
 
-The plaintiff was charged with a serious crime based on evidence gathered by law enforcement. During the investigation, officers allegedly fabricated certain evidence linking the plaintiff to the crime and suppressed exculpatory evidence that would have undermined the prosecution's case. The exculpatory evidence included information favorable to the defense that the officers were aware of but failed to disclose to prosecutors or the defense.
+These facts come from Whitley's complaint, which the court had to accept as true at the [motion to dismiss](/terms-and-concepts/motion-to-dismiss) stage.
 
-The plaintiff was ultimately exonerated and filed a § 1983 action against the individual officers, alleging violations of due process under the [Fourteenth Amendment](/terms-and-concepts/fourteenth-amendment). The claims centered on two theories: (1) that officers fabricated evidence used against the plaintiff, and (2) that officers withheld material exculpatory evidence in violation of [_Brady v. Maryland_](/cases/brady-v-maryland).
+Ariaz was the advisor for a police Explorer post, a program that introduced young people to law enforcement. In January 2007, Texas Ranger John Hanna helped investigate a report that Ariaz had abused another girl in the program. Hanna's lieutenant, Robert Bullock, approved a report saying the investigation would remain active. Ariaz kept his job, and his abuse of Whitley became sexual around June 2007.
 
-The district court granted summary judgment in favor of the defendant officers on qualified immunity grounds.
+On July 3, a Brownwood officer told Hanna that Whitley had been seen driving Ariaz's truck. Hanna resumed his investigation. On July 9, he met with District Attorney Michael Murray, Sheriff Bobby Grubbs, and others. They agreed that he would keep monitoring Ariaz to catch him in the act. Hanna used hallway cameras, GPS tracking, and surveillance teams.
+
+On July 17, Hanna hid in a courtroom closet. Sometime after 2:30 a.m., he saw Ariaz positioned over Whitley in what she called a "clearly inappropriate and sexual manner." He let them leave. They returned at 6:13 a.m., and Hanna arrested Ariaz after seeing a clearly sexual act. Ariaz later pleaded guilty to two counts of sexual assault of a child and received a twenty-year sentence.
+
+Whitley's parents had earlier sued Ariaz, the city, and others, and that case settled. Whitley then filed this suit against Hanna, Bullock, Murray, and Grubbs.
 
 ## What the Court Decided
 
-The Fifth Circuit reversed the summary judgment, finding genuine issues of material fact on both the fabrication-of-evidence and Brady claims.
+On the **deliberate indifference claim**, the court ruled for all four defendants. [Deliberate indifference](/terms-and-concepts/deliberate-indifference) means knowing about a serious risk and disregarding it. The court said Hanna responded to what he learned by investigating, and that a flawed or slow investigation falls short of that standard. It said Bullock reasonably relied on Hanna, and that Murray and Grubbs backed a plan meant to gather evidence and stop Ariaz.
 
-On the **fabrication-of-evidence claim**, the court held that deliberately fabricating evidence to frame an innocent person violates due process and is actionable under § 1983. The court found sufficient evidence in the record for a jury to conclude that officers manufactured evidence linking the plaintiff to the crime.
+On the **bystander liability claim**, the court also ruled for all four. Under [_Hale v. Townley_](/cases/hale-v-townley), an officer who is present and fails to take reasonable steps to stop another officer's violation may be liable. Bullock, Murray, and Grubbs were not present during the abuse. Hanna was present on July 17, but the court said he was collecting evidence against Ariaz rather than acquiescing, meaning going along with the abuse.
 
-On the **Brady claim**, the court applied the three-element test: (1) the evidence was suppressed by the prosecution or law enforcement, (2) the evidence was favorable to the accused, and (3) the evidence was material—meaning there is a reasonable probability that the outcome would have been different had the evidence been disclosed. The court found that the suppressed evidence met all three elements and that the officers were not entitled to qualified immunity because the Brady obligation was clearly established.
+On **[qualified immunity](/terms-and-concepts/qualified-immunity)**, finding no constitutional violation by these defendants resolved the defense. In a footnote, the court added that Hanna and Bullock would win on the bystander claim anyway, because Whitley identified no clearly established law requiring an officer to intervene immediately during covert surveillance.
 
-The court emphasized that police officers—not just prosecutors—have an obligation under Brady to disclose material exculpatory evidence. Officers cannot shield themselves by arguing that the duty to disclose belongs only to the prosecutor.
+On the **motion to amend**, the court found that the new version added no substantive facts that would change the result. Its policy and custom claims only attached the words "policies, practices, and/or customs" to the alleged wrongs.
+
+Judge Elrod agreed only with the result. She would have held that Whitley stated a plausible deliberate indifference claim against Hanna because he allegedly chose to let known abuse continue. She still would have given him qualified immunity because the law was not clear enough.
 
 ## Why This Case Matters for Your § 1983 Case
 
-**Officers have Brady obligations.** Law enforcement officers who suppress exculpatory evidence can be held personally liable under § 1983. The duty to disclose favorable evidence runs not only to prosecutors but to the investigating officers who possess the information.
+**Expect the defense to call the delay an investigation.** If you claim officials knew about abuse and let it continue, they will point to every step they took. Your complaint needs facts showing what each official knew, when they knew it, and what they chose to leave undone.
 
-**Fabrication of evidence is actionable.** Deliberately manufacturing evidence to support a prosecution violates due process and can support a § 1983 damages claim. This is distinct from merely conducting a negligent investigation.
+**Bystander claims turn on presence and acquiescence.** For each officer, look for facts showing that they were at the scene, knew what was happening, had a chance to stop it, and went along with it. [Failure to intervene](/terms-and-concepts/failure-to-intervene) claims against people who were elsewhere face dismissal under this case.
 
-**Exoneration strengthens your claim.** If you were prosecuted based on fabricated or incomplete evidence and ultimately exonerated, you have a strong foundation for a § 1983 claim. The exoneration helps establish both the materiality of the suppressed evidence and the injury caused by the prosecution.
+**Say exactly what the officer saw.** The majority pointed out that Whitley's complaint did not say whether Hanna could see Ariaz touching her. A missing detail like that can hurt your claim.
 
-**Qualified immunity may not protect Brady violations.** Because the Brady obligation has been clearly established since 1963, officers who suppress material exculpatory evidence face difficulty claiming they did not know their conduct was unlawful.
+**Policy claims need specific facts.** Adding the words "policy" or "custom" to a complaint is not enough. Describe the actual policy and how it caused your injury.
 
 ## Key Takeaway
 
-Whitley v. Hanna establishes that law enforcement officers who fabricate evidence or withhold exculpatory information in violation of [_Brady v. Maryland_](/cases/brady-v-maryland) can be held personally liable under § 1983. The case reinforces that the duty to disclose favorable evidence applies to police officers, not just prosecutors, and that qualified immunity may not shield officers from liability for Brady violations because the constitutional obligation has been clearly established for decades.
+Whitley v. Hanna is a defense win. The Fifth Circuit held that officials who continued surveillance to build a criminal case, and then arrested the abuser, were not deliberately indifferent and were not liable as bystanders. If your case involves officials who delayed stopping known abuse, the defense will likely cite it, so be ready to show how your facts differ.

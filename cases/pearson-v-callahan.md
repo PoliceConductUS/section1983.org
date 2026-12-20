@@ -9,7 +9,7 @@ holding: "Courts deciding qualified immunity claims have discretion to skip the 
 tags:
   - "national"
   - "landmark"
-  - "qi-defeated"
+  - "qi-granted"
   - "qualified-immunity"
 cites: []
 citedBy: []

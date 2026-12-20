@@ -55,7 +55,7 @@ const relatedArticles = articles
   )
   .slice(0, 4)
   .map(({ article }) => ({
-    href: `/articles/${article.id}`,
+    href: `/articles/${article.id}/`,
     label: article.data.title,
     description: article.data.description,
   }));
@@ -76,7 +76,7 @@ const relatedArticles = articles
     slot="breadcrumbs"
     crumbs={[
       { label: "Home", href: "/" },
-      { label: "The Process", href: "/process" },
+      { label: "The Process", href: "/process/" },
       { label: page.data.title },
     ]}
   />
@@ -86,7 +86,7 @@ const relatedArticles = articles
     prev={
       prev
         ? {
-            href: `/process/${prev.id}`,
+            href: `/process/${prev.id}/`,
             label: `Step ${prev.data.order}: ${prev.data.title}`,
           }
         : null
@@ -94,7 +94,7 @@ const relatedArticles = articles
     next={
       next
         ? {
-            href: `/process/${next.id}`,
+            href: `/process/${next.id}/`,
             label: `Step ${next.data.order}: ${next.data.title}`,
           }
         : null

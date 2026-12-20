@@ -9,7 +9,6 @@ tags:
   - "case-dismissed"
   - "how-to-plead"
   - "official-capacity"
-  - "plaintiff-won"
   - "prisoner-case"
   - "section-1983"
   - "suing-the-city"

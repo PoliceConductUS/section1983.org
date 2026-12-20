@@ -10,7 +10,6 @@ tags:
   - "national"
   - "landmark"
   - "prisoner-case"
-  - "qi-defeated"
   - "qualified-immunity"
   - "wrongful-arrest"
 cites: []

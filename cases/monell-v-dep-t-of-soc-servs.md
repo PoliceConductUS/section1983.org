@@ -9,7 +9,6 @@ holding: "Local governments are 'persons' that can be sued under § 1983 when an
 tags:
   - "national"
   - "landmark"
-  - "qi-defeated"
   - "respondeat-superior"
   - "school-case"
   - "suing-the-city"

@@ -8,7 +8,6 @@ holding: "A municipality is immune from punitive damages under 42 U.S.C. § 1983
 tags:
   - "national"
   - "landmark"
-  - "plaintiff-won"
   - "punitive-damages"
   - "section-1983"
   - "suing-the-city"

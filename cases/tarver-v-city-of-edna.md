@@ -19,6 +19,8 @@ tags:
   - "not-resisting"
   - "qualified-immunity"
   - "wrongful-arrest"
+  - "qi-defeated"
+  - "qi-granted"
 cites:
   - "graham-v-connor"
   - "terry-v-ohio"

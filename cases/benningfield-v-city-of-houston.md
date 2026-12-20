@@ -2,59 +2,63 @@
 title: "Benningfield v. City of Houston"
 citation: "157 F.3d 369 (5th Cir. 1998)"
 court: "United States Court of Appeals for the Fifth Circuit"
-dateDecided: 1998-10-06
-docketNumber: "97-20564"
-holding: "A plaintiff pursuing a municipal liability claim based on failure to train must demonstrate a pattern of similar violations to establish deliberate indifference, and a single incident of excessive force is generally insufficient to prove a municipal custom or policy."
+dateDecided: 1998-10-05
+docketNumber: "97-20429"
+holding: "Two Houston police employees can pursue First Amendment claims that supervisors demoted them for reporting problems; their other § 1983 claims fail. The Fifth Circuit also let a third employee's emotional distress claim against one supervisor proceed and rejected the § 1985 conspiracy and tortious interference claims."
 tags:
   - "louisiana"
   - "mississippi"
   - "texas"
-  - "arrested-for-speech"
-  - "beaten-by-police"
-  - "plaintiff-won"
+  - "conspiracy"
+  - "first-amendment"
   - "qi-defeated"
+  - "qi-granted"
+  - "retaliation"
   - "section-1983"
-  - "suing-the-city"
-cites:
-  - "monell-v-dep-t-of-soc-servs"
-  - "city-of-canton-v-harris"
-  - "graham-v-connor"
-  - "piotrowski-v-city-of-houston"
+  - "qualified-immunity"
+cites: []
 citedBy: []
 ---
 
 ## What This Case Is About
 
-Debbie Benningfield, Pamela Grant, and Peggy Frankhouser—all current or former employees of the Houston Police Department's Identification Division—sued individual HPD defendants under [§ 1983](/terms-and-concepts/section-1983) and state law after alleging they were subjected to retaliation for filing grievances about discrimination, mismanagement, and a hostile working environment. The Fifth Circuit affirmed in part and reversed in part the denial of summary judgment based on [qualified immunity](/terms-and-concepts/qualified-immunity).
+Debbie Benningfield, Pamela Grant, and Peggy Frankhouser were current or former Houston Police Department (HPD) employees who had worked in its Identification Division. They sued the City of Houston and individual HPD employees under [§ 1983](/terms-and-concepts/section-1983), § 1985, and state law. They claimed they were punished for filing grievances about discrimination, mismanagement, and a hostile work environment.
+
+The district court denied the individual defendants [summary judgment](/terms-and-concepts/summary-judgment) based on [qualified immunity](/terms-and-concepts/qualified-immunity) on four types of claims. The individual defendants appealed. The Fifth Circuit affirmed in part and reversed in part. The City's own liability was not part of the appeal.
 
 ## The Facts
 
-In the mid-1980s, the plaintiffs worked in HPD's Identification Division and complained of discrimination and a hostile working environment. Audra Runnels, then head of the ID, was allegedly forced to resign because of the plaintiffs' complaints. His son, A. Wade Runnels, became the new head of the ID. According to the plaintiffs, Runnels sought to avenge his father's departure with a campaign of retaliation against them. Other defendants—HPD employees Nuchia, Pfeil, Bradford, Fleming, and Jones—allegedly aided in the retaliation.
+These are the facts as the plaintiffs alleged them. In the mid-1980s, the plaintiffs complained of discrimination and a hostile work environment in the Identification Division. Its head, Audra Runnels, was allegedly forced to resign because of those complaints. His son, A. Wade Runnels, became the new head and allegedly retaliated against them. The plaintiffs claimed that the other defendants (Sam Nuchia, Richard Pfeil, C.O. Bradford, Robert Fleming, and J.R. Jones) helped.
 
-Grant contended that Runnels assigned her to work under Fleming, knowing that Grant and Fleming had been romantically involved and that the relationship ended when Grant discovered Fleming had sexually abused her daughter. Being forced to work under Fleming allegedly caused Grant's emotional breakdown and medical retirement.
+Grant said Runnels assigned her to work under Fleming. She said Runnels knew that she had ended a relationship with Fleming after learning he had sexually abused her daughter. Grant had an emotional breakdown in 1991 and took medical retirement.
 
-Frankhouser alleged she was constructively discharged because of retaliation, including being stripped of her cadet training position at the Police Academy. Benningfield alleged she was demoted, formally reprimanded, and subjected to retaliation for her grievances. The plaintiffs also complained about contamination of criminal histories in the ID—wrong criminal histories being attributed to individuals—resulting from mismanagement and deliberate tampering.
+Frankhouser said Runnels and Fleming took away her cadet training position at the Police Academy. Benningfield said Runnels removed her managerial title and made her report to Pfeil during an internal affairs investigation. The plaintiffs had also complained that criminal histories were being attributed to the wrong people because of mismanagement and, in some instances, deliberate tampering.
 
 ## What the Court Decided
 
-The Fifth Circuit addressed the claims on interlocutory appeal from the denial of qualified immunity.
+**Two First Amendment demotion claims survived.** The court held that the complaints about criminal histories involved matters of public concern, even though the plaintiffs also had personal concerns and used internal grievances. It affirmed the denial of summary judgment and qualified immunity on two claims:
 
-**On the First Amendment claims**, the court held that the plaintiffs' speech involved matters of public concern. While personal concerns played a major role in their grievances, they also complained about contamination and tampering with criminal histories—matters important to effective law enforcement and the public interest. However, the court found that most of the alleged adverse actions did not constitute actionable adverse employment actions under Fifth Circuit precedent. Investigations, false accusations without more, verbal criticisms, changes in working hours, and denial of conference attendance were insufficient.
+- Benningfield's claim that Runnels demoted her during the internal affairs investigation
+- Frankhouser's claim that Runnels and Fleming demoted her by removing her from the cadet training position
 
-The court affirmed the denial of summary judgment on Benningfield's claim that Runnels demoted her while an internal affairs investigation was proceeding, and on Frankhouser's claim that Runnels and Fleming stripped her of her cadet training position at the Police Academy. These demotions were actionable adverse employment actions, and genuine issues of material fact existed as to whether they were retaliatory. Grant's First Amendment claim failed because she did not establish a causal connection between speech on matters of public concern and the adverse actions she alleged.
+There were factual disputes about whether these were demotions and whether they were retaliation. The court held that the defendants should have known they could not retaliate against the two employees for protected speech.
 
-**On the § 1985 conspiracy claims**, the court reversed the denial of summary judgment. HPD and its employees constituted a single legal entity incapable of conspiring with itself under the intracorporate conspiracy doctrine. The plaintiffs also failed to show that the conspiracy was motivated by class-based animus as required by § 1985(3).
+**The other § 1983 claims failed.** Grant did not connect her protected speech to an adverse employment action. For Benningfield and Frankhouser, accusations, an investigation, criticism, a change to the night shift, and denied conference attendance were not adverse employment actions. Benningfield's formal reprimand did not count because it had been rescinded. Frankhouser's constructive discharge claim failed because she did not show that a reasonable person would have felt compelled to resign.
 
-**On the state law claims**, the court reversed on tortious interference (the defendants were agents of the city and the plaintiffs failed to show actions motivated solely by personal interests) and reversed most intentional infliction of emotional distress claims. However, the court affirmed the denial of summary judgment on Grant's emotional distress claim against Runnels, finding that assigning Grant to work under Fleming—knowing Fleming had sexually abused Grant's daughter—could constitute extreme and outrageous conduct.
+**The [§ 1985](/terms-and-concepts/section-1985) conspiracy claims failed.** Section 1985(1) protects federal officials, and the plaintiffs were not federal officials. Under § 1985(3), an entity and its employees are generally one legal entity that cannot conspire with itself. The court noted a possible exception for employees acting for personal purposes. The claim still failed because the alleged motive was personal revenge rather than class-based animus, meaning hostility toward a protected group.
+
+**One state-law claim survived.** Grant could pursue intentional infliction of emotional distress against Runnels for assigning her to Fleming. The court rejected that claim against the other defendants, rejected Benningfield's emotional distress claim, and rejected all the tortious interference claims.
 
 ## Why This Case Matters for Your § 1983 Case
 
-**Not every workplace action is an adverse employment action.** The Fifth Circuit draws clear lines: discharges, demotions, refusals to hire or promote, and formal reprimands are actionable. Investigations, criticisms, schedule changes, and administrative decisions generally are not.
+**Identify a concrete job action.** The court listed discharges, demotions, refusals to hire or promote, and reprimands as adverse employment actions. The defense will try to describe what happened to you as criticism, an investigation, or an administrative decision.
 
-**Public concern speech is broadly defined.** Complaints about contamination of criminal records and mismanagement in a police department's identification division qualify as matters of public concern, even when filed as internal grievances rather than public statements.
+**Losing a title or role can support a demotion claim.** Losing a managerial title or a training position was enough to create a factual dispute here. Save records showing your duties before and after the change.
 
-**The intracorporate conspiracy doctrine limits § 1985 claims.** A municipality and its employees are a single legal entity that cannot conspire with itself for purposes of § 1985(3). Even allegations of personal motives do not overcome this barrier without showing class-based animus.
+**Show that your speech mattered to the public.** Complaints about the accuracy of criminal records qualified, even when made in internal grievances and mixed with personal complaints.
+
+**Prove the link between speech and punishment.** Grant's claim failed on this point because the evidence tied her medical retirement to an independent psychiatric evaluation. Benningfield and Frankhouser had affidavits, including support from a retired officer.
 
 ## Key Takeaway
 
-First Amendment retaliation claims by public employees require showing speech on a matter of public concern, an actionable adverse employment action, and a causal connection between the two. Many workplace grievances—even when retaliatory—do not rise to the level of actionable adverse employment actions under Fifth Circuit precedent. Demotions and constructive discharges may qualify, but investigations, criticisms, and administrative decisions generally do not.
+In this [First Amendment retaliation](/terms-and-concepts/first-amendment-retaliation) case, public employees had to show speech on a matter of public concern, an adverse employment action, and a causal connection between them. Only the two demotion claims survived under § 1983. The court tested each alleged act of retaliation separately, so tie each one to a defendant, a concrete job consequence, and evidence of motive.

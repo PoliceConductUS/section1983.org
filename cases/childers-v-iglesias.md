@@ -18,6 +18,7 @@ tags:
   - "probable-cause"
   - "qualified-immunity"
   - "wrongful-arrest"
+  - "qi-granted"
 cites:
   - "ashcroft-v-iqbal"
   - "bell-atlantic-corp-v-twombly"

@@ -19,6 +19,7 @@ tags:
   - "fourth-amendment"
   - "held-too-long"
   - "qi-defeated"
+  - "qi-granted"
   - "qualified-immunity"
   - "searched-illegally"
   - "wrongful-arrest"

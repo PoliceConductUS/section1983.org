@@ -10,7 +10,7 @@ tags:
   - "national"
   - "federal-agents"
   - "fourth-amendment"
-  - "qi-defeated"
+  - "qi-granted"
   - "qualified-immunity"
 cites:
   - "terry-v-ohio"

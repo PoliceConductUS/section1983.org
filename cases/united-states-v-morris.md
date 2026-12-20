@@ -9,7 +9,6 @@ tags:
   - "louisiana"
   - "mississippi"
   - "texas"
-  - "beaten-by-police"
   - "fifth-amendment"
   - "fourth-amendment"
   - "searched-illegally"

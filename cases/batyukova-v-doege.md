@@ -15,7 +15,7 @@ tags:
   - "fourth-amendment"
   - "not-resisting"
   - "police-shooting"
-  - "qi-defeated"
+  - "qi-granted"
   - "qualified-immunity"
 cites:
   - "graham-v-connor"

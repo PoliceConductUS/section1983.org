@@ -8,13 +8,11 @@ courtlistener: "https://www.courtlistener.com/opinion/107729/terry-v-ohio/"
 holding: "A police officer may briefly stop and pat down a person for weapons if the officer has reasonable, articulable suspicion that the person is engaged in criminal activity and may be armed and dangerous."
 tags:
   - "national"
-  - "beaten-by-police"
   - "fourth-amendment"
   - "held-too-long"
   - "landmark"
   - "reasonable-suspicion"
   - "stopped-for-no-reason"
-  - "wrongful-arrest"
 cites: []
 citedBy:
   - "tennessee-v-garner"

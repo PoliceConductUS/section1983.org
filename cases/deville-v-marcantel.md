@@ -22,6 +22,8 @@ tags:
   - "suing-the-city"
   - "traffic-stop"
   - "wrongful-arrest"
+  - "qi-defeated"
+  - "qi-granted"
 cites:
   - "graham-v-connor"
   - "atwater-v-city-of-lago-vista"

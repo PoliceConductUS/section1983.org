@@ -16,7 +16,7 @@ tags:
   - "mental-health-crisis"
   - "police-shooting"
   - "prisoner-case"
-  - "qi-defeated"
+  - "qi-granted"
   - "qualified-immunity"
   - "suing-the-city"
 cites:

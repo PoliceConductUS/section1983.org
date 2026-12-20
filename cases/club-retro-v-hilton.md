@@ -15,6 +15,7 @@ tags:
   - "wrongful-arrest"
   - "searched-illegally"
   - "qi-defeated"
+  - "qi-granted"
   - "qualified-immunity"
   - "survived-mtd"
 cites: []

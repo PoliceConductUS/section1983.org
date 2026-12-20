@@ -16,6 +16,7 @@ tags:
   - "qualified-immunity"
   - "section-1983"
   - "texas"
+  - "qi-granted"
 cites:
   - "monell-v-dep-t-of-soc-servs"
   - "graham-v-connor"

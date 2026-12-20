@@ -17,6 +17,7 @@ tags:
   - "prisoner-case"
   - "qualified-immunity"
   - "suing-the-city"
+  - "qi-defeated"
 cites:
   - "hale-v-townley"
 citedBy: []

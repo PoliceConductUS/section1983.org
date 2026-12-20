@@ -16,7 +16,7 @@ tags:
   - "case-dismissed"
   - "killed-by-police"
   - "police-shooting"
-  - "qi-defeated"
+  - "qi-granted"
   - "qualified-immunity"
   - "suing-the-city"
 cites:

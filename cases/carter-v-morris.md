@@ -5,28 +5,33 @@ court: "United States Court of Appeals for the Fourth Circuit"
 dateDecided: 1999-01-14
 docketNumber: "98-1020"
 courtlistener: "https://www.courtlistener.com/opinion/7075237/carter-v-morris/"
-holding: "Officers who burst into a home without warning, pointed guns at occupants' heads, and used excessive physical force during the execution of a search warrant violated the Fourth Amendment, and were not entitled to qualified immunity because the right to be free from excessive force during the execution of a warrant was clearly established."
+holding: "The Fourth Circuit upheld summary judgment for a city and its police chief in a suit over a home raid, an arrest, and a search. Evidence of unrelated police misconduct did not prove a city policy or custom that caused the plaintiff's own injuries, or deliberate indifference by the chief."
 tags:
   - "maryland"
   - "north-carolina"
   - "south-carolina"
   - "virginia"
   - "west-virginia"
+  - "suing-the-city"
+  - "wrongful-arrest"
   - "excessive-force"
   - "searched-illegally"
-  - "qi-defeated"
   - "fourth-amendment"
   - "section-1983"
   - "landmark"
-  - "survived-mtd"
+  - "summary-judgment"
+  - "case-dismissed"
 officers:
+  - name: "Chief T. Neal Morris"
   - name: "Unknown Officers"
 ---
 
-In _Carter v. Morris_, officers burst into a Virginia home without warning during the execution of a search warrant. According to the plaintiff's account, one officer put a gun to her ear while another pointed a weapon at her head. The occupants were subjected to excessive physical force despite posing no threat and not resisting. The plaintiff filed a § 1983 action alleging that the officers violated her Fourth Amendment rights through the use of excessive force during the warrant execution.
+In _Carter v. Morris_, Danville, Virginia police raided Pamela Carter's home in June 1994 with an arrest warrant for Corey Carter and a search warrant for his person. A witness had also picked Pamela Carter out of a photo lineup as a getaway driver. By her account, officers broke open the front door with a sledgehammer, burst into her bedroom without warning, put guns to her ear and mouth, and handcuffed her. She said they interrogated her at the station, taunted her with racial epithets, and had her sign papers that included consent to search her house. The witness later saw her in person and said she was not the woman he had seen. She was never charged.
 
-The Fourth Circuit, in a decision cited over 455 times, held that the officers were not entitled to qualified immunity. The court applied the _Graham v. Connor_ objective reasonableness standard and found that the level of force used—including pointing firearms at the heads of non-threatening, non-resisting occupants and using physical force without justification—was clearly excessive given the circumstances. The court emphasized that while officers executing a warrant may use reasonable force to secure the premises, the force must be proportional to any actual threat presented.
+Carter sued the City of Danville, Police Chief Neal Morris, and unknown officers under § 1983 and state law. The defendants won. The district court granted [summary judgment](/terms-and-concepts/summary-judgment) to the city and Morris and dismissed the claims against the individual officers. The Fourth Circuit affirmed. Carter's appeal did not argue the dismissal of the individual officers, so she gave up those claims. The court never decided whether the raid was constitutional or whether any officer had qualified immunity.
 
-The court also addressed the manner of entry, noting that bursting into a home without any warning raised additional Fourth Amendment concerns. The decision reinforced that the Fourth Amendment's protections are at their strongest in the home, and that officers cannot treat every warrant execution as a military-style raid regardless of the circumstances. The court found that the right to be free from this type of gratuitous force during a warrant execution was clearly established, denying the officers the protection of qualified immunity.
+A city is liable under [_Monell_](/cases/monell-v-dep-t-of-soc-servs) only when its own policy or custom causes the violation. The court assumed for argument that Carter's rights were violated and held that her evidence still failed. Most of it concerned past excessive force and ignored complaints, while the court saw her only plausible federal claims as unlawful arrest and unreasonable search and seizure. In a footnote, it said her excessive force claim, based on tight handcuffs and an officer pushing her legs, was too insubstantial. Only two other incidents were even arguably similar, and the court found neither showed a city policy or custom.
 
-For pro se litigants in Virginia and the Fourth Circuit, _Carter v. Morris_ is important authority for challenging excessive force during search warrant executions—a common scenario in § 1983 litigation. The case establishes that officers cannot point guns at people's heads, use physical force against non-resisting occupants, or enter without warning when there is no exigency justifying such tactics. If you experienced excessive force during a police search of your home, this case provides strong precedent for your claim.
+The claim against Chief Morris failed for similar reasons. [Supervisory liability](/terms-and-concepts/supervisory-liability) requires knowledge of the risk, deliberate indifference to it, and a causal link to your injury. Carter had one similar earlier incident that Morris knew or should have known about, and he had suspended that officer for three days without pay. Her state tort claims also failed: sovereign immunity protected the city, and no evidence showed that Morris took part in or authorized the raid or interrogation.
+
+If you are suing a city, _Carter v. Morris_ shows what the defense will attack. The court rejected "scattershot accusations of unrelated constitutional violations." Look for earlier incidents that match your own type of violation, happened before yours, and were known to city policymakers who let them continue. If your claim is for false arrest, collect false arrest complaints. Keep your claims against the individual officers alive too, and argue them on appeal, because a claim you leave out of your brief can be lost.

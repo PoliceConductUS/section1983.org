@@ -5,7 +5,7 @@ court: "United States Court of Appeals for the Tenth Circuit"
 dateDecided: 1998-05-01
 docketNumber: "96-4192"
 courtlistener: "https://www.courtlistener.com/opinion/156293/barney-v-pulsipher/"
-holding: "The Tenth Circuit established the framework for supervisory liability under § 1983, holding that a supervisor can be held personally liable when there is an affirmative link between the supervisor's conduct and the constitutional violation. The court articulated that liability requires the supervisor to have had actual or constructive knowledge of a risk of constitutional harm and to have failed to act to prevent it."
+holding: "The Tenth Circuit ruled for a Utah county, its sheriff, and its commissioners in a suit by two women sexually assaulted by a jailer. The women had no evidence of deliberate indifference, and their jail-conditions and equal protection claims also failed; the jailer was not part of the appeal."
 tags:
   - "colorado"
   - "kansas"
@@ -18,19 +18,37 @@ tags:
   - "landmark"
   - "fourteenth-amendment"
   - "qualified-immunity"
-  - "qi-defeated"
+  - "qi-granted"
+  - "prisoner-case"
+  - "sexual-assault"
+  - "eighth-amendment"
+  - "jail-conditions"
 officers:
-  - name: "Sheriff Gerald R. Pulsipher"
+  - name: "Jailer Gerald R. Pulsipher"
+  - name: "Sheriff Robert E. Limb"
 ---
 
 ## What This Case Is About
 
-Susan Barney and Kathy Christensen, two female inmates at the Box Elder County Jail in Utah, brought a § 1983 action against Sheriff Gerald R. Pulsipher, Box Elder County, and several county commissioners. The plaintiffs alleged that they were subjected to sexual assault and abuse while housed in the jail, and that Sheriff Pulsipher and the county officials knew about the risks of such abuse but failed to take action to prevent it. The case raised fundamental questions about when supervisors and municipalities can be held liable under § 1983 for the unconstitutional acts of their subordinates.
+Susan Barney and Kathy Christensen served separate 48-hour sentences at the Box Elder County Jail in Utah in 1993. Jailer Gerald Pulsipher, the only jailer on duty each time, took each woman to an unmonitored outdoor area and sexually assaulted her. He later pleaded guilty to forcible sexual abuse of Christensen. The charges involving Barney were dismissed as part of the plea deal.
+
+The women sued Pulsipher, the county, Sheriff Robert Limb, and three county commissioners under § 1983. They argued that the county hired, trained, and supervised Pulsipher poorly, that officials failed to protect them, that the cell conditions were inhumane, and that women were treated worse than men. The district court granted summary judgment to everyone except Pulsipher. The women appealed.
 
 ## What the Court Decided
 
-The Tenth Circuit issued a landmark decision on supervisory liability in § 1983 cases, establishing a clear framework that has been cited over 770 times. The court held that supervisory liability requires more than a theory of respondeat superior—the supervisor must have personal involvement in the constitutional violation. Specifically, the court articulated that a supervisor can be held liable when: (1) the supervisor had actual or constructive knowledge of a subordinate's misconduct; (2) the supervisor's response was inadequate given the known risk; and (3) there is an affirmative link between the supervisor's inaction and the constitutional injury. The court also addressed _Monell_ municipal liability, examining whether the county's policies or customs contributed to the constitutional violations.
+The Tenth Circuit affirmed. Barney and Christensen lost every claim on appeal. Their case against Pulsipher himself was still pending in the district court.
+
+- **County liability:** Under [_Monell_](/cases/monell-v-dep-t-of-soc-servs), a county is liable only for its own policies. The failure-to-train claim failed because there were no earlier incidents to put the county on notice, and Pulsipher had completed courses covering inmate rights and sexual harassment. The hiring claim failed because nothing in his background showed he was "highly likely to inflict" this injury. The court also rejected claims based on one-jailer shifts and missing policies.
+- **Failure to protect:** The assaults were serious enough to violate the Eighth Amendment. The sheriff and commissioners were not liable because there was no evidence they knew of a substantial risk and disregarded it. The jail's rule requiring a second officer did not prove that knowledge.
+- **Cell conditions:** The alleged filth, poor lighting, and poor ventilation fell short of an Eighth Amendment violation, in large part because each stay lasted only two days.
+- **Equal protection:** The women offered no evidence about how men serving similar sentences were treated.
+
+Because the women did not show that the sheriff or commissioners violated the Constitution, the court upheld [qualified immunity](/terms-and-concepts/qualified-immunity) for them without deciding whether the law was clearly established.
 
 ## Why This Case Matters for Pro Se Litigants
 
-Barney v. Pulsipher is one of the most important supervisory liability cases in the Tenth Circuit and is essential authority for anyone suing not just the officer who directly violated their rights, but also the officer's supervisors—sergeants, lieutenants, chiefs, and sheriffs—who knew about a pattern of misconduct and did nothing. In Utah and across the Tenth Circuit, this case provides the roadmap for proving that a supervisor's deliberate indifference to a known risk makes them personally liable under § 1983. For pro se litigants, this means documenting the chain of command, prior complaints, and evidence that supervisors knew about a problem and failed to act. This case turns passive neglect by leadership into actionable liability.
+The defense will cite _Barney v. Pulsipher_ when you sue a county, sheriff, or supervisor over something an employee did. It shows that even a criminal act by a jailer, admitted in a guilty plea, "without more, is not enough to impose liability on the County, or the Sheriff and the Commissioners."
+
+The case also explains two meanings of [deliberate indifference](/terms-and-concepts/deliberate-indifference). For an individual official in an Eighth Amendment case, you need to show that the official actually knew of the risk. For a city or county, the test is objective: the risk can be so obvious that officials should have known of it.
+
+Look for the evidence missing here: earlier complaints or assaults, warnings about the employee, discipline records, gaps in the training the employee received, and background facts pointing to this specific harm. The court said notice can usually be shown by a pattern of earlier misconduct. Without a pattern, you must show that the violation was a "highly predictable" or "plainly obvious" result of what the county did or failed to do.

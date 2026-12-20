@@ -22,6 +22,7 @@ tags:
   - "probable-cause"
   - "qualified-immunity"
   - "wrongful-arrest"
+  - "qi-defeated"
 cites:
   - "franks-v-delaware"
   - "ashcroft-v-al-kidd"

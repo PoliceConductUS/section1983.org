@@ -8,7 +8,6 @@ courtlistener: "https://www.courtlistener.com/opinion/218815/connick-v-thompson/
 holding: "A district attorney's office may not be held liable under § 1983 for failure to train prosecutors based on a single Brady violation — absent a pattern of similar violations, a single incident is generally insufficient to prove deliberate indifference."
 tags:
   - "national"
-  - "beaten-by-police"
   - "brady-violation"
   - "landmark"
   - "prisoner-case"

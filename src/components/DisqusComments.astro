@@ -13,13 +13,21 @@ const { pageUrl, disqusIdentifier } = Astro.props;
     this.page.url = pageUrl;
     this.page.identifier = disqusIdentifier;
   };
-  (function () {
-    const d = document,
-      s = d.createElement("script");
-    s.src = "https://section1983-org.disqus.com/embed.js";
-    s.setAttribute("data-timestamp", Date.now().toString());
-    (d.head || d.body).appendChild(s);
-  })();
+  // Disqus pulls in about 1 MB of scripts, so wait until the reader is close
+  // to the comments.
+  const thread = document.getElementById("disqus_thread");
+  const observer = new IntersectionObserver(
+    (entries) => {
+      if (!entries.some((entry) => entry.isIntersecting)) return;
+      observer.disconnect();
+      const s = document.createElement("script");
+      s.src = "https://section1983-org.disqus.com/embed.js";
+      s.setAttribute("data-timestamp", Date.now().toString());
+      document.head.appendChild(s);
+    },
+    { rootMargin: "600px" },
+  );
+  observer.observe(thread);
 </script>
 <noscript>
   Please enable JavaScript to view comments powered by Disqus.

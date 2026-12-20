@@ -8,15 +8,12 @@ courtlistener: "https://www.courtlistener.com/opinion/117817/heck-v-humphrey/"
 holding: "A § 1983 claim for damages is barred if success on that claim would necessarily imply the invalidity of an existing criminal conviction — the conviction must first be reversed or invalidated."
 tags:
   - "national"
-  - "beaten-by-police"
   - "case-dismissed"
   - "destroyed-evidence"
   - "landmark"
   - "lied-in-report"
-  - "plaintiff-won"
   - "prisoner-case"
   - "section-1983"
-  - "wrongful-arrest"
 cites: []
 citedBy:
   - "nieves-v-bartlett"

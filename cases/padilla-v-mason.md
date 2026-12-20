@@ -2,8 +2,8 @@
 title: "Padilla v. Mason"
 citation: "169 S.W.3d 493 (Tex. App. 2005)"
 court: "Texas Court of Appeals"
-dateDecided: 2005-06-23
-docketNumber: "08-03-00419-CV"
+dateDecided: 2005-07-28
+docketNumber: "08-03-00123-CV"
 holding: "DPS troopers were entitled to qualified immunity and official immunity where an officer used an arm bar technique during a pat-down search and the plaintiff resisted, even though the plaintiff suffered a broken arm."
 officers:
   - name: "Trooper Peter Mason"
@@ -11,7 +11,7 @@ officers:
 tags:
   - "beaten-by-police"
   - "federal-agents"
-  - "qi-defeated"
+  - "qi-granted"
   - "qualified-immunity"
   - "sovereign-immunity"
   - "texas"

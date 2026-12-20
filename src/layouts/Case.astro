@@ -1,5 +1,6 @@
 ---
 import Base from "./Base.astro";
+import { TOPICS } from "../lib/case-hubs";
 import { caseTitle } from "../lib/seo";
 import type { RelatedLink } from "../lib/related";
 import type { HubLink } from "../lib/case-hub-index";
@@ -50,6 +51,13 @@ for (const link of hubLinks) {
     hubHrefByTag.set(link.href.split("/")[3], link.href);
   }
 }
+for (const topic of TOPICS) {
+  for (const tag of topic.tags) {
+    if (!hubHrefByTag.has(tag)) {
+      hubHrefByTag.set(tag, `/cases/topic/${topic.slug}/`);
+    }
+  }
+}
 const topicLinks = hubLinks.filter((l) => l.kind === "topic");
 const circuitLink = hubLinks.find((l) => l.kind === "circuit");
 
@@ -60,63 +68,34 @@ const formattedDate = dateDecided.toLocaleDateString("en-US", {
   day: "numeric",
 });
 
-function shortenMetaDescription(text: string, maxLength = 155) {
-  const normalized = text.replace(/\s+/g, " ").trim();
-  if (normalized.length <= maxLength) return normalized;
-
-  const sentenceBreak = normalized.lastIndexOf(". ", maxLength);
-  if (sentenceBreak >= 90) {
-    return normalized.slice(0, sentenceBreak + 1);
-  }
-
-  const clauseBreaks = [
-    normalized.lastIndexOf("; ", maxLength),
-    normalized.lastIndexOf(", ", maxLength),
-    normalized.lastIndexOf(" — ", maxLength),
-  ].filter((index) => index >= 90);
-
-  const bestClauseBreak = Math.max(-1, ...clauseBreaks);
-  if (bestClauseBreak >= 90) {
-    return `${normalized.slice(0, bestClauseBreak).trim()}.`;
-  }
-
-  const wordBreak = normalized.lastIndexOf(" ", maxLength - 1);
-  if (wordBreak >= 90) {
-    return `${normalized.slice(0, wordBreak).trim()}...`;
-  }
-
-  return `${normalized.slice(0, maxLength - 3).trim()}...`;
-}
-
-const metaDescription = shortenMetaDescription(holding);
 const pageTitle = caseTitle(title, citation, court, tags);
+
+const institute = {
+  "@type": "Organization",
+  name: "Institute for Police Conduct, Inc.",
+  url: "https://policeconduct.org",
+};
 
 const structuredData = {
   "@context": "https://schema.org",
-  "@type": "LegalCase",
-  name: title,
+  "@type": "Article",
   headline: title,
-  description: metaDescription,
+  description: holding,
+  author: institute,
+  publisher: institute,
+  about: { "@type": "Thing", name: `${title}, ${citation}` },
+  isAccessibleForFree: true,
   url: canonicalUrl,
   mainEntityOfPage: canonicalUrl,
-  datePublished: dateDecided.toISOString(),
-  dateCreated: dateDecided.toISOString(),
   ...(updatedDate && { dateModified: updatedDate.toISOString() }),
-  identifier: citation,
-  sourceOrganization: {
-    "@type": "Organization",
-    name: court,
-  },
-  keywords: tags?.join(", "),
 };
 ---
 
 <Base
   title={pageTitle}
-  description={metaDescription}
+  description={holding}
   canonicalUrl={canonicalUrl}
   ogType="article"
-  ogImageAlt={title}
   structuredData={structuredData}
 >
   <slot name="breadcrumbs" />
@@ -219,7 +198,7 @@ const structuredData = {
         <div class="flex flex-wrap gap-2">
           {cites.map((slug) => (
             <a
-              href={`/cases/${slug}`}
+              href={`/cases/${slug}/`}
               class="text-sm chip-link bg-slate-100 hover:bg-gold hover:text-navy px-3 py-1 rounded transition-colors italic"
             >
               {caseTitles[slug]}
@@ -235,7 +214,7 @@ const structuredData = {
         <div class="flex flex-wrap gap-2">
           {citedBy.map((slug) => (
             <a
-              href={`/cases/${slug}`}
+              href={`/cases/${slug}/`}
               class="text-sm chip-link bg-slate-100 hover:bg-gold hover:text-navy px-3 py-1 rounded transition-colors italic"
             >
               {caseTitles[slug]}

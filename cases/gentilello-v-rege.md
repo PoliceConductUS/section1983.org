@@ -13,7 +13,7 @@ tags:
   - "due-process"
   - "fourteenth-amendment"
   - "how-to-plead"
-  - "qi-defeated"
+  - "qi-granted"
   - "qualified-immunity"
   - "retaliation"
   - "school-case"

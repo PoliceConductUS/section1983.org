@@ -3,7 +3,6 @@ import { getCollection, render } from "astro:content";
 import TermsAndConcepts from "../../layouts/TermsAndConcepts.astro";
 import Breadcrumbs from "../../components/Breadcrumbs.astro";
 import PrevNext from "../../components/PrevNext.astro";
-import { getContentUpdatedDate } from "../../lib/content-metadata";
 
 export async function getStaticPaths() {
   const entries = await getCollection("termsAndConcepts");
@@ -21,11 +20,6 @@ export async function getStaticPaths() {
 const { entry, prev, next } = Astro.props;
 const { Content } = await render(entry);
 const canonicalUrl = `https://www.section1983.org/terms-and-concepts/${entry.id}/`;
-const updatedDate = getContentUpdatedDate(
-  "termsAndConcepts",
-  entry.id,
-  entry.data.updatedDate,
-);
 const articles = await getCollection("articles", ({ data }) => !data.draft);
 const termText = [
   entry.data.title,
@@ -60,7 +54,7 @@ const relatedArticles = articles
   )
   .slice(0, 4)
   .map(({ article }) => ({
-    href: `/articles/${article.id}`,
+    href: `/articles/${article.id}/`,
     label: article.data.title,
     description: article.data.description,
   }));
@@ -72,7 +66,6 @@ const relatedArticles = articles
   description={entry.data.description}
   category={entry.data.category}
   canonicalUrl={canonicalUrl}
-  updatedDate={updatedDate}
   related={entry.data.related}
   relatedArticles={relatedArticles}
 >
@@ -80,7 +73,7 @@ const relatedArticles = articles
     slot="breadcrumbs"
     crumbs={[
       { label: "Home", href: "/" },
-      { label: "Terms and Concepts", href: "/terms-and-concepts" },
+      { label: "Terms and Concepts", href: "/terms-and-concepts/" },
       { label: entry.data.term },
     ]}
   />
@@ -89,12 +82,12 @@ const relatedArticles = articles
     slot="pagination"
     prev={
       prev
-        ? { href: `/terms-and-concepts/${prev.id}`, label: prev.data.term }
+        ? { href: `/terms-and-concepts/${prev.id}/`, label: prev.data.term }
         : null
     }
     next={
       next
-        ? { href: `/terms-and-concepts/${next.id}`, label: next.data.term }
+        ? { href: `/terms-and-concepts/${next.id}/`, label: next.data.term }
         : null
     }
   />

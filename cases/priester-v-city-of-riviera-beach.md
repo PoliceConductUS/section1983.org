@@ -17,6 +17,7 @@ tags:
   - "section-1983"
   - "landmark"
   - "plaintiff-won"
+  - "qualified-immunity"
 officers:
   - name: "Officer James Wheeler"
   - name: "Sergeant William Cushing"

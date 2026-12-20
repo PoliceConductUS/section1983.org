@@ -20,6 +20,7 @@ tags:
   - "held-too-long"
   - "landmark"
   - "qi-defeated"
+  - "qi-granted"
   - "qualified-immunity"
   - "wrongful-arrest"
 cites:

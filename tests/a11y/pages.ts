@@ -13,7 +13,7 @@ export const templatePages = [
   "/cases/",
   "/cases/adams-v-metiva/",
   "/cases/circuit/fifth/",
-  "/cases/state/alaska/",
+  "/cases/state/texas/",
   "/cases/topic/body-camera/",
   "/downloads/",
   "/get-involved/",

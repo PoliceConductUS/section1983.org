@@ -19,7 +19,7 @@ tags:
   - "fourth-amendment"
   - "landmark"
   - "police-shooting"
-  - "qi-defeated"
+  - "qi-granted"
   - "qualified-immunity"
 cites: []
 citedBy:

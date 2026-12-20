@@ -16,7 +16,7 @@ tags:
   - "fourteenth-amendment"
   - "police-shooting"
   - "prisoner-case"
-  - "qi-defeated"
+  - "qi-granted"
   - "qualified-immunity"
 cites: []
 citedBy: []

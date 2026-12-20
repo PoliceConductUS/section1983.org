@@ -33,7 +33,7 @@ const updatedDate = getContentUpdatedDate(
 const wordCount = article.body
   ? article.body.trim().split(/\s+/).filter(Boolean).length
   : undefined;
-const ogImage = `/og/articles/${article.id}.svg`;
+const ogImage = `/og/articles/${article.id}.png`;
 
 const articleText = [
   article.data.title,
@@ -100,7 +100,7 @@ const relatedTermsAndConcepts = selectRelatedEntries(
         b.score - a.score || a.entry.data.term.localeCompare(b.entry.data.term),
     ),
 ).map(({ entry }) => ({
-  href: `/terms-and-concepts/${entry.id}`,
+  href: `/terms-and-concepts/${entry.id}/`,
   label: entry.data.term,
   description: entry.data.description,
 }));
@@ -121,7 +121,7 @@ const relatedCases = selectRelatedEntries(
         a.entry.data.title.localeCompare(b.entry.data.title),
     ),
 ).map(({ entry }) => ({
-  href: `/cases/${entry.id}`,
+  href: `/cases/${entry.id}/`,
   label: entry.data.title,
   description: entry.data.holding,
 }));
@@ -140,7 +140,7 @@ const relatedProcess = selectRelatedEntries(
       (a, b) => a.entry.data.order - b.entry.data.order || b.score - a.score,
     ),
 ).map(({ entry }) => ({
-  href: `/process/${entry.id}`,
+  href: `/process/${entry.id}/`,
   label: `Step ${entry.data.order}: ${entry.data.title}`,
   description: entry.data.description,
 }));
@@ -164,7 +164,7 @@ const relatedProcess = selectRelatedEntries(
     slot="breadcrumbs"
     crumbs={[
       { label: "Home", href: "/" },
-      { label: "Articles", href: "/articles" },
+      { label: "Articles", href: "/articles/" },
       { label: article.data.title },
     ]}
   />
@@ -172,10 +172,10 @@ const relatedProcess = selectRelatedEntries(
   <PrevNext
     slot="pagination"
     prev={
-      prev ? { href: `/articles/${prev.id}`, label: prev.data.title } : null
+      prev ? { href: `/articles/${prev.id}/`, label: prev.data.title } : null
     }
     next={
-      next ? { href: `/articles/${next.id}`, label: next.data.title } : null
+      next ? { href: `/articles/${next.id}/`, label: next.data.title } : null
     }
   />
 </Article>

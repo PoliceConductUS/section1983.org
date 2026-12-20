@@ -22,6 +22,7 @@ tags:
   - "killed-by-police"
   - "mental-health-crisis"
   - "qi-defeated"
+  - "qi-granted"
   - "qualified-immunity"
   - "searched-illegally"
 cites:

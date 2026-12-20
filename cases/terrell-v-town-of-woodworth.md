@@ -4,45 +4,60 @@ citation: "No. 23-30510 (5th Cir. 2024)"
 court: "United States Court of Appeals for the Fifth Circuit"
 dateDecided: 2024-02-19
 docketNumber: "23-30510"
-holding: "Addressed qualified immunity and the use of force during a traffic stop, examining whether the officers' conduct was objectively reasonable under the Graham v. Connor framework and whether the right at issue was clearly established."
+holding: "Affirmed dismissal of every § 1983 claim after an officer shot a driver who grabbed a handgun and ran from a traffic stop. Both officers had qualified immunity because body-camera video showed the officer reasonably believed the driver was still armed, and the stop and search were lawful."
 tags:
   - "louisiana"
   - "mississippi"
   - "texas"
-  - "beaten-by-police"
+  - "body-camera"
+  - "deadly-force"
   - "fourth-amendment"
-  - "qi-defeated"
+  - "probable-cause"
+  - "qi-granted"
   - "qualified-immunity"
   - "traffic-stop"
 cites:
   - "graham-v-connor"
+  - "scott-v-harris"
+  - "tennessee-v-garner"
+  - "poole-v-city-of-shreveport"
 citedBy: []
 ---
 
 ## What This Case Is About
 
-This case involved a [§ 1983](/terms-and-concepts/section-1983) claim against officers from the Town of Woodworth arising from a traffic stop. The Fifth Circuit addressed whether the officers were entitled to [qualified immunity](/terms-and-concepts/qualified-immunity) for their use of force, applying the [Graham v. Connor](/cases/graham-v-connor) reasonableness framework and examining whether the constitutional right at issue was [clearly established](/terms-and-concepts/clearly-established-law).
+Quentin Terrell was shot twice in the back by a Woodworth, Louisiana officer during a traffic stop. He sued under [§ 1983](/terms-and-concepts/section-1983) for an unlawful stop and search, [excessive force](/terms-and-concepts/excessive-force), failure to intervene, and municipal liability. The district court dismissed his federal claims on a motion to dismiss, relying on police video. The Fifth Circuit affirmed in an unpublished opinion.
 
 ## The Facts
 
-Officers from the Town of Woodworth conducted a traffic stop that escalated into a use-of-force incident. The plaintiff alleged that the officers used [excessive force](/terms-and-concepts/excessive-force) during the encounter in violation of the [Fourth Amendment](/terms-and-concepts/fourth-amendment). The officers moved for summary judgment based on qualified immunity.
+Chief James Gonzales stopped Terrell for speeding, 47 or 48 mph in a 35 mph zone, and for swerving. Officer Lory Malone arrived as backup. Both officers said they smelled marijuana coming from the car, and Gonzales began a search after Terrell refused consent.
+
+When Malone reached to handcuff him, Terrell broke free, ran to the passenger side, took a handgun from the car, and ran toward the woods. Malone tackled him. Terrell got up and kept going while the officers yelled at him to drop the gun. Malone then shot him twice. Terrell survived.
+
+Terrell alleged that he had dropped the gun when he was tackled, so he was unarmed when he was shot. Malone's body camera had fallen off, and the shots were fired out of frame. Terrell also alleged that a later search of the car found no marijuana and that the district attorney declined to prosecute him.
 
 ## What the Court Decided
 
-The Fifth Circuit analyzed the case under the two-prong qualified immunity framework: (1) whether the plaintiff showed a constitutional violation, and (2) whether the right was clearly established at the time.
+**The video could be used on a motion to dismiss.** Terrell's complaint referred to the footage throughout and included still shots from it. That made the video part of the pleadings.
 
-Applying the Graham factors, the court assessed the severity of the suspected offense, the immediate threat posed by the suspect, and whether the suspect was actively resisting or fleeing. The court evaluated whether the officers' specific use of force was proportionate to the circumstances they faced, judged from the perspective of a reasonable officer on the scene rather than with hindsight.
+**Excessive force: Malone had [qualified immunity](/terms-and-concepts/qualified-immunity).** The court applied [_Scott v. Harris_](/cases/scott-v-harris) and rejected Terrell's account as contradicted by the video. Malone was shouting "drop the gun," and the video did not show the gun on the ground until more than five minutes after the shooting. Malone reasonably believed Terrell was still armed, so the shooting was objectively reasonable under [_Graham v. Connor_](/cases/graham-v-connor).
 
-The case reinforced the principle that the qualified immunity analysis must be conducted at the appropriate level of specificity—courts must identify precedent that clearly establishes the unconstitutionality of the specific conduct at issue, not merely the general proposition that excessive force is unlawful.
+**Warning before deadly force.** An officer must warn when it is feasible. The court held that a further warning was not feasible here.
+
+**Stop and search: lawful.** Speeding justified the stop. The smell of marijuana gave the officers [probable cause](/terms-and-concepts/probable-cause) to search, even though none was found.
+
+**Claims against the town: dismissed.** The [Monell](/terms-and-concepts/monell-liability) and failure-to-train claims fell with the Fourth Amendment claims. Terrell did not appeal the failure-to-intervene ruling.
 
 ## Why This Case Matters for Your § 1983 Case
 
-**Specificity matters in clearly established law.** It is not enough to cite the general principle that excessive force violates the Fourth Amendment. You must identify a prior case with sufficiently similar facts that would have put a reasonable officer on notice that the specific conduct was unlawful.
+**Your own complaint can bring the video in.** If you quote footage or paste in still shots, the court can watch the whole recording before you get discovery. Know what it shows first.
 
-**Traffic stops are fact-intensive.** The reasonableness of force during a traffic stop depends entirely on the specific circumstances: what the officer knew, how the suspect behaved, what threats existed, and how the situation evolved moment by moment.
+**A missing moment may not save your version.** The shooting itself was off camera. The court still found the video clear enough, because the seconds before it showed what Malone had reason to believe.
 
-**The officer's perspective controls.** Courts evaluate force from the perspective of a reasonable officer on the scene, making allowances for split-second decisions in tense, uncertain situations. Hindsight analysis is not permitted.
+**Plead what the officer knew.** Terrell said he had dropped the gun. The case turned on whether Malone had reason to know that. State the facts that put the officer on notice.
+
+**Claims you leave out of your appeal are gone.** Terrell did not challenge the failure-to-intervene dismissal, so the Fifth Circuit did not review it.
 
 ## Key Takeaway
 
-In excessive force claims arising from traffic stops, the devil is in the details. Qualified immunity analysis requires identifying prior precedent that clearly establishes the illegality of the specific type of force used under factually similar circumstances. General prohibitions against excessive force are not enough—you must show that existing law gave the officers "fair warning" that their particular conduct was unconstitutional.
+When police video is part of your complaint, the court can decide the case on that video at the motion-to-dismiss stage. To survive, plead facts showing what the officer saw and knew when the force was used.

@@ -17,7 +17,7 @@ tags:
   - "body-camera"
   - "fourth-amendment"
   - "killed-by-police"
-  - "qi-defeated"
+  - "qi-granted"
   - "qualified-immunity"
   - "traffic-stop"
   - "video-evidence"

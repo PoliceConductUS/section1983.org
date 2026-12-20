@@ -11,7 +11,6 @@ tags:
   - "louisiana"
   - "mississippi"
   - "texas"
-  - "beaten-by-police"
   - "federal-agents"
   - "fourth-amendment"
   - "probable-cause"
