@@ -1,5 +1,7 @@
 # section1983.org — Requirements
 
+> This file is background. [`USER-STORIES.md`](USER-STORIES.md) holds the current status and timing of each need. Where this file disagrees with it or with [`README-STYLE.md`](README-STYLE.md), this file loses.
+
 ## Purpose
 
 A free, static website (likely Astro) that helps pro se litigants navigate 42 U.S.C. § 1983 civil rights lawsuits against government actors. Not legal advice — a survival guide built by someone who lived it.
