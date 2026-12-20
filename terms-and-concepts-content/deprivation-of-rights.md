@@ -59,6 +59,6 @@ Use the [plausibility pleading](/terms-and-concepts/plausibility-pleading) stand
 
 ## Key Cases
 
-- [Monroe v. Pape, 365 U.S. 167 (1961)](https://www.courtlistener.com/opinion/106290/monroe-v-pape/) — Established that § 1983 provides a federal remedy for constitutional violations by state actors
-- [Baker v. McCollan, 443 U.S. 137 (1979)](https://www.courtlistener.com/opinion/110112/baker-v-mccollan/) — § 1983 is not a general tort statute; you must show an actual constitutional deprivation
-- [Daniels v. Williams, 474 U.S. 327 (1986)](https://www.courtlistener.com/opinion/111601/daniels-v-williams/) — Mere negligence does not constitute a "deprivation" under § 1983
+- [Monroe v. Pape, 365 U.S. 167 (1961)](/cases/monroe-v-pape) — Established that § 1983 provides a federal remedy for constitutional violations by state actors
+- [Baker v. McCollan, 443 U.S. 137 (1979)](/cases/baker-v-mccollan) — § 1983 is not a general tort statute; you must show an actual constitutional deprivation
+- [Daniels v. Williams, 474 U.S. 327 (1986)](https://www.courtlistener.com/c/U.S./474/327/) — Mere negligence does not constitute a "deprivation" under § 1983

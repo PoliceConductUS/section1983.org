@@ -27,7 +27,8 @@ tags:
 cites:
   - "graham-v-connor"
   - "turner-v-driver"
-citedBy: []
+citedBy:
+  - "bailey-v-ramos"
 ---
 
 ## What This Case Is About

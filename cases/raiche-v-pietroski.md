@@ -4,7 +4,7 @@ citation: "623 F.3d 30 (1st Cir. 2010)"
 court: "United States Court of Appeals for the First Circuit"
 dateDecided: 2010-10-25
 docketNumber: "09-1910"
-courtlistener: "https://www.courtlistener.com/opinion/177847/raiche-v-pietroski/"
+courtlistener: "https://www.courtlistener.com/c/F.3d/623/30/"
 holding: "The First Circuit upheld a jury verdict and denied qualified immunity to an officer who tackled a compliant motorcyclist off his stopped bike. The jury awarded $2,500 for excessive force but ruled for the officer on the claims that he arrested without probable cause."
 tags:
   - "maine"
@@ -23,6 +23,7 @@ tags:
   - "qualified-immunity"
 officers:
   - name: "Officer Jamie Pietroski"
+citedBy: []
 ---
 
 ## What Happened

@@ -4,7 +4,7 @@ citation: "365 U.S. 167 (1961)"
 court: "U.S. Supreme Court"
 dateDecided: 1961-02-20
 docketNumber: "39"
-courtlistener: "https://www.courtlistener.com/opinion/106390/monroe-v-pape/"
+courtlistener: "https://www.courtlistener.com/c/U.S./365/167/"
 holding: "Section 1983 reaches police officers who misuse state authority even when their actions violate state law, and plaintiffs do not have to exhaust state remedies before suing in federal court."
 tags:
   - "national"
@@ -12,8 +12,17 @@ tags:
   - "section-1983"
   - "under-color-of-law"
   - "wrongful-arrest"
+  - "searched-illegally"
+  - "plaintiff-won"
 cites: []
-citedBy: []
+citedBy:
+  - "baxter-v-bracey"
+  - "city-of-newport-v-fact-concerts-inc"
+  - "malley-v-briggs"
+  - "monell-v-dep-t-of-soc-servs"
+  - "owen-v-city-of-independence"
+  - "pierson-v-ray"
+  - "will-v-michigan-department-of-state-police"
 ---
 
 ## What Happened
@@ -26,11 +35,11 @@ At that point, one of the big questions was whether Section 1983 even covered of
 
 ## What the Court Decided
 
-The Supreme Court said Section 1983 does cover officers who misuse power they have only because they are clothed with state authority.
+The Supreme Court reversed the dismissal of the claims against the officers. It said Section 1983 does cover officers who misuse power they have only because they are clothed with state authority.
 
 The Court also said you do not have to try state-law remedies first before bringing a federal civil-rights case.
 
-The Court did hold that cities were not suable under Section 1983 at that time, a part of the decision later overruled by [_Monell v. Department of Social Services_](/cases/monell-v-dep-t-of-soc-servs).
+The Court upheld the dismissal of the City of Chicago. It held that cities were not suable under Section 1983, a part of the decision later overruled by [_Monell v. Department of Social Services_](/cases/monell-v-dep-t-of-soc-servs).
 
 ## What It Means in Practice
 

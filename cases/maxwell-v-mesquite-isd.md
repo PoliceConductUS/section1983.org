@@ -14,6 +14,8 @@ tags:
   - "texas"
 cites:
   - "monell-v-dep-t-of-soc-servs"
+  - "piotrowski-v-city-of-houston"
+  - "webster-v-city-of-houston"
   - "ashcroft-v-iqbal"
   - "bell-atlantic-corp-v-twombly"
 citedBy: []
@@ -34,6 +36,8 @@ First, the complaint inadequately connected the termination to a district policy
 Second, the complaint described the posts as political or race-related without giving enough of their content to show that they addressed a matter of public concern. The court needed facts about the speech to evaluate that part of the retaliation claim. See pages 9–11.
 
 The court granted dismissal with leave to amend by October 11, 2021. That order gave Maxwell an opportunity to file a new complaint addressing those gaps. See page 12.
+
+Maxwell filed a second amended complaint. On July 1, 2022, the court dismissed it with prejudice because it still failed to plead an official policy, which ended the case in the district court.
 
 ## What the Judge and Defense Will Examine
 

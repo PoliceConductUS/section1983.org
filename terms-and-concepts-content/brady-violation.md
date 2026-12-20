@@ -27,7 +27,7 @@ But there's a brutal catch: the prosecutor who suppressed the evidence is likely
 
 ## The Connick Problem
 
-[Connick v. Thompson, 563 U.S. 51 (2011)](https://www.courtlistener.com/opinion/209802/connick-v-thompson/) held that a single Brady violation cannot establish [Monell](/terms-and-concepts/monell-liability) failure-to-train liability against a DA's office. Thompson spent 14 years on death row because prosecutors hid blood evidence. He won $14 million at trial. The Supreme Court reversed 5-4.
+[Connick v. Thompson, 563 U.S. 51 (2011)](/cases/connick-v-thompson) held that a single Brady violation cannot establish [Monell](/terms-and-concepts/monell-liability) failure-to-train liability against a DA's office. Thompson spent 14 years on death row because prosecutors hid blood evidence. He won $14 million at trial. The Supreme Court reversed 5-4.
 
 ## Key Cases
 
@@ -35,4 +35,4 @@ But there's a brutal catch: the prosecutor who suppressed the evidence is likely
 - [_Giglio v. United States_](/cases/giglio-v-united-states) — Extended Brady to impeachment evidence
 - [_Strickler v. Greene_](/cases/strickler-v-greene) — Three-part Brady test
 - [_Kyles v. Whitley_](/cases/kyles-v-whitley) — Cumulative materiality and the duty to learn of police-held favorable evidence
-- [Connick v. Thompson, 563 U.S. 51 (2011)](https://www.courtlistener.com/opinion/209802/connick-v-thompson/) — Single Brady violation insufficient for Monell
+- [Connick v. Thompson, 563 U.S. 51 (2011)](/cases/connick-v-thompson) — Single Brady violation insufficient for Monell

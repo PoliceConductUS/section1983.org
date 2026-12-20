@@ -11,7 +11,8 @@ tags:
   - "fifth-amendment"
 cites:
   - "miranda-v-arizona"
-citedBy: []
+citedBy:
+  - "united-states-v-lugo"
 ---
 
 ## What Happened

@@ -23,9 +23,9 @@ The [Eleventh Amendment](/terms-and-concepts/eleventh-amendment) enshrines this 
 
 Sovereign immunity has a major impact:
 
-- **States are not "persons" under § 1983.** The Supreme Court held in [Will v. Michigan Dept. of State Police, 491 U.S. 58 (1989)](https://www.courtlistener.com/opinion/112271/will-v-michigan-dept-of-state-police/) that a state and its agencies cannot be sued for damages under § 1983.
+- **States are not "persons" under § 1983.** The Supreme Court held in [Will v. Michigan Dept. of State Police, 491 U.S. 58 (1989)](/cases/will-v-michigan-department-of-state-police) that a state and its agencies cannot be sued for damages under § 1983.
 - **State officials sued in their [official capacity](/terms-and-concepts/official-capacity)** are really suits against the state itself, so they are also barred for damages.
-- **Cities and counties are NOT protected.** Municipal governments are "persons" under § 1983 and can be sued. See [Monell v. Department of Social Services, 436 U.S. 658 (1978)](https://www.courtlistener.com/opinion/109881/monell-v-new-york-city-dept-of-social-servs/).
+- **Cities and counties are NOT protected.** Municipal governments are "persons" under § 1983 and can be sued. See [Monell v. Department of Social Services, 436 U.S. 658 (1978)](/cases/monell-v-dep-t-of-soc-servs).
 
 ## The Workarounds
 
@@ -37,7 +37,7 @@ You cannot sue a state for damages under § 1983, but you have options:
 
 ## Congress and Sovereign Immunity
 
-Congress can override sovereign immunity in limited circumstances by using its power under the Fourteenth Amendment. However, the Supreme Court held that § 1983 itself does **not** abrogate state sovereign immunity. [Quern v. Jordan, 440 U.S. 332 (1979)](https://www.courtlistener.com/opinion/110052/quern-v-jordan/).
+Congress can override sovereign immunity in limited circumstances by using its power under the Fourteenth Amendment. However, the Supreme Court held that § 1983 itself does **not** abrogate state sovereign immunity. [Quern v. Jordan, 440 U.S. 332 (1979)](https://www.courtlistener.com/c/U.S./440/332/).
 
 ## Practical Tips
 

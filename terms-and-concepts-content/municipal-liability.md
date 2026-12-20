@@ -46,17 +46,17 @@ When the municipality's failure to train or supervise its employees amounts to [
 
 **Example**: A city never trains officers on when force is permitted, despite repeated excessive force incidents.
 
-**Proof**: Show (a) the training was inadequate, (b) the inadequacy was obvious and likely to result in violations, and (c) the inadequacy actually caused the violation. [City of Canton v. Harris, 489 U.S. 378 (1989)](https://www.courtlistener.com/opinion/112212/city-of-canton-v-harris/).
+**Proof**: Show (a) the training was inadequate, (b) the inadequacy was obvious and likely to result in violations, and (c) the inadequacy actually caused the violation. [City of Canton v. Harris, 489 U.S. 378 (1989)](/cases/city-of-canton-v-harris).
 
 ## Why Sue the City?
 
 - **Money**: Individual officers may be judgment-proof. Cities have insurance and tax revenue.
-- **No qualified immunity**: Municipalities cannot assert [qualified immunity](/terms-and-concepts/qualified-immunity). [Owen v. City of Independence, 445 U.S. 622 (1980)](https://www.courtlistener.com/opinion/110238/owen-v-city-of-independence/).
+- **No qualified immunity**: Municipalities cannot assert [qualified immunity](/terms-and-concepts/qualified-immunity). [Owen v. City of Independence, 445 U.S. 622 (1980)](/cases/owen-v-city-of-independence).
 - **Systemic change**: Municipal liability is the path to policy reforms, consent decrees, and institutional accountability.
 
 ## Key Cases
 
-- [Monell v. Dep't of Social Services, 436 U.S. 658 (1978)](https://www.courtlistener.com/opinion/109881/monell-v-department-of-social-services/) — Municipal liability framework
-- [City of Canton v. Harris, 489 U.S. 378 (1989)](https://www.courtlistener.com/opinion/112212/city-of-canton-v-harris/) — Failure to train
-- [Owen v. City of Independence, 445 U.S. 622 (1980)](https://www.courtlistener.com/opinion/110238/owen-v-city-of-independence/) — No QI for municipalities
-- [Board of County Commissioners v. Brown, 520 U.S. 397 (1997)](https://www.courtlistener.com/opinion/118184/board-of-county-commrs-of-bryan-cty-v-brown/) — Single hiring decision standard
+- [Monell v. Dep't of Social Services, 436 U.S. 658 (1978)](/cases/monell-v-dep-t-of-soc-servs) — Municipal liability framework
+- [City of Canton v. Harris, 489 U.S. 378 (1989)](/cases/city-of-canton-v-harris) — Failure to train
+- [Owen v. City of Independence, 445 U.S. 622 (1980)](/cases/owen-v-city-of-independence) — No QI for municipalities
+- [Board of County Commissioners v. Brown, 520 U.S. 397 (1997)](/cases/bd-of-comm-rs-of-bryan-cnty-v-brown-brown) — Single hiring decision standard

@@ -12,21 +12,21 @@ related:
 
 A Bivens action allows individuals to sue **federal** officials for constitutional violations. It's the judicially created counterpart to [§ 1983](/terms-and-concepts/section-1983), which only covers **state** actors.
 
-Named after [Bivens v. Six Unknown Named Agents, 403 U.S. 388 (1971)](https://www.courtlistener.com/opinion/108372/bivens-v-six-unknown-named-agents-of-federal-bureau-of-narcotics/), where the Supreme Court recognized an implied cause of action for a Fourth Amendment violation by federal narcotics agents.
+Named after [Bivens v. Six Unknown Named Agents, 403 U.S. 388 (1971)](https://www.courtlistener.com/c/U.S./403/388/), where the Supreme Court recognized an implied cause of action for a Fourth Amendment violation by federal narcotics agents.
 
 ## Why It Matters Less Than You'd Think
 
 The Supreme Court has recognized Bivens claims in exactly **three contexts**:
 
 1. **Fourth Amendment** — unreasonable search and seizure (Bivens itself, 1971)
-2. **Fifth Amendment** — gender discrimination in employment ([Davis v. Passman, 442 U.S. 228 (1979)](https://www.courtlistener.com/opinion/110100/davis-v-passman/))
-3. **Eighth Amendment** — inadequate medical care for a prisoner ([Carlson v. Green, 446 U.S. 14 (1980)](https://www.courtlistener.com/opinion/110282/carlson-v-green/))
+2. **Fifth Amendment** — gender discrimination in employment ([Davis v. Passman, 442 U.S. 228 (1979)](https://www.courtlistener.com/c/U.S./442/228/))
+3. **Eighth Amendment** — inadequate medical care for a prisoner ([Carlson v. Green, 446 U.S. 14 (1980)](https://www.courtlistener.com/c/U.S./446/14/))
 
 Since 1980, the Court has **refused to extend Bivens to any new context**. Every single attempt has been rejected. The Court has made clear it considers Bivens a "disfavored" judicial activity.
 
 ## The Ziglar Framework
 
-[Ziglar v. Abbasi, 582 U.S. 120 (2017)](https://www.courtlistener.com/opinion/8429442/ziglar-v-abbasi/) effectively froze Bivens. The Court created a two-step test:
+[Ziglar v. Abbasi, 582 U.S. 120 (2017)](/cases/ziglar-v-abbasi) effectively froze Bivens. The Court created a two-step test:
 
 1. Is this a "new context" — meaning it differs in any meaningful way from the three recognized Bivens scenarios?
 2. If yes, are there "special factors counseling hesitation" against extending Bivens?
@@ -46,6 +46,6 @@ Justice Thomas's concurrence in Ziglar questioned whether Bivens should exist at
 
 ## Key Cases
 
-- [Bivens v. Six Unknown Named Agents, 403 U.S. 388 (1971)](https://www.courtlistener.com/opinion/108372/bivens-v-six-unknown-named-agents-of-federal-bureau-of-narcotics/) — Created the implied cause of action
-- [Ziglar v. Abbasi, 582 U.S. 120 (2017)](https://www.courtlistener.com/opinion/8429442/ziglar-v-abbasi/) — Effectively froze Bivens expansion
-- [Egbert v. Boule, 596 U.S. 482 (2022)](https://www.courtlistener.com/opinion/8580429/egbert-v-boule/) — Further narrowed Bivens; no claim for First Amendment retaliation or Fourth Amendment excessive force by border agent
+- [Bivens v. Six Unknown Named Agents, 403 U.S. 388 (1971)](https://www.courtlistener.com/c/U.S./403/388/) — Created the implied cause of action
+- [Ziglar v. Abbasi, 582 U.S. 120 (2017)](/cases/ziglar-v-abbasi) — Effectively froze Bivens expansion
+- [Egbert v. Boule, 596 U.S. 482 (2022)](https://www.courtlistener.com/c/U.S./596/482/) — Further narrowed Bivens; no claim for First Amendment retaliation or Fourth Amendment excessive force by border agent

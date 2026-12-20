@@ -14,8 +14,11 @@ tags:
   - "probable-cause"
   - "reasonable-suspicion"
   - "traffic-stop"
-cites: []
+cites:
+  - "tennessee-v-garner"
 citedBy:
+  - "atwater-v-city-of-lago-vista"
+  - "devenpeck-v-alford"
   - "united-states-v-lopez-moreno"
 ---
 
@@ -41,7 +44,7 @@ The Court held that the Fourth Amendment's "reasonableness" requirement is satis
 
 The Court rejected the proposed "reasonable officer" test—whether a reasonable officer would have made the stop for the stated reason—as an impractical, subjective inquiry disguised as an objective one. The Court noted that such a test would make Fourth Amendment protections vary from place to place and time to time, depending on local law enforcement practices.
 
-The Court acknowledged the legitimate concern that traffic stops could be used as a tool for racial profiling, but held that the remedy for intentionally discriminatory enforcement is the Equal Protection Clause, not the Fourth Amendment.
+The Court agreed that the Constitution prohibits selective enforcement of the law based on race, but said the basis for challenging intentionally discriminatory enforcement is the Equal Protection Clause, not the Fourth Amendment.
 
 The Court also rejected the argument that the balancing of interests inherent in Fourth Amendment analysis should weigh against enforcement of minor traffic laws by plainclothes officers in unmarked vehicles. Where probable cause exists, the Court found it unnecessary to engage in balancing unless the search or seizure was conducted in an "extraordinary manner, unusually harmful to an individual's privacy or even physical interests"—and a traffic stop out of uniform did not qualify.
 
@@ -53,8 +56,8 @@ The Court also rejected the argument that the balancing of interests inherent in
 
 **Racial profiling claims go through the Equal Protection Clause.** If you believe you were stopped because of your race, the Fourth Amendment is not your avenue. Instead, you must bring an Equal Protection claim under the Fourteenth Amendment, which requires showing intentional discrimination—a significantly harder standard.
 
-**Virtually every driver can be stopped.** The Court implicitly recognized that traffic regulations are so comprehensive that "total compliance . . . is nearly impossible." This means officers can find a legal basis to stop virtually anyone, which makes the Fourth Amendment a weak tool for challenging traffic-stop-initiated encounters.
+**Virtually every driver can be stopped.** Whren and Brown argued that traffic regulations are so detailed that "total compliance with traffic and safety rules is nearly impossible." The Court answered that it knew of no principle that would let it decide when a code of law becomes too expansive to enforce. This means officers can find a legal basis to stop virtually anyone, which makes the Fourth Amendment a weak tool for challenging traffic-stop-initiated encounters.
 
 ## Key Takeaway
 
-Whren v. United States holds that any traffic stop supported by probable cause to believe a traffic violation occurred is constitutional under the Fourth Amendment, regardless of the officer's true motivation. For § 1983 plaintiffs, this means that challenging a traffic stop requires showing that no objective traffic violation existed—not that the officer had improper motives. The decision effectively removed the Fourth Amendment as a tool for combating pretextual stops, directing such claims instead to the Equal Protection Clause.
+Whren v. United States holds that any traffic stop supported by probable cause to believe a traffic violation occurred is constitutional under the Fourth Amendment, regardless of the officer's true motivation. For § 1983 plaintiffs, this means that challenging a traffic stop requires showing that the officer lacked probable cause to believe a traffic violation occurred. Improper motive is not enough. The decision effectively removed the Fourth Amendment as a tool for combating pretextual stops, directing such claims instead to the Equal Protection Clause.

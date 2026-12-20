@@ -4,41 +4,49 @@ citation: "14 F.3d 1061 (5th Cir. 1994)"
 court: "United States Court of Appeals for the Fifth Circuit"
 dateDecided: 1994-02-25
 docketNumber: "93-1328"
-holding: "Affirmed dismissal of securities fraud class action for failure to adequately plead scienter and for failure to plead fraud with sufficient particularity under Rule 9(b), establishing important Fifth Circuit standards for pleading requirements in complex litigation."
-tags: []
-cites:
-  - "bell-atlantic-corp-v-twombly"
+holding: "A securities fraud complaint was dismissed because it lacked specific facts showing the defendants knew their statements were false or misleading."
+tags:
+  - "texas"
+  - "case-dismissed"
+  - "how-to-plead"
+cites: []
 citedBy: []
 ---
 
 ## What This Case Is About
 
-Tuchman v. DSC Communications Corp. is a securities fraud case, not a [§ 1983](/terms-and-concepts/section-1983) civil rights case. However, it is significant in civil rights litigation because it established important Fifth Circuit standards regarding pleading requirements—specifically, the level of factual specificity required to survive a motion to dismiss. These standards are frequently applied when courts evaluate the sufficiency of § 1983 complaints, particularly regarding [municipal liability](/terms-and-concepts/monell-liability) and conspiracy claims that must be pled with particularity.
+Shareholders sued DSC Communications Corporation and its executives for securities fraud after its software was involved in major telephone outages. The Fifth Circuit affirmed dismissal because the complaint did not plead facts showing that the defendants knew their statements were false. This is a securities case, but it states two pleading rules that reach further. Any complaint needs "specific facts, not mere conclusory allegations," and a fraud claim needs more detail still under Federal Rule of Civil Procedure 9(b).
 
 ## The Facts
 
-DSC Communications Corporation was a publicly held telecommunications company that designed and manufactured advanced telephone switching systems used by major Bell telephone companies. In March 1991, DSC shipped upgraded software for its MegaHub Signal Transfer Point to its Bell customers. After installation, a series of catastrophic telephone network failures occurred—in Los Angeles, the District of Columbia, Maryland, Virginia, West Virginia, and western Pennsylvania—all involving the newly installed DSC software.
+DSC made telephone switching systems used by five of the seven regional Bell companies. In March 1991 it shipped upgraded software to those customers. That June and July, networks using the new software failed in Los Angeles, the San Francisco area, the District of Columbia, Maryland, Virginia, West Virginia, and western Pennsylvania. A DSC vice president told Congress that the company's equipment had contributed to the outages and that shipping the upgrade without DSC's usual 13-week test had been a mistake.
 
-Shareholders brought a class action securities fraud suit alleging that DSC and its officers had made false and misleading statements about the company's products and financial condition, artificially inflating the stock price. The complaint alleged that the defendants knew or should have known about software defects before shipping the product.
+One day after that testimony ended, shareholder Bruce Tuchman filed a class action. The combined complaint said DSC had misled investors about its quality, market position, and finances. It relied heavily on the contrast between the company president's statement of a "total commitment to quality" and the later testimony to Congress. Most of it was pleaded on [information and belief](/terms-and-concepts/information-and-belief).
 
-The district court dismissed the complaint without prejudice, finding that the plaintiffs failed to adequately allege scienter (the intent to deceive) and failed to plead fraud with sufficient particularity as required by Federal Rule of Civil Procedure 9(b).
+The district court dismissed without prejudice on two grounds: the complaint did not adequately allege scienter, meaning an intent to deceive or severe recklessness, and it did not plead fraud with particularity.
 
 ## What the Court Decided
 
-The Fifth Circuit affirmed the dismissal. The court held that the plaintiffs' complaint was insufficient on two independent grounds.
+The Fifth Circuit affirmed.
 
-First, the complaint failed to adequately allege scienter. The court explained that in securities fraud cases, a plaintiff must plead specific facts giving rise to a strong inference that the defendant acted with the required state of mind. Generalized allegations that the defendants "knew or should have known" about problems were insufficient. The court required plaintiffs to identify specific statements, explain why they were false when made, and provide particularized facts showing the defendants' knowledge of the falsity.
+**General pleading.** The court accepts well-pleaded facts as true. It does not accept conclusory allegations or unwarranted deductions of fact.
 
-Second, the complaint failed to plead fraud with the particularity required by Rule 9(b). The court emphasized that Rule 9(b) requires plaintiffs to specify the "who, what, when, where, and how" of the alleged fraud—the specific statements claimed to be fraudulent, the identity of the speaker, when and where the statements were made, and in what way they were misleading.
+**Fraud under Rule 9(b).** A fraud claim must give the "time, place, and contents of the false representations," the identity of the person who made them, and what that person gained.
+
+**State of mind.** Rule 9(b) lets a plaintiff allege intent or knowledge generally, but the plaintiff must still "set forth specific facts that support an inference of fraud." A plaintiff can do that with facts showing a motive, or with circumstances indicating conscious behavior. If the motive is not apparent, the circumstances must be correspondingly stronger.
+
+The complaint fell short. Executives' wish to keep their jobs and pay was not enough to show motive. Placing two statements side by side did not show that the speaker knew the first was false when he made it. Corporate mismanagement alone is not securities fraud.
 
 ## Why This Case Matters for Your § 1983 Case
 
-**Pleading specificity applies beyond securities cases.** The Fifth Circuit's emphasis on particularized pleading has been applied in § 1983 cases, particularly when plaintiffs allege conspiracy, fraud, or fabrication of evidence. Courts routinely cite Tuchman's standards when evaluating whether a civil rights complaint contains sufficient factual detail.
+**Give facts that show what the officer knew.** If your claim depends on a lie, such as a false statement in a warrant affidavit or report, identify the statement, who made it, when, and why it was false. Then add facts showing the officer knew it was false at that moment, such as what the officer had just seen on video or been told by a witness.
 
-**"Who, what, when, where, and how" matters.** When alleging that officers conspired to violate your rights, fabricated evidence, or that a municipality maintained an unconstitutional policy, your complaint must identify specific actors, specific actions, specific times, and specific causal connections. Conclusory allegations will not survive a motion to dismiss.
+**Contradictions alone may fall short.** Two conflicting statements raise a question. Explain which one was false and how you know the speaker knew it.
 
-**Rule 9(b) heightened pleading applies to fraud-based claims.** If your § 1983 claim includes allegations of fraud or fabrication—such as officers fabricating probable cause affidavits or falsifying reports—courts may apply the heightened pleading standard of Rule 9(b) in addition to the general plausibility standard of [Twombly](/cases/bell-atlantic-corp-v-twombly) and Iqbal.
+**Information and belief has limits.** You may plead that way when the facts are in the other side's hands. State the facts that make your belief reasonable. The court warned that this allowance is no license to speculate.
+
+**Know which standard applies.** Rule 9(b) covers fraud and mistake. [§ 1983](/terms-and-concepts/section-1983) claims that do not rest on fraud are judged under the [plausibility standard](/terms-and-concepts/plausibility-pleading) the Supreme Court later adopted in [_Twombly_](/cases/bell-atlantic-corp-v-twombly) and [_Iqbal_](/cases/ashcroft-v-iqbal).
 
 ## Key Takeaway
 
-Tuchman v. DSC Communications Corp. reinforces that courts demand factual specificity in complaints, especially when fraud or intentional misconduct is alleged. For § 1983 plaintiffs, the lesson is clear: your complaint must go beyond conclusory statements and provide specific facts about who did what, when, where, and how it violated your constitutional rights. General allegations of misconduct, even if they describe serious wrongdoing, will not survive a motion to dismiss.
+Saying that a defendant lied or knew better is a conclusion. Plead the specific statement, the facts that made it false, and the facts showing the speaker knew it at the time.

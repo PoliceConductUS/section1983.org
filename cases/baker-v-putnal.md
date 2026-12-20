@@ -4,66 +4,78 @@ citation: "75 F.3d 190 (5th Cir. 1996)"
 court: "United States Court of Appeals for the Fifth Circuit"
 dateDecided: 1996-02-15
 docketNumber: "94-60790"
-holding: "Summary judgment was improperly granted on an excessive force claim where genuine issues of material fact existed regarding whether a police officer's shooting of an unarmed man was objectively reasonable under the Fourth Amendment."
+holding: "A fatal police shooting claim must go to trial because witnesses disputed whether the man held a gun or made any threat before the officer fired. The Fifth Circuit affirmed judgment for the police chiefs and the City of Galveston."
 officers:
-  - name: "Officer Michael Putnal"
+  - name: "Sergeant Michael Putnal"
+  - name: "Chief Freddie Poor"
+  - name: "Chief Dale P. Rogers"
 tags:
   - "louisiana"
   - "mississippi"
   - "texas"
   - "beaten-by-police"
   - "fourth-amendment"
+  - "killed-by-police"
+  - "plaintiff-won"
   - "police-shooting"
   - "qualified-immunity"
   - "qi-defeated"
+  - "qi-granted"
   - "suing-the-city"
   - "summary-judgment"
 cites:
-  - "graham-v-connor"
-  - "tennessee-v-garner"
-citedBy: []
+  - "anderson-v-creighton"
+  - "malley-v-briggs"
+  - "leatherman-v-tarrant-cnty"
+  - "monell-v-dep-t-of-soc-servs"
+  - "city-of-canton-v-harris"
+  - "benavides-v-county-of-wilson"
+citedBy:
+  - "cole-v-carson"
+  - "collins-v-bauer"
+  - "huong-v-city-of-port-arthur"
 ---
 
 ## What This Case Is About
 
-During a large spring-break gathering at a Galveston beach, Sergeant Michael Putnal shot and killed Wendell Baker, Jr., who was sitting in the passenger seat of a parked truck. Putnal claimed he perceived a threat; Baker's family maintained Baker was unarmed and made no threatening movement. The Fifth Circuit found genuine issues of material fact on the [excessive force](/terms-and-concepts/excessive-force) claim and reversed summary judgment on that issue while affirming the remainder of the district court's judgment.
+During a large spring-break gathering at a Galveston beach, Sergeant Michael Putnal shot and killed Wendell Baker, Jr., who was sitting in the passenger seat of a parked truck. Putnal said Baker loaded a pistol and leveled it at him. Three witnesses swore that Baker did nothing threatening. The Fifth Circuit reversed judgment for Putnal on the [excessive force](/terms-and-concepts/excessive-force) claim and sent it back for trial. It affirmed judgment for the police chiefs and the City.
 
 ## The Facts
 
 On March 14, 1992, Sergeant Michael Putnal of the City of Galveston Police Department was on duty at R.A. Apffel Park, where a large crowd had gathered to celebrate spring recess. Fighting broke out, and two witnesses told Putnal that someone had entered the crowd with a pistol-gripped shotgun.
 
-Minutes later, officers heard gunfire that sent the crowd running. Two people grabbed Putnal and pointed toward a red car, saying it contained the shooters. As Putnal approached the area, he saw Wendell Baker, Jr., and another man sitting in a truck parked on the beach. Baker was in the passenger seat. As Putnal neared the truck, Baker turned in Putnal's direction. Putnal shot and killed him.
+Minutes later, officers heard gunfire that sent the crowd running. Two people grabbed Putnal and pointed toward a red car, saying it contained the shooters. As Putnal approached the car, he saw Baker and another man sitting in a truck parked on the beach. As Putnal neared the truck, Baker turned in his direction. Putnal shot and killed him. Police later recovered a .380 caliber pistol from under the passenger seat.
 
-After the shooting, police recovered a Browning automatic .380 caliber pistol under the passenger seat of the truck. However, it was disputed whether Baker had reached for the weapon, displayed it, or was even aware of its presence.
+The two sides gave opposite accounts of the seconds before the shooting:
 
-Baker's parents and the next friend of his minor son filed suit under [§ 1983](/terms-and-concepts/section-1983), alleging that Putnal used [excessive force](/terms-and-concepts/excessive-force) in violation of the Fourth Amendment, that Putnal's superiors failed to provide adequate training and supervision, and that the City's [failure to train](/terms-and-concepts/failure-to-train) proximately caused the constitutional violations.
+- **Putnal** said Baker was holding a semi-automatic pistol, loaded it, and leveled it at him.
+- **Three witnesses** swore that Baker took no threatening action. Their affidavits suggested he may barely have had a chance to see Putnal before Putnal fired.
+- **The medical examiner** found four gunshot wounds: the left arm, the right upper back, the left flank, and the left temple. The court said the wounds indicated that Baker was not facing Putnal when he was shot.
+
+Baker's parents and his minor son, through a next friend, sued Putnal, the City, and two police officials under [§ 1983](/terms-and-concepts/section-1983).
 
 ## What the Court Decided
 
-The Fifth Circuit treated the district court's order as a grant of summary judgment (since the court had considered evidence outside the pleadings) and applied the appropriate standard of review.
+**The dismissal was really a summary judgment.** The trial judge granted a motion to dismiss but relied on Putnal's affidavit and other evidence outside the complaint. The Fifth Circuit held that this was error and reviewed the order as a [summary judgment](/terms-and-concepts/summary-judgment).
 
-**On the excessive force claim against Putnal**, the court reversed. Applying [_Graham v. Connor_](/cases/graham-v-connor) and [_Tennessee v. Garner_](/cases/tennessee-v-garner), the court found genuine issues of material fact that precluded summary judgment:
+**The claim against Putnal goes to trial.** The court found material fact disputes about whether Baker held or pointed the pistol, and whether Putnal ordered him to freeze or drop it first. Confusion on the beach and Baker's "mere motion to turn and face" Putnal were not enough to justify the shooting as a matter of law. The number and location of the wounds raised "a serious question as to the reasonableness" of Putnal's conduct. The court therefore reversed the judgment for Putnal, who had claimed [qualified immunity](/terms-and-concepts/qualified-immunity), on the Fourth Amendment and Fourteenth Amendment due process claims.
 
-- Whether Baker made any threatening movement or gesture toward Putnal
-- Whether Putnal could have reasonably perceived Baker as the person with the shotgun or as a shooter
-- Whether the use of [deadly force](/terms-and-concepts/deadly-force) was objectively reasonable given the totality of the circumstances
+**The Eighth Amendment and equal protection claims failed.** The Eighth Amendment protects people who have been convicted, and the family offered nothing to support an equal protection claim.
 
-The court emphasized that on summary judgment, all facts must be viewed in the light most favorable to the nonmoving party (Baker's family). Under that view, an unarmed man was sitting in a parked truck and merely turned his head before being shot—a scenario that could support a finding of excessive force.
+**The chiefs and the City won.** Chief Freddie Poor and Dale Rogers, who was then a captain, kept qualified immunity on the training and supervision claims. The family's main evidence was an expert affidavit that the court called "more aspersion than evidence." It offered unsupported conclusions and no proof of [deliberate indifference](/terms-and-concepts/deliberate-indifference). The [failure-to-train](/terms-and-concepts/failure-to-train) claim against the City rested on the same affidavit and failed for the same reason.
 
-**On the failure-to-train and supervisory liability claims**, the court affirmed dismissal. The family did not present sufficient evidence of a pattern of similar violations or [deliberate indifference](/terms-and-concepts/deliberate-indifference) in training to establish [municipal liability](/terms-and-concepts/municipal-liability).
-
-**On qualified immunity**, the court held that [qualified immunity](/terms-and-concepts/qualified-immunity) did not shield Putnal at the summary judgment stage because the factual disputes went to the core of the reasonableness inquiry. If Baker made no threatening movement and was unarmed, then the use of deadly force would violate [clearly established](/terms-and-concepts/clearly-established-law) Fourth Amendment law under _Garner_ and _Graham_.
+**Family members had standing.** People who may recover under Texas's wrongful death statute, including parents and children, may sue under § 1983 for their own injuries when a relative is killed in violation of the Constitution.
 
 ## Why This Case Matters for Your § 1983 Case
 
-**Deadly force requires justification.** Under _[Tennessee v. Garner](/cases/tennessee-v-garner)_, an officer may use deadly force only when the officer has probable cause to believe the suspect poses a significant threat of death or serious physical injury. When the facts are disputed—particularly whether the suspect was armed or made a threatening movement—summary judgment is inappropriate.
+**Get sworn statements from witnesses.** Three affidavits contradicting the officer's story created the fact dispute that saved this claim.
 
-**Factual disputes defeat summary judgment.** This case illustrates that when reasonable minds could differ about what happened—did the victim reach for a weapon or merely turn his head?—the case must go to a jury. Qualified immunity does not resolve factual disputes.
+**Use the medical evidence.** The entry points and number of gunshot wounds undercut the officer's claim that Baker was facing him. Get the autopsy report, medical records, and photographs.
 
-**The "view from the officer's perspective" has limits.** While courts evaluate force from the perspective of a reasonable officer on scene, that perspective must be grounded in the actual facts, not the officer's post-hoc characterization. When the plaintiff's evidence contradicts the officer's account, the plaintiff's version controls at summary judgment.
+**Watch for a judge who credits the officer's affidavit on a motion to dismiss.** On that motion, the judge must accept your well-pleaded facts as true. If the judge relies on evidence outside the pleadings, the order is reviewed as a summary judgment, and the evidence must be viewed in the light most favorable to you.
 
-**Training and supervision claims require more.** A single incident of deadly force, standing alone, is generally insufficient to establish [failure to train](/terms-and-concepts/failure-to-train) or [supervisory liability](/terms-and-concepts/supervisory-liability). Plaintiffs need evidence of a pattern or of deliberate indifference in training.
+**Give your expert facts to work with.** An expert who states only conclusions will not prove a training claim. You need evidence of what the training lacked, what the policymakers knew, and how that caused the injury.
 
 ## Key Takeaway
 
-When an officer shoots and kills a person, and the facts about whether the victim posed a genuine threat are genuinely disputed, the case must go to a jury—qualified immunity cannot resolve the dispute at summary judgment. The use of deadly force against an unarmed person who made no threatening movement violates clearly established Fourth Amendment law, but establishing municipal liability for the shooting requires evidence beyond the single incident.
+When an officer says he shot someone who pointed a gun, sworn witness testimony and physical evidence that contradict him can send the case to trial. Claims against supervisors and the city need their own proof.

@@ -11,21 +11,22 @@ tags:
   - "jail-suicide"
   - "section-1983"
   - "qi-granted"
-cites: []
+cites:
+  - "ashcroft-v-al-kidd"
 citedBy: []
 ---
 
 ## What Happened
 
-An inmate committed suicide shortly after entering a Delaware correctional facility. His estate sued under [§ 1983](/terms-and-concepts/section-1983), arguing that state officials had failed to use constitutionally adequate suicide-screening procedures.
+Christopher Barkes hanged himself the morning after he was booked into a Delaware correctional facility. A contractor's nurse had screened him for suicide risk and ordered no special precautions. His wife and children sued under [§ 1983](/terms-and-concepts/section-1983). They argued that the state corrections commissioner and the warden had failed to supervise the contractor that did the screening.
 
-The lower court denied qualified immunity to some defendants.
+The district court denied qualified immunity to both officials at summary judgment, and the Third Circuit affirmed.
 
 ## What the Court Decided
 
-The Supreme Court reversed.
+The Supreme Court reversed in an unsigned opinion.
 
-The Court held that, even assuming the Constitution required some protection against inmate suicide, there was no clearly established law recognizing the specific right the plaintiff asserted: a right to proper implementation of adequate suicide-prevention protocols.
+The Court held that, even if the screening had the shortcomings the family alleged, no clearly established law in November 2004 recognized the right the Third Circuit relied on: a right to proper implementation of adequate suicide-prevention protocols.
 
 Because the law was not clearly established at that level of specificity, the officials got [qualified immunity](/terms-and-concepts/qualified-immunity).
 

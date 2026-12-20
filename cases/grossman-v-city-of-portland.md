@@ -4,7 +4,7 @@ citation: "33 F.3d 1200 (9th Cir. 1994)"
 court: "United States Court of Appeals for the Ninth Circuit"
 dateDecided: 1994-09-06
 docketNumber: "92-35492"
-courtlistener: "https://www.courtlistener.com/opinion/677134/charles-m-grossman-md-v-city-of-portland-a-public-body-and-todd/"
+courtlistener: "https://www.courtlistener.com/c/F.3d/33/1200/"
 holding: "The Ninth Circuit struck down a Portland ordinance requiring permits for park demonstrations and held that a protester arrested under it could recover damages from the city. The arresting officer had qualified immunity for enforcing it."
 tags:
   - "alaska"
@@ -26,6 +26,7 @@ tags:
   - "wrongful-arrest"
 officers:
   - name: "Officer Todd Davis"
+citedBy: []
 ---
 
 ## What This Case Is About

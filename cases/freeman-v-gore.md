@@ -4,9 +4,11 @@ citation: "483 F.3d 404 (5th Cir. 2007)"
 court: "United States Court of Appeals for the Fifth Circuit"
 dateDecided: 2007-04-02
 docketNumber: "05-41684"
-holding: "Deputies were not entitled to qualified immunity on an unlawful arrest claim where they arrested a bystander mother without probable cause at her own home while attempting to serve a felony warrant on her son, but were entitled to qualified immunity on the excessive force claim."
+holding: "Deputies who arrested a mother who refused a warrantless home search get no qualified immunity for the arrest, but her excessive force claim fails. The deputies had a warrant only for her son, who lived next door."
 officers:
   - name: "Deputy Jason Gore"
+  - name: "Deputy Jeff Bragg"
+  - name: "Deputy Brian Allison"
 tags:
   - "louisiana"
   - "mississippi"
@@ -19,36 +21,55 @@ tags:
   - "qualified-immunity"
   - "wrongful-arrest"
 cites:
-  - "graham-v-connor"
-citedBy: []
+  - "anderson-v-creighton"
+  - "devenpeck-v-alford"
+  - "glenn-v-city-of-tyler"
+citedBy:
+  - "childers-v-iglesias"
+  - "curran-v-aleshire"
+  - "ratliff-v-aransas-county"
+  - "stephenson-v-mcclelland"
+  - "turner-v-driver"
+  - "westfall-v-luna"
 ---
 
 ## What This Case Is About
 
-Linda Freeman was at home when Smith County deputies came to serve a felony arrest warrant on her son, Kevin. When Kevin wasn't there, the deputies interacted with Freeman, who came out of her house yelling at them. The encounter escalated, and the deputies arrested Freeman. She sued under [§ 1983](/terms-and-concepts/section-1983) for [unlawful arrest](/terms-and-concepts/false-arrest) and [excessive force](/terms-and-concepts/excessive-force). The Fifth Circuit split the baby: the deputies were not entitled to [qualified immunity](/terms-and-concepts/qualified-immunity) on the unlawful arrest claim but were immune on the excessive force claim.
+Linda Freeman was at home when Smith County deputies came to serve a felony arrest warrant on her son, Kevin. Kevin lived in a mobile home next door. The deputies asked to search Freeman's own house, she refused without a warrant, and they arrested her. She sued under [§ 1983](/terms-and-concepts/section-1983) for [unlawful arrest](/terms-and-concepts/false-arrest) and [excessive force](/terms-and-concepts/excessive-force). The Fifth Circuit split the result: the deputies were denied [qualified immunity](/terms-and-concepts/qualified-immunity) on the unlawful arrest claim but won summary judgment on the excessive force claim.
 
 ## The Facts
 
-On October 4, 2004, Deputies Jason Gore, Jeff Bragg, and Brian Allison of the Smith County Sheriff's Department went to serve a felony arrest warrant on Kevin Freeman at his mobile home at 16449 County Road 15. Nobody answered. The deputies called a phone number on file for Kevin; the phone rang inside the mobile home, but Kevin's sister Sheila answered from the house next door — their mother Linda Freeman's home at 16447 County Road 15.
+On October 4, 2004, Deputies Jason Gore, Jeff Bragg, and Brian Allison of the Smith County Sheriff's Department went to serve a felony arrest warrant on Kevin Freeman at his mobile home at 16449 County Road 15. Nobody answered. The deputies called a phone number on file for Kevin; the phone rang inside the mobile home, and Kevin's sister Sheila answered from the house next door — their mother Linda Freeman's home at 16447 County Road 15.
 
 The deputies noticed wires and cables running between the two residences. Sheila explained she answered Kevin's cordless phone, which could pick up calls next door. She told them Kevin wasn't home.
 
-While Deputy Gore spoke with Sheila, Linda Freeman emerged from her house and began yelling at the deputies. The situation escalated from there. The deputies arrested Freeman, though the specific details of what provoked the arrest and what force was used were disputed.
+While Deputy Gore spoke with Sheila, Linda Freeman emerged from her house and began yelling at the deputies. They asked to search her home for Kevin. She said deputies had trashed her house in an earlier search and that they needed a search warrant for her address.
+
+Gore told Freeman he could arrest her if she did not allow the search. She said they would just have to arrest her. Gore told her to put her hands behind her back, and Allison handcuffed her and put her in his patrol car. Freeman said the deputies twisted her arms, "jerked her all over the carport," bruised her wrists and arms with tight handcuffs, and left her in the car without air conditioning for 30 to 45 minutes.
+
+Gore called his superiors and said he had arrested Freeman for Hindering Apprehension. They told him he could not search the house without a warrant, and one told him he could not arrest her. He then released her.
 
 ## What the Court Decided
 
-The Fifth Circuit affirmed the district court's denial of summary judgment on the unlawful arrest claim. The court found genuine issues of material fact about whether the deputies had [probable cause](/terms-and-concepts/probable-cause) to arrest Freeman. Yelling at police officers is generally protected by the [First Amendment](/terms-and-concepts/first-amendment-retaliation), and verbal hostility toward officers — without more — does not establish probable cause for arrest. The deputies failed to show that Freeman's conduct constituted a criminal offense justifying arrest.
+The Fifth Circuit affirmed the district court's denial of summary judgment on the unlawful arrest claim. Viewing the facts in Freeman's favor, the court rejected each defense:
 
-However, the court reversed on the [excessive force](/terms-and-concepts/excessive-force) claim, finding that the deputies were entitled to qualified immunity. The force used during the arrest, viewed in the light most favorable to Freeman, did not constitute a clearly established constitutional violation under the circumstances.
+- **Detention or arrest**: Handcuffing Freeman and putting her in a patrol car after threatening arrest was an arrest, which required [probable cause](/terms-and-concepts/probable-cause).
+- **Kevin's warrant**: The warrant to arrest Kevin at his address gave the deputies no authority to search Freeman's home or detain her there.
+- **Interference with Public Duties**: The Texas statute exempts interference that consists of speech only. Freeman yelled and argued, and nothing showed that she physically obstructed the deputies. She also could not interfere with lawful authority by objecting to a search the deputies had no right to make.
+- **Hindering Apprehension**: Refusing consent to a warrantless search cannot itself supply probable cause.
+
+The court concluded that no reasonable officer could have believed there was probable cause to arrest her.
+
+The court reversed on the [excessive force](/terms-and-concepts/excessive-force) claim. Even accepting Freeman's account, the claim failed. Minor bruising from tight handcuffs does not support an excessive force claim, and leaving her in the car for 30 to 45 minutes was not excessive force. The court analyzed force separately from the arrest: an unlawful arrest does not automatically make the force used excessive.
 
 ## Why This Case Matters for Your § 1983 Case
 
-_Freeman v. Gore_ is significant for several reasons. First, it reinforces that police officers cannot arrest bystanders simply for being verbally hostile or uncooperative during a warrant service. Yelling at officers is not, by itself, a crime. If you were arrested for "mouthing off" to police, this case supports your [false arrest](/terms-and-concepts/false-arrest) claim.
+_Freeman v. Gore_ is significant for several reasons. First, it holds that refusing a warrantless search of your home cannot justify your arrest. It also holds that arguing with officers falls within the speech exception to the Texas interference statute. If you were arrested for "mouthing off" to police, this case supports your [false arrest](/terms-and-concepts/false-arrest) claim.
 
-Second, the case illustrates the Fourth Amendment's application to encounters at a person's own home. The deputies were at Freeman's house to find someone else. Freeman's rights in her own home carry special weight under the [Fourth Amendment](/terms-and-concepts/fourth-amendment).
+Second, the case illustrates the Fourth Amendment's application to encounters at a person's own home. The deputies were at Freeman's house to find someone else. Under the [Fourth Amendment](/terms-and-concepts/fourth-amendment), a warrant to arrest one person does not authorize a search of someone else's home.
 
 Third, the split outcome — no immunity on unlawful arrest, immunity on excessive force — shows that qualified immunity is analyzed claim by claim, not globally. You can win on one theory and lose on another in the same case.
 
 ## Key Takeaway
 
-Police officers cannot arrest you simply for yelling at them or being uncooperative during an encounter at your own home. Verbal hostility toward police, without evidence of a criminal offense, does not establish [probable cause](/terms-and-concepts/probable-cause). If you were arrested under circumstances like these — as a bystander during a warrant service who expressed anger or displeasure — you likely have a viable [false arrest](/terms-and-concepts/false-arrest) claim under § 1983.
+Police officers cannot arrest you for refusing to let them search your home without a warrant, even if you yell while refusing. Speech alone under the Texas interference statute does not establish [probable cause](/terms-and-concepts/probable-cause). If you were arrested under circumstances like these — because you refused a warrantless search or argued with officers — this case supports a [false arrest](/terms-and-concepts/false-arrest) claim under § 1983.

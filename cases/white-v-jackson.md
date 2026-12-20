@@ -4,7 +4,7 @@ citation: "865 F.3d 1064 (8th Cir. 2017)"
 court: "United States Court of Appeals for the Eighth Circuit"
 dateDecided: 2017-08-01
 docketNumber: "16-3897"
-courtlistener: "https://www.courtlistener.com/opinion/4414209/tracey-white-v-thomas-jackson/"
+courtlistener: "https://www.courtlistener.com/c/F.3d/865/1064/"
 holding: "Four officers lost qualified immunity on claims they beat, pepper-sprayed, and held a man's head underwater during the 2014 Ferguson unrest. The Eighth Circuit revived his related failure-to-train claim but upheld immunity on the plaintiffs' arrest claims and on nonlethal projectiles fired at him."
 tags:
   - "arkansas"
@@ -29,6 +29,7 @@ tags:
 officers:
   - name: "Chief Thomas Jackson"
   - name: "Officer Justin Cosma"
+citedBy: []
 ---
 
 ## What Happened

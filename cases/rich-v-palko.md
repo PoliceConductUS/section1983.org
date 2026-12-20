@@ -4,54 +4,66 @@ citation: "920 F.3d 288 (5th Cir. 2019)"
 court: "United States Court of Appeals for the Fifth Circuit"
 dateDecided: 2019-04-03
 docketNumber: "18-40415"
-holding: "Officers were entitled to qualified immunity when they used force to transport an incapacitated person with severe mental disabilities to a psychiatric facility, where the person's caretaker had called 911 requesting police assistance with the transport."
+holding: "Officers had qualified immunity for detaining a mentally ill man and forcing him to the floor, handcuffed, after he spat at them in a hospital. His head hit a cabinet. No clearly established law barred the force, and the detention was lawful."
 officers:
   - name: "Detective Michael Palko"
-  - name: "Sergeant Agan"
+  - name: "Officer Keith Duane Hudgens"
 tags:
   - "louisiana"
   - "mississippi"
   - "texas"
   - "beaten-by-police"
+  - "case-dismissed"
+  - "excessive-force"
   - "fourteenth-amendment"
   - "fourth-amendment"
   - "mental-health-crisis"
   - "qi-granted"
   - "qualified-immunity"
-cites: []
-citedBy: []
+  - "summary-judgment"
+  - "video-evidence"
+cites:
+  - "ashcroft-v-al-kidd"
+  - "malley-v-briggs"
+  - "pearson-v-callahan"
+  - "scott-v-harris"
+citedBy:
+  - "tamborello-v-town-of-highland-park"
 ---
 
 ## What This Case Is About
 
-_Rich v. Palko_ addresses the use of force against persons with severe mental disabilities during police-assisted mental health transports. The Fifth Circuit reversed the denial of [qualified immunity](/terms-and-concepts/qualified-immunity), finding that officers who responded to a 911 call requesting help transporting a mentally incapacitated person to a psychiatric hospital acted reasonably under the circumstances.
+Two McKinney, Texas police officers took a mentally ill man from his group home to a psychiatric hospital at his caretakers' request. At the hospital, after he spat at them, they forced him toward the floor while he was handcuffed. His head hit a file cabinet, leaving a five-inch gash. The Fifth Circuit reversed the denial of [qualified immunity](/terms-and-concepts/qualified-immunity) and ended the claims against both officers.
 
 ## The Facts
 
-Gavrila Dupuis-Mays sustained a brain injury as an infant and has cerebral palsy, mental retardation, bi-polar disorder, depression, ADHD, and epilepsy. He lived in a group home in McKinney, Texas. On July 10, 2015, he was released from a psychiatric facility after inpatient evaluation for depressed ideation.
+Gavrila Dupuis-Mays had a brain injury from infancy, cerebral palsy, an intellectual disability, bipolar disorder, depression, ADHD, and epilepsy. He lived in a group home. On July 10, 2015, he was released from an inpatient psychiatric evaluation.
 
-Between July 10 and 11, McKinney Police were called to the group home four times because Dupuis-Mays kept trying to run away. The final call came at 2:01 a.m. on July 11, from his caseworker, Rhonda Holley. She told the 911 operator that Dupuis-Mays needed inpatient care because he was "in a psychotic phase, where he is verbally and physically aggressive towards staff." Holley confirmed he had not hit anyone but was "covered in feces and refusing to bathe." She had called Green Oaks Hospital first, and they recommended calling 911.
+Police were called to the home four times on July 10 and 11 because he kept trying to run away. At 2:01 a.m. on July 11, his caseworker called 911 and asked police to take him to Green Oaks Hospital. She said he was "in a psychotic phase, where he is verbally and physically aggressive towards staff." She confirmed that he had not hit anyone that night. Staff said they did not feel safe driving him and that his psychiatrist and the hospital had told them to bring him in.
 
-Officers Michael Palko and Keith Hudgens responded. A group home caretaker explained that Dupuis-Mays was increasingly psychotic and that staff did not feel safe transporting him. The officers entered his room, where he was lying in bed covered in feces. They attempted to get him to stand and cooperate with transport. When Dupuis-Mays did not cooperate, the officers used physical force to restrain and transport him. Jeri Rich, his adoptive mother, sued the officers under [§ 1983](/terms-and-concepts/section-1983).
+Officers Michael Palko and Keith Hudgens talked with him at length and persuaded him to shower and change. They then handcuffed him and drove him to the hospital without incident.
+
+In the waiting room, Dupuis-Mays spat toward Palko's face. The officers held his head between his legs for about five minutes. Later, in a small triage room, he spat toward Palko and then directly at his face. Palko put both hands on his head and moved him from the chair toward the floor while Hudgens held his shoulder and cuffed hands. His foot apparently caught on a cabinet, he twisted, and his head fell into another cabinet. Video showed that Palko's hand was off his head at that moment. The officers helped him up and used no more force.
+
+Hudgens's report did not match the video, and he later corrected it. Jeri Rich, who adopted Dupuis-Mays, sued under [§ 1983](/terms-and-concepts/section-1983) on his behalf for unlawful detention, excessive force, and false reporting.
 
 ## What the Court Decided
 
-The Fifth Circuit reversed the district court's denial of summary judgment and rendered judgment dismissing the case with prejudice.
+**The detention was lawful.** Officers need [probable cause](/terms-and-concepts/probable-cause) to seize a mentally ill person. Texas law lets an officer detain someone without a warrant when the person's mental illness creates a substantial risk of serious harm and there is no time to get a warrant. The officers could rely on credible statements from the group home staff and on what they saw. A suicide threat was unnecessary.
 
-**Seizure analysis**: The court first considered whether Dupuis-Mays was "seized" within the meaning of the [Fourth Amendment](/terms-and-concepts/fourth-amendment). Because the officers were called to transport him to a psychiatric facility — not to arrest him — the encounter had characteristics of both a seizure and a community caretaking function.
+**No clearly established law barred the force.** The court went straight to the second part of the qualified immunity test and did not decide whether the force was excessive. The cases Rich cited involved deadly force, repeated strikes, tackles, and slamming a subdued person into a car window. None addressed moving an agitated person who kept spitting at officers to the floor.
 
-**Objectively reasonable force**: Even assuming a Fourth Amendment seizure occurred, the court found the officers' actions objectively reasonable. They responded to a 911 call from a professional caretaker requesting police help. The person they encountered was in a psychotic state, covered in feces, and had been trying to run away repeatedly. The staff felt unsafe transporting him. The officers used the force necessary to accomplish the transport that the caretaker had requested.
+**The false-report claim failed.** Rich identified no case recognizing a constitutional right to be free from mistakes in a police report written after the event.
 
-**No clearly established violation**: The court held that no [clearly established law](/terms-and-concepts/clearly-established-law) put the officers on notice that their specific conduct was unconstitutional. There was no prior case with sufficiently similar facts — officers responding to a caretaker's request to help transport a severely mentally disabled person in psychotic crisis — to establish the contours of the right.
+The court reversed and entered judgment dismissing the claims against the officers with prejudice. The City of McKinney, which was also sued, was not part of the appeal.
 
 ## Why This Case Matters for Your § 1983 Case
 
-- **Police-assisted mental health transports have unique legal dynamics**: When officers are called _by caretakers_ to help transport someone to a psychiatric facility, courts give significant deference to the officers' use of force.
-- **The "clearly established" requirement is strict**: Even if force seems excessive in hindsight, [qualified immunity](/terms-and-concepts/qualified-immunity) protects officers unless a prior case with very similar facts established that their specific conduct was unlawful.
-- **Who called 911 matters**: When the person requesting police assistance is a professional caretaker or medical staff — rather than a stranger or adversary — officers receive more deference for following their guidance.
-- **Persons with mental disabilities deserve protection**: While this case favored the officers, it highlights the ongoing problem of police interactions with mentally ill individuals. Advocacy for crisis intervention teams (CIT) and mental health response alternatives may prevent these encounters.
-- **Challenge the characterization of events**: If officers claim they were performing a community caretaking function, challenge whether their conduct was truly non-adversarial or whether it devolved into a forcible seizure requiring full Fourth Amendment scrutiny.
+- **Find cases that match the force and the resistance.** The defense will describe what the person was doing right before the force. Here it was repeated spitting. Look for precedent from before the incident with similar behavior and similar force.
+- **Separate each claim.** The court analyzed the detention, the force, and the report one at a time. You need a violation and clearly established law for each.
+- **Expect caretaker statements to support a mental health detention.** If staff or family called police, get the 911 recording and body camera audio. What the officers were told can decide the detention claim.
+- **Compare reports with video.** An inaccurate report can damage an officer's credibility. Under this decision, it needs a link to another constitutional violation to support a claim.
 
 ## Key Takeaway
 
-When officers respond to a professional caretaker's 911 request for help transporting a severely mentally disabled person to a psychiatric facility and use force to accomplish that transport, [qualified immunity](/terms-and-concepts/qualified-immunity) will likely protect them — particularly when no prior case with closely matching facts has established that such conduct violates the [Fourth Amendment](/terms-and-concepts/fourth-amendment).
+The officers won the force claim because no earlier case clearly established that their conduct was unlawful. The court never ruled that the force was constitutional. If you bring an [excessive force](/terms-and-concepts/excessive-force) claim from a mental health call, bring cases with closely similar facts.

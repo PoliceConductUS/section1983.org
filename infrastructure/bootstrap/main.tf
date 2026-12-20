@@ -651,6 +651,14 @@ resource "aws_cloudfront_function" "index_rewrite" {
   code    = <<-EOF
 var CANONICAL_HOST = '${local.include_www ? local.www_domain : var.domain_name}';
 
+// Case pages that were renamed, or merged into the page for the same case.
+var MOVED_PAGES = {
+  '/cases/livingston-v-texas/': '/cases/hodge-v-engleman/',
+  '/cases/spiller-v-harris-cnty-texas/': '/cases/spiller-v-harris-county/',
+  '/cases/tamborello/': '/cases/tamborello-v-town-of-highland-park/',
+  '/cases/vanderbrook-v-unitrin-preferred-ins-co-in-re-katrina-canal-breaches-litig/': '/cases/in-re-katrina-canal-breaches-litig/'
+};
+
 function redirect(location) {
   return {
     statusCode: 301,
@@ -694,6 +702,8 @@ function handler(event) {
   if (canonicalUri !== '/' && !canonicalUri.endsWith('/') && !lastSegment.includes('.')) {
     canonicalUri += '/';
   }
+
+  canonicalUri = MOVED_PAGES[canonicalUri] || canonicalUri;
 
   if (host !== CANONICAL_HOST || canonicalUri !== uri) {
     return redirect('https://' + CANONICAL_HOST + canonicalUri + queryString(request));

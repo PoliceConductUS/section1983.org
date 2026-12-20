@@ -48,6 +48,6 @@ In [Monell](/terms-and-concepts/monell-liability) claims against a city or count
 
 ## Key Cases
 
-- [Monroe v. Pape, 365 U.S. 167 (1961)](https://www.courtlistener.com/opinion/106290/monroe-v-pape/) — Foundational § 1983 case establishing causation principles
-- [Mt. Healthy City School District v. Doyle, 429 U.S. 274 (1977)](https://www.courtlistener.com/opinion/109572/mt-healthy-city-school-district-board-of-education-v-doyle/) — Causation framework in § 1983 retaliation cases
-- [Monell v. Department of Social Services, 436 U.S. 658 (1978)](https://www.courtlistener.com/opinion/109881/monell-v-department-of-social-services-of-city-of-new-york/) — "Moving force" causation requirement for municipal liability
+- [Monroe v. Pape, 365 U.S. 167 (1961)](/cases/monroe-v-pape) — Reads § 1983 against the background rule that a person is responsible for the natural consequences of their actions
+- [Mt. Healthy City School District v. Doyle, 429 U.S. 274 (1977)](https://www.courtlistener.com/c/U.S./429/274/) — Causation framework in § 1983 retaliation cases
+- [Monell v. Department of Social Services, 436 U.S. 658 (1978)](/cases/monell-v-dep-t-of-soc-servs) — "Moving force" causation requirement for municipal liability

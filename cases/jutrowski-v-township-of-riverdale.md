@@ -4,7 +4,7 @@ citation: "904 F.3d 280 (3d Cir. 2018)"
 court: "United States Court of Appeals for the Third Circuit"
 dateDecided: 2018-09-12
 docketNumber: "17-2594"
-courtlistener: "https://www.courtlistener.com/opinion/4534544/emil-jutrowski-v-township-of-riverdale/"
+courtlistener: "https://www.courtlistener.com/c/F.3d/904/280/"
 holding: "A plaintiff who cannot show which officer kicked him loses his excessive force claim at summary judgment, the Third Circuit held. But it revived his claim that the officers conspired afterward to cover up the kick and deny him access to the courts."
 tags:
   - "new-jersey"
@@ -21,6 +21,7 @@ officers:
   - name: "Officer Christopher Biro"
   - name: "Trooper Jeffrey Heimbach"
   - name: "Trooper James Franchino"
+citedBy: []
 ---
 
 Emil Jutrowski crashed his SUV in New Jersey in 2010 after drinking. During his arrest, an officer took him to the ground, and several officers held him down to handcuff him. One of them kicked him in the face, breaking his nose and eye socket. The kick was undisputed, but each of the four officers he sued denied doing it or seeing it. Jutrowski's face was against the pavement, so he could not say who kicked him.

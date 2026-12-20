@@ -4,19 +4,27 @@ citation: "507 U.S. 163 (1993)"
 court: "U.S. Supreme Court"
 dateDecided: 1993-03-03
 docketNumber: "91-1657"
-courtlistener: "https://www.courtlistener.com/opinion/112867/leatherman-v-tarrant-county-narcotics-intelligence-coordination-unit/"
+courtlistener: "https://www.courtlistener.com/c/U.S./507/163/"
 holding: "The ordinary Rule 8 pleading requirements apply to § 1983 municipal-liability claims; a special heightened pleading standard is improper."
 tags:
   - "national"
-  - "case-dismissed"
   - "how-to-plead"
   - "landmark"
+  - "plaintiff-won"
   - "suing-the-city"
 cites:
   - "monell-v-dep-t-of-soc-servs"
+  - "city-of-canton-v-harris"
+  - "owen-v-city-of-independence"
 citedBy:
-  - "ashcroft-v-iqbal"
+  - "anderson-v-pasadena-independent-school-district"
+  - "babb-v-dorman"
+  - "baker-v-putnal"
+  - "burns-toole-v-byrne"
+  - "johnson-v-city-of-shelby"
   - "littell-v-hous-indep-sch-dist"
+  - "livingston-v-desoto-indep-sch-dist"
+  - "ratliff-v-aransas-county"
 ---
 
 ## What Happened

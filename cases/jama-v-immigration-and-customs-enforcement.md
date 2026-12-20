@@ -4,7 +4,7 @@ citation: "543 U.S. 335 (2005)"
 court: "U.S. Supreme Court"
 dateDecided: 2005-01-12
 docketNumber: "03-674"
-holding: "When Congress includes an express requirement in some parts of a statute but not in another, courts should not lightly assume the missing requirement was silently meant to apply anyway."
+holding: "The government may remove a noncitizen to his birth country without its advance consent, because the statute does not require consent there. Courts do not lightly assume that Congress left out a requirement it still meant to apply."
 tags:
   - "national"
   - "landmark"
@@ -16,19 +16,19 @@ citedBy: []
 
 ## What Happened
 
-Jama involved an immigration statute, not [§ 1983](/terms-and-concepts/section-1983). The question was whether the government could remove a noncitizen to a country without first getting that country's advance acceptance under one part of the statute.
+Keyse Jama, a Somali citizen admitted to the United States as a refugee, was ordered removed to Somalia after a criminal conviction. He argued that the immigration statute barred his removal because Somalia had no functioning government that could agree in advance to accept him.
 
 The statutory text required acceptance in some places, but not in the specific provision the government relied on.
 
 ## What the Court Decided
 
-The Supreme Court enforced the text as written.
+The Supreme Court ruled for the government, 5-4, and enforced the text as written. The statute let the government remove Jama to the country where he was born without that country's advance consent.
 
 The Court said that when Congress includes language in one section of a statute but leaves it out of another, courts should not casually assume the missing language still applies. In other words, if Congress wanted the extra requirement there too, Congress could have written it there.
 
 ## What It Means in Practice
 
-_Jama_ matters here because it shows a different interpretive method from the one the Court often uses in § 1983 immunity cases.
+_Jama_ matters here because it shows a different interpretive method from the one the Court often uses in [§ 1983](/terms-and-concepts/section-1983) immunity cases.
 
 In _Jama_, the Court did not say:
 

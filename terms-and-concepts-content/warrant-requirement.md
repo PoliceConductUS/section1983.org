@@ -18,7 +18,7 @@ tags:
 
 The [Fourth Amendment](/terms-and-concepts/fourth-amendment) protects you from **unreasonable searches and seizures**. The core rule is simple: police generally need a **warrant** — a court order based on [probable cause](/terms-and-concepts/probable-cause) — before they can search your home, your belongings, or seize your property.
 
-As the Supreme Court stated in [Katz v. United States, 389 U.S. 347 (1967)](https://www.courtlistener.com/opinion/107564/katz-v-united-states/), "searches conducted outside the judicial process, without prior approval by judge or magistrate, are per se unreasonable under the Fourth Amendment — subject only to a few specifically established and well-delineated exceptions."
+As the Supreme Court stated in [Katz v. United States, 389 U.S. 347 (1967)](https://www.courtlistener.com/c/U.S./389/347/), "searches conducted outside the judicial process, without prior approval by judge or magistrate, are per se unreasonable under the Fourth Amendment — subject only to a few specifically established and well-delineated exceptions."
 
 ## What a Valid Warrant Requires
 
@@ -31,9 +31,9 @@ A valid warrant must have:
 
 ## The Home Gets the Strongest Protection
 
-The Supreme Court has repeatedly emphasized that the home is entitled to the **highest Fourth Amendment protection**. [Payton v. New York, 445 U.S. 573 (1980)](https://www.courtlistener.com/opinion/110261/payton-v-new-york/) held that police need an arrest warrant to enter a home to arrest someone, absent [exigent circumstances](/terms-and-concepts/exigent-circumstances).
+The Supreme Court has repeatedly emphasized that the home is entitled to the **highest Fourth Amendment protection**. [Payton v. New York, 445 U.S. 573 (1980)](https://www.courtlistener.com/c/U.S./445/573/) held that police need an arrest warrant to enter a home to arrest someone, absent [exigent circumstances](/terms-and-concepts/exigent-circumstances).
 
-In the digital age, [Riley v. California, 573 U.S. 373 (2014)](https://www.courtlistener.com/opinion/2713657/riley-v-california/) extended warrant protection to **cell phones**, and [Carpenter v. United States, 585 U.S. 296 (2018)](https://www.courtlistener.com/opinion/4509577/carpenter-v-united-states/) required warrants for historical cell-site location data.
+In the digital age, [Riley v. California, 573 U.S. 373 (2014)](https://www.courtlistener.com/c/U.S./573/373/) extended warrant protection to **cell phones**, and [Carpenter v. United States, 585 U.S. 296 (2018)](https://www.courtlistener.com/c/U.S./585/296/) required warrants for historical cell-site location data.
 
 ## Exceptions to the Warrant Requirement
 

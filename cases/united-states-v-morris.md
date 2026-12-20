@@ -4,14 +4,14 @@ citation: "477 F.2d 657 (5th Cir. 1973)"
 court: "United States Court of Appeals for the Fifth Circuit"
 dateDecided: 1973-04-17
 docketNumber: "72-2224"
-holding: "Affirmed conviction for possession of an unregistered automatic rifle, holding that the seizure of the weapon was incident to a lawful arrest and that the registration requirements of the National Firearms Act did not violate the defendant's Fifth Amendment privilege against self-incrimination."
+holding: "Invalid arrest warrants did not make a police entry unlawful because officers had independent probable cause to arrest the occupants for trespass. The court upheld the seizure of an automatic rifle and rejected a Fifth Amendment challenge to the National Firearms Act."
 tags:
   - "louisiana"
   - "mississippi"
   - "texas"
   - "fifth-amendment"
   - "fourth-amendment"
-  - "searched-illegally"
+  - "probable-cause"
   - "wrongful-arrest"
 cites: []
 citedBy: []
@@ -19,32 +19,34 @@ citedBy: []
 
 ## What This Case Is About
 
-United States v. Morris is a federal criminal case from the Fifth Circuit addressing two important constitutional questions: whether evidence seized during an arrest was the product of an unlawful arrest (a [Fourth Amendment](/terms-and-concepts/fourth-amendment) challenge), and whether a firearms registration requirement violated the [Fifth Amendment](/terms-and-concepts/fifth-amendment) privilege against self-incrimination. While not a [§ 1983](/terms-and-concepts/section-1983) case, Morris addresses the legality of search incident to arrest—a doctrine that frequently arises in civil rights cases challenging the scope of police searches.
+John England Morris was convicted of possessing an unregistered automatic rifle that New Orleans police found in his hands after they forced their way into an apartment. The Fifth Circuit held that the arrest warrants were invalid because an officer's affidavit contained a false statement. It still upheld the entry, the arrest, and the seizure because the officers had [probable cause](/terms-and-concepts/probable-cause) without the warrants.
+
+This is a criminal appeal. It is useful in [§ 1983](/terms-and-concepts/section-1983) cases for its discussion of false statements in warrant affidavits and of arrests that rest on probable cause after a warrant fails.
 
 ## The Facts
 
-John England Morris was found in possession of a fully automatic rifle that had not been registered to him in the National Firearms Registration and Transfer Record, in violation of 26 U.S.C. §§ 5861(d) and 5871. The weapon was seized by law enforcement during or incident to his arrest.
+In November 1970, a group called the National Committee to Combat Fascism was using an apartment in the Desire Housing Project. The New Orleans Housing Authority, which owned the apartment, considered the occupants trespassers.
 
-Morris challenged his conviction on two grounds. First, he argued that the evidence—the automatic rifle—should have been suppressed because it was seized incident to an unlawful arrest. He contended that the officers lacked probable cause or legal authority to arrest him, and that therefore anything found during the arrest was fruit of the poisonous tree.
+Officer Williams obtained warrants to arrest two women living there for criminal trespass. In one affidavit he swore that he had checked the Housing Authority's written complaint. He later testified that he had never seen it and had probably read about it in interoffice correspondence.
 
-Second, Morris argued that as applied to him, the registration provisions of the National Firearms Act violated his constitutional privilege against compulsory self-incrimination. His argument was that requiring him to register a firearm he possessed illegally would effectively force him to incriminate himself.
+Earlier attempts to serve the warrants and clear the apartment had ended in confrontations with armed occupants. At 1:20 a.m. on November 26, officers returned dressed as clergymen and a postman. They heard weapons being loaded. When an occupant recognized them as police and tried to slam the door, they forced their way in and were met with gunfire. After the shooting stopped, they found Morris kneeling on the living room floor with an automatic rifle in his hands.
 
 ## What the Court Decided
 
-The Fifth Circuit found both of Morris's claims to be without merit and affirmed the conviction.
+**The warrants were invalid.** The court held that "when an affidavit contains inaccurate statements which materially affect its showing of probable cause, any warrant based upon it is rendered invalid." Without the false statement, the affidavit described only innocent acts and a bare claim that a crime was being committed. The error also undermined the second affidavit. The court stressed that nothing showed the officer made the false statement on purpose.
 
-On the Fourth Amendment issue, the court held that the arrest was lawful and that the seizure of the automatic rifle was a valid search incident to arrest. The court found that the officers had sufficient legal authority to make the arrest and that the weapon was properly seized during that process.
+**The entry was lawful anyway.** The court said a warrantless arrest is valid if the officer has probable cause. Housing Authority officials had told officers in person that the occupants were trespassing, and the occupants' armed hostility supported that claim. The officers could therefore enter to arrest them.
 
-On the Fifth Amendment issue, the court rejected Morris's self-incrimination argument. The court found that the registration requirements of the National Firearms Act had been amended after the Supreme Court's decision in Haynes v. United States (1968) to remove the self-incrimination problem. Under the amended statute, registration information could not be used against the registrant in a criminal prosecution, eliminating the compelled self-incrimination concern.
+**The rifle was admissible.** Because the officers were lawfully inside, they could seize a weapon in [plain view](/terms-and-concepts/plain-view-doctrine).
+
+**The Fifth Amendment argument failed.** Morris argued that registering the rifle would have forced him to give the state evidence of a crime. The court relied on a section of the National Firearms Act that bars using registration information against the applicant for earlier or simultaneous offenses.
 
 ## Why This Case Matters for Your § 1983 Case
 
-**Search incident to arrest has defined boundaries.** The scope of what officers can search during a lawful arrest is a recurring issue in § 1983 excessive force and unlawful search cases. If the underlying arrest is lawful, items found on the person or in the immediate area are generally admissible.
-
-**Challenging the arrest itself is key.** Morris illustrates that the legality of a search often depends on the legality of the underlying arrest. If you can show the arrest was unlawful (no probable cause), the evidence seized during the arrest may be suppressible—and the arrest itself may support a § 1983 false arrest claim.
-
-**Fifth Amendment protections have limits.** The privilege against self-incrimination does not automatically prevent the government from requiring registration or disclosure if statutory protections eliminate the risk of criminal use of the information.
+- **Check the affidavit line by line.** Compare what the officer swore to with testimony, reports, and emails. A false statement matters when removing it leaves too little to support probable cause.
+- **Expect the defense to argue independent probable cause.** Even if you defeat the warrant, the defense will point to everything else the officers knew at the time. Be ready to answer that evidence too.
+- **Check later law on home entries.** In 1980, the Supreme Court held in _Payton v. New York_ that police generally need a warrant to enter a home for a routine arrest. Morris was decided seven years earlier, so probable cause alone may no longer justify a home entry like this one.
 
 ## Key Takeaway
 
-United States v. Morris confirms that evidence seized incident to a lawful arrest is constitutionally permissible and that the legality of the arrest is the threshold question. For § 1983 plaintiffs, the case underscores that challenging an allegedly unlawful search typically requires first establishing that the underlying arrest lacked probable cause.
+A material false statement can invalidate a warrant, but the arrest may survive if officers had probable cause from other sources. If you are challenging an arrest, address both the warrant and the rest of what the officers knew.

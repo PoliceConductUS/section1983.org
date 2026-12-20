@@ -15,7 +15,7 @@ tags:
 
 ## What It Is
 
-The favorable termination rule means that for certain § 1983 claims, you **cannot sue until the related criminal case ends in your favor**. This rule comes from the Supreme Court's decision in [Heck v. Humphrey, 512 U.S. 477 (1994)](https://www.courtlistener.com/opinion/117817/heck-v-humphrey/), sometimes called the [Heck doctrine](/terms-and-concepts/heck-doctrine).
+The favorable termination rule means that for certain § 1983 claims, you **cannot sue until the related criminal case ends in your favor**. This rule comes from the Supreme Court's decision in [Heck v. Humphrey, 512 U.S. 477 (1994)](/cases/heck-v-humphrey), sometimes called the [Heck doctrine](/terms-and-concepts/heck-doctrine).
 
 The logic: if winning your § 1983 case would necessarily **imply that your criminal conviction was invalid**, you must first get that conviction overturned before suing.
 
@@ -30,7 +30,7 @@ For example, if you were convicted of resisting arrest and then sued the officer
 
 ## Fourth Amendment Claims After Thompson
 
-The Supreme Court clarified in [Thompson v. Clark, 596 U.S. 36 (2022)](https://www.courtlistener.com/opinion/4536198/thompson-v-clark/) that a Fourth Amendment [malicious prosecution](/terms-and-concepts/malicious-prosecution) claim requires favorable termination, but the termination need not affirmatively indicate innocence. A dismissal of charges is sufficient — you don't need an acquittal.
+The Supreme Court clarified in [Thompson v. Clark, 596 U.S. 36 (2022)](/cases/thompson-v-clark) that a Fourth Amendment [malicious prosecution](/terms-and-concepts/malicious-prosecution) claim requires favorable termination, but the termination need not affirmatively indicate innocence. A dismissal of charges is sufficient — you don't need an acquittal.
 
 ## What Counts as Favorable Termination?
 

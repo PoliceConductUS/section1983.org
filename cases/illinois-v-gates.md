@@ -4,7 +4,7 @@ citation: "462 U.S. 213 (1983)"
 court: "U.S. Supreme Court"
 dateDecided: 1983-06-08
 docketNumber: "81-430"
-courtlistener: "https://www.courtlistener.com/opinion/110954/illinois-v-gates/"
+courtlistener: "https://www.courtlistener.com/c/U.S./462/213/"
 holding: "The rigid 'two-pronged test' for evaluating informant tips under Aguilar-Spinelli is replaced by a 'totality of the circumstances' approach for determining probable cause."
 officers:
   - name: "Detective Mader"
@@ -12,12 +12,14 @@ tags:
   - "national"
   - "fourth-amendment"
   - "landmark"
-  - "lied-to-get-warrant"
   - "probable-cause"
-  - "wrongful-arrest"
-cites: []
-citedBy:
+cites:
   - "franks-v-delaware"
+citedBy:
+  - "kaley-v-united-states"
+  - "mendenhall-v-riser"
+  - "prim-v-stein"
+  - "winfrey-v-rogers"
 ---
 
 ## What This Case Is About
@@ -26,15 +28,15 @@ The police in Bloomingdale, Illinois, received an anonymous letter claiming that
 
 ## The Facts
 
-On May 3, 1978, the Bloomingdale Police Department received an anonymous letter. It stated that Lance and Susan Gates were drug dealers, that Susan would drive to Florida on May 3 and Lance would fly down a few days later, that the car's trunk would be loaded with drugs, and that the couple had over $100,000 worth of drugs in their basement. A detective verified that Lance Gates made a reservation on a May 5 flight to West Palm Beach. DEA surveillance confirmed Lance took the flight, stayed overnight in a motel room registered in Susan's name, and the next morning left with a woman in a car with Illinois plates, heading north. Based on the officer's affidavit setting forth these facts and the anonymous letter, a state court judge issued a search warrant. When the Gateses arrived home, police found marijuana and other contraband in their car trunk and home.
+On May 3, 1978, the Bloomingdale Police Department received an anonymous letter. It stated that Lance and Susan Gates were drug dealers, that Susan would drive to Florida on May 3, that Lance would fly down a few days later and drive the car back, that the car's trunk would be loaded with drugs, and that the couple had over $100,000 worth of drugs in their basement. A detective verified that Lance Gates made a reservation on a May 5 flight to West Palm Beach. DEA surveillance confirmed Lance took the flight, stayed overnight in a motel room registered in Susan's name, and the next morning left with a woman in a car with Illinois plates, heading north. Based on the officer's affidavit setting forth these facts and the anonymous letter, a state court judge issued a search warrant. When the Gateses arrived home, police found marijuana and other contraband in their car trunk and home.
 
 The Illinois courts suppressed the evidence, holding that the anonymous letter and affidavit failed the _Aguilar-Spinelli_ two-pronged test because they did not adequately establish the informant's "basis of knowledge" or "veracity."
 
 ## What the Court Decided
 
-The Supreme Court, in a 6-3 opinion by Justice Rehnquist, abandoned the rigid _Aguilar-Spinelli_ two-pronged test and replaced it with a "totality of the circumstances" approach. The Court held that the elements of the old test — the informant's "veracity," "reliability," and "basis of knowledge" — should be understood as closely intertwined issues that illuminate the practical question of whether [probable cause](/terms-and-concepts/probable-cause) exists.
+The Supreme Court ruled 6-3 for the State and reversed the suppression of the evidence. Justice Rehnquist's opinion for five justices abandoned the rigid _Aguilar-Spinelli_ two-pronged test and replaced it with a "totality of the circumstances" approach. The Court held that the elements of the old test — the informant's "veracity," "reliability," and "basis of knowledge" — should be understood as closely intertwined issues that illuminate the practical question of whether [probable cause](/terms-and-concepts/probable-cause) exists. Justice White agreed with the result only.
 
-The task of the issuing magistrate is to make a "practical, common-sense decision whether, given all the circumstances set forth in the affidavit before him, there is a fair probability that contraband or evidence of a crime will be found in a particular place." A deficiency in one factor may be compensated by a strong showing in another, or by independent police corroboration. Here, the extensive police corroboration of the anonymous tip's predictions established probable cause under this more flexible standard.
+The task of the issuing magistrate is to make a "practical, common-sense decision whether, given all the circumstances set forth in the affidavit before him, ... there is a fair probability that contraband or evidence of a crime will be found in a particular place." A deficiency in one factor may be compensated by a strong showing in another, or by independent police corroboration. Here, the extensive police corroboration of the anonymous tip's predictions established probable cause under this more flexible standard.
 
 The Court also emphasized that reviewing courts should give "great deference" to a magistrate's probable cause determination.
 

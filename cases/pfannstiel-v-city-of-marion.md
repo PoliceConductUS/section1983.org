@@ -20,11 +20,14 @@ tags:
   - "conspiracy"
   - "fourth-amendment"
   - "ignored-medical-needs"
-  - "prisoner-case"
   - "qualified-immunity"
   - "qi-granted"
 cites: []
-citedBy: []
+citedBy:
+  - "blackburn-v-city-of-marshall"
+  - "collins-v-bauer"
+  - "hale-v-townley"
+  - "spencer-v-rau"
 ---
 
 ## What This Case Is About

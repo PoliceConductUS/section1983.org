@@ -11,7 +11,7 @@ related:
 
 ## What They Are
 
-The Graham factors come from [Graham v. Connor, 490 U.S. 386 (1989)](https://www.courtlistener.com/opinion/112257/graham-v-connor/) and provide the framework for evaluating [excessive force](/terms-and-concepts/excessive-force) claims under the Fourth Amendment:
+The Graham factors come from [Graham v. Connor, 490 U.S. 386 (1989)](/cases/graham-v-connor) and provide the framework for evaluating [excessive force](/terms-and-concepts/excessive-force) claims under the Fourth Amendment:
 
 1. **The severity of the crime at issue**
 2. **Whether the suspect poses an immediate threat to the safety of officers or others**
@@ -31,10 +31,10 @@ These aren't a mechanical checklist — they're guideposts for the "totality of 
 
 Courts evaluate force "from the perspective of a reasonable officer on the scene, rather than with the 20/20 vision of hindsight." Graham, 490 U.S. at 396. This deference makes it hard to second-guess officers.
 
-But deference has limits. In [Tolan v. Cotton, 572 U.S. 650 (2014)](https://www.courtlistener.com/opinion/2649261/tolan-v-cotton/), the Supreme Court reversed a grant of summary judgment because the lower court failed to view the facts in the plaintiff's favor — crediting the officer's account over the plaintiff's.
+But deference has limits. In [Tolan v. Cotton, 572 U.S. 650 (2014)](/cases/tolan-v-cotton), the Supreme Court vacated a summary-judgment ruling for the officer because the lower court failed to view the facts in the plaintiff's favor — crediting the officer's account over the plaintiff's.
 
 ## Key Cases
 
-- [Graham v. Connor, 490 U.S. 386 (1989)](https://www.courtlistener.com/opinion/112257/graham-v-connor/) — The three-factor test
-- [Tolan v. Cotton, 572 U.S. 650 (2014)](https://www.courtlistener.com/opinion/2649261/tolan-v-cotton/) — Must view disputed facts in plaintiff's favor
-- [Kingsley v. Hendrickson, 576 U.S. 389 (2015)](https://www.courtlistener.com/opinion/2807350/kingsley-v-hendrickson/) — Objective standard for pretrial detainee force
+- [Graham v. Connor, 490 U.S. 386 (1989)](/cases/graham-v-connor) — The three-factor test
+- [Tolan v. Cotton, 572 U.S. 650 (2014)](/cases/tolan-v-cotton) — Must view disputed facts in plaintiff's favor
+- [Kingsley v. Hendrickson, 576 U.S. 389 (2015)](https://www.courtlistener.com/c/U.S./576/389/) — Objective standard for pretrial detainee force

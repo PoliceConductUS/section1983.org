@@ -46,5 +46,5 @@ Conspiracy claims expand liability. An officer who wasn't physically present for
 
 ## Key Cases
 
-- [Dennis v. Sparks, 449 U.S. 24 (1980)](https://www.courtlistener.com/opinion/110386/dennis-v-sparks/) — Private parties can be liable under § 1983 if they conspire with state actors
-- [Adickes v. S. H. Kress & Co., 398 U.S. 144 (1970)](https://www.courtlistener.com/opinion/108120/adickes-v-s-h-kress-co/) — Conspiracy between state and private actors for racially motivated arrest
+- [Dennis v. Sparks, 449 U.S. 24 (1980)](https://www.courtlistener.com/c/U.S./449/24/) — Private parties can be liable under § 1983 if they conspire with state actors
+- [Adickes v. S. H. Kress & Co., 398 U.S. 144 (1970)](https://www.courtlistener.com/c/U.S./398/144/) — Conspiracy between state and private actors for racially motivated arrest

@@ -4,7 +4,7 @@ citation: "800 F.3d 154 (5th Cir. 2015)"
 court: "United States Court of Appeals for the Fifth Circuit"
 dateDecided: 2015-08-26
 docketNumber: "13-20388"
-holding: "Deputies were entitled to qualified immunity on unlawful search and seizure claims and most excessive force claims arising from a fatal confrontation with a paranoid schizophrenic in his home, but not on excessive force claims for force used after the suspect was subdued and ceased resisting."
+holding: "Deputies had qualified immunity for the stop, home entry, and initial force, but not for force used after the man was restrained and stopped resisting."
 officers:
   - name: "Deputy Andy Viruette"
   - name: "Deputy Kevin Sims"
@@ -23,51 +23,68 @@ tags:
   - "mental-health-crisis"
   - "qi-defeated"
   - "qi-granted"
+  - "failure-to-intervene"
+  - "tased"
   - "qualified-immunity"
   - "searched-illegally"
 cites:
   - "graham-v-connor"
-citedBy: []
+  - "hale-v-townley"
+  - "club-retro-v-hilton"
+  - "poole-v-city-of-shreveport"
+  - "ramirez-v-martinez"
+  - "deville-v-marcantel"
+  - "mattos-v-agarano"
+  - "pearson-v-callahan"
+  - "terry-v-ohio"
+citedBy:
+  - "young-v-city-of-irving"
 ---
 
 ## What This Case Is About
 
-Carroll v. Ellington addresses excessive force claims arising from a fatal encounter between Harris County sheriff's deputies and a man with paranoid schizophrenia in his own home. The Fifth Circuit held that while the deputies were entitled to [qualified immunity](/terms-and-concepts/qualified-immunity) on most claims, they were not immune from claims that they used excessive force after the suspect was subdued and had stopped resisting.
+Harris County sheriff's deputies chased Herman Barnes, a man with paranoid schizophrenia, into his own home. They used Tasers, batons, kicks, and punches on him, and he died. The Fifth Circuit gave the deputies [qualified immunity](/terms-and-concepts/qualified-immunity) for the stop, the entry, and the force used to get him down. It left the claims alive for force used after he was restrained and had stopped resisting.
 
 ## The Facts
 
-Herman Rochan Barnes (also known as Herman Rochan Carroll) was an African-American male who suffered from paranoid schizophrenia, a severe psychotic disorder. He had antipsychotic medication in his system at the time of the incident.
+Herman Rochan Barnes (also known as Herman Rochan Carroll) was a diagnosed paranoid schizophrenic. On the afternoon of October 6, 2006, he stood by his subdivision's community mailboxes smoking a cigarette. Deputy Andy Viruette was on patrol and had heard complaints about vandalism to those mailboxes. When the two made eye contact, Barnes walked away.
 
-In 2006, Harris County sheriff's deputies responded to a call involving Barnes at his home. The details of what triggered the confrontation involved concerns about Barnes's behavior. When deputies arrived, a tense and chaotic encounter ensued.
+Viruette followed Barnes to a house and asked for his address. Barnes said it was his house but could not give the address, and he said he was from California. A neighbor testified that Barnes told Viruette to leave perhaps three times. Viruette ordered Barnes to stop. Barnes opened his garage and kept walking. Viruette grabbed his arm, Barnes pulled away, and Viruette followed him inside without a warrant.
 
-The deputies entered Barnes's home and attempted to subdue him. Barnes resisted, and the confrontation escalated to the point where deputies used significant force. Barnes died as a result.
+Barnes sat down in a chair. He was unarmed. When he did not obey an order to get on the floor, Viruette used his Taser on him. Barnes then got up and swung his arms, and a struggle followed. Other deputies arrived. They struck Barnes with batons, kicked him, tackled him, punched him, and used Tasers on him again. Barnes weighed 160 pounds.
 
-His surviving family members — the Carrolls — sued the deputies under § 1983, alleging that the deputies' warrantless entry was unreasonable, that the seizure of Barnes was unlawful, and that the deputies used excessive force in violation of the Fourth and Fourteenth Amendments. The case went to trial, but the jury deadlocked and the district court declared a mistrial. The deputies filed an interlocutory appeal seeking qualified immunity.
+Some testimony showed that Barnes was limp on the kitchen floor when he was handcuffed. Deputy Nicholas Carter admitted delivering "side strikes" after Barnes was handcuffed. Taser logs recorded thirty-five cycles in total.
+
+Barnes went into cardiac arrest on the way to the hospital and died. The medical examiner ruled the death a homicide.
+
+His family sued the deputies under [§ 1983](/terms-and-concepts/section-1983). The jury deadlocked, and the district court declared a mistrial and denied the deputies' motion for judgment based on qualified immunity. The deputies appealed.
 
 ## What the Court Decided
 
-The Fifth Circuit reached a nuanced result:
+**The stop and arrest:** Viruette had qualified immunity. Given the vandalism complaints, Barnes's quick exit, and his answers, it was not objectively unreasonable under clearly established law to suspect a crime. Viruette did not know that Barnes was mentally ill. When Barnes pulled his arm away, Viruette could reasonably believe he had [probable cause](/terms-and-concepts/probable-cause) to arrest.
 
-**Warrantless entry and seizure claims:** The court found the deputies were entitled to qualified immunity. Given the exigent circumstances involving a mentally ill individual in crisis, the deputies' decision to enter Barnes's home without a warrant was not a clear violation of established law.
+**The warrantless entry:** Viruette had qualified immunity because the law on chasing a misdemeanor suspect into a home was not clearly established in 2006. The court expressed "no view" on whether the entry was constitutional.
 
-**Excessive force during the initial confrontation:** The deputies were entitled to qualified immunity on these claims as well. Barnes actively resisted the deputies, and given his size, strength, and the chaotic nature of the encounter, reasonable officers could have believed the force used was necessary.
+**Viruette's force:** The court called the first Taser use, on a seated and unarmed man, a "close constitutional question" and did not answer it. Viruette had qualified immunity because the law on using a Taser that way was not clearly established in October 2006. The later force was reasonable because Barnes was actively resisting.
 
-**Excessive force after Barnes was subdued:** This is where the court drew the line. The Carrolls presented evidence that the deputies continued to use force after Barnes had been subdued and ceased resisting. The court held that it was clearly established that officers may not continue to use significant force against a suspect who has stopped resisting. On these claims, qualified immunity was denied.
+**Force used to get Barnes down and handcuffed:** Deputies Juan Celestial and George Ellington had qualified immunity. The court said they used "measured and ascending" force that matched Barnes's resistance.
 
-The court applied the [_Graham v. Connor_](/cases/graham-v-connor) objective reasonableness standard, emphasizing that the calculus changes dramatically once a suspect stops resisting.
+**Force after Barnes was restrained:** The law was clearly established that "once a suspect has been handcuffed and subdued, and is no longer resisting, an officer's subsequent use of force is excessive." That includes repeated Taser use. The deputies said they stopped when Barnes stopped resisting, but the evidence conflicted. The court had no power to resolve that factual dispute on an early appeal, so it dismissed this part of the appeal by Celestial, Ellington, Carter, Rex Evans, and Andy Hulsey.
+
+**Failure to intervene:** Deputy Kevin Sims said he was out of the house when the later force was used. The record was unclear, so the court dismissed his appeal too.
+
+The case went back to the district court on the remaining claims.
 
 ## Why This Case Matters for Your § 1983 Case
 
-Carroll v. Ellington is significant for several reasons:
+- **Build a timeline of the force.** The court treated force before and after Barnes was restrained differently. Show when you were handcuffed, when you stopped resisting, and what each officer did after that.
+- **Separate each officer.** The court examined each deputy's entitlement to qualified immunity separately. Say who struck you, with what, and when.
+- **Use the officers' own records and words.** Taser logs, a radio call describing Barnes as unresponsive, and conflicting testimony kept these claims alive.
+- **Name officers who stood by.** An officer who is present and does not take reasonable measures to stop another officer's excessive force may be liable for [failure to intervene](/terms-and-concepts/failure-to-intervene).
+- **Know the limits of an early appeal.** On an [interlocutory appeal](/terms-and-concepts/interlocutory-appeal), the court can decide legal questions but cannot review whether a factual dispute is genuine.
 
-- **Force must stop when resistance stops.** This is a foundational principle of excessive force law. Once a suspect is subdued and no longer resisting, officers must de-escalate. Continuing to use force after that point can be a clear constitutional violation.
-
-- **Mental illness complicates the analysis.** Officers dealing with mentally ill individuals face unique challenges, and courts recognize that such encounters are inherently unpredictable. This may favor officers on qualified immunity for force used during the initial confrontation — but it does not excuse continued force after the threat has ended.
-
-- **Qualified immunity is not all-or-nothing.** A court may grant immunity on some claims while denying it on others. The analysis depends on the specific facts of each use of force, evaluated separately.
-
-- **Interlocutory appeals are limited.** On interlocutory appeal of a qualified immunity denial, the appellate court reviews only legal questions (materiality of fact disputes), not whether fact disputes are genuine.
+**What the defense will say:** You were actively resisting, the force rose with your resistance, and no earlier case clearly prohibited it. That argument won for the force used before Barnes was restrained.
 
 ## Key Takeaway
 
-Carroll v. Ellington establishes that even in chaotic, dangerous encounters with mentally ill individuals, officers must stop using significant force once the suspect is subdued. The right to be free from continued force after resistance ceases is clearly established, and qualified immunity will not protect officers who cross that line.
+Force must stop when resistance stops. By 2006, the law was clearly established in the Fifth Circuit that force against a person who is handcuffed, subdued, and no longer resisting is excessive.

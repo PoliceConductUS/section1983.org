@@ -4,15 +4,12 @@ citation: "376 U.S. 254 (1964)"
 court: "U.S. Supreme Court"
 dateDecided: 1964-03-09
 docketNumber: "39"
-courtlistener: "https://www.courtlistener.com/opinion/106761/new-york-times-co-v-sullivan/"
+courtlistener: "https://www.courtlistener.com/c/U.S./376/254/"
 holding: "A public official cannot recover damages for defamatory falsehood relating to official conduct unless the statement was made with 'actual malice' — knowledge that it was false or reckless disregard of whether it was false or not."
 tags:
   - "national"
-  - "arrested-for-filming"
-  - "arrested-for-speech"
   - "first-amendment"
   - "landmark"
-  - "school-case"
 cites: []
 citedBy: []
 ---
@@ -25,11 +22,11 @@ _New York Times Co. v. Sullivan_ is a landmark First Amendment case that establi
 
 In 1960, the New York Times published a full-page advertisement titled "Heed Their Rising Voices," placed by civil rights supporters. The ad described police actions against civil rights protesters in Montgomery, Alabama, and solicited funds for the movement. It contained several minor factual inaccuracies — for example, it stated that students sang "My Country, 'Tis of Thee" on the state capitol steps when they had actually sung the National Anthem, and it misstated the number of times Dr. Martin Luther King Jr. had been arrested.
 
-L.B. Sullivan, the Montgomery City Commissioner who supervised the police department, sued for libel. Although he was never mentioned by name in the advertisement, he argued that references to "police" constituted defamation of him personally. An Alabama jury awarded Sullivan $500,000 — and similar suits by other officials threatened millions more in damages, creating a chilling effect on civil rights coverage.
+L.B. Sullivan, the Montgomery City Commissioner who supervised the police department, sued for libel. Although he was never mentioned by name in the advertisement, he argued that references to "police" constituted defamation of him personally. An Alabama jury awarded Sullivan $500,000, and the Alabama Supreme Court affirmed. According to the Times, other Alabama officials had filed four more libel suits over the same ad. One had already produced another $500,000 verdict, and the rest sought $2 million.
 
 ## What the Court Decided
 
-The Supreme Court unanimously reversed, establishing a constitutional standard that public officials must meet to recover damages for defamation related to their official conduct. Justice Brennan wrote:
+The Supreme Court unanimously reversed and remanded, establishing a constitutional standard that public officials must meet to recover damages for defamation related to their official conduct. Justice Brennan wrote:
 
 **The actual malice standard**: A public official cannot recover damages for a defamatory falsehood relating to official conduct unless the official proves the statement was made "with knowledge that it was false or with reckless disregard of whether it was false or not." Minor factual errors in political speech are constitutionally protected.
 
@@ -37,16 +34,18 @@ The Supreme Court unanimously reversed, establishing a constitutional standard t
 
 **The Sedition Act parallel**: The Court connected Alabama's defamation law to the discredited Sedition Act of 1798, which had made it a crime to criticize the government. The Court declared that the "attack upon its validity has carried the day in the court of history."
 
-Justice Goldberg, joined by Justice Douglas, concurred but went further, arguing that the Constitution affords citizens an _absolute_ privilege to criticize official conduct — not merely a conditional one requiring proof of actual malice.
+**The evidence fell short**: The Court reviewed the record itself because Sullivan could seek a new trial. The Times had published the ad without checking it against its own news files. The Court found that this showed negligence at most, which is too little to prove actual malice. The evidence also failed to show that the ad was about Sullivan. Criticism of the police did not become a libel of the commissioner simply because he supervised them.
+
+Justices Black and Goldberg each wrote a concurrence, and Justice Douglas joined both. They would have gone further and given citizens an _absolute_ privilege to criticize official conduct, even where actual malice could be proved.
 
 ## Why This Case Matters for Your § 1983 Case
 
-- **Foundation for First Amendment retaliation claims**: _Sullivan_ establishes that criticism of government officials is constitutionally protected. When police arrest or retaliate against you for criticizing them, this case is the bedrock principle supporting your [First Amendment retaliation](/terms-and-concepts/first-amendment-retaliation) claim.
-- **Officers cannot use defamation suits to silence critics**: If officers or officials sue you for criticizing their conduct, _Sullivan_ requires them to prove actual malice — a very high bar that protects your right to speak out about police misconduct.
+- **Foundation for First Amendment retaliation claims**: _Sullivan_ establishes that criticism of government officials is constitutionally protected. When police arrest or retaliate against you for criticizing them, this case helps show that your speech was protected, which is the first part of a [First Amendment retaliation](/terms-and-concepts/first-amendment-retaliation) claim.
+- **Defamation suits by officials face a high bar**: If a public official sues you for criticizing official conduct, _Sullivan_ requires proof of actual malice. The Court left open how far down the government ranks the rule reaches. Lower courts have widely treated police officers as public officials.
 - **Factual errors don't forfeit protection**: Minor inaccuracies in your criticism of police conduct do not remove First Amendment protection. The speech must be knowingly false or made with reckless disregard for truth to lose its constitutional shield.
-- **"Breathing space" for civil rights speech**: The Court recognized that constitutional freedoms need "breathing space to survive" — the same principle that should protect your right to record police, file complaints, and publicly advocate for accountability.
-- **Counter retaliatory defamation suits**: If officials threaten or file defamation claims against you for publicizing their misconduct, _Sullivan_ is your primary defense.
+- **"Breathing space" for civil rights speech**: The Court recognized that some false statements are inevitable in free debate and must be protected to give free expression the "breathing space" it needs to survive. Use that principle when the defense points to a mistake in something you said about the police.
+- **Counter retaliatory defamation suits**: If officials threaten or file defamation claims against you for publicizing their misconduct, _Sullivan_ is a central First Amendment defense.
 
 ## Key Takeaway
 
-The First Amendment protects robust criticism of government officials, including police officers, even when that criticism contains minor factual errors. A public official can recover defamation damages only by proving "actual malice" — that the speaker knew the statement was false or acted with reckless disregard for its truth. This principle undergirds every [First Amendment retaliation](/terms-and-concepts/first-amendment-retaliation) claim in [§ 1983](/terms-and-concepts/section-1983) litigation.
+The First Amendment protects robust criticism of government officials, including police officers, even when that criticism contains minor factual errors. A public official can recover defamation damages only by proving "actual malice" — that the speaker knew the statement was false or acted with reckless disregard for its truth. The same protection for criticism of officials supports [First Amendment retaliation](/terms-and-concepts/first-amendment-retaliation) claims under [§ 1983](/terms-and-concepts/section-1983).

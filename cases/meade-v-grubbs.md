@@ -4,8 +4,8 @@ citation: "841 F.2d 1512 (10th Cir. 1988)"
 court: "United States Court of Appeals for the Tenth Circuit"
 dateDecided: 1988-03-11
 docketNumber: "84-2631"
-courtlistener: "https://www.courtlistener.com/opinion/503094/kenneth-ray-meade-v-grubbs-badge-no-128-individually-and-as-a-deputy/"
-holding: "The Tenth Circuit established important standards for evaluating pro se prisoner civil rights complaints, holding that courts must liberally construe pro se pleadings and that a pro se plaintiff alleging physical violence and denial of medical care by sheriff's deputies states cognizable claims under § 1983. The court also addressed qualified immunity standards for law enforcement officers accused of excessive force."
+courtlistener: "https://www.courtlistener.com/c/F.2d/841/1512/"
+holding: "A man who alleged deputies beat him during jail booking and denied him medical care stated § 1983 claims, so dismissal of his suit was reversed in part. The Tenth Circuit also held that missing a local-rule deadline by days did not justify dismissal with prejudice."
 tags:
   - "colorado"
   - "kansas"
@@ -15,25 +15,69 @@ tags:
   - "wyoming"
   - "beaten-by-police"
   - "excessive-force"
-  - "fourth-amendment"
   - "fourteenth-amendment"
+  - "how-to-plead"
+  - "ignored-medical-needs"
+  - "plaintiff-won"
+  - "pro-se"
   - "section-1983"
+  - "suing-the-city"
+  - "survived-mtd"
   - "landmark"
   - "qualified-immunity"
 officers:
   - name: "Deputy Grubbs"
-  - name: "Deputy Sharp"
-  - name: "Deputy Buchanan"
+  - name: "Sheriff J.D. Sharp"
+cites:
+  - "monell-v-dep-t-of-soc-servs"
+  - "kentucky-v-graham"
+  - "harlow-v-fitzgerald"
+  - "imbler-v-pachtman"
+citedBy: []
 ---
 
 ## What This Case Is About
 
-Kenneth Ray Meade filed a pro se complaint alleging physical violence and denial of medical care by three Oklahoma County sheriff's deputies. Meade claimed that Deputies Grubbs, Sharp, Buchanan, and others used excessive force against him and then failed to provide him with necessary medical treatment. He also named several Oklahoma state and county officials as defendants. The district court dismissed his claims, and Meade appealed to the Tenth Circuit.
+Kenneth Ray Meade alleged that Oklahoma County deputies beat him during jail booking and refused him medical care. He wrote his own complaint. A federal judge dismissed it with prejudice, meaning he could not refile, because it failed to state a claim and because he missed a deadline to respond to motions to dismiss. The Tenth Circuit reversed in part and sent the case back.
+
+## The Facts
+
+These are the facts Meade alleged. Two Warr Acres police officers arrested him on March 25, 1983. He told them he had sharp chest pains and trouble breathing. They said he could see a doctor at the county jail.
+
+At the Oklahoma County jail booking area, Meade felt faint and bent down so he would not pass out. Deputy Grubbs kicked his thigh, told him to get up, and twisted his fingers. Grubbs then slammed his head into barred walls, dragged him by the hair, choked him, and beat and kicked him. Other deputies held his head in an armlock, beat him, and wrapped chains around his forearms. Meade did not resist.
+
+Meade asked for medical help. Deputies told him it was coming, but he never received any.
+
+He sued Grubbs, unnamed deputies, Sheriff J.D. Sharp, the county commissioners, the Attorney General, and other state officials. A lawyer entered the case while the motions to dismiss were pending and asked for more time. The judge denied the request and dismissed the case.
 
 ## What the Court Decided
 
-The Tenth Circuit, in a landmark decision with 798 citations, addressed multiple issues fundamental to § 1983 litigation. The court held that pro se complaints must be liberally construed and should not be dismissed merely because the plaintiff fails to cite specific constitutional provisions or legal theories. The court examined the standards for excessive force claims by detainees, the qualified immunity defense available to law enforcement officers, and the requirements for stating a claim of deliberate indifference to serious medical needs. The court provided detailed guidance on how courts should analyze each of these issues, making this one of the most-cited § 1983 decisions in the Tenth Circuit.
+**Missing the deadline did not justify ending the case.** The extension Meade's lawyer wanted would have delayed the response by only six days. Dismissal with prejudice is a severe sanction. Courts look at prejudice to the defendant, interference with the court's work, and the plaintiff's fault. The court refused to excuse Meade for being [pro se](/terms-and-concepts/pro-se), since he had cited the same rule four times before. It still found dismissal too harsh.
+
+**The suit was timely.** Oklahoma's two-year [statute of limitations](/terms-and-concepts/statute-of-limitations) applied to his § 1983 claims, rather than the one-year limit for assault and battery.
+
+**The [excessive force](/terms-and-concepts/excessive-force) claims could proceed against:**
+
+- Grubbs and the unnamed deputies in their individual capacities
+- Sheriff Sharp, in his individual capacity for improper hiring, training, supervision, and discipline, and in his official capacity based on county policy
+- members of the state council that trained and certified officers, in their individual capacities
+
+**The medical care claims could proceed** against Grubbs, the unnamed deputies, and the state health commissioner in their individual capacities. The claims against the sheriff and county commissioners failed because the allegations were conclusory, meaning they stated a conclusion without supporting facts.
+
+**Other claims ended.** The county commissioners and the human services director were out of the case. The [Eleventh Amendment](/terms-and-concepts/eleventh-amendment) barred damages against state officials in their official capacities. The Attorney General and health commissioner had absolute immunity for deciding whether to bring legal proceedings.
+
+**[Qualified immunity](/terms-and-concepts/qualified-immunity) was left undecided.** The state training council members and the health commissioner raised it, and the court said factual questions prevented a ruling.
 
 ## Why This Case Matters for Pro Se Litigants
 
-Meade v. Grubbs is one of the most influential § 1983 cases in the Tenth Circuit, with nearly 800 citations. It is essential reading for any pro se litigant in Oklahoma or other states in the Tenth Circuit (which covers Colorado, Kansas, New Mexico, Oklahoma, Utah, and Wyoming). The case establishes that courts must give pro se plaintiffs the benefit of every reasonable interpretation of their complaints, and that allegations of physical violence by law enforcement officers state a valid § 1983 claim. It also provides a roadmap for overcoming qualified immunity defenses and for pleading claims of inadequate medical care following excessive force. For pro se litigants who have been beaten by police or denied medical treatment after an arrest, this case provides strong foundational authority.
+- **Describe what each person did.** The claims against Grubbs survived because Meade described the kicking, choking, and head-slamming and the refusal of medical care. The medical claims against the sheriff failed because they offered only labels.
+- **Meet local deadlines.** Being pro se did not excuse Meade. If a court dismisses your case with prejudice over a short delay, _Meade_ supports arguing that a lesser sanction was enough.
+- **Check who controls what.** The court looked at Oklahoma law to decide which officials had a duty to supervise deputies. Do the same for each supervisor you name.
+
+## What Has Changed Since 1988
+
+Expect the defense to point out that parts of _Meade_ are outdated:
+
+- The court used the old rule that a complaint survives unless the plaintiff can prove "no set of facts" supporting relief. [_Twombly_](/cases/bell-atlantic-corp-v-twombly) and [_Iqbal_](/cases/ashcroft-v-iqbal) now require facts that make the claim plausible.
+- The court used a due process test that considered severe injury and malice. In _Kingsley v. Hendrickson_ (2015), the Supreme Court held that a pretrial detainee need only show that the force purposely or knowingly used was objectively unreasonable.
+- [_City of Canton v. Harris_](/cases/city-of-canton-v-harris) (1989) requires deliberate indifference for failure-to-train claims against local governments.

@@ -4,7 +4,7 @@ citation: "655 F.2d 617 (5th Cir. 1981)"
 court: "United States Court of Appeals for the Fifth Circuit"
 dateDecided: 1981-09-08
 docketNumber: "80-1877"
-holding: "Addressed Fourth Amendment suppression issues involving firearms and statements seized during and after arrests of defendants charged with conspiracy to obstruct communication of information to ATF investigators and to injure an informant."
+holding: "Federal agents had probable cause to arrest two men who trailed a witness for 18 miles, so their guns and statements stay in evidence."
 officers:
   - name: "ATF Agent Randy Cunningham"
 tags:
@@ -12,41 +12,49 @@ tags:
   - "mississippi"
   - "texas"
   - "fourth-amendment"
-  - "police-shooting"
+  - "federal-agents"
   - "probable-cause"
-  - "wrongful-arrest"
-cites: []
+  - "reasonable-suspicion"
+cites:
+  - "beck-v-ohio"
+  - "terry-v-ohio"
 citedBy: []
 ---
 
 ## What This Case Is About
 
-United States v. Tinkle is a federal criminal case from the Fifth Circuit involving serious charges—conspiracy to obstruct communication of information to federal investigators and to injure a federal informant—that raise important [Fourth Amendment](/terms-and-concepts/fourth-amendment) issues about when evidence and statements obtained during and after arrests must be suppressed. While not a [§ 1983](/terms-and-concepts/section-1983) case, Tinkle is relevant to civil rights litigation because it examines the constitutional limits on law enforcement's authority to seize evidence and obtain statements during the arrest process.
+United States v. Tinkle is a federal criminal case about [probable cause](/terms-and-concepts/probable-cause) for a warrantless arrest. Federal agents arrested two men who had followed a government witness across the Houston area days before a trial. The trial judge suppressed the guns and statements. The Fifth Circuit reversed, holding that the agents had probable cause. The case helps the defense in most [§ 1983](/terms-and-concepts/section-1983) false arrest suits, and it contains one timing rule that can help you.
 
 ## The Facts
 
-Herman Edward Tinkle, Jerry Nelson, and Charles Richard Garrett were indicted on multiple counts. The primary charges were conspiracy to obstruct the communication of information by Peter Kalfas to a criminal investigator of the Bureau of Alcohol, Tobacco and Firearms (ATF), and conspiracy to injure Kalfas for providing that information, in violation of 18 U.S.C. § 1510. They were also charged with carrying firearms during the commission of the conspiracy. Garrett, a convicted felon, faced additional charges for receiving firearms that had been transported in interstate commerce. Nelson, also a convicted felon, was charged with unlawful possession of firearms.
+Peter Kalfas was a key witness in an arson-ring investigation. In September 1979, two suspects in that investigation, Raymond Conti and Roland Sarvaunt, told ATF Agent Randy Cunningham that someone had "put a contract" on Kalfas's life. Agents began protecting Kalfas and saw several people, including Conti, watching him. About half of the watchers' cars they checked turned out to be stolen.
 
-The defendants moved to suppress multiple categories of evidence: (1) a shotgun, pistol, and ammunition found in the automobile occupied by Tinkle and Garrett at the time of their arrest; (2) a statement made by Tinkle at the time of his arrest; (3) statements by Tinkle made several hours after the arrest; (4) statements by Tinkle and Garrett made on the fifth day after the arrest; and (5) the results of a photo identification of Nelson made by Tinkle on the fifth day after the arrest.
+On March 13, 1980, four days before Conti's trial, agents saw two men in a blue Dodge watching Kalfas at work. The passenger appeared to hide his face. Cunningham told Kalfas to drive to a remote subdivision 18 miles away, and the Dodge followed. While the cars were on the road, Cunningham ordered other agents to arrest the men if they followed Kalfas into the subdivision.
 
-The trial judge granted the motion to suppress certain items, finding Fourth Amendment violations in the manner the evidence and statements were obtained.
+The Dodge followed Kalfas in, lost him, and crept along at five or six miles per hour while the men looked into each driveway. When the driver saw an agent lift a radio microphone, he backed up fast and nearly hit another agent's car. The agents blocked the Dodge and arrested the driver, Herman Tinkle, and the passenger, Charles Garrett, at gunpoint. They found a shotgun, a pistol, and ammunition in the car. Tinkle made an incriminating statement at the scene and signed written versions several hours later.
+
+Tinkle, Garrett, and Jerry Nelson were charged with conspiring to obstruct Kalfas's communications with ATF and to injure him. The trial judge suppressed the weapons, the ammunition, and Tinkle's statements from the day of the arrest. He refused to suppress statements and a photo identification from the fifth day after the arrest. The government appealed.
 
 ## What the Court Decided
 
-The Fifth Circuit reviewed the trial court's suppression rulings, examining each category of evidence for Fourth Amendment compliance. The court analyzed whether the initial arrest was supported by probable cause, whether the vehicle search was lawful, and whether the post-arrest statements were obtained in compliance with Miranda and Fourth Amendment requirements.
+The Fifth Circuit reversed the suppression order and found no constitutional violation in the stop or the arrest.
 
-The court evaluated the temporal gap between the arrest and subsequent statements, applying the principle that statements obtained too far removed from an arrest—or obtained through coercive means—may be tainted by the circumstances of the arrest. The court also considered whether the photo identification procedure was constitutionally sound.
+**Probable cause existed.** It exists when the facts an officer knows from reasonably trustworthy information would lead a person of reasonable caution to believe a crime has been or is being committed. The court looked at everything together, from the viewpoint of an experienced officer: the reported threat, the months of surveillance, the stolen cars, the upcoming trial, the 18-mile pursuit, and the men's behavior in the subdivision.
+
+**The moment of arrest is what counts.** The defendants argued that Cunningham ordered the arrest too early. The court answered: "The critical time is the moment of arrest, not the moment the officer makes the decision to arrest." Facts learned in between count.
+
+**A _Terry_ stop would have been justified anyway.** The court noted that even without probable cause, the agents' actions were allowed under [_Terry v. Ohio_](/cases/terry-v-ohio), including approaching with guns drawn.
+
+The appeal concerned only whether the evidence was tainted by an illegal arrest. The opinion does not decide any _Miranda_ or coercion question.
 
 ## Why This Case Matters for Your § 1983 Case
 
-**Multiple categories of evidence face different scrutiny.** Evidence found at the time of arrest (vehicle search), statements made during arrest, and statements made days later are each subject to different legal analyses. Understanding these distinctions is critical in § 1983 cases challenging the legality of arrests and subsequent evidence gathering.
+**The defense will use the totality.** If you pick apart each fact, the defense will cite cases like _Tinkle_ to argue that innocent-looking facts add up, especially to a trained officer. Answer with the full picture, including the facts that pointed away from you.
 
-**Post-arrest statements require careful analysis.** Statements made hours or days after an arrest may be challenged if they were obtained without proper Miranda warnings, under coercive conditions, or as a product of an unlawful arrest. This is relevant to § 1983 claims involving coerced confessions.
+**Hold the officer to the moment of arrest.** The timing rule works in both directions. The court gave the example of an officer who learns, before finding the suspect, that someone else confessed and the suspect has a solid alibi. The facts at the moment of arrest control. If police learned something that cleared you before they arrested you, plead exactly what they learned and when.
 
-**Vehicle searches during arrest have boundaries.** The search of a vehicle during an arrest must be justified—either as a search incident to arrest, under the automobile exception, or by another recognized exception to the warrant requirement. Unjustified vehicle searches can support § 1983 Fourth Amendment claims.
-
-**Suppression rulings illuminate constitutional standards.** Criminal suppression decisions provide the framework courts apply when evaluating whether officers violated constitutional rights in § 1983 actions.
+**Good faith is not enough.** The court repeated the rule from [_Beck v. Ohio_](/cases/beck-v-ohio) that an officer's subjective good faith alone does not create probable cause.
 
 ## Key Takeaway
 
-Tinkle demonstrates the complexity of Fourth Amendment analysis when multiple types of evidence are seized at different times during and after an arrest. For § 1983 plaintiffs, the case highlights that each piece of evidence and each statement must be independently evaluated for constitutional compliance, and that temporal gaps between arrest and subsequent evidence gathering create additional opportunities to challenge the legality of law enforcement conduct.
+Courts judge probable cause by all the facts the officers knew at the moment of arrest. In _Tinkle_, months of threats and surveillance plus an 18-mile pursuit were enough. Build your timeline around what the officers knew when they arrested you.

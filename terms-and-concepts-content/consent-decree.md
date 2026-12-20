@@ -45,4 +45,4 @@ Consent decrees depend on DOJ willingness to investigate and enforce. This varie
 
 ## Key Cases
 
-- [Rufo v. Inmates of Suffolk County Jail, 502 U.S. 367 (1992)](https://www.courtlistener.com/opinion/112713/rufo-v-inmates-of-suffolk-county-jail/) — Standard for modifying consent decrees
+- [Rufo v. Inmates of Suffolk County Jail, 502 U.S. 367 (1992)](https://www.courtlistener.com/c/U.S./502/367/) — Standard for modifying consent decrees

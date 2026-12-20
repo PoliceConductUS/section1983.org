@@ -1,53 +1,42 @@
 ---
 title: "Rose v. Herrera"
-citation: "No. EP-17-CV-00289 (W.D. Tex.)"
-court: "United States District Court for the Western District of Texas"
-dateDecided: 2018-03-15
-docketNumber: "EP-17-CV-00289"
-holding: "Officers were not entitled to qualified immunity at the motion to dismiss stage where the plaintiff alleged officers used excessive force during an arrest, and the factual allegations, taken as true, stated a plausible Fourth Amendment violation."
+citation: "2023 WL 10476031 (S.D. Tex. Feb. 8, 2023)"
+court: "United States District Court for the Southern District of Texas"
+dateDecided: 2023-02-08
+docketNumber: "2:21-cv-00186"
+holding: "Probable cause for any offense defeats a false arrest claim, even if that offense is different from, and unrelated to, the one the officer named at the scene."
 tags:
-  - "beaten-by-police"
   - "fourth-amendment"
-  - "how-to-plead"
-  - "not-resisting"
-  - "qi-defeated"
-  - "qualified-immunity"
-  - "survived-mtd"
+  - "probable-cause"
   - "texas"
-cites: []
+  - "wrongful-arrest"
+cites:
+  - "devenpeck-v-alford"
 citedBy: []
 ---
 
 ## What This Case Is About
 
-_Rose v. Herrera_ demonstrates how well-pleaded factual allegations of [excessive force](/terms-and-concepts/excessive-force) can survive a [motion to dismiss](/terms-and-concepts/motion-to-dismiss) and overcome a [qualified immunity](/terms-and-concepts/qualified-immunity) defense at the pleading stage. The court denied qualified immunity because the plaintiff's factual allegations, taken as true, stated a plausible [Fourth Amendment](/terms-and-concepts/fourth-amendment) violation under [clearly established law](/terms-and-concepts/clearly-established-law).
-
-## The Facts
-
-The plaintiff, Rose, alleged that officers used excessive force during an arrest in El Paso, Texas. According to the complaint, the force applied was disproportionate to any resistance offered and to the severity of the alleged offense. The officers argued they were entitled to qualified immunity and moved to dismiss the case before any discovery.
-
-The specific allegations included detailed factual assertions about what the officers did, the force they applied, the plaintiff's level of resistance (or lack thereof), and the injuries sustained. The complaint was structured to meet the [plausibility pleading](/terms-and-concepts/plausibility-pleading) standard established by _Ashcroft v. Iqbal_.
+_Rose v. Herrera_ is a Texas federal ruling that defense lawyers and judges cite for one rule: [probable cause](/terms-and-concepts/probable-cause) for any crime defeats a [false arrest](/terms-and-concepts/false-arrest) claim. Jesse Robert Rose filed the [§ 1983](/terms-and-concepts/section-1983) suit in 2021 against Jairo Herrera, two other people, and the Aransas Pass Police Department.
 
 ## What the Court Decided
 
-The court denied the officers' motion to dismiss, holding that the plaintiff's allegations were sufficient to state a plausible claim for excessive force that survived qualified immunity at the pleading stage.
+The court stated the rule this way: "The existence of probable cause for any offense is sufficient to defeat a claim of false arrest, even if the offense giving rise to probable cause is not the same as, or even closely related to, the offense articulated by the officer at the scene." (2023 WL 10476031, at \*6.)
 
-**Factual allegations taken as true**: At the [motion to dismiss](/terms-and-concepts/motion-to-dismiss) stage, the court must accept all well-pleaded factual allegations as true and draw all reasonable inferences in the plaintiff's favor. Under this standard, the plaintiff's account of the arrest stated a plausible [Fourth Amendment](/terms-and-concepts/fourth-amendment) violation.
-
-**Graham factors at the pleading stage**: Applying the [Graham factors](/terms-and-concepts/graham-factors) to the alleged facts — the severity of the crime, whether the suspect posed an immediate threat, and whether the suspect was actively resisting — the court found that the force described was potentially disproportionate to the situation.
-
-**Clearly established law**: The right to be free from excessive force during an arrest — where the suspect is not resisting and the offense is minor — was clearly established at the time of the incident. The factual allegations, taken as true, brought the case within the scope of existing precedent.
-
-**Qualified immunity is not automatic at the pleading stage**: The court emphasized that while qualified immunity can be raised in a motion to dismiss, it often cannot be resolved without factual development. When the complaint alleges specific facts that, if true, would constitute a clearly established violation, dismissal is inappropriate.
+The rule comes from the Supreme Court's decision in [_Devenpeck v. Alford_](/cases/devenpeck-v-alford). A federal judge in Dallas quoted the same sentence from _Rose_ in a March 2025 ruling in [_Young v. City of Irving_](/cases/young-v-city-of-irving).
 
 ## Why This Case Matters for Your § 1983 Case
 
-- **Specificity in your complaint is crucial**: To survive a [motion to dismiss](/terms-and-concepts/motion-to-dismiss) asserting qualified immunity, your complaint must contain specific, detailed factual allegations — not conclusory statements. Describe exactly what each officer did, when, and what injuries resulted.
-- **Qualified immunity at the pleading stage is hard to win**: Officers prefer to resolve qualified immunity before [discovery](/terms-and-concepts/discovery), but courts will deny dismissal when the factual allegations, taken as true, state a plausible violation of clearly established law.
-- **Use the Graham factors to structure your complaint**: Organize your factual allegations around the [Graham factors](/terms-and-concepts/graham-factors): (1) what crime was alleged, (2) whether you posed a threat, (3) whether you were resisting. If your facts show a minor offense, no threat, and no resistance, your complaint is strong.
-- **Allege lack of resistance explicitly**: Stating that you "did not resist" or "complied with all commands" is critical. Courts look for this language when evaluating the proportionality of force at the pleading stage.
-- **The fight continues after surviving dismissal**: Surviving a motion to dismiss is just the first battle. Officers will raise qualified immunity again at [summary judgment](/terms-and-concepts/summary-judgment) after discovery, with the benefit of additional evidence.
+**Expect the defense to add crimes after the fact.** The officer may have named one crime at the scene. The motion to dismiss can argue that the facts supported a different one. One supported crime is enough to defeat the claim.
+
+**Answer every crime the defense raises.** List the elements of each offense and show which one the facts known to the officer left out. Defeating only the crime on the arrest report leaves the others standing.
+
+**Plead what the officer knew at the time.** Probable cause depends on the facts known to the officer at the moment of arrest. State what the officer saw, what you said, and what the officer had been told.
 
 ## Key Takeaway
 
-A well-pleaded excessive force complaint with specific factual allegations about what each officer did, your level of resistance, and the injuries you suffered will survive a [motion to dismiss](/terms-and-concepts/motion-to-dismiss) asserting [qualified immunity](/terms-and-concepts/qualified-immunity). Front-load your complaint with granular detail — time, place, each officer's specific actions, your compliance, and your injuries — to clear this critical early hurdle.
+To keep a false arrest claim, show that the officer lacked probable cause for every crime the defense names, including crimes no one mentioned at the scene.
+
+## Source
+
+The quotation is from _Rose v. Herrera_, 2023 WL 10476031, at \*6 (S.D. Tex. Feb. 8, 2023), as quoted in _Young v. City of Irving_, No. 3:23-cv-01423-D, Document 47 (N.D. Tex. Mar. 21, 2025).

@@ -23,7 +23,7 @@ The logic is straightforward: courts generally prefer to let cases play out and 
 
 In § 1983 cases, courts have recognized irreparable harm in situations including:
 
-- **Loss of constitutional rights** — The Supreme Court has held that "the loss of First Amendment freedoms, for even minimal periods of time, unquestionably constitutes irreparable injury." [Elrod v. Burns, 427 U.S. 347 (1976)](https://www.courtlistener.com/opinion/109506/elrod-v-burns/). This principle extends to other constitutional rights.
+- **Loss of constitutional rights** — The Supreme Court has held that "the loss of First Amendment freedoms, for even minimal periods of time, unquestionably constitutes irreparable injury." [Elrod v. Burns, 427 U.S. 347 (1976)](https://www.courtlistener.com/c/U.S./427/347/). This principle extends to other constitutional rights.
 - **Ongoing unconstitutional conditions** — Dangerous jail or prison conditions threatening your health or life
 - **Destruction of evidence** — Once evidence is gone, it's gone
 - **Threats to physical safety** — Continued police harassment or retaliation
@@ -37,7 +37,7 @@ In § 1983 cases, courts have recognized irreparable harm in situations includin
 
 ## The Standard
 
-You must show that irreparable harm is **likely in the absence of an injunction** — not merely possible. The Supreme Court emphasized this in [Winter v. Natural Resources Defense Council, 555 U.S. 7 (2008)](https://www.courtlistener.com/opinion/145893/winter-v-natural-resources-defense-council-inc/): a mere "possibility" of irreparable harm is not enough.
+You must show that irreparable harm is **likely in the absence of an injunction** — not merely possible. The Supreme Court emphasized this in [Winter v. Natural Resources Defense Council, 555 U.S. 7 (2008)](https://www.courtlistener.com/c/U.S./555/7/): a mere "possibility" of irreparable harm is not enough.
 
 ## Practical Tips for Pro Se Litigants
 
@@ -50,6 +50,6 @@ When arguing irreparable harm in your motion:
 
 ## Key Cases
 
-- [Elrod v. Burns, 427 U.S. 347 (1976)](https://www.courtlistener.com/opinion/109506/elrod-v-burns/) — Loss of First Amendment rights is per se irreparable harm
-- [Winter v. NRDC, 555 U.S. 7 (2008)](https://www.courtlistener.com/opinion/145893/winter-v-natural-resources-defense-council-inc/) — Irreparable harm must be "likely," not just "possible"
-- [Doran v. Salem Inn, Inc., 422 U.S. 922 (1975)](https://www.courtlistener.com/opinion/109358/doran-v-salem-inn-inc/) — Showing of irreparable harm required for preliminary injunctive relief
+- [Elrod v. Burns, 427 U.S. 347 (1976)](https://www.courtlistener.com/c/U.S./427/347/) — Loss of First Amendment rights is per se irreparable harm
+- [Winter v. NRDC, 555 U.S. 7 (2008)](https://www.courtlistener.com/c/U.S./555/7/) — Irreparable harm must be "likely," not just "possible"
+- [Doran v. Salem Inn, Inc., 422 U.S. 922 (1975)](https://www.courtlistener.com/c/U.S./422/922/) — Showing of irreparable harm required for preliminary injunctive relief

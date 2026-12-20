@@ -17,7 +17,7 @@ tags:
 
 Moving force causation is the **causation requirement** for [municipal liability](/terms-and-concepts/municipal-liability) under [Monell](/terms-and-concepts/monell-liability). It is not enough to show that a city had a bad policy _and_ that you suffered a constitutional violation. You must prove the policy **directly caused** your injury — that it was the "moving force" behind the violation.
 
-The Supreme Court established this standard in [Monell v. Department of Social Services, 436 U.S. 658 (1978)](https://www.courtlistener.com/opinion/109881/monell-v-new-york-city-dept-of-social-servs/) and reinforced it in [Board of County Commissioners v. Brown, 520 U.S. 397 (1997)](https://www.courtlistener.com/opinion/118142/bd-of-commrs-of-bryan-cty-v-brown/).
+The Supreme Court established this standard in [Monell v. Department of Social Services, 436 U.S. 658 (1978)](/cases/monell-v-dep-t-of-soc-servs) and reinforced it in [Board of County Commissioners v. Brown, 520 U.S. 397 (1997)](/cases/bd-of-comm-rs-of-bryan-cnty-v-brown-brown).
 
 ## What You Must Show
 
@@ -25,7 +25,7 @@ Moving force causation has two parts:
 
 1. **But-for causation** — The violation would not have occurred without the city's policy, custom, or [failure to train](/terms-and-concepts/failure-to-train).
 
-2. **Proximate causation** — The connection between the policy and the violation must be close and direct, not remote or attenuated. [Board of County Commissioners v. Brown](https://www.courtlistener.com/opinion/118142/bd-of-commrs-of-bryan-cty-v-brown/).
+2. **Proximate causation** — The connection between the policy and the violation must be close and direct, not remote or attenuated. [Board of County Commissioners v. Brown](/cases/bd-of-comm-rs-of-bryan-cnty-v-brown-brown).
 
 ## Examples
 
@@ -37,7 +37,7 @@ Moving force causation has two parts:
 **Weak causation:**
 
 - A city has a generally lax disciplinary culture, but the officer who harmed you acted in a way completely unrelated to any policy gap. The connection is too attenuated.
-- A city negligently hired an officer who later committed a random, unforeseeable act. In [Board of County Commissioners v. Brown](https://www.courtlistener.com/opinion/118142/bd-of-commrs-of-bryan-cty-v-brown/), the Court found this insufficient without a more direct link.
+- A city negligently hired an officer who later committed a random, unforeseeable act. In [Board of County Commissioners v. Brown](/cases/bd-of-comm-rs-of-bryan-cnty-v-brown-brown), the Court found this insufficient without a more direct link.
 
 ## Why It Matters
 

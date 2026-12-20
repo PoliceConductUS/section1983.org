@@ -46,7 +46,7 @@ Use the chart numbers to match each point to the case below:
 - `2.` `1967` — [_Pierson v. Ray_](/cases/pierson-v-ray): the Court gives judges immunity under Section 1983 and starts the doctrine that later becomes qualified immunity
 - `3.` `1976` — [_Imbler v. Pachtman_](/cases/imbler-v-pachtman): the Court adds broad absolute immunity for prosecutors acting as advocates
 - `4.` `1982` — [_Harlow v. Fitzgerald_](/cases/harlow-v-fitzgerald): the Court reshapes qualified immunity into a stronger court-created defense
-- `5.` `1992` — [_Farrar v. Hobby_](/cases/farrar-v-hobby): the victim recovered only $1, and the Supreme Court cut a $280,000 fee award to zero, making some low-dollar wins economically hollow
+- `5.` `1992` — [_Farrar v. Hobby_](/cases/farrar-v-hobby): the victim recovered only $1, and the Supreme Court agreed that the $280,000 fee award should be zero, making some low-dollar wins economically hollow
 - `6.` `1994` — [_Heck v. Humphrey_](/cases/heck-v-humphrey): the Court says some Section 1983 damages claims cannot go forward unless the conviction or sentence has already been reversed, vacated, expunged, or otherwise set aside
 - `7.` `2004` — [_Devenpeck v. Alford_](/cases/devenpeck-v-alford): the Court says probable cause for any offense, even if the officer gave a different reason at the time, will usually defeat a false-arrest claim
 - `8.` `2007` — [_Twombly_](/cases/bell-atlantic-corp-v-twombly): the Court makes it easier to dismiss thin complaints before you can get discovery
@@ -136,7 +136,7 @@ For your case, the practical lesson is:
 
 [_Farrar v. Hobby_](/cases/farrar-v-hobby) matters because it made some low-dollar wins economically hollow.
 
-The victim recovered only $1. A lower court said the government should have to pay about $280,000 in attorney's fees. The Supreme Court cut that fee award to zero.
+The victim recovered only $1. The trial court awarded $280,000 in attorney's fees. The court of appeals threw out the award, and the Supreme Court agreed that the fee should be zero.
 
 That matters because fee shifting is what makes many civil-rights cases economically possible in the first place. After _Farrar_, even a real win may still leave the victim with a case that made no financial sense to bring. City lawyers can use that pressure too by fighting damages down and fighting the fee request after the verdict.
 

@@ -4,7 +4,7 @@ citation: "571 F.3d 388 (5th Cir. 2009)"
 court: "United States Court of Appeals for the Fifth Circuit"
 dateDecided: 2009-06-09
 docketNumber: "07-20816"
-holding: "A jury instruction asking whether an officer's use of force was 'clearly excessive and objectively unreasonable' properly submitted the qualified immunity issue to the jury; the jury's finding of excessive force was affirmed."
+holding: "The Fifth Circuit upheld a $5 million verdict against a deputy constable who shot and killed a bicyclist after releasing a police dog on him. It also affirmed summary judgment for the county and the constable on the training and supervision claims."
 officers:
   - name: "Deputy Constable Terry Ashabranner"
 tags:
@@ -12,40 +12,62 @@ tags:
   - "mississippi"
   - "texas"
   - "beaten-by-police"
+  - "excessive-force"
   - "fourth-amendment"
+  - "killed-by-police"
+  - "plaintiff-won"
+  - "police-shooting"
+  - "punitive-damages"
   - "qi-defeated"
   - "qualified-immunity"
+  - "suing-the-city"
 cites:
   - "graham-v-connor"
-citedBy: []
+  - "city-of-canton-v-harris"
+  - "monell-v-dep-t-of-soc-servs"
+  - "kentucky-v-graham"
+  - "harlow-v-fitzgerald"
+  - "texas-dps-v-petta"
+citedBy:
+  - "hicks-v-stahl"
 ---
 
 ## What This Case Is About
 
-Michael Goodman sued Harris County Deputy Constable Terry Ashabranner under [§ 1983](/terms-and-concepts/section-1983) for [excessive force](/terms-and-concepts/excessive-force) in violation of the [Fourth Amendment](/terms-and-concepts/fourth-amendment). The case went to trial, and the jury found that Ashabranner's use of force was "clearly excessive to the need and objectively unreasonable." On appeal, Ashabranner challenged the jury instructions, arguing they failed to properly present the [qualified immunity](/terms-and-concepts/qualified-immunity) defense. The Fifth Circuit affirmed.
+Deputy Constable Terry Ashabranner shot and killed Michael Goodman, a bicyclist he had tried to stop. Michael's mother, Jeanette Goodman, sued for herself and his estate. A jury found that Ashabranner used [excessive force](/terms-and-concepts/excessive-force) and awarded $2 million in compensatory damages and $3 million in [punitive damages](/terms-and-concepts/punitive-damages). The Fifth Circuit affirmed that verdict. It also affirmed summary judgment for Harris County and Constable Ron Hickman, Ashabranner's supervisor.
 
 ## The Facts
 
-On April 14, 2002, Deputy Constable Terry Ashabranner used force against Michael Goodman during an encounter. The specific details of the force are addressed in the trial record, but the case centers on the legal standards applied to the jury's evaluation of the officer's conduct.
+On April 14, 2002, Ashabranner was patrolling a rural area of Harris County, Texas, and tried to stop Michael, who was riding a bicycle. Ashabranner said he wanted to warn Michael about riding on the wrong side of the road without a light. He claimed Michael ignored him, assaulted him, and fled.
 
-At trial, the jury was asked: "Do you find by a preponderance of the evidence that Defendant Deputy Constable Terry Ashabranner's use of force was clearly excessive to the need and was objectively unreasonable?" The jury answered "Yes."
+Ashabranner released his police dog, Nero, who chased Michael. Ashabranner said Michael tried to drown the dog in standing roadside water and reached for a shiny object in his pants pocket. Ashabranner shot him at close range. A pair of pliers was later recovered from the scene.
 
-Ashabranner appealed, arguing that the jury instruction failed to properly submit the second step of the qualified immunity analysis — whether his conduct was "objectively reasonable under clearly established law existing at the time of the incident." He sought an instruction that specifically asked whether "no reasonable officer" possessing knowledge of clearly established law could have believed the force was lawful.
+Ashabranner was the only surviving eyewitness. The jury heard evidence that undercut his account:
+
+- Ashabranner said the two struggled in the mud, but forensic evidence indicated his uniform was not muddied.
+- Michael's right arm was "virtually useless" from a gunshot wound three months earlier, which undercut the claims that he pushed Ashabranner, tried to drown the dog, and reached into his right back pocket.
+- Michael had severe lesions and bite marks. They were as consistent with protecting himself from the dog as with trying to drown it.
+- The jury heard testimony that Ashabranner could not have seen the object from where he said he stood.
+- An expert testified that correct tactics would have avoided the entire situation.
 
 ## What the Court Decided
 
-The Fifth Circuit affirmed the jury's verdict. The court held that the jury instruction was adequate when read as a whole and in conjunction with the general charge. The instruction asked whether the force was "objectively unreasonable" — the very standard required by the second step of the [qualified immunity](/terms-and-concepts/qualified-immunity) analysis. The trial court had also separately instructed the jury on qualified immunity.
+**The verdict stands.** The jury was free to disbelieve Ashabranner. The court held that a "reasonable jury could find that it was unreasonable for a constable to react with deadly force to a disabled suspect who was attempting to protect himself from the officer's canine." The same evidence defeated [qualified immunity](/terms-and-concepts/qualified-immunity).
 
-The court applied a deferential standard of review for jury instructions: whether the charge "as a whole is a correct statement of the law" and whether it "clearly instructs the jury on the law applicable to the facts." The court examined three factors: (1) whether the interrogatories adequately presented the contested issues; (2) whether the submission was "fair"; and (3) whether the "ultimate questions of fact" were clearly submitted. All factors were satisfied.
+**The jury question was adequate.** The jury was asked whether the force "was clearly excessive to the need and was objectively unreasonable." Ashabranner wanted a separate question asking whether "no reasonable officer" could have believed the force was lawful. The court found no abuse of discretion. The question given already covered objective reasonableness, and the trial judge had instructed the jury on qualified immunity.
 
-The court concluded that the district court did not abuse its discretion in framing the jury instructions and affirmed the judgment.
+**The psychiatric testimony was allowed.** Ashabranner planned to use evidence about Michael's mental state, so the trial court let the plaintiff have Ashabranner examined. The psychiatrist described memory problems, inconsistencies in his account, anger-management problems, and impulsive behavior.
+
+**The punitive damages stand.** Ashabranner listed the issue but failed to brief it, so he waived it.
+
+**The county and constable won.** The [failure-to-train](/terms-and-concepts/failure-to-train) and supervision claims failed for lack of evidence of [deliberate indifference](/terms-and-concepts/deliberate-indifference). Goodman admitted the county had a deadly force policy and training procedures and pointed to no pattern of violations. Speculating that the policies went unfollowed was insufficient. The Texas Tort Claims Act claims failed too, because the Act does not allow suits against individual employees or cover negligent training and supervision.
 
 ## Why This Case Matters for Your § 1983 Case
 
-_Goodman_ is important for litigants who get past summary judgment and actually reach trial on an excessive force claim. The case establishes that a jury instruction asking whether force was "clearly excessive and objectively unreasonable" properly captures the [qualified immunity](/terms-and-concepts/qualified-immunity) standard. You don't need an instruction that uses the exact formulation from every qualified immunity case — the instruction just needs to correctly state the law and fairly submit the ultimate factual questions to the jury.
-
-If you're preparing jury instructions for an excessive force trial, _Goodman_ is your authority for a straightforward instruction that tracks the [_Graham v. Connor_](/cases/graham-v-connor) objective reasonableness standard. The defendant officer cannot demand an instruction that makes it harder for the jury to find liability, as long as the existing instruction correctly states the law.
+- **Physical evidence can beat the officer's word.** When the officer is the only surviving witness, look for forensic, medical, and scene evidence that conflicts with the officer's story.
+- **Prove your case against each defendant.** Proof that the officer used excessive force does not prove the county failed to train. You need evidence of specific training gaps or a pattern of similar violations.
+- **Jury questions can be simple.** _Goodman_ supports a question that tracks the objective reasonableness standard from [_Graham v. Connor_](/cases/graham-v-connor), as long as the full jury charge covers qualified immunity.
 
 ## Key Takeaway
 
-When an excessive force case reaches a jury, the instruction must properly present the qualified immunity question: was the officer's force "objectively unreasonable"? A jury that finds force "clearly excessive and objectively unreasonable" has effectively resolved the qualified immunity issue. The Fifth Circuit gives trial courts discretion in crafting jury instructions and will uphold them as long as the charge, read as a whole, correctly states the law and fairly submits the factual issues.
+A jury may reject an officer's account of a deadly shooting when the physical evidence contradicts it. The claim against the employer needs its own proof, and speculation about training will lose it.

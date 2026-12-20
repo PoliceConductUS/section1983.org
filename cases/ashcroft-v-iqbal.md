@@ -4,7 +4,7 @@ citation: "556 U.S. 662 (2009)"
 court: "U.S. Supreme Court"
 dateDecided: 2009-05-18
 docketNumber: "07-1015"
-courtlistener: "https://www.courtlistener.com/opinion/145875/ashcroft-v-iqbal/"
+courtlistener: "https://www.courtlistener.com/c/U.S./556/662/"
 holding: "A complaint must plead facts that make a claim plausible, not merely possible — conclusory allegations and legal labels are not enough."
 tags:
   - "national"
@@ -12,31 +12,70 @@ tags:
   - "federal-agents"
   - "how-to-plead"
   - "landmark"
-  - "not-resisting"
   - "qualified-immunity"
 cites:
   - "bell-atlantic-corp-v-twombly"
+  - "harlow-v-fitzgerald"
+  - "hartman-v-moore"
+  - "monell-v-dep-t-of-soc-servs"
 citedBy:
-  - "tolan-v-cotton"
-  - "taylor-v-riojas"
+  - "ashcroft-v-al-kidd"
+  - "bevill-v-fletcher"
+  - "bevill-v-wheeler"
+  - "bryant-v-ditech-fin-l-l-c"
+  - "carnaby-v-city-of-houston"
+  - "case-v-city-of-new-york"
+  - "collins-v-bauer"
+  - "culbertson-v-lykos"
+  - "davenport-v-city-of-garland-tex"
+  - "degenhardt-v-bintliff"
+  - "escalante-v-hammel"
+  - "esquivel-v-eastburn"
+  - "gentilello-v-rege"
+  - "gonzalez-v-kay"
+  - "graham-v-city-of-irving"
+  - "harmon-v-city-of-arlington"
+  - "hernandez-v-mesa"
+  - "hicks-v-stahl"
+  - "hodge-v-engleman"
+  - "hughes-v-garcia"
+  - "hutcheson-v-dallas-county"
+  - "jabary-v-city-of-allen"
+  - "johnson-v-city-of-shelby"
+  - "kelson-v-clark"
+  - "littell-v-hous-indep-sch-dist"
+  - "lone-star-fund-v-u-s-l-p-v-barclays-bank-plc"
+  - "maxwell-v-mesquite-isd"
+  - "morgan-v-swanson"
+  - "pe-a-v-city-of-rio-grande"
+  - "pinedo-v-city-of-dallas"
+  - "ratliff-v-aransas-county"
+  - "spiller-v-harris-county"
+  - "tamborello-v-town-of-highland-park"
+  - "turner-v-driver"
+  - "wafer-v-molina"
+  - "walters-v-mcmahen"
+  - "westfall-v-luna"
+  - "winegarner-v-city-of-irving"
+  - "young-v-city-of-irving"
   - "ziglar-v-abbasi"
 ---
 
 ## What Happened
 
-After the September 11, 2001 attacks, the FBI arrested and detained thousands of Arab and Muslim men as part of its terrorism investigation. Javaid Iqbal, a Pakistani Muslim, was one of them. He was held in a maximum-security facility in Brooklyn under harsh conditions — 23-hour lockdown, strip searches, physical abuse — for months before being cleared of any terrorism connection.
+After the September 11, 2001 attacks, federal agents questioned more than 1,000 people and held 762 on immigration charges. Javaid Iqbal, a Pakistani Muslim, was arrested in November 2001 on charges of identity-document fraud and conspiracy to defraud the United States. Officials labeled him a person "of high interest" to the September 11 investigation and moved him to a maximum-security unit in a Brooklyn federal detention center. Detainees there were locked down 23 hours a day. Iqbal alleged that guards beat him, strip-searched him repeatedly, and refused to let him pray. He pleaded guilty to the criminal charges, served his sentence, and was removed to Pakistan.
 
-Iqbal sued former Attorney General John Ashcroft and FBI Director Robert Mueller, alleging they personally designed a policy of detaining Arab and Muslim men under abusive conditions solely because of their race and religion. He brought his claims under [_Bivens_](/terms-and-concepts/bivens-action), the federal equivalent of [§ 1983](/terms-and-concepts/section-1983) for federal officials.
+Iqbal sued dozens of federal officials. The Supreme Court appeal concerned only two of them: former Attorney General John Ashcroft and FBI Director Robert Mueller. He alleged that they adopted a policy of holding detainees in harsh conditions because of race, religion, or national origin. He brought his claims under [_Bivens_](/terms-and-concepts/bivens-action), the federal equivalent of [§ 1983](/terms-and-concepts/section-1983) for federal officials.
 
 ## What the Court Decided
 
-The Supreme Court dismissed Iqbal's complaint in a 5-4 decision authored by Justice Kennedy. The Court established a two-step framework for evaluating whether a complaint meets the [plausibility standard](/terms-and-concepts/plausibility-pleading):
+The Supreme Court held, 5-4, that Iqbal's complaint failed to state a discrimination claim against Ashcroft and Mueller. Justice Kennedy wrote the opinion. The Court set out a two-step framework for evaluating whether a complaint meets the [plausibility standard](/terms-and-concepts/plausibility-pleading):
 
 **Step 1**: Strip out all "conclusory" allegations — statements that are legal conclusions dressed up as facts. Iqbal's allegation that Ashcroft and Mueller "knew of, condoned, and willfully and maliciously agreed to subject" him to harsh conditions was conclusory. So was the allegation that they adopted the policy "solely on account of" his race and religion.
 
-**Step 2**: Look at what's left — the non-conclusory factual allegations — and ask whether they "plausibly" suggest the defendants are liable. The Court found that Iqbal's remaining facts were "consistent with" discrimination but were also consistent with a lawful, non-discriminatory explanation (the government was investigating a terrorist attack perpetrated by Arab Muslims, so focusing investigative resources there could be rational rather than discriminatory).
+**Step 2**: Look at what's left — the non-conclusory factual allegations — and ask whether they "plausibly" suggest the defendants are liable. The Court found that Iqbal's remaining facts were "consistent with" discrimination but had "more likely explanations." In the Court's view, a lawful policy of detaining people with suspected links to the attacks would have fallen more heavily on Arab Muslims even without a discriminatory purpose.
 
-Because a lawful explanation was equally plausible, the complaint failed.
+Because a lawful explanation was more likely, the complaint failed against these two defendants. The Court reversed and remanded, and it left the Second Circuit to decide whether Iqbal could seek leave to amend. It expressed no opinion on his claims against the other defendants.
 
 ## What It Means in Practice
 
@@ -49,7 +88,7 @@ For [§ 1983](/terms-and-concepts/section-1983) plaintiffs, this creates a bruta
 - If your facts don't closely match a prior case, the officer gets QI
 - Your own detailed complaint becomes the weapon used to dismiss your case
 
-_Iqbal_ also killed broad [supervisory liability](/terms-and-concepts/supervisory-liability) claims. You can't sue a police chief just because officers under their command violated your rights. You must allege that the supervisor _personally_ participated in or directed the violation — which is nearly impossible to know before [discovery](/terms-and-concepts/discovery), and _Iqbal_ blocks you from reaching discovery.
+_Iqbal_ also narrowed [supervisory liability](/terms-and-concepts/supervisory-liability) claims. You can't sue a police chief just because officers under their command violated your rights. You must plead that each official, "through the official's own individual actions, has violated the Constitution." For a discrimination claim, the supervisor's knowledge of a subordinate's bias is too little; you must plead the supervisor's own discriminatory purpose. Those facts are hard to get before [discovery](/terms-and-concepts/discovery), and a deficient complaint gets no discovery.
 
 ## How You Can Use It
 
@@ -63,11 +102,11 @@ Despite being a defense-friendly case, _Iqbal_ helps plaintiffs who plead well:
 
 ## How It Can Be Used Against You
 
-_Iqbal_ is the single most-cited case in motions to dismiss § 1983 complaints. Defendants will:
+Expect the defense to cite _Iqbal_ in a motion to dismiss your § 1983 complaint. Defendants will:
 
 - **Argue your allegations are "conclusory"**: Any sentence that contains a legal conclusion ("violated my Fourth Amendment rights," "acted with deliberate indifference") will be stripped. If what's left is thin, the motion succeeds.
-- **Offer an "obvious alternative explanation"**: The defense will argue your facts are equally consistent with lawful behavior. An officer who used force will say the force was reasonable. An officer who arrested you will say there was [probable cause](/terms-and-concepts/probable-cause). If the court finds the lawful explanation equally plausible, you lose.
-- **Attack supervisory claims**: Any claim against a chief, supervisor, or municipality that rests on "they should have known" rather than "they personally did X" will be dismissed under _Iqbal_.
-- **Block discovery**: The whole point of _Iqbal_ is to dismiss cases _before_ discovery. The defense will argue that letting you take depositions and subpoena records would impose costs on government officials who shouldn't be burdened by implausible claims.
+- **Offer an "obvious alternative explanation"**: The defense will argue that lawful behavior explains your facts better. An officer who used force will say the force was reasonable. An officer who arrested you will say there was [probable cause](/terms-and-concepts/probable-cause). If the court finds the lawful explanation more likely, as it did in _Iqbal_, you can lose.
+- **Attack supervisory claims**: The defense will seek dismissal of any claim against a chief or supervisor that rests on "they were in charge" rather than "they personally did X." Claims against a city follow the separate policy-or-custom rule from [_Monell_](/cases/monell-v-dep-t-of-soc-servs).
+- **Block discovery**: _Iqbal_ says a plaintiff with a deficient complaint is not entitled to discovery, even limited discovery. The defense will argue that letting you take depositions and subpoena records would impose costs on government officials who shouldn't be burdened by implausible claims.
 
 **How to counter**: Plead specific facts about what each defendant personally did. If you don't know details that are in the government's possession (body camera footage, dispatch records, use-of-force reports), say so in your complaint — allege what you know and explain that the specifics are in defendants' exclusive control. Some courts treat this more favorably at the pleading stage.

@@ -21,7 +21,7 @@ After discovery closes but before trial. In § 1983 cases, this is where [qualif
 
 ## The Standard
 
-The court must view all facts and draw all reasonable inferences **in the non-moving party's favor** (usually you, the plaintiff). [Anderson v. Liberty Lobby, Inc., 477 U.S. 242 (1986)](https://www.courtlistener.com/opinion/111719/anderson-v-liberty-lobby-inc/).
+The court must view all facts and draw all reasonable inferences **in the non-moving party's favor** (usually you, the plaintiff). [Anderson v. Liberty Lobby, Inc., 477 U.S. 242 (1986)](https://www.courtlistener.com/c/U.S./477/242/).
 
 Summary judgment should be denied if a reasonable jury could find in your favor based on the evidence.
 
@@ -41,12 +41,12 @@ This is both better and worse for you than at the motion to dismiss stage. Bette
 - **File your own statement of disputed facts**: Most courts require or allow this. List each material fact you dispute, with citations to evidence.
 - **Cite the record**: Each factual assertion needs a record citation — deposition transcript page, exhibit number, declaration paragraph.
 - **Get declarations**: If witnesses won't testify, get sworn declarations. Unsworn statements don't count.
-- **Cross-reference video**: If body camera or dashcam footage exists, make the court watch it. [Scott v. Harris, 550 U.S. 372 (2007)](https://www.courtlistener.com/opinion/145721/scott-v-harris/).
+- **Cross-reference video**: If body camera or dashcam footage exists, make the court watch it. [Scott v. Harris, 550 U.S. 372 (2007)](/cases/scott-v-harris).
 - **Oppose early**: Some jurisdictions allow summary judgment before discovery closes. If defendants file early, move for a Rule 56(d) continuance to complete discovery first.
 
 ## Key Cases
 
-- [Anderson v. Liberty Lobby, Inc., 477 U.S. 242 (1986)](https://www.courtlistener.com/opinion/111719/anderson-v-liberty-lobby-inc/) — "Genuine dispute of material fact" standard
-- [Celotex Corp. v. Catrett, 477 U.S. 317 (1986)](https://www.courtlistener.com/opinion/111722/celotex-corp-v-catrett/) — Moving party's burden
-- [Tolan v. Cotton, 572 U.S. 650 (2014)](https://www.courtlistener.com/opinion/2649261/tolan-v-cotton/) — Courts must not weigh evidence or resolve disputed facts at summary judgment; reversed Fifth Circuit for crediting officer's version
-- [Scott v. Harris, 550 U.S. 372 (2007)](https://www.courtlistener.com/opinion/145721/scott-v-harris/) — Video evidence can override plaintiff's version when it "blatantly contradicts" it
+- [Anderson v. Liberty Lobby, Inc., 477 U.S. 242 (1986)](https://www.courtlistener.com/c/U.S./477/242/) — "Genuine dispute of material fact" standard
+- [Celotex Corp. v. Catrett, 477 U.S. 317 (1986)](https://www.courtlistener.com/c/U.S./477/317/) — Moving party's burden
+- [Tolan v. Cotton, 572 U.S. 650 (2014)](/cases/tolan-v-cotton) — Courts must not weigh evidence or resolve disputed facts at summary judgment; reversed Fifth Circuit for crediting officer's version
+- [Scott v. Harris, 550 U.S. 372 (2007)](/cases/scott-v-harris) — Video evidence can override the plaintiff's version when that version is "blatantly contradicted by the record"

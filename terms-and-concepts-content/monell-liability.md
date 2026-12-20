@@ -17,7 +17,7 @@ See [State of Mind Requirements](/terms-and-concepts/state-of-mind) for how this
 
 ## What It Is
 
-Monell liability is the doctrine that allows municipalities (cities, counties, school districts) to be sued under [§ 1983](/terms-and-concepts/section-1983). It comes from [Monell v. Department of Social Services, 436 U.S. 658 (1978)](https://www.courtlistener.com/opinion/109881/monell-v-department-of-social-services/), which overruled part of Monroe v. Pape and held that local governments are "persons" under § 1983. For the complaint-level version, read [Monell: What a Monell Claim Is and How to Plead It](/articles/monell-what-a-monell-claim-is-and-how-to-plead-it).
+Monell liability is the doctrine that allows municipalities (cities, counties, school districts) to be sued under [§ 1983](/terms-and-concepts/section-1983). It comes from [Monell v. Department of Social Services, 436 U.S. 658 (1978)](/cases/monell-v-dep-t-of-soc-servs), which overruled part of Monroe v. Pape and held that local governments are "persons" under § 1983. For the complaint-level version, read [Monell: What a Monell Claim Is and How to Plead It](/articles/monell-what-a-monell-claim-is-and-how-to-plead-it).
 
 But there's a catch. A big one.
 
@@ -39,7 +39,7 @@ Each path requires significant evidence:
 - **Official policy**: Easy to identify if it exists. Harder if the unconstitutional practice is informal.
 - **Custom or practice**: You typically need to show _multiple_ prior incidents of similar misconduct. One incident usually isn't enough.
 - **Final policymaker**: You must identify _who_ has final decision-making authority under state law — not just who supervised the officer.
-- **Failure to train**: After [City of Canton v. Harris, 489 U.S. 378 (1989)](https://www.courtlistener.com/opinion/112212/city-of-canton-v-harris/), you must show the training deficiency is so obvious that the municipality was deliberately indifferent to the risk.
+- **Failure to train**: After [City of Canton v. Harris, 489 U.S. 378 (1989)](/cases/city-of-canton-v-harris), you must show the training deficiency is so obvious that the municipality was deliberately indifferent to the risk.
 
 Most pro se plaintiffs try the "custom or practice" route. The problem: you need evidence of other incidents, which usually requires discovery. But defendants raise Monell at the motion to dismiss stage — before you get discovery.
 
@@ -55,7 +55,7 @@ Your counter: plead specific facts. Name the policymakers. Reference prior incid
 
 ## Key Cases
 
-- [Monell v. Dep't of Social Services, 436 U.S. 658 (1978)](https://www.courtlistener.com/opinion/109881/monell-v-department-of-social-services/) — Municipalities are "persons" under § 1983
-- [City of Canton v. Harris, 489 U.S. 378 (1989)](https://www.courtlistener.com/opinion/112212/city-of-canton-v-harris/) — Failure to train requires deliberate indifference
-- [Pembaur v. City of Cincinnati, 475 U.S. 469 (1986)](https://www.courtlistener.com/opinion/111639/pembaur-v-city-of-cincinnati/) — Single decision by final policymaker can establish Monell
-- [Connick v. Thompson, 563 U.S. 51 (2011)](https://www.courtlistener.com/opinion/209802/connick-v-thompson/) — Narrowed failure-to-train liability; single Brady violation insufficient
+- [Monell v. Dep't of Social Services, 436 U.S. 658 (1978)](/cases/monell-v-dep-t-of-soc-servs) — Municipalities are "persons" under § 1983
+- [City of Canton v. Harris, 489 U.S. 378 (1989)](/cases/city-of-canton-v-harris) — Failure to train requires deliberate indifference
+- [Pembaur v. City of Cincinnati, 475 U.S. 469 (1986)](https://www.courtlistener.com/c/U.S./475/469/) — Single decision by final policymaker can establish Monell
+- [Connick v. Thompson, 563 U.S. 51 (2011)](/cases/connick-v-thompson) — Narrowed failure-to-train liability; single Brady violation insufficient

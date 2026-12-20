@@ -19,7 +19,7 @@ The theory: without fee-shifting, most constitutional violations wouldn't genera
 Fee-shifting is **one-directional in practice**:
 
 - **Prevailing plaintiff**: Fees awarded as a matter of course, unless "special circumstances" make it unjust
-- **Prevailing defendant**: Fees awarded only if the plaintiff's case was "frivolous, unreasonable, or without foundation." [Christiansburg Garment Co. v. EEOC, 434 U.S. 412 (1978)](https://www.courtlistener.com/opinion/109752/christiansburg-garment-co-v-equal-employment-opportunity-commission/).
+- **Prevailing defendant**: Fees awarded only if the plaintiff's case was "frivolous, unreasonable, or without foundation." [Christiansburg Garment Co. v. EEOC, 434 U.S. 412 (1978)](https://www.courtlistener.com/c/U.S./434/412/).
 
 So defendants rarely pay fees when they win, but the threat of fee liability if they _lose_ should incentivize settlements. In theory.
 
@@ -27,7 +27,7 @@ So defendants rarely pay fees when they win, but the threat of fee liability if 
 
 The fee-shifting mechanism has several cracks:
 
-1. **[Nominal damages](/terms-and-concepts/nominal-damages) problem**: Win $1 and you may get $0 in fees ([Farrar v. Hobby](https://www.courtlistener.com/opinion/112798/farrar-v-hobby/))
+1. **[Nominal damages](/terms-and-concepts/nominal-damages) problem**: Win $1 and you may get $0 in fees ([Farrar v. Hobby](/cases/farrar-v-hobby))
 2. **[Qualified immunity](/terms-and-concepts/qualified-immunity)**: If the case dies on QI, there's no prevailing party — no fees
 3. **Contingency math**: Attorneys calculate expected fees × probability of winning. QI makes the probability low.
 4. **Lodestar reductions**: Courts can cut the requested fees. A $200,000 fee request might get reduced to $50,000.
@@ -52,7 +52,7 @@ In practice, courts frequently adjust _down_. Defendants routinely challenge hou
 
 ## Key Cases
 
-- [Hensley v. Eckerhart, 461 U.S. 424 (1983)](https://www.courtlistener.com/opinion/110904/hensley-v-eckerhart/) — Lodestar method for calculating fees
-- [Farrar v. Hobby, 506 U.S. 103 (1992)](https://www.courtlistener.com/opinion/112798/farrar-v-hobby/) — Nominal damages may yield zero fees
-- [Christiansburg Garment Co. v. EEOC, 434 U.S. 412 (1978)](https://www.courtlistener.com/opinion/109752/christiansburg-garment-co-v-equal-employment-opportunity-commission/) — Defendant fees only for frivolous claims
-- [Buckhannon Board & Care Home v. West Virginia DHHR, 532 U.S. 598 (2001)](https://www.courtlistener.com/opinion/118418/buckhannon-board-care-home-inc-v-west-virginia-department-of-health-and/) — "Prevailing party" requires judicial relief, not just a favorable outcome
+- [Hensley v. Eckerhart, 461 U.S. 424 (1983)](https://www.courtlistener.com/c/U.S./461/424/) — Lodestar method for calculating fees
+- [Farrar v. Hobby, 506 U.S. 103 (1992)](/cases/farrar-v-hobby) — Nominal damages may yield zero fees
+- [Christiansburg Garment Co. v. EEOC, 434 U.S. 412 (1978)](https://www.courtlistener.com/c/U.S./434/412/) — Defendant fees only for frivolous claims
+- [Buckhannon Board & Care Home v. West Virginia DHHR, 532 U.S. 598 (2001)](https://www.courtlistener.com/c/U.S./532/598/) — "Prevailing party" requires judicial relief, not just a favorable outcome

@@ -17,7 +17,10 @@ tags:
   - "section-1983"
   - "qualified-immunity"
 cites: []
-citedBy: []
+citedBy:
+  - "collins-v-bauer"
+  - "kostic-v-texas-am"
+  - "swilley-v-city-of-houston"
 ---
 
 ## What This Case Is About

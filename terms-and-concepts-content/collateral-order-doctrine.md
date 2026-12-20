@@ -16,7 +16,7 @@ The collateral order doctrine is an exception to the final judgment rule. It all
 2. **Separate** — They resolve an important issue completely separate from the merits of the action
 3. **Unreviewable** — They would be effectively unreviewable after final judgment
 
-The doctrine comes from [Cohen v. Beneficial Industrial Loan Corp., 337 U.S. 541 (1949)](https://www.courtlistener.com/opinion/104715/cohen-v-beneficial-industrial-loan-corp/).
+The doctrine comes from [Cohen v. Beneficial Industrial Loan Corp., 337 U.S. 541 (1949)](https://www.courtlistener.com/c/U.S./337/541/).
 
 ## In Practice
 
@@ -30,6 +30,6 @@ Other recognized applications:
 
 ## Key Cases
 
-- [Cohen v. Beneficial Industrial Loan Corp., 337 U.S. 541 (1949)](https://www.courtlistener.com/opinion/104715/cohen-v-beneficial-industrial-loan-corp/) — Created the doctrine
-- [Mitchell v. Forsyth, 472 U.S. 511 (1985)](https://www.courtlistener.com/opinion/111530/mitchell-v-forsyth/) — Applied to QI denials
-- [Will v. Hallock, 546 U.S. 345 (2006)](https://www.courtlistener.com/opinion/145583/will-v-hallock/) — Government's claim preclusion defense not appealable under collateral order doctrine
+- [Cohen v. Beneficial Industrial Loan Corp., 337 U.S. 541 (1949)](https://www.courtlistener.com/c/U.S./337/541/) — Created the doctrine
+- [Mitchell v. Forsyth, 472 U.S. 511 (1985)](https://www.courtlistener.com/c/U.S./472/511/) — Applied to QI denials
+- [Will v. Hallock, 546 U.S. 345 (2006)](https://www.courtlistener.com/c/U.S./546/345/) — Government's claim preclusion defense not appealable under collateral order doctrine

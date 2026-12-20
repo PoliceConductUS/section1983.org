@@ -17,7 +17,7 @@ Unlike procedural due process (which asks "did you get a hearing?"), substantive
 
 ## The "Shocks the Conscience" Test
 
-After [County of Sacramento v. Lewis, 523 U.S. 833 (1998)](https://www.courtlistener.com/opinion/118268/county-of-sacramento-v-lewis/), the standard for substantive due process in executive action cases is whether the conduct "shocks the conscience."
+After [County of Sacramento v. Lewis, 523 U.S. 833 (1998)](/cases/county-of-sacramento-v-lewis), the standard for substantive due process in executive action cases is whether the conduct "shocks the conscience."
 
 What that means depends on the context:
 
@@ -28,7 +28,7 @@ A high-speed chase that kills a bystander? The officer had split seconds — you
 
 ## When to Use It
 
-Substantive due process is a **residual** claim. Under [Graham v. Connor](https://www.courtlistener.com/opinion/112257/graham-v-connor/), if a more specific constitutional provision applies (Fourth Amendment for seizures, Eighth Amendment for convicted prisoners), you use that instead.
+Substantive due process is a **residual** claim. Under [Graham v. Connor](/cases/graham-v-connor), if a more specific constitutional provision applies (Fourth Amendment for seizures, Eighth Amendment for convicted prisoners), you use that instead.
 
 Substantive due process fills the gaps:
 
@@ -50,6 +50,6 @@ Elements vary by circuit but generally require:
 
 ## Key Cases
 
-- [County of Sacramento v. Lewis, 523 U.S. 833 (1998)](https://www.courtlistener.com/opinion/118268/county-of-sacramento-v-lewis/) — "Shocks the conscience" standard
-- [Rochin v. California, 342 U.S. 165 (1952)](https://www.courtlistener.com/opinion/105050/rochin-v-california/) — Forced stomach pumping shocks the conscience
-- [DeShaney v. Winnebago County, 489 U.S. 189 (1989)](https://www.courtlistener.com/opinion/112198/deshaney-v-winnebago-county-dept-of-social-services/) — No general duty to protect from private violence (but state-created danger is an exception in most circuits)
+- [County of Sacramento v. Lewis, 523 U.S. 833 (1998)](/cases/county-of-sacramento-v-lewis) — "Shocks the conscience" standard
+- [Rochin v. California, 342 U.S. 165 (1952)](https://www.courtlistener.com/c/U.S./342/165/) — Forced stomach pumping shocks the conscience
+- [DeShaney v. Winnebago County, 489 U.S. 189 (1989)](https://www.courtlistener.com/c/U.S./489/189/) — No general duty to protect from private violence (but state-created danger is an exception in most circuits)

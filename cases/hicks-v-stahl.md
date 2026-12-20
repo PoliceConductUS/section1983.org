@@ -23,11 +23,19 @@ tags:
   - "suing-the-city"
   - "texas"
 cites:
-  - "monell-v-dep-t-of-soc-servs"
   - "ashcroft-v-iqbal"
+  - "bd-of-comm-rs-of-bryan-cnty-v-brown-brown"
   - "bell-atlantic-corp-v-twombly"
+  - "bennett-v-city-of-slidell"
+  - "city-of-canton-v-harris"
+  - "erickson-v-pardus"
+  - "foman-v-davis"
+  - "goodman-v-harris-cnty"
   - "heck-v-humphrey"
+  - "monell-v-dep-t-of-soc-servs"
   - "piotrowski-v-city-of-houston"
+  - "spiller-v-city-of-tex-city-police-dep-t"
+  - "texas-dps-v-petta"
 citedBy: []
 ---
 
@@ -69,7 +77,7 @@ Hicks alleged that Irving permitted civil-rights violations and covered up relev
 
 The officers argued for [qualified immunity](/terms-and-concepts/qualified-immunity). The court resolved the federal claims against them under [_Heck v. Humphrey_](/cases/heck-v-humphrey), which addresses damages claims that would invalidate an existing conviction or sentence. (Order at 11–12.)
 
-The court treated Hicks' challenges to probable cause and allegedly false warrants as an attack on her marijuana conviction. Her conviction remained in place, and she had supplied no evidence of a reversal or other qualifying invalidation. The order dismissed these claims “with prejudice until such time as the requirements of Heck are satisfied.” That condition matters: the order expressly tied this dismissal to the status of the conviction. (Order at 12.)
+The court treated Hicks' challenges to probable cause and allegedly false warrants as an attack on her marijuana conviction. Her conviction remained in place, and she had supplied no evidence of a reversal or other qualifying invalidation. The court also used her own words against her: she conceded that one officer's affidavit supported simple marijuana possession, which the court said was enough for a warrant. The order dismissed these claims “with prejudice until such time as the requirements of Heck are satisfied.” That condition matters: the order expressly tied this dismissal to the status of the conviction. (Order at 12.)
 
 ### Separate rules defeated the remaining claims
 

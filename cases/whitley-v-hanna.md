@@ -21,7 +21,10 @@ tags:
   - "qi-granted"
   - "case-dismissed"
 cites: []
-citedBy: []
+citedBy:
+  - "escalante-v-hammel"
+  - "hughes-v-garcia"
+  - "westfall-v-luna"
 ---
 
 ## What This Case Is About

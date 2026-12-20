@@ -15,7 +15,7 @@ Body-worn camera (BWC) footage is video and audio recorded by cameras attached t
 
 ## Why It Matters
 
-After [Scott v. Harris, 550 U.S. 372 (2007)](https://www.courtlistener.com/opinion/145721/scott-v-harris/), courts view facts "in the light depicted by the videotape" when video evidence exists. This can cut both ways:
+After [Scott v. Harris, 550 U.S. 372 (2007)](/cases/scott-v-harris), courts view facts "in the light depicted by the videotape" when video evidence exists. This can cut both ways:
 
 - **For you**: If the video shows the officer using force while you're compliant, that's powerful evidence the force was unreasonable
 - **Against you**: If the video shows you actively resisting, the court will credit the video over your testimony
@@ -48,5 +48,5 @@ If footage was destroyed after you requested it or after litigation was reasonab
 
 ## Key Cases
 
-- [Scott v. Harris, 550 U.S. 372 (2007)](https://www.courtlistener.com/opinion/145721/scott-v-harris/) — Video evidence standard
-- [Vos v. City of Newport Beach, 892 F.3d 1024 (9th Cir. 2018)](https://www.courtlistener.com/opinion/4505069/vos-v-city-of-newport-beach/) — Court must view disputed facts in plaintiff's favor even when video exists, if the video is ambiguous
+- [Scott v. Harris, 550 U.S. 372 (2007)](/cases/scott-v-harris) — Video evidence standard
+- [Vos v. City of Newport Beach, 892 F.3d 1024 (9th Cir. 2018)](https://www.courtlistener.com/c/F.3d/892/1024/) — Court must view disputed facts in plaintiff's favor even when video exists, if the video is ambiguous

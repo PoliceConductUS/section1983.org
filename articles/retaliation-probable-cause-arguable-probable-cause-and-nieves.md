@@ -59,7 +59,7 @@ Say you get past the first wall. You show there was no actual probable cause.
 
 The officer still gets a second defense. Under qualified immunity, the officer wins if a reasonable officer _could have believed_ probable cause existed. Courts call that **arguable probable cause**.
 
-That standard gives the officer room to be wrong without being liable. A close call goes to the officer. See [_Bailey v. Ramos_](/cases/bailey-v-ramos), where a man who went downtown to confront police lost his retaliation and false-arrest claims because the officer had arguable probable cause.
+That standard gives the officer room to be wrong without being liable. A close call goes to the officer. See [_Bailey v. Ramos_](/cases/bailey-v-ramos), where a man who went downtown to confront police lost his false-arrest claim because the officer had arguable probable cause. His retaliation claim failed for a different reason: he had no evidence that retaliation caused the arrest.
 
 So your job has two parts:
 
@@ -110,7 +110,7 @@ Start building now, before you file.
 
 **Preserve the sequence.** Speech first, arrest second, nothing else in between. Body camera, bystander video, dispatch logs, and timestamps prove the order.
 
-**Research the law.** Fifth Circuit law protects the right to record police, subject to reasonable time, place, and manner limits. See [_Turner v. Driver_](/cases/turner-v-driver). Where a fact dispute exists about probable cause, courts should not grant summary judgment on qualified immunity, and protected speech cannot be the true basis for an arrest. See [_Mesa v. Prejean_](/cases/mesa-v-prejean). Read [how to research clearly established law](/articles/how-to-research-clearly-established-law-in-a-section-1983-case) for the method.
+**Research the law.** Fifth Circuit law protects the right to record police, subject to reasonable time, place, and manner limits. See [_Turner v. Driver_](/cases/turner-v-driver). Where a real fact dispute exists about probable cause, summary judgment on qualified immunity is improper. If a jury finds no probable cause, the First Amendment claim can go forward too. See [_Mesa v. Prejean_](/cases/mesa-v-prejean). Read [how to research clearly established law](/articles/how-to-research-clearly-established-law-in-a-section-1983-case) for the method.
 
 ## A quick self-test
 

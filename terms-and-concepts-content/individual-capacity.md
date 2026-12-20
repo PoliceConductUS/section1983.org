@@ -36,5 +36,5 @@ In practice, officers rarely pay out of their own pockets. Cities and counties i
 
 ## Key Cases
 
-- [Kentucky v. Graham, 473 U.S. 159 (1985)](https://www.courtlistener.com/opinion/111546/kentucky-v-graham/) — Explained the distinction between individual and official capacity suits
-- [Hafer v. Melo, 502 U.S. 21 (1991)](https://www.courtlistener.com/opinion/112704/hafer-v-melo/) — State officials can be sued in individual capacity under § 1983; Eleventh Amendment doesn't apply
+- [Kentucky v. Graham, 473 U.S. 159 (1985)](/cases/kentucky-v-graham) — Explained the distinction between individual and official capacity suits
+- [Hafer v. Melo, 502 U.S. 21 (1991)](https://www.courtlistener.com/c/U.S./502/21/) — State officials can be sued in individual capacity under § 1983; Eleventh Amendment doesn't apply

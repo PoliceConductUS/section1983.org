@@ -4,7 +4,7 @@ citation: "209 F.3d 431 (5th Cir. 2000)"
 court: "United States Court of Appeals for the Fifth Circuit"
 dateDecided: 2000-04-25
 docketNumber: "99-10232"
-holding: "A police chief was entitled to qualified immunity on a deliberate-indifference-in-hiring claim where the hired officer's pre-employment file, though containing red flags, did not establish a strong causal connection between his background and the specific constitutional violations (sexual assault, excessive force) he later committed."
+holding: "A police chief had qualified immunity for hiring an officer accused of sexual assault because the officer's file did not make that harm plainly obvious. Mixed reviews and reprimands showed negligence at most."
 officers:
   - name: "Chief Harry Crum"
   - name: "Lieutenant Bender"
@@ -15,12 +15,12 @@ tags:
   - "beaten-by-police"
   - "qi-granted"
   - "qualified-immunity"
-  - "school-case"
   - "sexual-assault"
 cites:
-  - "graham-v-connor"
-  - "monell-v-dep-t-of-soc-servs"
-citedBy: []
+  - "bd-of-comm-rs-of-bryan-cnty-v-brown-brown"
+  - "snyder-v-trepagnier"
+citedBy:
+  - "estate-of-davis-ex-rel-mccully-v-city-of-n-richland-hills"
 ---
 
 ## What This Case Is About
@@ -29,7 +29,7 @@ This case tests the limits of [deliberate indifference](/terms-and-concepts/deli
 
 ## The Facts
 
-Officer Rogers, formerly a campus police officer at the University of Texas at Arlington, was hired by the Grand Prairie Police Department under Chief Crum's authority. His pre-employment file contained multiple concerning items: notes that he was "almost badge heavy," "too quick to draw his weapon," and "reacts in an aggressive manner"; letters of reprimand for insubordination and losing track of another officer; a sustained complaint for being overbearing during a traffic stop; an unsustained complaint about improperly drawing his weapon; and a high school incident where he was suspended for continuing to approach a girl who had rejected him.
+Officer Rogers, formerly a campus police officer at the University of Texas at Arlington, was hired by the Grand Prairie Police Department under Chief Crum's authority. His pre-employment file contained multiple concerning items: notes that he was "almost badge heavy," "too quick to draw his weapon," and "reacts in an aggressive manner"; letters of reprimand for insubordination and losing track of another officer; a sustained complaint for being overbearing during a traffic stop; an unsustained complaint about improperly drawing his weapon; and a high school incident where he was suspended for continuing to talk to a girl who had rebuffed his advances.
 
 After being hired, Rogers allegedly committed serious violations. During a traffic stop, Rogers allegedly grabbed Gros's arm, threw her on her car, reached into her blouse and grabbed her breast, handcuffed her, locked her in a hot car with windows closed and radio turned up. An internal investigation found Gros's complaint "not sustained."
 
@@ -37,11 +37,13 @@ In a separate incident, Rogers allegedly sexually assaulted Sikes during a traff
 
 ## What the Court Decided
 
-The Fifth Circuit reversed the denial of summary judgment and held that Chief Crum was entitled to [qualified immunity](/terms-and-concepts/qualified-immunity). Under _Board of County Commissioners v. Brown_, deliberate indifference in hiring requires a "strong connection" between the applicant's background and the specific type of constitutional violation that later occurred. Mere negligence in reviewing an applicant's file — even a file containing red flags — is not enough.
+The Fifth Circuit reversed the denial of summary judgment and held that Chief Crum was entitled to [qualified immunity](/terms-and-concepts/qualified-immunity). Under [_Board of County Commissioners v. Brown_](/cases/bd-of-comm-rs-of-bryan-cnty-v-brown-brown), deliberate indifference in hiring requires a "strong connection" between the applicant's background and the specific type of constitutional violation that later occurred. Mere negligence in reviewing an applicant's file — even a file containing red flags — is not enough.
 
 The court found that Rogers's pre-employment file, while containing scattered negative comments about aggressiveness, also contained numerous positive evaluations and recommendations. Every officer who noted problems also ultimately recommended Rogers as a good hire. Rogers had never sexually assaulted anyone, never committed a serious crime, and the most damaging complaint (improper weapon draw) was not sustained.
 
 Comparing this case to _Aguillard v. McGowen_ (where a deputy with a far worse record — including an alleged pistol-whipping — was still found to not trigger deliberate indifference), the court concluded that the "at worst, mixed" evidence in Rogers's file was insufficient to demonstrate that the "plainly obvious consequence" of hiring him would be sexual assault and excessive force.
+
+The plaintiffs also tried to appeal the rulings for Crum on their training, supervision, and hiring-policy claims. The court dismissed those cross-appeals for lack of jurisdiction without deciding them, and sent the case back to the district court.
 
 ## Why This Case Matters for Your § 1983 Case
 

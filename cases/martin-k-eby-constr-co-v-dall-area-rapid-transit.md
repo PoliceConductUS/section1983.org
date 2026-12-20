@@ -18,7 +18,7 @@ Martin K. Eby Construction Company contracted with DART to build a section of Da
 
 In April 2002, DART awarded Eby a contract to build a section of DART's light-rail line near downtown Dallas. During the first six months, Eby made little progress, which it attributed to numerous deficiencies and inaccuracies in DART's bid designs. DART blamed Eby.
 
-DART's bid solicitation — incorporated into the contract — required bidders to "exhaust administrative remedies" before seeking judicial relief. DART's procurement regulations, authorized by Texas statute, established an administrative dispute-resolution process including submission to a contracting officer, administrative appeal before hearing officers (mostly current or former members of the Armed Services Board of Contract Appeals), and quasi-judicial proceedings with discovery and representation by counsel. DART's contract contained a parallel disputes clause. Eby never submitted its claims to this process and instead filed suit in federal court.
+DART's bid solicitation — incorporated into the contract — required bidders to agree to "exhaust [their] administrative remedies" before seeking judicial relief. DART's procurement regulations, authorized by Texas statute, established an administrative dispute-resolution process including submission to a contracting officer, administrative appeal before hearing officers (mostly current or former members of the Armed Services Board of Contract Appeals), and quasi-judicial proceedings with discovery and representation by counsel. DART's contract contained a parallel disputes clause. Eby never submitted its claims to this process and instead filed suit in federal court.
 
 ## What the Court Decided
 

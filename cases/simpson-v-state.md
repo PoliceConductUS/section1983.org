@@ -2,15 +2,13 @@
 title: "Simpson v. State"
 citation: "886 S.W.2d 449 (Tex. App. 1994)"
 court: "Texas Court of Appeals, First District, Houston"
-dateDecided: 1994-01-01
-docketNumber: "01-93-00955-CR"
+dateDecided: 1994-10-06
+docketNumber: "01-93-01019-CR"
 holding: "An officer had probable cause to arrest a suspect for public intoxication where the suspect was arguing violently in the middle of the street while showing signs of intoxication, and the cocaine found in a search incident to that lawful arrest was properly admitted."
 officers:
   - name: "Officer S.J. Ellis"
 tags:
-  - "arrested-for-speech"
   - "fourth-amendment"
-  - "police-shooting"
   - "probable-cause"
   - "texas"
 cites:

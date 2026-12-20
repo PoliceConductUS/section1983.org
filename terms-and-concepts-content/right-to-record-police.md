@@ -17,13 +17,13 @@ The right to record police officers performing their duties in public is protect
 
 As of 2024, the following circuits have explicitly recognized the right to record police:
 
-- **First Circuit** — [Glik v. Cunniffe, 655 F.3d 78 (1st Cir. 2011)](https://www.courtlistener.com/opinion/219708/glik-v-cunniffe/) — "A citizen's right to film government officials, including law enforcement officers, in the discharge of their duties in a public space is a basic, First Amendment liberty."
-- **Third Circuit** — [Fields v. City of Philadelphia, 862 F.3d 353 (3d Cir. 2017)](https://www.courtlistener.com/opinion/4466853/fields-v-city-of-philadelphia/)
-- **Fifth Circuit** — [Turner v. Lieutenant Driver, 848 F.3d 678 (5th Cir. 2017)](https://www.courtlistener.com/opinion/4269456/turner-v-lieutenant-driver/)
-- **Seventh Circuit** — [ACLU of Illinois v. Alvarez, 679 F.3d 583 (7th Cir. 2012)](https://www.courtlistener.com/opinion/633543/american-civil-liberties-union-of-illinois-v-anita-alvarez/)
+- **First Circuit** — [Glik v. Cunniffe, 655 F.3d 78 (1st Cir. 2011)](https://www.courtlistener.com/c/F.3d/655/78/) — "A citizen's right to film government officials, including law enforcement officers, in the discharge of their duties in a public space is a basic, First Amendment liberty."
+- **Third Circuit** — [Fields v. City of Philadelphia, 862 F.3d 353 (3d Cir. 2017)](https://www.courtlistener.com/c/F.3d/862/353/)
+- **Fifth Circuit** — [Turner v. Lieutenant Driver, 848 F.3d 678 (5th Cir. 2017)](/cases/turner-v-driver)
+- **Seventh Circuit** — [ACLU of Illinois v. Alvarez, 679 F.3d 583 (7th Cir. 2012)](https://www.courtlistener.com/c/F.3d/679/583/)
 - **Ninth Circuit** — Recognized in multiple unpublished decisions
-- **Tenth Circuit** — [Irizarry v. Yehia, 38 F.4th 1282 (10th Cir. 2022)](https://www.courtlistener.com/opinion/6620774/irizarry-v-yehia/)
-- **Eleventh Circuit** — [Smith v. City of Cumming, 212 F.3d 1332 (11th Cir. 2000)](https://www.courtlistener.com/opinion/73636/smith-v-city-of-cumming/)
+- **Tenth Circuit** — [Irizarry v. Yehia, 38 F.4th 1282 (10th Cir. 2022)](https://www.courtlistener.com/c/F.4th/38/1282/)
+- **Eleventh Circuit** — [Smith v. City of Cumming, 212 F.3d 1332 (11th Cir. 2000)](https://www.courtlistener.com/c/F.3d/212/1332/)
 
 ## The Limits
 
@@ -55,5 +55,5 @@ None of these typically justify stopping you from recording in a public space at
 
 ## Key Cases
 
-- [Glik v. Cunniffe, 655 F.3d 78 (1st Cir. 2011)](https://www.courtlistener.com/opinion/219708/glik-v-cunniffe/) — Seminal right-to-record case
-- [Turner v. Lieutenant Driver, 848 F.3d 678 (5th Cir. 2017)](https://www.courtlistener.com/opinion/4269456/turner-v-lieutenant-driver/) — Right to record clearly established in Fifth Circuit
+- [Glik v. Cunniffe, 655 F.3d 78 (1st Cir. 2011)](https://www.courtlistener.com/c/F.3d/655/78/) — Seminal right-to-record case
+- [Turner v. Lieutenant Driver, 848 F.3d 678 (5th Cir. 2017)](/cases/turner-v-driver) — Right to record clearly established in Fifth Circuit

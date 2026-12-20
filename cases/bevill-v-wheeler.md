@@ -15,35 +15,45 @@ tags:
   - "first-amendment"
   - "conspiracy"
   - "qi-defeated"
+  - "plaintiff-won"
   - "qualified-immunity"
   - "retaliation"
   - "section-1983"
 cites:
   - "bevill-v-fletcher"
+  - "anderson-v-creighton"
+  - "ashcroft-v-al-kidd"
+  - "ashcroft-v-iqbal"
+  - "harlow-v-fitzgerald"
+  - "hope-v-pelzer"
+  - "imbler-v-pachtman"
+  - "ziglar-v-abbasi"
 citedBy: []
 ---
 
 ## What This Case Is About
 
-_Bevill v. Wheeler_ is the continuation of Terry Bevill's [§ 1983](/terms-and-concepts/section-1983) case against Wood County officials who allegedly conspired to have him fired from the Quitman Police Department for signing an affidavit critical of their professional relationships. After the Fifth Circuit's initial ruling in [_Bevill v. Fletcher_](/cases/bevill-v-fletcher) allowed the case to proceed past the motion-to-dismiss stage, the defendants raised [qualified immunity](/terms-and-concepts/qualified-immunity) again on further proceedings. This second appeal addressed additional dimensions of the conspiracy and retaliation claims.
+_Bevill v. Wheeler_ is the continuation of Terry Bevill's [§ 1983](/terms-and-concepts/section-1983) case against Wood County officials who allegedly conspired to have him fired from the Quitman Police Department for signing an affidavit about the close personal relationships among the sheriff, the district attorney, and the judge. After the Fifth Circuit's initial ruling in [_Bevill v. Fletcher_](/cases/bevill-v-fletcher) allowed the case to proceed past the motion-to-dismiss stage, the defendants raised [qualified immunity](/terms-and-concepts/qualified-immunity) again at [summary judgment](/terms-and-concepts/summary-judgment). The Fifth Circuit affirmed the denial of immunity a second time.
 
 ## The Facts
 
-The underlying facts are the same as in [_Bevill v. Fletcher_](/cases/bevill-v-fletcher): Bevill, a captain with the Quitman Police Department, signed an affidavit supporting a venue transfer in a criminal case, stating that the defendant could not get a fair trial because of the close relationships among Judge Jeff Fletcher, District Attorney James Wheeler, and Sheriff Tom Castloo. The three officials then met with the Quitman mayor and threatened to withhold resources from the city and its police department if Bevill was not fired. Bevill was fired and sued under § 1983.
+The underlying facts are the same as in [_Bevill v. Fletcher_](/cases/bevill-v-fletcher): Bevill, a captain with the Quitman Police Department, signed an affidavit supporting a venue transfer in a criminal case, stating that the defendant could not get a fair trial because of the close relationships among Judge Jeff Fletcher, District Attorney James Wheeler, and Sheriff Tom Castloo. Wheeler texted the affidavit to Castloo, who forwarded it to a city administrator. Wheeler met with Quitman Mayor David Dobbs, said the affidavit would hurt his legal career and finances, and showed Dobbs an old video that Dobbs took as an effort to paint Bevill as a dirty cop. Bevill also alleged that Wheeler threatened to stop prosecuting the city's cases. Fletcher did not attend that meeting, but he wrote in his journal that the police department was "about to be terminated as a department."
 
-After the initial appeal affirmed the denial of the motion to dismiss, the case proceeded to further litigation. Former District Attorney James Wheeler (among other defendants) again raised qualified immunity, this time on a more developed record.
+Dobbs fired Bevill and confirmed that the affidavit was the reason. Fletcher later issued a warrant for Bevill's arrest for aggravated perjury, and a grand jury declined to indict. Bevill sued under § 1983.
+
+After the initial appeal affirmed the denial of the motion to dismiss, the case proceeded to further litigation. Wheeler, Fletcher, and Castloo again raised qualified immunity, this time on a summary judgment record. Dobbs raised it for the first time.
 
 ## What the Court Decided
 
-The Fifth Circuit again addressed the qualified immunity defense and the viability of Bevill's claims.
+The Fifth Circuit affirmed the denial of summary judgment for all four officials. It viewed the evidence in the light most favorable to Bevill and left disputed facts for trial.
 
-**On the First Amendment retaliation claim**, the court reaffirmed that Bevill's speech—signing an affidavit about the fairness of local criminal proceedings—addressed a matter of public concern. The court analyzed the claim under the _Pickering-Connick_ framework and found that Bevill's interest in speaking outweighed any government interest in restricting his speech.
+**On the First Amendment retaliation claim**, the court held that Bevill's affidavit about the fairness of a local criminal case addressed a matter of public concern, even though he also wanted to help a friend. Applying the _Pickering_ balancing test, the court found that Bevill's interest in speaking outweighed any government interest in restricting his speech.
 
 **On the conspiracy claim**, the court held that it lacked jurisdiction at this stage to review the district court's finding of a genuine factual dispute over whether the officials agreed to have Bevill fired.
 
-**On qualified immunity**, the court considered whether the right to be free from retaliatory termination for speech on matters of public concern was clearly established. The court held that it was—long-standing precedent establishes that government officials cannot retaliate against employees for exercising their First Amendment rights on matters of public concern.
+**On qualified immunity**, the court considered whether the right to be free from retaliatory termination for speech on matters of public concern was clearly established. The court held that it was. Its earlier decision in _Kinney v. Weaver_ gave officials fair warning that they could not fire a public employee, or pressure an employer to fire one, for testimony alleging official misconduct in a court case.
 
-**On absolute immunity**, the court held that District Attorney Wheeler was not entitled to prosecutorial immunity. The prosecutor has the burden of showing that the challenged conduct is the kind that immunity protects.
+**On absolute immunity**, the court held that District Attorney Wheeler was not entitled to prosecutorial immunity. The prosecutor has the burden of showing that the challenged conduct is the kind that immunity protects. Threatening to use prosecutorial power to influence a city's employment decision fell outside that protection.
 
 ## Why This Case Matters for Your § 1983 Case
 

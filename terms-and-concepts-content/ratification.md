@@ -17,7 +17,7 @@ tags:
 
 Ratification is one path to [municipal liability](/terms-and-concepts/municipal-liability) under [Monell](/terms-and-concepts/monell-liability). It applies when a city's [final policymaker](/terms-and-concepts/final-policymaker) reviews an employee's unconstitutional conduct and **approves it** — either explicitly or by choosing not to act when action was clearly required.
 
-The key case is [City of St. Louis v. Praprotnik, 485 U.S. 112 (1988)](https://www.courtlistener.com/opinion/112093/city-of-st-louis-v-praprotnik/).
+The key case is [City of St. Louis v. Praprotnik, 485 U.S. 112 (1988)](/cases/city-of-st-louis-v-praprotnik).
 
 ## How It Works
 
@@ -41,8 +41,8 @@ To prove ratification, you must show:
 
 ## Key Cases
 
-- [City of St. Louis v. Praprotnik, 485 U.S. 112 (1988)](https://www.courtlistener.com/opinion/112093/city-of-st-louis-v-praprotnik/) — Ratification by a final policymaker can establish Monell liability.
-- [Gillette v. Delmore, 979 F.2d 1342 (9th Cir. 1992)](https://www.courtlistener.com/opinion/593099/gillette-v-delmore/) — A policymaker's approval of unconstitutional conduct after a meaningful review can constitute ratification.
+- [City of St. Louis v. Praprotnik, 485 U.S. 112 (1988)](/cases/city-of-st-louis-v-praprotnik) — Ratification by a final policymaker can establish Monell liability.
+- [Gillette v. Delmore, 979 F.2d 1342 (9th Cir. 1992)](https://www.courtlistener.com/c/F.2d/979/1342/) — A policymaker's approval of unconstitutional conduct after a meaningful review can constitute ratification.
 
 ## Practical Tips
 

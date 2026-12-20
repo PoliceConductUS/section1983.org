@@ -4,7 +4,7 @@ citation: "659 F.3d 359 (5th Cir. 2011)"
 court: "United States Court of Appeals for the Fifth Circuit"
 dateDecided: 2011-09-27
 docketNumber: "09-40373"
-courtlistener: "https://www.courtlistener.com/opinion/218174/morgan-v-swanson/"
+courtlistener: "https://www.courtlistener.com/c/F.3d/659/359/"
 holding: "Two elementary school principals won qualified immunity because the law on student religious speech was not clearly established. A separate en banc majority held that, as alleged, blocking students from sharing religious gifts because of their viewpoint violated the First Amendment."
 tags:
   - "louisiana"
@@ -17,7 +17,15 @@ tags:
   - "school-case"
 cites:
   - ashcroft-v-iqbal
-citedBy: []
+citedBy:
+  - "bevill-v-fletcher"
+  - "degenhardt-v-bintliff"
+  - "harmon-v-city-of-arlington"
+  - "kelson-v-clark"
+  - "kostic-v-texas-am"
+  - "tamborello-v-town-of-highland-park"
+  - "turner-v-driver"
+  - "vincent-v-city-of-sulphur"
 ---
 
 ## What Happened

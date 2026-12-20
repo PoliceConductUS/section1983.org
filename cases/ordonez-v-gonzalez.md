@@ -1,48 +1,61 @@
 ---
 title: "Ordonez v. Gonzalez"
-citation: "No. 20-40624 (5th Cir. 2021)"
-court: "United States Court of Appeals for the Fifth Circuit"
-dateDecided: 2021-08-25
-docketNumber: "20-40624"
-holding: "Officers were not entitled to qualified immunity where they used deadly force against a suspect who was moving away from them and did not pose an immediate threat at the moment of the shooting."
+citation: "2024 WL 1250181 (W.D. Tex. Mar. 25, 2024)"
+court: "United States District Court for the Western District of Texas"
+dateDecided: 2024-03-25
+docketNumber: "3:23-cv-00099-KC"
+holding: "In a suit by a woman arrested after filming El Paso police, the court said that failing to obey an officer's instruction to stand back is not protected speech and gives probable cause to arrest for interference under Texas law."
+officers:
+  - name: "Officer Daisy Gonzalez"
+  - name: "Officer Claudia Campa"
+  - name: "Officer Christopher Hernandez"
 tags:
-  - "louisiana"
-  - "mississippi"
+  - "arrested-for-speech"
+  - "first-amendment"
+  - "probable-cause"
+  - "retaliation"
   - "texas"
-  - "beaten-by-police"
-  - "fourth-amendment"
-  - "police-shooting"
-  - "qi-defeated"
-  - "qualified-immunity"
+  - "wrongful-arrest"
 cites: []
 citedBy: []
 ---
 
 ## What This Case Is About
 
-_Ordonez v. Gonzalez_ addresses when [deadly force](/terms-and-concepts/deadly-force) violates the [Fourth Amendment](/terms-and-concepts/fourth-amendment), specifically when officers shoot a suspect who is moving away and no longer poses an immediate threat. The Fifth Circuit denied [qualified immunity](/terms-and-concepts/qualified-immunity), holding that the right not to be shot while fleeing without posing an imminent danger was clearly established.
+Adzari Ordonez filmed El Paso police officers while they took a young relative's statement about family violence. She and her father, Eduardo Holguin, were arrested. They sued the officers and the City of El Paso under [§ 1983](/terms-and-concepts/section-1983).
+
+Defense lawyers cite the March 2024 ruling for one sentence about police orders to stand back. That sentence matters to anyone arrested while recording the police in Texas.
 
 ## The Facts
 
-Officers in the Rio Grande Valley responded to reports of a disturbance. When they encountered the suspect, a confrontation ensued. The critical dispute centered on the moments immediately before the shooting — the plaintiff's evidence indicated the suspect was moving away from the officers and was not presenting an imminent threat of serious harm at the time they opened fire.
+These facts come from the plaintiffs' Third Amended Complaint, filed three weeks after the ruling.
 
-The officers argued they reasonably perceived a threat, but the evidence viewed in the light most favorable to the plaintiff told a different story: by the time deadly force was deployed, the immediate danger had passed.
+On April 18, 2021, a teenage relative asked Ordonez to record her statement to the police. Ordonez stood three to four feet to the side and filmed. Officer Daisy Gonzalez told her to turn off the camera or lose the phone, then took the phone and threw it to the ground. Ordonez picked it up and kept recording.
+
+A second officer told her she could record if she stood back. Gonzalez then ordered Ordonez and her sister to leave or be arrested for interfering. Their father led them back to his house.
+
+More officers arrived. The complaint says they jumped Holguin's locked fence without a warrant and swept his legs from under him. Officers also took Ordonez to the ground, and Gonzalez slammed her head down. Ordonez and Holguin were both charged with interfering with public duties and resisting arrest. Ordonez was also charged with evading arrest. All charges were dropped minutes before arraignment.
 
 ## What the Court Decided
 
-The Fifth Circuit denied qualified immunity, applying the [Graham factors](/terms-and-concepts/graham-factors) from _Graham v. Connor_: the severity of the crime, whether the suspect posed an immediate threat, and whether the suspect was actively resisting or attempting to evade arrest.
+The ruling says that a plaintiff's "failure to comply with a police officer's instruction to stand back is not protected speech and gives the officer probable cause to arrest under Texas Penal Code § 38.15." (2024 WL 1250181, at \*7.) Section 38.15 is the Texas crime of interfering with public duties.
 
-The court held that even granting the officers the benefit of the doubt regarding the initial confrontation, the evidence created a genuine dispute about whether the suspect posed an immediate threat at the _moment_ of the shooting. The right to be free from [deadly force](/terms-and-concepts/deadly-force) when not posing an imminent threat was clearly established — officers cannot use lethal force against a person who is retreating and no longer dangerous.
-
-The court emphasized that the reasonableness inquiry focuses on the specific moment force was applied, not on the suspect's earlier behavior. A suspect's prior actions do not give officers a blank check to use deadly force indefinitely.
+The suit continued after the ruling. The Third Amended Complaint pleads retaliation, excessive force, prior restraint, and city liability under [_Monell_](/cases/monell-v-dep-t-of-soc-servs). It has no separate false arrest count.
 
 ## Why This Case Matters for Your § 1983 Case
 
-- **Timing matters in excessive force cases**: Courts evaluate the threat at the _precise moment_ force was used, not based on the suspect's earlier behavior. If the threat had subsided by the time the officer fired, the force may be unconstitutional.
-- **Retreating suspects deserve protection**: When a suspect is moving away and no longer poses an immediate danger, [deadly force](/terms-and-concepts/deadly-force) is unreasonable under the Fourth Amendment.
-- **Clearly established law exists on this point**: The right not to be shot while posing no imminent threat is well-established in the Fifth Circuit, making it harder for officers to claim [qualified immunity](/terms-and-concepts/qualified-immunity).
-- **Factual disputes preclude summary judgment**: When the parties disagree about what the suspect was doing at the moment of the shooting, those disputes must go to a jury.
+**Expect the defense to call your conduct disobedience.** Officers will say they arrested you for ignoring an order to move. Under this ruling, that gives them [probable cause](/terms-and-concepts/probable-cause), which defeats a [false arrest](/terms-and-concepts/false-arrest) claim.
+
+**Plead each order and what you did next.** State the words the officer used, how far away you stood, and whether you moved. Say so plainly if the officer ordered you to stop recording instead of ordering you to step back. The Fifth Circuit recognized a right to record the police in [_Turner v. Driver_](/cases/turner-v-driver).
+
+**Use the speech defense in the Texas statute.** Section 38.15(d) gives a defense when the interference consisted of speech only. Separate what you said from any order about where to stand.
+
+**Plead excessive force as its own claim.** Probable cause to arrest does not answer a claim that officers used too much force.
 
 ## Key Takeaway
 
-Officers cannot use [deadly force](/terms-and-concepts/deadly-force) against a suspect who is moving away and no longer poses an immediate threat of serious harm. The [Fourth Amendment](/terms-and-concepts/fourth-amendment) evaluates the reasonableness of force at the precise moment it is applied, and the right to be free from lethal force when not posing an imminent danger is clearly established law that defeats [qualified immunity](/terms-and-concepts/qualified-immunity).
+A court can treat refusing to step back as a crime, even when you are recording. Your complaint should show exactly what you were ordered to do, how you responded, and that the officers acted because you were filming.
+
+## Source
+
+_Ordonez v. Gonzalez_, No. 3:23-cv-00099-KC (W.D. Tex.): the ruling as quoted in later court filings, and the [Third Amended Complaint](https://archive.org/details/gov.uscourts.txwd.1209287), Document 63, filed April 16, 2024.

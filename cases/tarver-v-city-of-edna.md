@@ -13,7 +13,6 @@ tags:
   - "mississippi"
   - "texas"
   - "beaten-by-police"
-  - "case-dismissed"
   - "fourth-amendment"
   - "ignored-medical-needs"
   - "not-resisting"
@@ -25,7 +24,12 @@ cites:
   - "graham-v-connor"
   - "terry-v-ohio"
   - "malley-v-briggs"
-citedBy: []
+  - "anderson-v-creighton"
+  - "harlow-v-fitzgerald"
+  - "glenn-v-city-of-tyler"
+citedBy:
+  - "club-retro-v-hilton"
+  - "hanks-v-rogers"
 ---
 
 ## What This Case Is About
@@ -38,21 +42,21 @@ A marital dispute between Freddie and Christina Tarver culminated with Freddie t
 
 The parties disputed what happened next. The officers claimed Tarver repeatedly refused to relinquish Dylan and told them to arrest him. Tarver denied this. During the arrest, the officers handcuffed Tarver—linking two pairs of handcuffs together because of his size—and placed him in the back of a police car.
 
-Because the car's air conditioning was off, Tarver became distressed. He tapped on the window with his feet. When Vera opened the door to check on him, Officer Bubela allegedly rushed over and slammed the door on Tarver's foot. Later, when Freddie opened the door because Tarver was red-faced and sweating, Bubela allegedly slammed the door on Tarver's head. Multiple witnesses testified that Bubela repeatedly responded "I don't care" when told about Tarver's medical conditions.
+Tarver says the car's air conditioning was off, and he became hot and distressed. He tapped on the window with his feet. When Vera opened the door to check on him, Officer Bubela allegedly rushed over and slammed the door on Tarver's foot. Later, when Freddie opened the door because Tarver was red-faced and sweating, Bubela allegedly slammed the door on Tarver's head. According to Vera and Freddie, Bubela answered that he didn't care when they told him about Tarver's medical conditions.
 
 ## What the Court Decided
 
-The Fifth Circuit reversed and dismissed in part, affirmed and remanded in part:
+The Fifth Circuit reversed in part, giving Chief Crider [qualified immunity](/terms-and-concepts/qualified-immunity) on every claim and Officer Bubela immunity on the arrest and handcuffing claims. The two door-slamming claims against Bubela went back to the district court:
 
-**Unlawful arrest**: The officers were entitled to qualified immunity. Even if Tarver was arrested rather than merely detained, a reasonable officer could have believed probable cause existed—the officers were confronted with a custody dispute where a non-parent appeared to be interfering with a mother's custodial rights.
+**Unlawful arrest**: The officers were entitled to qualified immunity. Even if Tarver was arrested rather than merely detained, a reasonable officer could have believed probable cause existed—the officers were confronted with a custody dispute where a non-parent appeared to be interfering with a mother's custodial rights. The court added that arresting or detaining Tarver did not violate his constitutional rights.
 
 **Handcuffing**: Tarver's "acute contusions of the wrist" were de minimis injuries insufficient to support an excessive force claim. The court emphasized that handcuffing too tightly, without more, does not amount to [excessive force](/terms-and-concepts/excessive-force).
 
-**Door-slamming**: Genuine fact issues precluded qualified immunity. Under Tarver's version—supported by multiple witnesses—Bubela intentionally and angrily slammed the car door on Tarver's foot and head while he was handcuffed, had medical conditions, and posed no threat. The Graham factors weighed in Tarver's favor: minimal severity of crime, no immediate threat, and no risk of escape.
+**Door-slamming**: Genuine fact issues precluded qualified immunity. Under Tarver's version—supported by multiple witnesses—Bubela intentionally and angrily slammed the car door on Tarver's foot and head while he was handcuffed, had medical conditions, and posed no threat. The Graham factors weighed in Tarver's favor: minimal severity of crime, no immediate threat, and, according to four witnesses, no risk of escape. Because these factual disputes were material to immunity, the court lacked jurisdiction to review the denial of summary judgment and dismissed that part of the appeal.
 
 ## Why This Case Matters for Your § 1983 Case
 
-**Handcuff injuries are usually de minimis.** Bruising or soreness from handcuffs alone, without evidence of intent to inflict harm or resulting significant injury, will not support an excessive force claim.
+**Handcuff injuries are usually de minimis.** Bruising or soreness from handcuffs alone, without evidence of intent to inflict harm or an injury that is more than de minimis (trivial), will not support an excessive force claim.
 
 **Force against restrained, non-threatening detainees is closely scrutinized.** When a suspect is already handcuffed and secured in a vehicle, the justification for any additional force is minimal. Intentionally slamming a car door on a restrained person may constitute clearly excessive force.
 
@@ -62,4 +66,4 @@ The Fifth Circuit reversed and dismissed in part, affirmed and remanded in part:
 
 ## Key Takeaway
 
-While handcuffing during a lawful arrest rarely constitutes excessive force, the legal calculus changes dramatically when officers use additional force against a handcuffed, non-threatening detainee. Slamming a car door on a restrained person's body—particularly when witnesses describe the officer as angry and dismissive of the detainee's medical needs—raises genuine fact issues about whether the force was objectively reasonable. Such disputes cannot be resolved at summary judgment and must go to trial.
+While handcuffing during a lawful arrest rarely constitutes excessive force, the legal calculus changes dramatically when officers use additional force against a handcuffed, non-threatening detainee. Slamming a car door on a restrained person's body—particularly when witnesses describe the officer as angry and dismissive of the detainee's medical needs—raises genuine fact issues about whether the force was objectively reasonable. A jury, rather than a judge at summary judgment, decides whose version to believe. The court left open that a jury could still side with Bubela and find immunity warranted.

@@ -18,8 +18,24 @@ tags:
   - "qi-granted"
   - "qualified-immunity"
   - "survived-mtd"
-cites: []
-citedBy: []
+  - "beaten-by-police"
+  - "plaintiff-won"
+cites:
+  - "anderson-v-creighton"
+  - "babb-v-dorman"
+  - "bell-atlantic-corp-v-twombly"
+  - "devenpeck-v-alford"
+  - "hope-v-pelzer"
+  - "mendenhall-v-riser"
+  - "piazza-v-mayne"
+  - "sibron-v-new-york"
+  - "tarver-v-city-of-edna"
+  - "terry-v-ohio"
+citedBy:
+  - "alexander-v-city-of-round-rock"
+  - "carroll-v-ellington"
+  - "collins-v-bauer"
+  - "ramirez-v-martinez"
 ---
 
 ## What Happened

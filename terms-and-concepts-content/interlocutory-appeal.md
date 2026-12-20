@@ -15,7 +15,7 @@ An interlocutory appeal is an appeal taken **before** the trial court enters a f
 
 ## The Collateral Order Doctrine
 
-Under the [collateral order doctrine](/terms-and-concepts/collateral-order-doctrine) from [Cohen v. Beneficial Industrial Loan Corp., 337 U.S. 541 (1949)](https://www.courtlistener.com/opinion/104715/cohen-v-beneficial-industrial-loan-corp/), an order is immediately appealable if it:
+Under the [collateral order doctrine](/terms-and-concepts/collateral-order-doctrine) from [Cohen v. Beneficial Industrial Loan Corp., 337 U.S. 541 (1949)](https://www.courtlistener.com/c/U.S./337/541/), an order is immediately appealable if it:
 
 1. Conclusively determines the disputed question
 2. Resolves an important issue completely separate from the merits
@@ -23,7 +23,7 @@ Under the [collateral order doctrine](/terms-and-concepts/collateral-order-doctr
 
 ## Why It Matters for § 1983
 
-The most common interlocutory appeal in § 1983 cases: **denial of qualified immunity**. When a court denies QI at summary judgment, the defendant can immediately appeal that denial to the circuit court. [Mitchell v. Forsyth, 472 U.S. 511 (1985)](https://www.courtlistener.com/opinion/111530/mitchell-v-forsyth/).
+The most common interlocutory appeal in § 1983 cases: **denial of qualified immunity**. When a court denies QI at summary judgment, the defendant can immediately appeal that denial to the circuit court. [Mitchell v. Forsyth, 472 U.S. 511 (1985)](https://www.courtlistener.com/c/U.S./472/511/).
 
 This means the case **stops** while the appeal is pending. Discovery halts. Trial dates get pushed. Your case can sit on ice for a year or more while the circuit court decides whether QI should have been granted.
 
@@ -31,7 +31,7 @@ For defendants, this is a feature, not a bug. Even if they lose the interlocutor
 
 ## The Johnson Stay
 
-Under [Apostol v. Gallion, 870 F.2d 1335 (7th Cir. 1989)](https://www.courtlistener.com/opinion/527126/richard-p-apostol-cross-appellee-v-city-of-seattle-cross-appellant/) and its progeny, trial courts generally **must stay all proceedings** during a QI interlocutory appeal — not just as to the appealing defendant, but sometimes as to all defendants if the issues overlap.
+Under [Apostol v. Gallion, 870 F.2d 1335 (7th Cir. 1989)](https://www.courtlistener.com/c/F.2d/870/1335/) and its progeny, trial courts generally **must stay all proceedings** during a QI interlocutory appeal — not just as to the appealing defendant, but sometimes as to all defendants if the issues overlap.
 
 ## For Pro Se Plaintiffs
 
@@ -43,6 +43,6 @@ You can also take an interlocutory appeal in narrow circumstances — for exampl
 
 ## Key Cases
 
-- [Mitchell v. Forsyth, 472 U.S. 511 (1985)](https://www.courtlistener.com/opinion/111530/mitchell-v-forsyth/) — QI denial is immediately appealable
-- [Johnson v. Jones, 515 U.S. 304 (1995)](https://www.courtlistener.com/opinion/117920/johnson-v-jones/) — Interlocutory appeal limited to legal questions, not factual sufficiency
-- [Plumhoff v. Rickard, 572 U.S. 765 (2014)](https://www.courtlistener.com/opinion/2650722/plumhoff-v-rickard/) — Court can resolve both QI prongs on interlocutory appeal
+- [Mitchell v. Forsyth, 472 U.S. 511 (1985)](https://www.courtlistener.com/c/U.S./472/511/) — QI denial is immediately appealable
+- [Johnson v. Jones, 515 U.S. 304 (1995)](https://www.courtlistener.com/c/U.S./515/304/) — Interlocutory appeal limited to legal questions, not factual sufficiency
+- [Plumhoff v. Rickard, 572 U.S. 765 (2014)](https://www.courtlistener.com/c/U.S./572/765/) — Court can resolve both QI prongs on interlocutory appeal

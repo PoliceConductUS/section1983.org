@@ -17,7 +17,7 @@ tags:
 
 Failure to train is one way to hold a **city or municipality** liable under § 1983 through [Monell liability](/terms-and-concepts/monell-liability). The idea is simple: if a city fails to properly train its police officers, and that failure leads to constitutional violations, the city itself can be held responsible.
 
-The landmark case is [City of Canton v. Harris, 489 U.S. 378 (1989)](https://www.courtlistener.com/opinion/112212/city-of-canton-v-harris/).
+The landmark case is [City of Canton v. Harris, 489 U.S. 378 (1989)](/cases/city-of-canton-v-harris).
 
 ## What You Must Prove
 
@@ -39,9 +39,9 @@ The most common approach: show that officers have **repeatedly violated rights i
 
 ### Single-Incident Liability
 
-In rare cases, a **single incident** can establish deliberate indifference if the need for training was so obvious. [City of Canton](https://www.courtlistener.com/opinion/112212/city-of-canton-v-harris/) used the example of arming officers with guns but providing no training on when to use deadly force — the risk of constitutional violations is so predictable that failing to train is deliberately indifferent.
+In rare cases, a **single incident** can establish deliberate indifference if the need for training was so obvious. [City of Canton](/cases/city-of-canton-v-harris) used the example of arming officers with guns but providing no training on when to use deadly force — the risk of constitutional violations is so predictable that failing to train is deliberately indifferent.
 
-The Supreme Court reinforced the high standard in [Connick v. Thompson, 563 U.S. 51 (2011)](https://www.courtlistener.com/opinion/210667/connick-v-thompson/), making single-incident claims very difficult to win.
+The Supreme Court reinforced the high standard in [Connick v. Thompson, 563 U.S. 51 (2011)](/cases/connick-v-thompson), making single-incident claims very difficult to win.
 
 ## Practical Tips
 

@@ -1,10 +1,10 @@
 ---
 title: "United States v. Hearn"
-citation: "No. 08-30369 (5th Cir. 2009)"
+citation: "563 F.3d 95 (5th Cir. 2009)"
 court: "United States Court of Appeals for the Fifth Circuit"
 dateDecided: 2009-03-11
 docketNumber: "08-30369"
-holding: "Affirmed denial of motions to suppress evidence seized during and shortly after arrests of methamphetamine defendants, upholding the legality of surveillance operations and arrests supported by confidential informant information and controlled purchases."
+holding: "Evidence in three hotel methamphetamine cases was admissible; a warrant based on an earlier drug buy stood even if the first entry was illegal. The Fifth Circuit also found probable cause for two arrests and an emergency justifying entry into a second hotel room."
 tags:
   - "louisiana"
   - "mississippi"
@@ -18,32 +18,34 @@ citedBy: []
 
 ## What This Case Is About
 
-United States v. Hearn is a federal criminal case involving the arrest of Gregory Hearn, Joel Hammond, and Cassandra Collins on methamphetamine charges. While not a [§ 1983](/terms-and-concepts/section-1983) civil rights case, Hearn is significant because it addresses [Fourth Amendment](/terms-and-concepts/fourth-amendment) standards for [probable cause](/terms-and-concepts/probable-cause), the use of confidential informants, and the circumstances under which evidence seized during or after an arrest will be upheld. These principles directly apply to civil rights cases challenging the legality of arrests and searches.
+Gregory Hearn, Joel Hammond, and Cassandra Collins were arrested in a methamphetamine investigation at two casino hotels. Each pleaded guilty but kept the right to appeal the refusal to suppress evidence. The Fifth Circuit affirmed, for a different reason in each case. _Hearn_ is a federal criminal case. It is useful in [§ 1983](/terms-and-concepts/section-1983) cases for its discussion of [probable cause](/terms-and-concepts/probable-cause), being near other suspects, and [exigent circumstances](/terms-and-concepts/exigent-circumstances), meaning an emergency that allows entry without a warrant.
 
 ## The Facts
 
-In March 2007, officers of the Caddo Parish Sheriff's Office received information from two confidential informants that Hearn and Brad Blanton were selling methamphetamine from room 1711 of the El Dorado Casino Hotel. The second informant agreed to wear an audio transmitter and participate in an undercover purchase from the suspects. Officers set up peephole surveillance of the suspects' room from the room directly across the hall.
+**Hearn.** In March 2007, two confidential informants told Caddo Parish sheriff's officers that Hearn and Brad Blanton were selling methamphetamine from room 1711 of the El Dorado Casino Hotel. One informant bought twelve grams there while officers watched through a peephole across the hall. Officers began drafting a search warrant application. Before they had the warrant, they arrested Hearn at a vending machine, entered room 1711 with his key, and arrested Blanton. They said they seized only evidence in plain view and did not search until they had a warrant.
 
-After furnishing the informant with cash to make a controlled purchase, officers waited with the informant in the hotel parking lot while she attempted to make phone contact with the suspects. The informant successfully made a controlled buy, and officers subsequently arrested the defendants.
+**Collins.** Blanton said his supplier was "Lora," who was staying at the Diamond Jacks Casino Hotel. Officers confirmed that a Lora Tomlinson was registered there and listened from the room next door. Hammond visited briefly. After he left, officers heard three women counting money and talking about being a "real dope dealer" and "the ice cream man." Collins left the room, and officers stopped her in the garage area. They gave [_Miranda_](/terms-and-concepts/miranda) warnings and asked how much methamphetamine she had. She said it was in her purse. She then consented to a search of her car.
 
-The defendants moved to suppress all evidence seized during and shortly after their arrests, arguing that the searches and seizures violated the Fourth Amendment. The district court denied the motions to suppress, finding that the arrests were supported by probable cause and that the subsequent searches were lawful.
+**Hammond.** Hours later, Hammond returned and went to room 923, which officers had not been watching. They arrested him as he tried to unlock it. His wife opened the door to see what the noise was, and officers entered without a warrant.
 
 ## What the Court Decided
 
-The Fifth Circuit affirmed the district court's denial of the motions to suppress.
+**Hearn: the warrant rested on an independent source.** The court did not decide whether entering room 1711 was legal. It assumed the entry was unlawful and upheld the evidence anyway. Nine of the ten paragraphs in the warrant affidavit described the drug buy, the informant's reliability, and what the informant saw. Those facts supported probable cause without anything learned from the entry. Officers had also started the application before they went in, so the entry did not prompt them to seek the warrant.
 
-The court held that the officers had probable cause to arrest the defendants based on the totality of the circumstances: information from two independent confidential informants, a controlled purchase using a wired informant, and direct surveillance of the suspects' hotel room. The court found that this combination of evidence established more than sufficient probable cause.
+**Collins: probable cause to arrest.** Being near suspected criminals is not enough by itself. The court found more here: open talk of drug dealing among three women in the room, joking about a "password," and an apparent sale to a visitor who soon left. The court also held that Collins waived her _Miranda_ rights by choosing to answer after the warnings, and that she consented to the car search. Listening through the connecting door from a lawfully occupied room was not an unreasonable search.
 
-On the search issues, the court upheld the seizure of evidence found during and immediately after the arrests as lawful searches incident to arrest and under exigent circumstances. The court noted that the officers' surveillance operation was methodical and well-documented, supporting the reliability of the evidence obtained.
+**Hammond: probable cause and an emergency entry.** His short visit and the conversation, money counting, and butane lighter sounds that followed gave officers reason to believe he had bought drugs. When his wife opened the door, officers could reasonably fear that the unknown person was armed or would destroy drugs. The court found that the officers did not manufacture that emergency.
 
 ## Why This Case Matters for Your § 1983 Case
 
-**Confidential informant tips can establish probable cause.** When officers rely on information from confidential informants to make an arrest, courts evaluate the informant's reliability and whether the information was corroborated by independent investigation. If the informant's tip is confirmed through controlled purchases or surveillance, probable cause is typically established.
+**Read the assumption about room 1711 carefully.** The court kept the evidence in without approving the entry. If the defense cites _Hearn_ to show that a similar entry was lawful, point out that the court never decided that question for room 1711.
 
-**Probable cause from the totality of circumstances.** Courts do not evaluate each piece of evidence in isolation. Multiple sources of information—informant tips, surveillance, controlled buys—are considered together. This means challenging probable cause requires showing that the entire body of evidence was insufficient, not just picking apart individual components.
+**Probable cause must be tied to you.** Presence with suspects is not enough without more. List what officers knew about you specifically before the arrest, then look for overheard statements, timing, or conduct the defense will use to connect you to the crime.
 
-**Evidence seized incident to a lawful arrest is generally admissible.** If officers have probable cause for the arrest, evidence discovered during the arrest and immediately afterward is typically upheld. For § 1983 plaintiffs alleging unlawful arrest, this means the legality of the arrest itself is the key battleground.
+**Check when officers learned each fact.** The warrant survived because its facts came before the disputed entry. Compare the affidavit, dispatch logs, and reports to see what officers knew at each step.
+
+**Check current law on police-created emergencies.** _Hearn_ looked at the officers' motives and the reasonableness of their tactics. In _Kentucky v. King_ (2011), the Supreme Court rejected tests like those and asked whether officers created the emergency by violating, or threatening to violate, the Fourth Amendment.
 
 ## Key Takeaway
 
-United States v. Hearn demonstrates that when law enforcement builds a case using multiple investigative techniques—confidential informants, controlled purchases, and surveillance—the resulting probable cause is robust and difficult to challenge. For § 1983 plaintiffs alleging false arrest, understanding how officers established probable cause through these methods is critical to evaluating whether a viable claim exists.
+_Hearn_ contains separate rulings for three defendants. Evidence found under a warrant can be used when the warrant rests on facts gathered independently of an illegal entry. An arrest of someone found with suspects needs facts linking that person to the crime. Use the ruling that matches your facts.

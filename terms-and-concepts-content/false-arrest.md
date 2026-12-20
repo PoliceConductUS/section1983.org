@@ -28,13 +28,13 @@ See [State of Mind Requirements](/terms-and-concepts/state-of-mind) for how this
 
 ## When the Claim Accrues
 
-The statute of limitations begins to run when the false imprisonment ends — which is when you're released, bound over by a magistrate, or arraigned. [Wallace v. Kato, 549 U.S. 384 (2007)](https://www.courtlistener.com/opinion/145700/wallace-v-kato/).
+The statute of limitations begins to run when the false imprisonment ends — which is when you're released, bound over by a magistrate, or arraigned. [Wallace v. Kato, 549 U.S. 384 (2007)](/cases/wallace-v-kato).
 
 If you're subsequently convicted, the [Heck doctrine](/terms-and-concepts/heck-doctrine) may bar your false arrest claim if success would imply the conviction was invalid.
 
 ## The Devenpeck Wrinkle
 
-Under [Devenpeck v. Alford, 543 U.S. 146 (2004)](https://www.courtlistener.com/opinion/137739/devenpeck-v-alford/), probable cause is assessed **objectively** — it doesn't matter what offense the officer said they were arresting you for. If there was probable cause for _any_ offense, the arrest is valid.
+Under [Devenpeck v. Alford, 543 U.S. 146 (2004)](/cases/devenpeck-v-alford), probable cause is assessed **objectively** — it doesn't matter what offense the officer said they were arresting you for. If there was probable cause for _any_ offense, the arrest is valid.
 
 This means even if the officer's stated reason was bogus, the arrest survives if an objective officer could have found probable cause for something else. Frustrating, but that's the law.
 
@@ -47,7 +47,7 @@ This means even if the officer's stated reason was bogus, the arrest survives if
 
 ## Key Cases
 
-- [Wallace v. Kato, 549 U.S. 384 (2007)](https://www.courtlistener.com/opinion/145700/wallace-v-kato/) — SOL accrual for false arrest
-- [Devenpeck v. Alford, 543 U.S. 146 (2004)](https://www.courtlistener.com/opinion/137739/devenpeck-v-alford/) — Objective probable cause; stated reason doesn't matter
-- [Atwater v. City of Lago Vista, 532 U.S. 318 (2001)](https://www.courtlistener.com/opinion/118415/atwater-v-city-of-lago-vista/) — Custodial arrest for minor offense (seatbelt violation) is constitutional if probable cause exists
-- [Manuel v. City of Joliet, 580 U.S. 357 (2017)](https://www.courtlistener.com/opinion/8403081/manuel-v-city-of-joliet-illinois/) — Pretrial detention without probable cause is a Fourth Amendment violation
+- [Wallace v. Kato, 549 U.S. 384 (2007)](/cases/wallace-v-kato) — SOL accrual for false arrest
+- [Devenpeck v. Alford, 543 U.S. 146 (2004)](/cases/devenpeck-v-alford) — Objective probable cause; stated reason doesn't matter
+- [Atwater v. City of Lago Vista, 532 U.S. 318 (2001)](/cases/atwater-v-city-of-lago-vista) — Custodial arrest for minor offense (seatbelt violation) is constitutional if probable cause exists
+- [Manuel v. City of Joliet, 580 U.S. 357 (2017)](https://www.courtlistener.com/c/U.S./580/357/) — Pretrial detention without probable cause is a Fourth Amendment violation

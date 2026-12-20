@@ -14,20 +14,28 @@ const { pageUrl, disqusIdentifier } = Astro.props;
     this.page.identifier = disqusIdentifier;
   };
   // Disqus pulls in about 1 MB of scripts, so wait until the reader is close
-  // to the comments.
+  // to the comments. A link to one comment loads them at once, because the
+  // browser has nothing to scroll to until Disqus renders.
   const thread = document.getElementById("disqus_thread");
-  const observer = new IntersectionObserver(
-    (entries) => {
-      if (!entries.some((entry) => entry.isIntersecting)) return;
-      observer.disconnect();
-      const s = document.createElement("script");
-      s.src = "https://section1983-org.disqus.com/embed.js";
-      s.setAttribute("data-timestamp", Date.now().toString());
-      document.head.appendChild(s);
-    },
-    { rootMargin: "600px" },
-  );
-  observer.observe(thread);
+  const loadComments = () => {
+    const s = document.createElement("script");
+    s.src = "https://section1983-org.disqus.com/embed.js";
+    s.setAttribute("data-timestamp", Date.now().toString());
+    document.head.appendChild(s);
+  };
+  if (location.hash.startsWith("#comment-")) {
+    loadComments();
+  } else {
+    const observer = new IntersectionObserver(
+      (entries) => {
+        if (!entries.some((entry) => entry.isIntersecting)) return;
+        observer.disconnect();
+        loadComments();
+      },
+      { rootMargin: "600px" },
+    );
+    observer.observe(thread);
+  }
 </script>
 <noscript>
   Please enable JavaScript to view comments powered by Disqus.

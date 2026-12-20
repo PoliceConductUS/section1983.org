@@ -4,7 +4,7 @@ citation: "576 F.3d 340 (7th Cir. 2009)"
 court: "United States Court of Appeals for the Seventh Circuit"
 dateDecided: 2009-08-03
 docketNumber: "08-2436"
-courtlistener: "https://www.courtlistener.com/opinion/1188789/baird-v-renbarger/"
+courtlistener: "https://www.courtlistener.com/c/F.3d/576/340/"
 holding: "An officer who pointed a submachine gun at compliant people while police searched for a car with an altered VIN was denied qualified immunity. The Seventh Circuit held that a jury could find he violated their clearly established right to be free from excessive force."
 tags:
   - "illinois"
@@ -17,6 +17,7 @@ tags:
   - "qualified-immunity"
 officers:
   - name: "Officer John Renbarger"
+citedBy: []
 ---
 
 ## What Happened

@@ -4,14 +4,14 @@ citation: "571 U.S. 320 (2014)"
 court: "U.S. Supreme Court"
 dateDecided: 2014-02-25
 docketNumber: "12-464"
-courtlistener: "https://www.courtlistener.com/opinion/2723662/kaley-v-united-states/"
+courtlistener: "https://www.courtlistener.com/c/U.S./571/320/"
 holding: "A criminal defendant who has been indicted by a grand jury is not constitutionally entitled to challenge the grand jury's probable cause finding when seeking to vacate a pre-trial asset restraining order under 21 U.S.C. § 853(e)(1)."
 tags:
   - "national"
   - "due-process"
   - "probable-cause"
-  - "wrongful-arrest"
-cites: []
+cites:
+  - "illinois-v-gates"
 citedBy: []
 ---
 
@@ -27,18 +27,18 @@ The district court allowed them to challenge whether the specific assets were tr
 
 ## What the Court Decided
 
-The Supreme Court affirmed 6-3, holding that a grand jury's probable cause finding cannot be relitigated in a hearing to vacate a pre-trial asset restraint. Justice Kagan wrote for the majority, emphasizing the "fundamental and historic commitment of the criminal justice system to entrust probable cause findings to a grand jury."
+The Supreme Court affirmed 6-3, holding that a grand jury's probable cause finding cannot be relitigated in a hearing to vacate a pre-trial asset restraint. Justice Kagan wrote for the majority, emphasizing that "a fundamental and historic commitment of our criminal justice system is to entrust those probable cause findings to grand juries."
 
-The Court reasoned that allowing a judge to second-guess the grand jury could produce "two inconsistent findings governing different aspects of one criminal proceeding" — a judge might find probable cause lacking while the defendant faces trial premised on the grand jury's finding that probable cause exists. This "legal dissonance" would undermine the criminal justice system's integrity and the grand jury's constitutional role.
+The Court reasoned that allowing a judge to second-guess the grand jury could leave "[t]wo inconsistent findings" that "govern different aspects of one criminal proceeding" — a judge might find probable cause lacking while the defendant faces trial premised on the grand jury's finding that probable cause exists. This "legal dissonance" would undermine the criminal justice system's integrity and the grand jury's constitutional role.
 
-Applying the _Mathews v. Eldridge_ balancing test, the Court found the government's interest substantial, and the risk of erroneous deprivation low given the grand jury's independent probable cause determination.
+The Court declined to decide whether the _Mathews v. Eldridge_ balancing test applied. It held that the Kaleys would lose even under that test: the government's interest was substantial, and a hearing was unlikely to uncover a mistaken grand jury finding of probable cause.
 
 ## Why This Case Matters for Your § 1983 Case
 
 Although _Kaley_ is a criminal forfeiture case, it has implications for [§ 1983](/terms-and-concepts/section-1983) litigation:
 
 - **[Probable cause](/terms-and-concepts/probable-cause) and grand jury indictments**: If your [§ 1983](/terms-and-concepts/section-1983) case involves a [malicious prosecution](/terms-and-concepts/malicious-prosecution) or [false arrest](/terms-and-concepts/false-arrest) claim, and the defendant was indicted, _Kaley_ reinforces that a grand jury indictment creates a strong presumption of probable cause. This can be difficult (though not impossible) to overcome.
-- **Due process in asset restraints**: If the government freezes your assets before trial, _Kaley_ limits your ability to challenge the underlying charges at a hearing on the freeze. You can challenge the traceability of specific assets to the alleged crime, but not the probable cause for the charges themselves.
+- **Due process in asset restraints**: If the government freezes your assets before trial, _Kaley_ limits your ability to challenge the underlying charges at a hearing on the freeze. Lower courts have generally allowed indicted defendants who need the money for a lawyer to challenge whether specific assets are traceable to the alleged crime. The Supreme Court expressed no view on whether the Constitution requires that hearing.
 - **Right to counsel**: The dissent (Chief Justice Roberts) argued forcefully that freezing a defendant's assets — including funds needed to hire counsel — implicates the Sixth Amendment right to counsel of choice. This concern may be relevant if government action in your case effectively deprived you of legal representation.
 
 ## Key Takeaway

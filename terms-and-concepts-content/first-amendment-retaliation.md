@@ -36,7 +36,7 @@ The third element — causation — is where most cases are won or lost.
 
 ## The Nieves Problem
 
-[Nieves v. Bartlett, 587 U.S. 391 (2019)](https://www.courtlistener.com/opinion/4734780/nieves-v-bartlett/) made retaliatory arrest claims significantly harder. The Court held that if the officer had [probable cause](/terms-and-concepts/probable-cause) for the arrest, the retaliation claim generally fails — even if the arrest was _actually motivated_ by retaliation.
+[Nieves v. Bartlett, 587 U.S. 391 (2019)](/cases/nieves-v-bartlett) made retaliatory arrest claims significantly harder. The Court held that if the officer had [probable cause](/terms-and-concepts/probable-cause) for the arrest, the retaliation claim generally fails — even if the arrest was _actually motivated_ by retaliation.
 
 The narrow exception: you can overcome the probable cause bar if you show that "officers have probable cause to make arrests, but typically exercise their discretion not to do so." In other words, if people who did the same thing without the protected speech wouldn't normally be arrested, the claim survives.
 
@@ -56,7 +56,7 @@ The challenge: proving the officer's subjective motivation. Body camera footage,
 
 ## Key Cases
 
-- [Nieves v. Bartlett, 587 U.S. 391 (2019)](https://www.courtlistener.com/opinion/4734780/nieves-v-bartlett/) — Probable cause generally defeats retaliatory arrest claims, with narrow exception
-- [Hartman v. Moore, 547 U.S. 250 (2006)](https://www.courtlistener.com/opinion/145614/hartman-v-moore/) — Retaliatory prosecution requires showing absence of probable cause
-- [Lozman v. City of Riviera Beach, 585 U.S. 87 (2018)](https://www.courtlistener.com/opinion/4458961/lozman-v-city-of-riviera-beach-florida/) — Official-policy retaliation claims don't require showing absence of probable cause
-- [Houston Community College System v. Wilson, 595 U.S. 468 (2022)](https://www.courtlistener.com/opinion/8549564/houston-community-college-system-v-wilson/) — Verbal censure by elected body not actionable First Amendment retaliation
+- [Nieves v. Bartlett, 587 U.S. 391 (2019)](/cases/nieves-v-bartlett) — Probable cause generally defeats retaliatory arrest claims, with narrow exception
+- [Hartman v. Moore, 547 U.S. 250 (2006)](/cases/hartman-v-moore) — Retaliatory prosecution requires showing absence of probable cause
+- [Lozman v. City of Riviera Beach, 585 U.S. 87 (2018)](https://www.courtlistener.com/c/U.S./585/87/) — Official-policy retaliation claims don't require showing absence of probable cause
+- [Houston Community College System v. Wilson, 595 U.S. 468 (2022)](https://www.courtlistener.com/c/U.S./595/468/) — Verbal censure by elected body not actionable First Amendment retaliation

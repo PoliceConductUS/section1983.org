@@ -6,7 +6,7 @@ dateDecided: 2013-10-04
 docketNumber: "12-20779"
 holding: "A grand jury indictment establishes probable cause sufficient to defeat both Fourth Amendment false arrest and First Amendment retaliation claims under § 1983, unless the plaintiff can show the grand jury's deliberations were tainted by law enforcement withholding relevant information."
 officers:
-  - name: "Sergeant Cleere"
+  - name: "Officer Wesley Altom"
 tags:
   - "louisiana"
   - "mississippi"
@@ -16,16 +16,18 @@ tags:
   - "first-amendment"
   - "fourth-amendment"
   - "probable-cause"
+  - "qi-granted"
   - "qualified-immunity"
   - "wrongful-arrest"
 cites:
   - "mesa-v-prejean"
+  - "ramirez-v-martinez"
 citedBy: []
 ---
 
 ## What This Case Is About
 
-George Russell witnessed a utility crew trimming trees on his property during Hurricane Ike recovery operations and complained about their methods. After confrontations with the crew and police over two days, Russell was arrested for violating an emergency management order. A grand jury later indicted him on felony charges, which were dismissed three months later. Russell sued the arresting officer under [§ 1983](/terms-and-concepts/section-1983), claiming his arrest violated his [First Amendment](/terms-and-concepts/first-amendment-retaliation) right to free speech and his [Fourth Amendment](/terms-and-concepts/fourth-amendment) right against unlawful arrest. The Fifth Circuit affirmed summary judgment for the officer based on [qualified immunity](/terms-and-concepts/qualified-immunity).
+George Russell witnessed a utility crew trimming trees on his property during Hurricane Ike recovery operations and complained about their methods. After confrontations with the crew and police over two days, Russell was arrested for violating an emergency management order. A grand jury later indicted him on felony charges, which were dismissed three months later. Russell sued Officer Wesley Altom, who responded to both calls and consulted the District Attorney, under [§ 1983](/terms-and-concepts/section-1983), claiming his arrest violated his [First Amendment](/terms-and-concepts/first-amendment-retaliation) right to free speech and his [Fourth Amendment](/terms-and-concepts/fourth-amendment) right against unlawful arrest. The Fifth Circuit affirmed summary judgment for Altom. Altom had asserted [qualified immunity](/terms-and-concepts/qualified-immunity), and the court ruled that Russell failed to show any constitutional violation.
 
 ## The Facts
 
@@ -37,11 +39,11 @@ In November 2008, Weeks presented the case to a grand jury. The grand jury upgra
 
 ## What the Court Decided
 
-The Fifth Circuit affirmed the district court's grant of summary judgment to Officer Altom on all constitutional claims.
+The Fifth Circuit affirmed the district court's grant of summary judgment to Officer Altom on the First and Fourth Amendment claims. Russell did not appeal the dismissal of his due process claims. The court also affirmed dismissal of his trespass and negligence claims against Riddle and Entergy.
 
 On Russell's First and Fourth Amendment claims, the court held that a grand jury indictment is sufficient to establish [probable cause](/terms-and-concepts/probable-cause). Because both claims require an absence of probable cause, the indictment defeated both claims. The court explained that when facts supporting an arrest are placed before an independent intermediary such as a grand jury, the intermediary's decision "breaks the chain of causation," insulating the officer from liability.
 
-Russell argued the grand jury's deliberations were tainted because DA Weeks: (1) was too involved in the arrest decision to be impartial, (2) presented charges under a statute carrying no criminal penalties, and (3) omitted vital facts. The court rejected all three arguments. First, prosecutors routinely participate in charging decisions—the grand jury, not the prosecutor, is the impartial intermediary. Second, including an inapplicable statute did not undermine the other valid charges. Third, "[t]he grand jury sits not to determine guilt or innocence, but to assess whether there is adequate basis for bringing a criminal charge," and it is sufficient to hear only the prosecutor's side.
+Russell argued the grand jury's deliberations were tainted because DA Weeks: (1) was too involved in the arrest decision to be impartial, (2) presented charges under a statute carrying no criminal penalties, and (3) omitted vital facts. The court rejected the claim at the outset because there was no evidence that Altom played any role in the indictment or controlled Weeks. It then rejected all three arguments on their own terms. First, prosecutors routinely participate in charging decisions—the grand jury, not the prosecutor, is the impartial intermediary. Second, including an inapplicable statute did not undermine the other valid charges. Third, "the grand jury sits not to determine guilt or innocence, but to assess whether there is adequate basis for bringing a criminal charge," and it is sufficient to hear only the prosecutor's side.
 
 ## Why This Case Matters for Your § 1983 Case
 
@@ -49,9 +51,11 @@ Russell argued the grand jury's deliberations were tainted because DA Weeks: (1)
 
 **Taint is hard to prove.** To overcome the presumption created by a grand jury indictment, you must show that law enforcement officers withheld relevant information from the grand jury or otherwise corrupted its deliberations. Merely showing that the prosecutor was involved in charging decisions or made arguable errors in legal theory is not enough.
 
-**Speech-based arrests still require lack of probable cause.** Even if you believe your arrest was motivated by your exercise of First Amendment rights, your retaliation claim fails if probable cause independently supported the arrest. The existence of probable cause forecloses the argument that speech rather than criminal conduct motivated the arrest.
+**Speech-based arrests still require lack of probable cause.** Even if you believe your arrest was motivated by your exercise of First Amendment rights, your retaliation claim usually fails if probable cause independently supported the arrest. The Supreme Court later recognized a narrow exception in [_Nieves v. Bartlett_](/cases/nieves-v-bartlett) for people arrested when others who were not engaged in the same speech typically are not.
 
 **Officer vs. prosecutor actions matter.** If the officer did not personally control or influence the prosecutor's presentation to the grand jury, the officer cannot be held responsible for any deficiencies in that presentation.
+
+**Check the precedential value before you cite it.** The Fifth Circuit marked this opinion unpublished, so it is not binding precedent except in limited circumstances.
 
 ## Key Takeaway
 

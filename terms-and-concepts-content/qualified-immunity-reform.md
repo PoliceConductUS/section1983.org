@@ -39,7 +39,7 @@ Several states have passed their own reforms:
 
 ## Judicial Voices
 
-- **Justice Clarence Thomas** — Questioned QI's historical basis in [Ziglar v. Abbasi](https://www.courtlistener.com/opinion/8429442/ziglar-v-abbasi/) concurrence
+- **Justice Clarence Thomas** — Questioned QI's historical basis in [Ziglar v. Abbasi](/cases/ziglar-v-abbasi) concurrence
 - **Justice Sonia Sotomayor** — Repeatedly dissented from QI grants, calling it a license to "shoot first and think later"
 - **Multiple circuit judges** — Have called on the Supreme Court or Congress to reconsider QI while conceding they're bound by precedent
 

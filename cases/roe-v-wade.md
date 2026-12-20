@@ -10,7 +10,8 @@ tags:
   - "overruled-precedent"
   - "substantive-due-process"
 cites: []
-citedBy: []
+citedBy:
+  - "dobbs-v-jackson-womens-health-organization"
 ---
 
 ## What Happened

@@ -53,5 +53,5 @@ Ask for dismissal without prejudice if the court is going that direction. And ha
 
 ## Key Cases
 
-- [Ashcroft v. Iqbal, 556 U.S. 662 (2009)](https://www.courtlistener.com/opinion/145875/ashcroft-v-iqbal/) — The plausibility standard applied at 12(b)(6)
-- [Bell Atlantic Corp. v. Twombly, 550 U.S. 544 (2007)](https://www.courtlistener.com/opinion/145730/bell-atlantic-corp-v-twombly/) — "Plausibility" replaces "no set of facts"
+- [Ashcroft v. Iqbal, 556 U.S. 662 (2009)](/cases/ashcroft-v-iqbal) — The plausibility standard applied at 12(b)(6)
+- [Bell Atlantic Corp. v. Twombly, 550 U.S. 544 (2007)](/cases/bell-atlantic-corp-v-twombly) — "Plausibility" replaces "no set of facts"

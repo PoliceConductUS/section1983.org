@@ -7,6 +7,7 @@ docketNumber: "16-10442"
 holding: "A rancher's § 1983 false arrest claim was properly dismissed where the facts alleged in the complaint established that the officer had probable cause to arrest for interfering with police duties, even though the charges were later dropped."
 officers:
   - name: "Deputy Ed Iglesias"
+  - name: "Deputy Anne Hollis"
 tags:
   - "louisiana"
   - "mississippi"
@@ -14,15 +15,17 @@ tags:
   - "case-dismissed"
   - "fourth-amendment"
   - "how-to-plead"
-  - "prisoner-case"
   - "probable-cause"
   - "qualified-immunity"
   - "wrongful-arrest"
   - "qi-granted"
 cites:
-  - "ashcroft-v-iqbal"
   - "bell-atlantic-corp-v-twombly"
-citedBy: []
+  - "city-of-houston-v-hill"
+  - "freeman-v-gore"
+citedBy:
+  - "spiller-v-harris-county"
+  - "westfall-v-luna"
 ---
 
 ## What This Case Is About
@@ -45,11 +48,13 @@ Childers sued under § 1983, claiming the arrest violated the Fourth Amendment.
 
 The Fifth Circuit affirmed the dismissal under Rule 12(b)(6).
 
-The court found that Childers's own allegations established that the deputies had probable cause for the arrest. By Childers's own account, he refused to comply with an officer's instruction to move his truck while the officers were responding to his own call for assistance. Under Texas law, interfering with an officer's duties can constitute a criminal offense. The fact that Childers thought the officers could have driven around his truck does not negate probable cause — it is enough that an officer could reasonably conclude that Childers was interfering.
+The court found that Childers's own allegations showed probable cause for the arrest. He conceded that he did not move his truck when Iglesias told him to, and the deputies were there because he had called for help. Texas Penal Code § 38.15 makes it a crime to interfere with a peace officer who is performing a duty.
 
-The court applied the [_Twombly_](/cases/bell-atlantic-corp-v-twombly)/[_Iqbal_](/cases/ashcroft-v-iqbal) pleading standard and found that the facts as alleged did not state a claim for a constitutional violation. Because no constitutional violation was established, the [qualified immunity](/terms-and-concepts/qualified-immunity) defense was easily satisfied.
+Childers argued that he was only talking, and speech alone is a complete defense under that statute. The court agreed that his attempt to explain was protected speech. But the order to move the truck concerned physical conduct, and he failed to follow it. A reasonable officer could have believed there was a fair probability that he had broken the law.
 
-The court also noted that the subsequent dismissal of the criminal charge by the district attorney does not retroactively negate probable cause. Probable cause is assessed based on what the officer knew at the time of the arrest.
+The court also corrected the district court for assuming that the truck blocked the deputies' way. On a motion to dismiss, a judge must accept the plaintiff's version. Childers lost even on his own version, in which the deputies could have driven around the truck.
+
+The court applied the [_Twombly_](/cases/bell-atlantic-corp-v-twombly) pleading standard and affirmed the ruling that Childers had not alleged a constitutional violation. The deputies had asserted [qualified immunity](/terms-and-concepts/qualified-immunity), which protects officers when a reasonable officer could have believed there was probable cause.
 
 ## Why This Case Matters for Your § 1983 Case
 
@@ -59,10 +64,10 @@ Childers v. Iglesias teaches important lessons about false arrest claims:
 
 - **Probable cause requires only a reasonable basis.** Officers do not need to have the best or only reasonable interpretation of events. If a reasonable officer could conclude a crime occurred, probable cause exists.
 
-- **Dropped charges do not equal false arrest.** The fact that a prosecutor later drops charges does not mean the arrest lacked probable cause. Probable cause is evaluated at the time of arrest.
+- **Dropped charges do not equal false arrest.** The district attorney dismissed the charge against Childers, and his false arrest claim still failed. Probable cause is evaluated at the time of arrest.
 
-- **Minor non-compliance can create probable cause.** Refusing to follow a lawful order — even briefly — may provide sufficient basis for an arrest, particularly for offenses like interfering with police duties.
+- **Separate your words from your actions.** Arguing with an officer is protected speech and is a defense to the Texas interference charge. Failing to follow an order to move yourself or your vehicle can supply probable cause. If you were arrested only for talking, make that clear in your complaint.
 
 ## Key Takeaway
 
-Childers v. Iglesias is a cautionary tale: if your own description of events shows that you refused to comply with a police instruction during an active call for service, a court may find that the officers had probable cause for your arrest. The later dismissal of charges does not change that analysis. Craft your complaint carefully to highlight facts that undermine probable cause, rather than facts that support it.
+In Childers v. Iglesias, the plaintiff's own account ended the case. If your own description of events shows that you did not follow a police instruction to do something physical, like moving a vehicle, a court may find that the officers had probable cause for your arrest. The later dismissal of charges does not change that analysis. Craft your complaint carefully to highlight facts that undermine probable cause, rather than facts that support it.

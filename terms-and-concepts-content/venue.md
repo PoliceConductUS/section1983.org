@@ -34,7 +34,7 @@ For most § 1983 cases, the easiest option is **#2** — file in the district wh
 
 ## Transfer of Venue
 
-Even if you pick a proper venue, a defendant can ask to **transfer** the case to a more convenient district under 28 U.S.C. § 1404(a). The court considers factors like where the witnesses and evidence are, and the convenience of the parties. See [In re Volkswagen of America, Inc., 545 F.3d 304 (5th Cir. 2008)](https://www.courtlistener.com/opinion/1268889/in-re-volkswagen-of-america-inc/).
+Even if you pick a proper venue, a defendant can ask to **transfer** the case to a more convenient district under 28 U.S.C. § 1404(a). The court considers factors like where the witnesses and evidence are, and the convenience of the parties. See [In re Volkswagen of America, Inc., 545 F.3d 304 (5th Cir. 2008)](https://www.courtlistener.com/c/F.3d/545/304/).
 
 If you file in the **wrong** venue entirely, the court can either dismiss or transfer the case under 28 U.S.C. § 1406(a).
 

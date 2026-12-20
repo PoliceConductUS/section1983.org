@@ -48,4 +48,4 @@ You need to show:
 
 ## Key Cases
 
-- [Zubulake v. UBS Warburg LLC, 229 F.R.D. 422 (S.D.N.Y. 2004)](https://www.courtlistener.com/opinion/2551793/zubulake-v-ubs-warburg-llc/) — Landmark ESI preservation and sanctions framework
+- [Zubulake v. UBS Warburg LLC, 229 F.R.D. 422 (S.D.N.Y. 2004)](https://www.courtlistener.com/c/F.R.D./229/422/) — Landmark ESI preservation and sanctions framework

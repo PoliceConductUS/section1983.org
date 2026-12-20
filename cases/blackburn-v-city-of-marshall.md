@@ -4,60 +4,80 @@ citation: "42 F.3d 925 (5th Cir. 1995)"
 court: "United States Court of Appeals for the Fifth Circuit"
 dateDecided: 1995-01-12
 docketNumber: "93-5149"
-holding: "A wrecker service operator stated a viable § 1983 claim based on First Amendment retaliation when he was removed from the city's towing rotation after complaining to the police chief about the bidding process, but his due process claims failed because he had no protected property interest in remaining on the rotation list."
+holding: "A tow operator who lost police radio access after criticizing city bidding could sue the city and police chief for First Amendment retaliation. His due process claims failed because he had no protected interest in staying on the towing rotation list, and all claims against the county sheriff were dismissed."
 officers:
+  - name: "Chief of Police Chuck Williams"
   - name: "Sheriff Bill Oldham"
 tags:
   - "louisiana"
   - "mississippi"
   - "texas"
-  - "arrested-for-speech"
-  - "case-dismissed"
   - "due-process"
+  - "first-amendment"
+  - "plaintiff-won"
+  - "qi-defeated"
   - "qualified-immunity"
   - "retaliation"
   - "section-1983"
+  - "suing-the-city"
+  - "survived-mtd"
 cites:
-  - "monell-v-dep-t-of-soc-servs"
-citedBy: []
+  - "city-of-st-louis-v-praprotnik"
+  - "fernandez-montes-v-allied-pilots-ass-n"
+  - "pfannstiel-v-city-of-marion"
+citedBy:
+  - "gentilello-v-rege"
+  - "keane-v-fox-tv-stations-inc"
 ---
 
 ## What This Case Is About
 
-Jimmy Blackburn owned a towing and wrecker service in Harrison County, Texas. After he complained to the Marshall police chief about the bidding process for city towing contracts and spoke publicly about wrecker policies, Blackburn was removed from the city's towing rotation list and had his permission to use the police radio frequency revoked. He sued the City of Marshall, its police chief, and the county sheriff under [§ 1983](/terms-and-concepts/section-1983), alleging [First Amendment retaliation](/terms-and-concepts/first-amendment-retaliation) and due process violations.
+Jimmy Blackburn owned a towing and wrecker service in Harrison County, Texas. He complained to the Marshall police chief about how the city solicited bids for a towing contract. The chief told him he would be removed from the accident rotation list and revoked his permission to use the police radio frequency. Blackburn sued the city, the chief, and the former county sheriff under [§ 1983](/terms-and-concepts/section-1983).
 
 ## The Facts
 
-The City of Marshall provided local towing operators with business through two channels: (1) a competitive contract for removing abandoned vehicles from public property, and (2) a rotating on-call system for removing vehicles involved in accidents. A third source of business—direct customer requests—was independent of city involvement.
+These facts come from Blackburn's complaint, which the court accepted as true because the case was dismissed at the pleading stage.
 
-The city solicited bids for the abandoned-vehicle removal contract through two newspaper notices as required by Texas law. Blackburn did not subscribe to the newspaper, missed the notices, and lost the opportunity to bid. Upset, he telephoned Police Chief Chuck Williams on January 23, 1992, to complain about the process.
+The City of Marshall gave towing operators two kinds of work. One was a competitive contract to remove abandoned vehicles. The other was a rotating on-call system for vehicles in accidents. Operators could also tow for private customers who called them directly.
 
-Following the phone call—and allegedly because of it—Williams removed Blackburn from the on-call rotation list for accident towing. Williams also revoked Blackburn's permission to use the police radio frequency, which wrecker operators used to respond to calls. Both actions effectively cut off Blackburn's city-related towing business.
+The city advertised the abandoned-vehicle contract through two newspaper notices. Blackburn did not subscribe to the newspaper, missed the notices, and did not bid. Around January 23, 1992, he telephoned Police Chief Chuck Williams to complain about the procedure.
 
-Blackburn also alleged that Harrison County Sheriff Bill Oldham participated in the retaliation by contacting wrecker operators and discouraging them from doing business with Blackburn.
+Williams told him his attitude was improper and that he would be removed from the rotation list. Later that day, Williams revoked his permission to use the police radio frequency. A private association of wrecker companies ran the rotation, and it required members to have that radio permission. Losing it made Blackburn ineligible.
 
-Blackburn sued all three defendants under § 1983, alleging that the removal from the rotation and radio frequency constituted retaliation for his First Amendment-protected complaints, and that the removal deprived him of property without [due process](/terms-and-concepts/substantive-due-process).
+The next day, Blackburn received a letter from Sheriff Bill Oldham saying his company had been removed from the county rotation list. Williams then told the local newspaper: "I removed (Blackburn) [from the rotation list] because of his attitude. I don't need him representing the city of Marshall."
+
+The district court dismissed the whole case. It held that the First Amendment claim failed because Blackburn was not a public employee.
 
 ## What the Court Decided
 
-The Fifth Circuit affirmed in part and reversed and remanded in part.
+The Fifth Circuit affirmed in part, reversed in part, and sent the case back.
 
-**On the First Amendment retaliation claim**, the court reversed the dismissal. Blackburn's complaints about the bidding process addressed a matter of public concern—the fairness and transparency of how the city awarded public contracts. The court found that Blackburn adequately alleged a causal connection between his complaints and the adverse actions taken against him (removal from the towing rotation and loss of radio access). This was sufficient to state a [First Amendment retaliation](/terms-and-concepts/first-amendment-retaliation) claim under § 1983.
+**First Amendment retaliation: reversed as to the city and Williams.** The court called the district court's reasoning "inverted." Every citizen has First Amendment protection, and public employees are the ones whose rights are restricted by their jobs. Under _Perry v. Sindermann_, the government may not deny a benefit to punish someone for protected speech, even when that person has no right to the benefit.
 
-**On the due process claim**, the court affirmed the dismissal. Blackburn had no protected property interest in remaining on the city's towing rotation list. The rotation system was discretionary—the city could add or remove operators without any formal process. Without a protected property interest, there was no due process violation.
+The court also refused to apply the narrower test used for public employees. That test requires speech on a matter of public concern. Blackburn's relationship with the city was not close enough to employment, and his complaint was not a workplace grievance.
 
-**On the claims against Sheriff Oldham**, the court analyzed whether Blackburn sufficiently alleged the sheriff's personal involvement in the retaliatory scheme, as required for individual-capacity claims under § 1983.
+**Qualified immunity: no bar to the claim at this stage.** The court held that the complaint alleged a violation "that any reasonable official in Williams' position should have so realized." It left open whether Williams could win at summary judgment.
+
+**City liability: a close call.** The court found that the complaint was "considerably less precise than it should be" but sufficiently alleged a violation, or at least ratification, by city policymakers.
+
+**Due process: dismissal affirmed for all defendants.** Blackburn pointed to no state law, local ordinance, contract, or other source that entitled him to stay on the list. Williams's comment about his attitude was an opinion, and Blackburn did not allege that it was false, so the damage-to-reputation claim failed too.
+
+**Claims against Sheriff Oldham: dismissal affirmed.** The complaint did not allege that Oldham did anything in retaliation for Blackburn's speech.
+
+The court also revived the state-law claims against Williams and the city.
 
 ## Why This Case Matters for Your § 1983 Case
 
-**Complaints about government processes are protected speech.** Speaking up about unfair bidding practices, contract awards, or other government operations is speech on a matter of public concern and is protected by the First Amendment. Retaliation for such speech is actionable under § 1983.
+- **You can sue over a benefit you had no right to keep.** If an official took away a permit, referral, or access because of what you said, the retaliation claim does not depend on proving you were entitled to it.
+- **You do not need to be a public employee.** If the defense tries to apply the public-employee speech test, compare your relationship with the government to Blackburn's.
+- **Look for the official's own words.** Williams told Blackburn, and then a newspaper, that he acted because of Blackburn's attitude. Statements like that connect the speech to the punishment.
+- **Retaliation and due process are separate claims.** For due process, identify the statute, rule, contract, or other source that gave you a legitimate claim to the benefit.
+- **Say what each defendant did because of your speech.** Blackburn lost his retaliation claim against the sheriff because the complaint did not make that connection.
 
-**Government benefits can be the basis for retaliation.** You don't have to be a government employee to bring a First Amendment retaliation claim. If the government retaliates against you by revoking a benefit—like a towing contract, a license, or access to a government program—because of your protected speech, that's actionable.
+## How It Can Be Used Against You
 
-**Property interests must be established.** Not every government benefit creates a protected property interest for due process purposes. Discretionary benefits (like a spot on a towing rotation) generally do not. Only benefits to which you have a legitimate claim of entitlement—based on a statute, regulation, or contract—trigger due process protections.
-
-**Temporal proximity supports causation.** The close timing between Blackburn's complaint and his removal from the rotation helped establish the causal connection required for a retaliation claim. If adverse action follows closely after protected speech, that timing is circumstantial evidence of retaliation.
+The defense will cite this case to dismiss a due process claim over a discretionary government benefit. They will also point out that the court applied the older pleading rule from _Conley v. Gibson_. A complaint filed now must meet the stricter [plausibility standard](/terms-and-concepts/plausibility-pleading).
 
 ## Key Takeaway
 
-When the government retaliates against you for speaking out about unfair practices—by cutting off business, revoking access, or taking other adverse actions—the First Amendment provides a remedy through § 1983. However, the loss of a discretionary government benefit does not automatically create a due process claim; you must show a legitimate entitlement to the benefit to trigger due process protections.
+Officials cannot take away a government benefit to punish you for criticizing them, even if they could have taken it away for another reason. Losing the benefit supports a due process claim only if some law, rule, or agreement entitled you to it.

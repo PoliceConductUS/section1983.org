@@ -1,54 +1,65 @@
 ---
 title: "Lago-Planas v. Crocker"
-citation: "No. 3:09-CV-2075-G-BK (N.D. Tex.)"
+citation: "No. 3:09-CV-2075-M-BK (N.D. Tex. Feb. 9, 2011)"
 court: "United States District Court for the Northern District of Texas"
-dateDecided: 2011-03-15
-docketNumber: "3:09-CV-2075-G-BK"
-holding: "Officers were entitled to summary judgment on false arrest, excessive force, and denial of medical care claims where the evidence showed probable cause existed, force was reasonable, and the plaintiff's injuries did not require immediate medical treatment."
+dateDecided: 2011-02-09
+docketNumber: "3:09-CV-2075-M-BK"
+holding: "Officers won summary judgment on every claim after the plaintiff filed no response to their evidence of probable cause and limited force."
 officers:
   - name: "Officer Russell Crocker"
-  - name: "Officer Papalexis"
+  - name: "Officer Chris Papalexis"
 tags:
   - "beaten-by-police"
+  - "case-dismissed"
   - "ignored-medical-needs"
   - "pro-se"
   - "probable-cause"
+  - "qi-granted"
   - "qualified-immunity"
+  - "summary-judgment"
   - "texas"
   - "wrongful-arrest"
-cites: []
+cites:
+  - "graham-v-connor"
+  - "pearson-v-callahan"
 citedBy: []
 ---
 
 ## What This Case Is About
 
-Leonardo Lago-Planas, a [pro se](/terms-and-concepts/pro-se) plaintiff, sued two Dallas police officers under [§ 1983](/terms-and-concepts/section-1983) after he was arrested for public intoxication and resisting arrest. He alleged [false arrest](/terms-and-concepts/false-arrest), [excessive force](/terms-and-concepts/excessive-force), denial of medical care, and an unlawful vehicle search. The court granted [summary judgment](/terms-and-concepts/summary-judgment) for the officers on all claims.
+Leonardo Lago-Planas, a [pro se](/terms-and-concepts/pro-se) plaintiff, sued two Dallas police officers under [§ 1983](/terms-and-concepts/section-1983) after they arrested him for public intoxication and resisting arrest. He alleged [false arrest](/terms-and-concepts/false-arrest), [excessive force](/terms-and-concepts/excessive-force), denial of medical care, and an unlawful vehicle search. The officers moved for [summary judgment](/terms-and-concepts/summary-judgment) with sworn statements. He filed no response, and the court ruled for the officers on every claim.
 
 ## The Facts
 
-In February 2009, Lago-Planas went to his former employer's office to obtain a copy of a tax form. He called the police for assistance when his former employer would not cooperate. When Officers Crocker and Papalexis arrived, Lago-Planas was allegedly yelling, using profanity directed at the officers and his former co-workers, and refusing to calm down. According to the officers and a witness (a former co-worker), Lago-Planas exhibited signs of alcohol impairment and was believed to be a danger.
+In February 2009, Lago-Planas called the police to help him get a copy of a tax form from his former employer. Officers Russell Crocker and Chris Papalexis came to the workplace and arrested him. He alleged that they beat him, sprayed him with mace, used abusive language, and searched his car unlawfully. The officers said he was never prosecuted on either charge.
 
-The officers arrested him for public intoxication. Lago-Planas alleged that the officers beat him and sprayed him with mace during the arrest and used abusive language. He also claimed his vehicle was searched unlawfully. Because his car needed to be towed due to the arrest, the officers conducted an inventory search. Lago-Planas was charged with public intoxication and resisting arrest, though he was not ultimately prosecuted on either charge.
+The officers supported their motion with their own affidavits and those of a former co-worker and a paramedic. According to that evidence:
+
+- Lago-Planas was yelling and cursing, smelled of alcohol, had bloodshot eyes, and was unsteady on his feet.
+- After the arrest, he repeatedly kicked the window of the patrol car and refused to stop. The officers pulled over, removed him as he struggled, and gave him a one-second burst of pepper spray to the face.
+- The officers called paramedics, and he refused treatment. At the jail, they gave him water to wash off the spray and took him to the nurse's station.
+- His car had to be towed from his former employer's property, so the officers inventoried its contents.
+
+The court warned Lago-Planas that failing to respond could end his case. He still did not respond.
 
 ## What the Court Decided
 
-The magistrate judge recommended granting [summary judgment](/terms-and-concepts/summary-judgment) for both officers on all claims.
+The [magistrate judge](/terms-and-concepts/magistrate-judge) recommended summary judgment on January 19, 2011. No one objected. On February 9, 2011, the district judge reviewed the recommendation for plain error, found none, and accepted it. The officers received [qualified immunity](/terms-and-concepts/qualified-immunity) on each claim because the undisputed evidence showed no constitutional violation.
 
-On the [false arrest](/terms-and-concepts/false-arrest) claim, the court found that the officers had [probable cause](/terms-and-concepts/probable-cause) to arrest Lago-Planas for public intoxication based on his behavior, profanity, signs of impairment, and the corroborating witness testimony. Because probable cause existed, the arrest was lawful regardless of the plaintiff's subjective belief.
+- **False arrest:** The signs of drinking and dangerous behavior gave the officers [probable cause](/terms-and-concepts/probable-cause) for public intoxication.
+- **Vehicle search:** Police may inventory a car after arresting the driver when they have no reasonable alternative to impounding it. Nothing in the record suggested an alternative here.
+- **Excessive force:** Under [_Graham v. Connor_](/cases/graham-v-connor), a brief burst of pepper spray was reasonably proportionate after he kicked the inside of the patrol car and struggled.
+- **Medical care:** Calling paramedics, giving him water, and taking him to the nurse's station showed the officers were not [deliberately indifferent](/terms-and-concepts/deliberate-indifference).
 
-On the [excessive force](/terms-and-concepts/excessive-force) claim, the court found that the officers used reasonable force to effectuate the arrest of a resisting suspect. The officers' affidavits described Lago-Planas as combative and resistant, and the plaintiff failed to present sufficient contrary evidence to create a genuine issue of material fact.
-
-On the vehicle search, the court found the inventory search was lawful because it was conducted pursuant to standard departmental procedures when the car was towed.
+The court also denied his request to expunge his arrest record. He filed it before the two-year limitations period on the misdemeanor charges had expired.
 
 ## Why This Case Matters for Your § 1983 Case
 
-_Lago-Planas_ illustrates common challenges faced by [pro se](/terms-and-concepts/pro-se) plaintiffs:
-
-- **[Probable cause](/terms-and-concepts/probable-cause) defeats false arrest**: If officers can articulate objective facts supporting probable cause, a false arrest claim will fail regardless of whether you were actually guilty. The existence of probable cause — not the ultimate disposition of charges — controls.
-- **Resisting arrest and force**: When a plaintiff resists arrest, courts give officers substantial latitude in the force they use. If you cannot present evidence contradicting the officers' account of your resistance, the excessive force claim fails at [summary judgment](/terms-and-concepts/summary-judgment).
-- **Inventory searches**: When your vehicle is towed incident to a lawful arrest, officers may conduct an inventory search under departmental policy without a warrant.
-- **[Pro se](/terms-and-concepts/pro-se) litigants**: While courts construe pro se pleadings liberally, you must still present evidence — not just allegations — to survive summary judgment. Conclusory statements in your own affidavit, without corroboration, are often insufficient.
+- **Respond to every summary judgment motion.** When you file nothing, the officers' version becomes the undisputed version. Your complaint alone will not answer their affidavits.
+- **Answer with sworn facts.** A declaration based on what you saw, heard, and felt can create a dispute. If you were sober, calm, or sprayed without warning, say so under penalty of perjury, and add witness statements, video, and medical records.
+- **Object to a bad recommendation on time.** You usually have 14 days to file specific written objections to a [magistrate judge's recommendation](/terms-and-concepts/report-and-recommendation). Missing that deadline limits the district judge's review and your appeal.
+- **Dropped charges do not prove a false arrest.** The question is what the officers knew when they arrested you.
 
 ## Key Takeaway
 
-A [pro se](/terms-and-concepts/pro-se) plaintiff suing police officers for [false arrest](/terms-and-concepts/false-arrest) and [excessive force](/terms-and-concepts/excessive-force) must present specific evidence overcoming the officers' showing of [probable cause](/terms-and-concepts/probable-cause) and reasonable force — conclusory allegations alone will not survive [summary judgment](/terms-and-concepts/summary-judgment), especially when corroborating witnesses support the officers' account.
+Lago-Planas alleged a beating, but the only evidence before the judge came from the officers and their witnesses. If the officers move for summary judgment, file a response with your own sworn declaration and evidence before the deadline.

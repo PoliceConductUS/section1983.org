@@ -11,7 +11,7 @@ related:
 
 ## What It Is
 
-A Terry stop is a brief investigative detention authorized by [Terry v. Ohio, 392 U.S. 1 (1968)](https://www.courtlistener.com/opinion/107729/terry-v-ohio/). It allows officers to briefly stop a person based on [reasonable suspicion](/terms-and-concepts/reasonable-suspicion) — a standard lower than [probable cause](/terms-and-concepts/probable-cause).
+A Terry stop is a brief investigative detention authorized by [Terry v. Ohio, 392 U.S. 1 (1968)](/cases/terry-v-ohio). It allows officers to briefly stop a person based on [reasonable suspicion](/terms-and-concepts/reasonable-suspicion) — a standard lower than [probable cause](/terms-and-concepts/probable-cause).
 
 If the officer also reasonably believes the person is armed and dangerous, they can conduct a limited pat-down frisk of outer clothing for weapons.
 
@@ -32,11 +32,11 @@ A frisk is limited to:
 
 If police exceed the bounds of a Terry stop — detaining you too long, moving you to a new location, using excessive force, or searching beyond a pat-down — it becomes a de facto arrest requiring probable cause. If they don't have probable cause at that point, the arrest is unlawful.
 
-[Florida v. Royer, 460 U.S. 491 (1983)](https://www.courtlistener.com/opinion/110895/florida-v-royer/) — Moving a suspect from a public concourse to a small room exceeded the bounds of a Terry stop.
+[Florida v. Royer, 460 U.S. 491 (1983)](https://www.courtlistener.com/c/U.S./460/491/) — Moving a suspect from a public concourse to a small room exceeded the bounds of a Terry stop.
 
 ## Key Cases
 
-- [Terry v. Ohio, 392 U.S. 1 (1968)](https://www.courtlistener.com/opinion/107729/terry-v-ohio/) — Created the stop-and-frisk framework
-- [Florida v. Royer, 460 U.S. 491 (1983)](https://www.courtlistener.com/opinion/110895/florida-v-royer/) — Stop exceeded Terry bounds
-- [Minnesota v. Dickerson, 508 U.S. 366 (1993)](https://www.courtlistener.com/opinion/112839/minnesota-v-dickerson/) — "Plain feel" doctrine during lawful frisk
-- [Rodriguez v. United States, 575 U.S. 348 (2015)](https://www.courtlistener.com/opinion/2780015/rodriguez-v-united-states/) — Traffic stop can't be extended beyond its purpose without additional reasonable suspicion
+- [Terry v. Ohio, 392 U.S. 1 (1968)](/cases/terry-v-ohio) — Created the stop-and-frisk framework
+- [Florida v. Royer, 460 U.S. 491 (1983)](https://www.courtlistener.com/c/U.S./460/491/) — Stop exceeded Terry bounds
+- [Minnesota v. Dickerson, 508 U.S. 366 (1993)](https://www.courtlistener.com/c/U.S./508/366/) — "Plain feel" doctrine during lawful frisk
+- [Rodriguez v. United States, 575 U.S. 348 (2015)](https://www.courtlistener.com/c/U.S./575/348/) — Traffic stop can't be extended beyond its purpose without additional reasonable suspicion

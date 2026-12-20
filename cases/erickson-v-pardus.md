@@ -13,25 +13,29 @@ tags:
   - "pro-se"
   - "how-to-plead"
   - "plaintiff-won"
-cites: []
-citedBy: []
+cites:
+  - "bell-atlantic-corp-v-twombly"
+citedBy:
+  - "hicks-v-stahl"
 ---
 
 ## What Happened
 
-William Erickson was a Colorado state prisoner with hepatitis C. He was receiving a year-long course of treatment when prison officials found a syringe in a shared trash can and accused him of using it to inject drugs. They removed him from the treatment program.
+William Erickson was a Colorado state prisoner with hepatitis C. He was receiving a year-long course of treatment when a medical syringe went missing. Prison officials found it in a shared trash can, altered in a way that suggested use for illegal drugs. They disbelieved Erickson's denial that he took it, inferred that he intended to use drugs, and removed him from treatment. Under the prison's protocol, he could wait about 18 months to restart.
 
-Erickson filed a § 1983 complaint without a lawyer. He alleged that the officials had ended his treatment in violation of the Eighth Amendment, that the interruption was endangering his life, that he would have to wait 18 months to restart the program, and that he was "suffering from continued damage to his liver."
+Erickson filed a § 1983 complaint without a lawyer. He alleged that the officials had ended his treatment in violation of the Eighth Amendment, that removing him was "endangering [his] life," and that he still needed treatment. In attached grievance forms, he said he was suffering "continued damage to [his] liver."
 
-The district court dismissed. The Tenth Circuit affirmed, holding that Erickson's allegations of harm were "conclusory" because he had not alleged specific facts showing that the termination of treatment caused substantial harm.
+The district court dismissed. The Tenth Circuit affirmed, holding that Erickson's allegations of harm were "conclusory." In its view, he had not alleged that stopping treatment caused him any harm beyond what the hepatitis C itself already threatened.
 
 ## What the Court Decided
 
-The Supreme Court reversed in a short per curiam opinion, issued two weeks after [_Bell Atlantic Corp. v. Twombly_](/cases/bell-atlantic-corp-v-twombly).
+The Supreme Court vacated the Tenth Circuit's judgment and sent the case back in a short per curiam opinion, issued two weeks after [_Bell Atlantic Corp. v. Twombly_](/cases/bell-atlantic-corp-v-twombly).
 
-The Court held that the Tenth Circuit's demand for specific facts departed from the pleading standard. Rule 8(a)(2) requires "a short and plain statement of the claim showing that the pleader is entitled to relief." Specific facts are not necessary. The statement need only give the defendant fair notice of what the claim is and the grounds upon which it rests.
+The Court held that the Tenth Circuit departed from the pleading standard when it called these allegations too conclusory. Rule 8(a)(2) requires "a short and plain statement of the claim showing that the pleader is entitled to relief." Specific facts are not necessary. The statement need only give the defendant fair notice of what the claim is and the grounds upon which it rests.
 
-Erickson's allegations that treatment was terminated and that he was suffering continued liver damage as a result were enough to satisfy that standard. Whether he could prove those allegations was a question for later.
+Erickson alleged that his medication was withheld shortly after a year-long program began, that this endangered his life, and that he still needed treatment. The Court said "[t]his alone was enough to satisfy Rule 8(a)(2)."
+
+The ruling covered only the allegations of harm. The Court left open whether the complaint was "sufficient in all respects," because the defendants had raised other arguments for dismissal.
 
 The Court added that a document filed pro se is "to be liberally construed" and that "a pro se complaint, however inartfully pleaded, must be held to less stringent standards than formal pleadings drafted by lawyers."
 
@@ -45,9 +49,9 @@ Two cautions. First, liberal construction is about reading the complaint generou
 
 ## How You Can Use It
 
-- **In the standard of review.** "A document filed pro se is to be liberally construed, and a pro se complaint, however inartfully pleaded, must be held to less stringent standards than formal pleadings drafted by lawyers." 551 U.S. at 94 (internal quotation marks omitted).
+- **In the standard of review.** "A document filed pro se is 'to be liberally construed,' and 'a pro se complaint, however inartfully pleaded, must be held to less stringent standards than formal pleadings drafted by lawyers.'" 551 U.S. at 94 (citations omitted).
 - **Against a demand for evidence at the pleading stage.** If the defense argues you have not "proved" causation or injury, cite _Erickson_ for the rule that Rule 8 does not require specific facts or proof.
-- **For a medical-care claim.** _Erickson_ held that alleging the termination of treatment and resulting harm was enough to state an Eighth Amendment claim. The same structure works for a pretrial detainee's Fourteenth Amendment claim.
+- **For a medical-care claim.** _Erickson_ held that alleging the end of prescribed treatment and the danger to his life was enough to plead harm. You must still plead that the official acted with deliberate indifference, a question the Court did not decide.
 
 ## How It Can Be Used Against You
 

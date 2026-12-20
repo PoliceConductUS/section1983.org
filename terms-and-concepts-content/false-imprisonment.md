@@ -30,11 +30,11 @@ To prove false imprisonment under the [Fourth Amendment](/terms-and-concepts/fou
 
 ## How It Works With § 1983
 
-The Supreme Court in [Manuel v. City of Joliet, 580 U.S. 357 (2017)](https://www.courtlistener.com/opinion/8403081/manuel-v-city-of-joliet-illinois/) confirmed that [pretrial detention](/terms-and-concepts/pretrial-detention) without [probable cause](/terms-and-concepts/probable-cause) is a Fourth Amendment violation — not just a due process claim. This means if you were held in jail after an arrest that lacked probable cause, the Fourth Amendment covers the entire period of detention.
+The Supreme Court in [Manuel v. City of Joliet, 580 U.S. 357 (2017)](https://www.courtlistener.com/c/U.S./580/357/) confirmed that [pretrial detention](/terms-and-concepts/pretrial-detention) without [probable cause](/terms-and-concepts/probable-cause) is a Fourth Amendment violation — not just a due process claim. This means if you were held in jail after an arrest that lacked probable cause, the Fourth Amendment covers the entire period of detention.
 
 ## When the Claim Starts and Ends
 
-Under [Wallace v. Kato, 549 U.S. 384 (2007)](https://www.courtlistener.com/opinion/145700/wallace-v-kato/), the [statute of limitations](/terms-and-concepts/statute-of-limitations) for false imprisonment begins to run when the imprisonment **ends** — meaning when you are:
+Under [Wallace v. Kato, 549 U.S. 384 (2007)](/cases/wallace-v-kato), the [statute of limitations](/terms-and-concepts/statute-of-limitations) for false imprisonment begins to run when the imprisonment **ends** — meaning when you are:
 
 - **Released** from custody
 - **Arraigned** before a judge
@@ -45,12 +45,12 @@ Once a judge makes an independent probable cause determination (like at arraignm
 ## Common Scenarios
 
 - **Held in jail after charges are dropped** — If the system keeps you locked up after there's no legal basis, that's false imprisonment
-- **Detained for an unreasonably long time before arraignment** — You have a right to a prompt judicial determination of probable cause, typically within 48 hours ([County of Riverside v. McLaughlin, 500 U.S. 44 (1991)](https://www.courtlistener.com/opinion/112635/county-of-riverside-v-mclaughlin/))
+- **Detained for an unreasonably long time before arraignment** — You have a right to a prompt judicial determination of probable cause, typically within 48 hours ([County of Riverside v. McLaughlin, 500 U.S. 44 (1991)](https://www.courtlistener.com/c/U.S./500/44/))
 - **Immigration detainer holds** — Held past your release date on an ICE detainer without a judicial warrant
 - **Locked in a police car during an unjustified stop** — Even brief confinement can qualify
 
 ## Key Cases
 
-- [Wallace v. Kato, 549 U.S. 384 (2007)](https://www.courtlistener.com/opinion/145700/wallace-v-kato/) — Statute of limitations accrual for false imprisonment
-- [Manuel v. City of Joliet, 580 U.S. 357 (2017)](https://www.courtlistener.com/opinion/8403081/manuel-v-city-of-joliet-illinois/) — Pretrial detention without probable cause violates the Fourth Amendment
-- [County of Riverside v. McLaughlin, 500 U.S. 44 (1991)](https://www.courtlistener.com/opinion/112635/county-of-riverside-v-mclaughlin/) — 48-hour rule for judicial probable cause determination
+- [Wallace v. Kato, 549 U.S. 384 (2007)](/cases/wallace-v-kato) — Statute of limitations accrual for false imprisonment
+- [Manuel v. City of Joliet, 580 U.S. 357 (2017)](https://www.courtlistener.com/c/U.S./580/357/) — Pretrial detention without probable cause violates the Fourth Amendment
+- [County of Riverside v. McLaughlin, 500 U.S. 44 (1991)](https://www.courtlistener.com/c/U.S./500/44/) — 48-hour rule for judicial probable cause determination

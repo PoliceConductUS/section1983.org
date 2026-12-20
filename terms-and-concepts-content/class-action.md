@@ -43,5 +43,5 @@ Technically, a pro se plaintiff can file a class action. Practically, courts alm
 
 ## Key Cases
 
-- [Wal-Mart Stores, Inc. v. Dukes, 564 U.S. 338 (2011)](https://www.courtlistener.com/opinion/218831/wal-mart-stores-inc-v-dukes/) — Heightened commonality standard
-- [Floyd v. City of New York, 959 F. Supp. 2d 540 (S.D.N.Y. 2013)](https://www.courtlistener.com/opinion/2713498/floyd-v-city-of-new-york/) — NYPD stop-and-frisk class action
+- [Wal-Mart Stores, Inc. v. Dukes, 564 U.S. 338 (2011)](https://www.courtlistener.com/c/U.S./564/338/) — Heightened commonality standard
+- [Floyd v. City of New York, 959 F. Supp. 2d 540 (S.D.N.Y. 2013)](https://www.courtlistener.com/c/F.%20Supp.%202d/959/540/) — NYPD stop-and-frisk class action

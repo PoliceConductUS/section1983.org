@@ -13,7 +13,7 @@ related:
 
 Reasonable suspicion is the evidentiary standard required for a **Terry stop** — a brief, investigative detention. It's lower than [probable cause](/terms-and-concepts/probable-cause) but higher than a mere hunch.
 
-An officer has reasonable suspicion when they can point to "specific and articulable facts" that, combined with rational inferences, suggest criminal activity is afoot. [Terry v. Ohio, 392 U.S. 1 (1968)](https://www.courtlistener.com/opinion/107729/terry-v-ohio/).
+An officer has reasonable suspicion when they can point to "specific and articulable facts" that, combined with rational inferences, suggest criminal activity is afoot. [Terry v. Ohio, 392 U.S. 1 (1968)](/cases/terry-v-ohio).
 
 ## What It Allows
 
@@ -33,7 +33,7 @@ A Terry stop that lasts too long, involves too much force, or moves you to a dif
 
 ## Key Cases
 
-- [Terry v. Ohio, 392 U.S. 1 (1968)](https://www.courtlistener.com/opinion/107729/terry-v-ohio/) — Created the reasonable suspicion standard
-- [Illinois v. Wardlow, 528 U.S. 119 (2000)](https://www.courtlistener.com/opinion/118363/illinois-v-wardlow/) — Flight from police in a high-crime area can contribute to reasonable suspicion
-- [Navarette v. California, 572 U.S. 393 (2014)](https://www.courtlistener.com/opinion/2616206/navarette-v-california/) — Anonymous tip can establish reasonable suspicion under some circumstances
-- [Rodriguez v. United States, 575 U.S. 348 (2015)](https://www.courtlistener.com/opinion/2780015/rodriguez-v-united-states/) — Traffic stop cannot be extended beyond its purpose without reasonable suspicion of additional criminal activity
+- [Terry v. Ohio, 392 U.S. 1 (1968)](/cases/terry-v-ohio) — Created the reasonable suspicion standard
+- [Illinois v. Wardlow, 528 U.S. 119 (2000)](https://www.courtlistener.com/c/U.S./528/119/) — Flight from police in a high-crime area can contribute to reasonable suspicion
+- [Navarette v. California, 572 U.S. 393 (2014)](https://www.courtlistener.com/c/U.S./572/393/) — Anonymous tip can establish reasonable suspicion under some circumstances
+- [Rodriguez v. United States, 575 U.S. 348 (2015)](https://www.courtlistener.com/c/U.S./575/348/) — Traffic stop cannot be extended beyond its purpose without reasonable suspicion of additional criminal activity

@@ -31,11 +31,11 @@ Courts recognize several important exceptions:
 
 ### Voluntary Cessation
 
-A defendant can't moot a case just by stopping the challenged conduct. The court will keep the case alive unless it is **absolutely clear** the behavior won't resume. [Friends of the Earth, Inc. v. Laidlaw Environmental Services, 528 U.S. 167 (2000)](https://www.courtlistener.com/opinion/118384/friends-of-earth-inc-v-laidlaw-environmental-services-toe-inc/).
+A defendant can't moot a case just by stopping the challenged conduct. The court will keep the case alive unless it is **absolutely clear** the behavior won't resume. [Friends of the Earth, Inc. v. Laidlaw Environmental Services, 528 U.S. 167 (2000)](https://www.courtlistener.com/c/U.S./528/167/).
 
 ### Capable of Repetition, Yet Evading Review
 
-If the challenged action is too short in duration to be fully litigated before it ends, and there is a reasonable expectation it will happen again, the case survives. [Roe v. Wade, 410 U.S. 113 (1973)](https://www.courtlistener.com/opinion/108713/roe-v-wade/) applied this doctrine.
+If the challenged action is too short in duration to be fully litigated before it ends, and there is a reasonable expectation it will happen again, the case survives. [Roe v. Wade, 410 U.S. 113 (1973)](/cases/roe-v-wade) applied this doctrine.
 
 ### Class Actions
 

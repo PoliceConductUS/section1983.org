@@ -14,7 +14,7 @@ The statute of limitations sets the **deadline** for filing a lawsuit. If you mi
 
 ## § 1983's Borrowed Statute
 
-Here's the complication: § 1983 doesn't have its own statute of limitations. Under [Wilson v. Garcia, 471 U.S. 261 (1985)](https://www.courtlistener.com/opinion/111412/wilson-v-garcia/), federal courts borrow the **state's personal injury statute of limitations** for the state where the violation occurred.
+Here's the complication: § 1983 doesn't have its own statute of limitations. Under [Wilson v. Garcia, 471 U.S. 261 (1985)](https://www.courtlistener.com/c/U.S./471/261/), federal courts borrow the **state's personal injury statute of limitations** for the state where the violation occurred.
 
 This means the deadline varies by state:
 
@@ -29,13 +29,13 @@ The full list, with the statute for each state and notes on recent changes, is o
 
 ## When the Clock Starts
 
-The limitations period begins to run when you **know or should know** of the injury and its cause. [Wallace v. Kato, 549 U.S. 384 (2007)](https://www.courtlistener.com/opinion/145700/wallace-v-kato/).
+The limitations period begins to run when you have a **"complete and present cause of action,"** meaning you can file suit and obtain relief. [Wallace v. Kato, 549 U.S. 384 (2007)](/cases/wallace-v-kato). Courts often put it this way: the clock starts when you know, or have reason to know, of the injury.
 
 For most police misconduct cases, this is the date of the incident — the arrest, the use of force, the search. You knew about it because it happened to you.
 
 But some claims have delayed accrual:
 
-- **Malicious prosecution**: The clock doesn't start until the criminal proceedings terminate in your favor. [Heck v. Humphrey, 512 U.S. 477 (1994)](https://www.courtlistener.com/opinion/117913/heck-v-humphrey/).
+- **Malicious prosecution**: The clock doesn't start until the criminal proceedings terminate in your favor. [Heck v. Humphrey, 512 U.S. 477 (1994)](/cases/heck-v-humphrey).
 - **Continuing violations**: If the misconduct is ongoing (like unconstitutional jail conditions), the clock may not start until the violation ends.
 
 ## Tolling
@@ -54,6 +54,6 @@ If your incident was recent: **file sooner, not later**. You can always amend th
 
 ## Key Cases
 
-- [Wilson v. Garcia, 471 U.S. 261 (1985)](https://www.courtlistener.com/opinion/111412/wilson-v-garcia/) — State personal injury SOL applies
-- [Wallace v. Kato, 549 U.S. 384 (2007)](https://www.courtlistener.com/opinion/145700/wallace-v-kato/) — Accrual for false arrest claims
-- [Heck v. Humphrey, 512 U.S. 477 (1994)](https://www.courtlistener.com/opinion/117913/heck-v-humphrey/) — Deferred accrual for claims that imply invalidity of conviction
+- [Wilson v. Garcia, 471 U.S. 261 (1985)](https://www.courtlistener.com/c/U.S./471/261/) — State personal injury SOL applies
+- [Wallace v. Kato, 549 U.S. 384 (2007)](/cases/wallace-v-kato) — Accrual for false arrest claims
+- [Heck v. Humphrey, 512 U.S. 477 (1994)](/cases/heck-v-humphrey) — Deferred accrual for claims that imply invalidity of conviction

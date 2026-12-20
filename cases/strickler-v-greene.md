@@ -4,15 +4,17 @@ citation: "527 U.S. 263 (1999)"
 court: "U.S. Supreme Court"
 dateDecided: 1999-06-17
 docketNumber: "98-5864"
-courtlistener: "https://www.courtlistener.com/opinion/118330/strickler-v-greene/"
-holding: "A true Brady claim has three components: the evidence must be favorable to the accused, it must have been suppressed by the State, and the suppression must have been material in the sense that there is a reasonable probability of a different result."
+courtlistener: "https://www.courtlistener.com/c/U.S./527/263/"
+holding: "Virginia withheld favorable evidence, but Strickler lost his Brady claim because he did not show a reasonable probability of a different result. A Brady violation requires evidence favorable to the accused, suppression by the State, and prejudice."
 tags:
   - "national"
   - "brady-violation"
   - "due-process"
   - "fourteenth-amendment"
   - "section-1983"
-cites: []
+cites:
+  - "brady-v-maryland"
+  - "kyles-v-whitley"
 citedBy: []
 ---
 
@@ -29,10 +31,12 @@ Strickler argued that the Commonwealth's failure to disclose those materials vio
 The Supreme Court used the case to state the Brady framework clearly. A Brady claim has three components:
 
 1. **Favorable evidence**: The hidden material must help the defense, either because it is exculpatory or because it impeaches a witness.
-2. **Suppression by the State**: The evidence must have been withheld from the defense.
+2. **Suppression by the State**: The evidence must have been withheld from the defense, either on purpose or by accident.
 3. **Materiality**: There must be a reasonable probability that disclosure would have produced a different result.
 
 The Court held that Strickler satisfied the first two components but lost on the third. The withheld evidence was favorable and suppressed, but the Court concluded it was not material enough to undermine confidence in the outcome of his conviction or sentence.
+
+The same failure decided the habeas question. Strickler showed good cause for raising the claim late, because the State withheld the documents, his lawyers reasonably relied on the prosecutor's open-file policy, and the State later said he had received everything. Without materiality he could not show prejudice, so the Court affirmed the ruling against him.
 
 ## What It Means in Practice
 
@@ -55,7 +59,7 @@ That structure is central to both criminal Brady litigation and Section 1983 cla
 ## How It Can Be Used Against You
 
 - **Materiality is demanding.** Defendants will accept that something was hidden and then argue it was too weak to matter.
-- **Open-file practices can complicate the record.** The State may argue defense counsel had enough access or could have found the material with diligence.
+- **Open-file practices can complicate the record.** The State may argue defense counsel had enough access or could have found the material with diligence. _Strickler_ gives you an answer: when a prosecutor claims to comply with _Brady_ through an open file, defense counsel may reasonably rely on that file to be complete.
 - **The remedy question can be separate from the violation question.** Especially in later collateral litigation, courts may focus on prejudice and procedural posture.
 
 **How to counter**: Describe the hidden evidence concretely and tie it to a specific trial function: impeachment of the key witness, alternative suspect theory, reduced confidence in forensic proof, or a different plea and trial strategy.

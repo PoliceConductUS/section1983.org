@@ -21,7 +21,8 @@ cites:
   - "scott-v-harris"
   - "tennessee-v-garner"
   - "poole-v-city-of-shreveport"
-citedBy: []
+citedBy:
+  - "winegarner-v-city-of-irving"
 ---
 
 ## What This Case Is About

@@ -4,41 +4,58 @@ citation: "445 U.S. 622 (1980)"
 court: "U.S. Supreme Court"
 dateDecided: 1980-04-16
 docketNumber: "78-1779"
-courtlistener: "https://www.courtlistener.com/opinion/110216/owen-v-city-of-independence/"
+courtlistener: "https://www.courtlistener.com/c/U.S./445/622/"
 holding: "Municipalities have no qualified immunity in § 1983 actions — a local government may not assert the good faith of its officers or agents as a defense to liability."
 tags:
+  - "qi-defeated"
+  - "plaintiff-won"
   - "national"
   - "due-process"
   - "landmark"
   - "qualified-immunity"
   - "suing-the-city"
-cites: []
+cites:
+  - "monell-v-dep-t-of-soc-servs"
+  - "monroe-v-pape"
+  - "pierson-v-ray"
+  - "imbler-v-pachtman"
 citedBy:
-  - kentucky-v-graham
-  - city-of-st-louis-v-praprotnik
+  - "babb-v-dorman"
+  - "city-of-newport-v-fact-concerts-inc"
+  - "city-of-st-louis-v-praprotnik"
+  - "johnson-v-city-of-shelby"
+  - "kentucky-v-graham"
+  - "leatherman-v-tarrant-cnty"
+  - "lynch-v-cannatella"
+  - "malley-v-briggs"
+  - "pineda-v-city-of-houston"
+  - "roberts-v-city-of-forest-acres"
+  - "wyatt-v-cole"
 ---
 
 ## What Happened
 
-George Owen was the Chief of Police in Independence, Missouri. In 1972, the City Manager received reports of irregularities in the police department — including allegations that Owen had misappropriated police property and had allowed a felon to participate in a police department-sponsored firearms training program.
+George Owen was the Chief of Police in Independence, Missouri. In 1972, a handgun that police property room records listed as destroyed turned up in the possession of a felon in Kansas City. City Manager Lyle Alberg ordered an investigation of the property room. The City Counselor found no evidence of any crime.
 
-Without informing Owen of the charges against him, the City Council passed a resolution releasing him from his duties. Owen requested a public hearing to clear his name but was told the matter was closed. The City Manager told the press that Owen had been released due to "icharged" activities. Owen's name was publicly associated with misconduct, but he was never given a hearing or an opportunity to respond to the allegations.
+Alberg asked Owen to resign as chief and take another job in the department. Owen refused, and demanded written charges and a public hearing. On April 17, 1972, a City Council member read a statement at a council meeting accusing Owen of taking police department property for his own use, and claiming that narcotics and money had "mysteriously disappeared." The Council voted to release the investigative reports to the news media and refer them to the prosecutor for a grand jury.
 
-Owen sued the City under [§ 1983](/terms-and-concepts/section-1983), alleging a violation of his Fourteenth Amendment due process rights — specifically, deprivation of a liberty interest (his reputation and ability to pursue future employment) without notice or hearing. The City argued that even if it had violated his rights, it should be protected by qualified immunity because its officials acted in good faith.
+The City Manager fired Owen the next day without giving a reason. The city ignored his demand for charges and a hearing, and then told his lawyer there was no appeal. The local press tied the firing to the investigation. The grand jury later declined to indict anyone.
+
+Owen sued the City under [§ 1983](/terms-and-concepts/section-1983), alleging that he was fired without notice of the reasons and without a hearing, in violation of due process. The Eighth Circuit agreed that the city had violated his Fourteenth Amendment rights by publicly accusing him of wrongdoing in connection with his firing. It still ruled for the city, giving it qualified immunity because its officials had acted in good faith. The right to a name-clearing hearing had been recognized by the Supreme Court about two months after Owen was fired.
 
 ## What the Court Decided
 
-In a 5-4 decision by Justice Brennan, the Supreme Court held that **municipalities have no qualified immunity defense in § 1983 actions**. When a city's official policy or custom causes a constitutional violation, the city cannot escape liability by arguing that its officials reasonably believed the policy was lawful.
+In a 5-4 decision by Justice Brennan, the Supreme Court reversed and held that **municipalities have no qualified immunity defense in § 1983 actions**. When a city's official policy or custom causes a constitutional violation, the city cannot escape liability by arguing that its officials reasonably believed the policy was lawful.
 
 The Court reasoned from three sources:
 
-1. **History**: At common law in 1871 (when § 1983 was enacted), there was "no tradition of immunity for municipal corporations." The defense of good faith "was simply unavailable to municipal corporations."
+1. **History**: At common law in 1871 (when § 1983 was enacted), there was "no tradition of immunity for municipal corporations." Courts of that era that considered a good-faith defense for cities rejected it.
 
-2. **Policy**: The purposes of § 1983 — deterrence and compensation — are "more fully realized" when municipalities bear liability. Immunizing cities would mean that "[m]any victims of municipal malfeasance would be left remediless." Individual officers might lack the resources to satisfy large judgments.
+2. **Policy**: The purposes of § 1983 — deterrence and compensation — are served when cities bear liability. Because most individual officials have qualified immunity, "many victims of municipal malfeasance would be left remediless if the city were also allowed to assert a good-faith defense."
 
-3. **Injustice**: The Court rejected the argument that innocent taxpayers shouldn't bear the burden of official misconduct. "It is the public at large which enjoys the benefits of the government's activities, and it is the public at large which is ultimately responsible for its administration."
+3. **Fairness**: The Court rejected the argument that innocent taxpayers shouldn't bear the burden of official misconduct. "[I]t is the public at large which enjoys the benefits of the government's activities, and it is the public at large which is ultimately responsible for its administration."
 
-The decision meant that the City of Independence could not defend by arguing that its officials sincerely believed they could fire Owen without a hearing. If the policy caused a constitutional violation, the city paid.
+The decision meant that the City of Independence could not defend by arguing that its officials sincerely believed they could fire Owen without a hearing, or that the Supreme Court had not yet recognized that right.
 
 ## What It Means in Practice
 
@@ -48,14 +65,14 @@ Combined with [_Monell_](/terms-and-concepts/monell-liability), the framework wo
 
 - If you can prove the violation was caused by an official policy, widespread custom, or final policymaker's decision, the municipality is liable
 - The municipality cannot raise good faith, reasonableness, or "we didn't know it was unconstitutional" as defenses
-- The only defenses available are: (1) no constitutional violation occurred, (2) the _Monell_ requirements aren't met, or (3) the plaintiff's evidence is insufficient
+- Expect the city to argue instead that: (1) no constitutional violation occurred, (2) the _Monell_ requirements aren't met, or (3) the plaintiff's evidence is insufficient
 
 This is why savvy § 1983 plaintiffs always pursue _Monell_ claims alongside individual-capacity claims — even though _Monell_ is harder to prove, the payoff is no QI defense and a deep-pocketed defendant.
 
 ## How You Can Use It
 
-- **Defeat a municipality's QI defense**: If a city raises qualified immunity, cite _Owen_: "Municipalities have no immunity from § 1983 liability flowing from their constitutional violations." 445 U.S. at 657.
-- **Key quote**: "[T]he knowledge that a municipality will be liable for all of its injurious conduct, whether committed in good faith or not, should create an incentive for officials who may harbor doubts about the lawfulness of their intended actions to err on the side of protecting citizens' constitutional rights." 445 U.S. at 652.
+- **Defeat a municipality's QI defense**: If a city raises qualified immunity, cite _Owen_: "[M]unicipalities have no immunity from damages liability flowing from their constitutional violations." 445 U.S. at 657.
+- **Key quote**: "The knowledge that a municipality will be liable for all of its injurious conduct, whether committed in good faith or not, should create an incentive for officials who may harbor doubts about the lawfulness of their intended actions to err on the side of protecting citizens' constitutional rights." 445 U.S. at 651-52.
 - **Template**: "Under _Owen v. City of Independence_, 445 U.S. 622 (1980), [City] may not assert qualified immunity as a defense to Plaintiff's _Monell_ claim. If a municipal policy caused the constitutional violation, the municipality is liable regardless of its officials' good faith."
 - **Strategic use**: When individual officers get qualified immunity — especially in cases like [_Mullenix_](/cases/mullenix-v-luna) where QI is granted on specificity grounds — pivot to the _Monell_ claim. The municipality gets no such shield.
 

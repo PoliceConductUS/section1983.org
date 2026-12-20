@@ -4,7 +4,7 @@ citation: "391 F.3d 837 (7th Cir. 2004)"
 court: "United States Court of Appeals for the Seventh Circuit"
 dateDecided: 2004-12-02
 docketNumber: "04-1472"
-courtlistener: "https://www.courtlistener.com/opinion/788582/darrick-lawrence-v-kenosha-county-and-louis-vena/"
+courtlistener: "https://www.courtlistener.com/c/F.3d/391/837/"
 holding: "A police captain had probable cause to seize a driver who refused to show his license, and grabbing his arm and pulling his wrist up behind him was reasonable force. The Seventh Circuit affirmed summary judgment for the captain and Kenosha County on all claims."
 tags:
   - "illinois"
@@ -21,6 +21,7 @@ tags:
   - "wrongful-arrest"
 officers:
   - name: "Captain Louis Vena"
+citedBy: []
 ---
 
 ## What Happened

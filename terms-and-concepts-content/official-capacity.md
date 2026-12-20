@@ -13,11 +13,11 @@ related:
 
 An official capacity suit treats the named officer as a stand-in for the government entity they represent. You're not really suing Officer Smith — you're suing the police department through Officer Smith.
 
-[Kentucky v. Graham, 473 U.S. 159 (1985)](https://www.courtlistener.com/opinion/111546/kentucky-v-graham/): "Official capacity suits generally represent only another way of pleading an action against an entity of which an officer is an agent."
+[Kentucky v. Graham, 473 U.S. 159 (1985)](/cases/kentucky-v-graham): Official-capacity suits "generally represent only another way of pleading an action against an entity of which an officer is an agent."
 
 ## When to Use It
 
-- **Injunctive relief**: You want the government to _stop doing something_ or _start doing something_. An official capacity suit against a state official can get you an injunction under [Ex parte Young, 209 U.S. 123 (1908)](https://www.courtlistener.com/opinion/96770/ex-parte-young/).
+- **Injunctive relief**: You want the government to _stop doing something_ or _start doing something_. An official capacity suit against a state official can get you an injunction under [Ex parte Young, 209 U.S. 123 (1908)](https://www.courtlistener.com/c/U.S./209/123/).
 - **Municipal defendants**: An official capacity suit against a city official is the same as suing the city. If you're already suing the city directly (under [Monell](/terms-and-concepts/monell-liability)), the official capacity claim is redundant.
 
 ## When Not to Use It
@@ -37,6 +37,6 @@ This covers all your bases without redundancy.
 
 ## Key Cases
 
-- [Kentucky v. Graham, 473 U.S. 159 (1985)](https://www.courtlistener.com/opinion/111546/kentucky-v-graham/) — Official capacity = suit against the entity
-- [Ex parte Young, 209 U.S. 123 (1908)](https://www.courtlistener.com/opinion/96770/ex-parte-young/) — Injunctive relief against state officials despite Eleventh Amendment
-- [Brandon v. Holt, 469 U.S. 464 (1985)](https://www.courtlistener.com/opinion/111354/brandon-v-holt/) — Judgment against officer in official capacity is enforceable against the entity
+- [Kentucky v. Graham, 473 U.S. 159 (1985)](/cases/kentucky-v-graham) — Official capacity = suit against the entity
+- [Ex parte Young, 209 U.S. 123 (1908)](https://www.courtlistener.com/c/U.S./209/123/) — Injunctive relief against state officials despite Eleventh Amendment
+- [Brandon v. Holt, 469 U.S. 464 (1985)](https://www.courtlistener.com/c/U.S./469/464/) — Judgment against officer in official capacity is enforceable against the entity

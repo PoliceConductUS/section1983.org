@@ -14,7 +14,12 @@ tags:
 cites:
   - "monell-v-dep-t-of-soc-servs"
   - "owen-v-city-of-independence"
-citedBy: []
+  - "monroe-v-pape"
+  - "pierson-v-ray"
+  - "imbler-v-pachtman"
+citedBy:
+  - "city-of-st-louis-v-praprotnik"
+  - "skyy-v-city-of-arlington"
 ---
 
 ## What This Case Is About
@@ -23,27 +28,29 @@ City of Newport v. Fact Concerts, Inc. is a Supreme Court decision establishing 
 
 ## The Facts
 
-Fact Concerts, Inc. was licensed by the City of Newport, Rhode Island, to present certain musical concerts. When the city canceled the license, Fact Concerts and its promoter sued the city and individual city officials under § 1983, alleging that the cancellation amounted to a violation of their constitutional rights under color of state law.
+Fact Concerts, Inc. organized jazz concerts at Fort Adams, a state park in Newport, Rhode Island, for August 30 and 31, 1975, under an entertainment license and contract with the city. After it booked the group Blood, Sweat and Tears, city council members objected that the band played rock and would draw a rowdy crowd. The day before the first show, the council canceled the contract, claiming the promoter had not met all of its terms. A state court blocked the city from interfering, and the concerts went ahead, but fewer than half the tickets sold.
 
-At trial, the jury was instructed — without objection from the city — that it could award punitive damages against each defendant, including the city itself. The jury returned a verdict for the plaintiffs, awarding both compensatory and punitive damages against the individual officials and the city.
+Fact Concerts and its promoter sued the city, the mayor, and six council members under § 1983, alleging censorship and violations of free expression and due process.
 
-The city moved for a new trial, arguing for the first time that punitive damages could not be awarded against a municipality under § 1983. The district court rejected this argument, and the First Circuit affirmed on procedural grounds (the city's failure to object at trial under Federal Rule of Civil Procedure 51).
+At trial, the jury was instructed — without objection from the city — that it could award punitive damages against each defendant, including the city itself. The jury returned a verdict for the plaintiffs, awarding $72,910 in compensatory damages and $275,000 in punitive damages. Of the punitive damages, $200,000 was against the city, which the district court later cut to $75,000.
+
+The city moved for a new trial, arguing for the first time that punitive damages could not be awarded against a municipality under § 1983. The district court noted the objection came too late, but ruled on the merits that cities can owe punitive damages. The First Circuit affirmed, relying mainly on the city's failure to object at trial under Federal Rule of Civil Procedure 51.
 
 The Supreme Court granted certiorari to decide whether municipalities are subject to punitive damages under § 1983.
 
 ## What the Court Decided
 
-Justice Blackmun, writing for a 6-3 majority, held that municipalities are immune from punitive damages under § 1983.
+Justice Blackmun, writing for a 6-3 majority, held that municipalities are immune from punitive damages under § 1983. The Court vacated the First Circuit's judgment and sent the case back. The three dissenters would have upheld the judgment because the city failed to object to the jury instruction in time.
 
 The Court's analysis rested on two pillars:
 
-**Historical analysis:** In 1871, when Congress enacted the Civil Rights Act of 1871, also called the Ku Klux Klan Act, now codified in part as § 1983, it was generally understood that municipalities could be sued for a wide range of tortious activity. However, this understanding did not extend to punitive damages. Common-law courts "consistently and expressly declined to award punitive damages against municipalities." Nothing in the legislative history of the Civil Rights Act of 1871 suggested Congress intended to change this rule.
+**Historical analysis:** In 1871, when Congress enacted the Civil Rights Act of 1871, also called the Ku Klux Klan Act, now codified in part as § 1983, it was generally understood that municipalities could be sued for a wide range of tortious activity. However, this understanding did not extend to punitive damages. Courts that had considered the issue before 1871 "were virtually unanimous in denying such damages against a municipal corporation." Nothing in the legislative history of the Civil Rights Act of 1871 suggested Congress intended to change this rule.
 
 **Public policy analysis:** The Court found that neither the retributive nor the deterrence objectives of punitive damages justified imposing them on municipalities:
 
 - **Retribution:** Punishing a municipality effectively punishes the taxpayers, who are generally blameless. As the Court stated, "Neither reason nor justice suggests that such retribution should be visited upon the shoulders of blameless or unknowing taxpayers."
 
-- **Deterrence:** Punitive damages against a municipality do little to deter individual officials from unconstitutional conduct, since the damages come from the public fisc rather than the wrongdoer's pocket. Compensatory damages already provide deterrence by incentivizing cities to properly train and supervise their employees.
+- **Deterrence:** Punitive damages against a municipality do little to deter individual officials from unconstitutional conduct, since the damages come from the public fisc rather than the wrongdoer's pocket. Compensatory damages against the city may already move voters to remove the wrongdoers, and punitive damages against the offending official deter more directly.
 
 The Court concluded that compensatory damages, along with punitive damages against individual officials, provide adequate remedies without the perverse effects of punishing innocent taxpayers.
 

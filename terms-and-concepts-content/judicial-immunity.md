@@ -12,7 +12,7 @@ related:
 
 Judicial immunity is a form of [absolute immunity](/terms-and-concepts/absolute-immunity) that protects judges from § 1983 liability for acts performed in their judicial capacity. It applies even if the judge acted erroneously, corruptly, or maliciously.
 
-[Stump v. Sparkman, 435 U.S. 349 (1978)](https://www.courtlistener.com/opinion/109821/stump-v-sparkman/) is the extreme example: a judge who approved a petition to sterilize a 15-year-old girl — without her knowledge — was absolutely immune because the act was "judicial" in nature and he had jurisdiction over the subject matter.
+[Stump v. Sparkman, 435 U.S. 349 (1978)](https://www.courtlistener.com/c/U.S./435/349/) is the extreme example: a judge who approved a petition to sterilize a 15-year-old girl — without her knowledge — was absolutely immune because the act was "judicial" in nature and he had jurisdiction over the subject matter.
 
 ## The Two Exceptions
 
@@ -34,6 +34,6 @@ If a judge violates your rights:
 
 ## Key Cases
 
-- [Stump v. Sparkman, 435 U.S. 349 (1978)](https://www.courtlistener.com/opinion/109821/stump-v-sparkman/) — Judicial immunity even for outrageous acts
-- [Mireles v. Waco, 502 U.S. 9 (1991)](https://www.courtlistener.com/opinion/112703/mireles-v-waco/) — Judge who ordered police to seize attorney — immune
-- [Forrester v. White, 484 U.S. 219 (1988)](https://www.courtlistener.com/opinion/112053/forrester-v-white/) — Administrative acts (firing a probation officer) get only qualified immunity
+- [Stump v. Sparkman, 435 U.S. 349 (1978)](https://www.courtlistener.com/c/U.S./435/349/) — Judicial immunity even for outrageous acts
+- [Mireles v. Waco, 502 U.S. 9 (1991)](https://www.courtlistener.com/c/U.S./502/9/) — Judge who ordered police to seize attorney — immune
+- [Forrester v. White, 484 U.S. 219 (1988)](https://www.courtlistener.com/c/U.S./484/219/) — Administrative acts (firing a probation officer) get only qualified immunity

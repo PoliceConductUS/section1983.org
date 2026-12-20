@@ -4,7 +4,7 @@ citation: "31 F.3d 375 (6th Cir. 1994)"
 court: "United States Court of Appeals for the Sixth Circuit"
 dateDecided: 1994-08-01
 docketNumber: "93-1615"
-courtlistener: "https://www.courtlistener.com/opinion/675736/gene-autrey-adams-v-paul-metiva/"
+courtlistener: "https://www.courtlistener.com/c/F.3d/31/375/"
 holding: "The Sixth Circuit reversed summary judgment for an officer accused of macing a blinded, incapacitated passenger and arresting him without probable cause. Disputed facts on the arrest, the force, qualified immunity, and the state-law claims had to go to a jury."
 tags:
   - "kentucky"
@@ -22,6 +22,7 @@ tags:
   - "traffic-stop"
 officers:
   - name: "Officer Paul Metiva"
+citedBy: []
 ---
 
 Gene Autrey Adams was a passenger in a car that Officer Paul Metiva stopped in Michigan in June 1991 for emitting excessive fumes. Metiva arrested the driver, woke Adams, ordered him out, and patted him down twice. Adams had no identification with him. When Adams walked away, Metiva sprayed mace in his face. Adams and two bystanders said Metiva kept spraying after Adams was back in the car and could not see. Metiva denied that, and said Adams had struck him during the second pat-down. A jury acquitted Adams of all criminal charges, including assaulting an officer and resisting arrest. Adams then sued in the Eastern District of Michigan under § 1983 and state law, and the district court granted Metiva summary judgment.

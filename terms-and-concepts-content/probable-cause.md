@@ -29,6 +29,6 @@ For pro se plaintiffs challenging an arrest, you need to show that the stated ba
 
 ## Key Cases
 
-- [Illinois v. Gates, 462 U.S. 213 (1983)](https://www.courtlistener.com/opinion/110958/illinois-v-gates/) — "Totality of the circumstances" test for probable cause
-- [Maryland v. Pringle, 540 U.S. 366 (2003)](https://www.courtlistener.com/opinion/134737/maryland-v-pringle/) — Probable cause is a "practical, nontechnical" standard
-- [Devenpeck v. Alford, 543 U.S. 146 (2004)](https://www.courtlistener.com/opinion/137739/devenpeck-v-alford/) — Probable cause assessed objectively; officer's stated reason doesn't matter if objective probable cause existed for any offense
+- [Illinois v. Gates, 462 U.S. 213 (1983)](/cases/illinois-v-gates) — "Totality of the circumstances" test for probable cause
+- [Maryland v. Pringle, 540 U.S. 366 (2003)](https://www.courtlistener.com/c/U.S./540/366/) — Probable cause is a "practical, nontechnical" standard
+- [Devenpeck v. Alford, 543 U.S. 146 (2004)](/cases/devenpeck-v-alford) — Probable cause assessed objectively; officer's stated reason doesn't matter if objective probable cause existed for any offense

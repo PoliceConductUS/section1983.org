@@ -10,7 +10,13 @@ tags:
   - "bivens"
   - "federal-officer"
   - "case-dismissed"
-cites: []
+  - "killed-by-police"
+  - "police-shooting"
+cites:
+  - "ziglar-v-abbasi"
+  - "ashcroft-v-iqbal"
+  - "tennessee-v-garner"
+  - "hartman-v-moore"
 citedBy: []
 ---
 

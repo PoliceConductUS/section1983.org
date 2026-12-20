@@ -4,45 +4,55 @@ citation: "460 U.S. 730 (1983)"
 court: "U.S. Supreme Court"
 dateDecided: 1983-04-19
 docketNumber: "81-419"
-holding: "The plain view doctrine permits seizure of evidence without a warrant when an officer is lawfully in a position to view the object, its incriminating character is immediately apparent, and the officer has lawful access to the object; 'immediately apparent' requires only probable cause, not certainty, that the item is contraband or evidence of a crime."
+holding: "Police may seize an item in plain view if they have probable cause to link it to a crime; near certainty is not required. A four-Justice plurality wrote the lead opinion, and all nine Justices agreed on the result."
 officers:
-  - name: "Detective Jackson"
+  - name: "Officer Tom Maples"
 tags:
   - "national"
   - "fourth-amendment"
   - "probable-cause"
-cites: []
-citedBy: []
+cites:
+  - "terry-v-ohio"
+citedBy:
+  - "piazza-v-mayne"
 ---
 
 ## What This Case Is About
 
-_Texas v. Brown_ is a landmark Supreme Court decision clarifying the plain view doctrine under the [Fourth Amendment](/terms-and-concepts/fourth-amendment). The Court held that when an officer is lawfully positioned to observe an object, the "immediately apparent" requirement of the plain view doctrine requires only [probable cause](/terms-and-concepts/probable-cause)—not certainty—to believe the item is contraband or evidence of a crime. A person "of reasonable caution" need only believe the item is associated with criminal activity.
+_Texas v. Brown_ addresses the [plain view doctrine](/terms-and-concepts/plain-view-doctrine) under the [Fourth Amendment](/terms-and-concepts/fourth-amendment). The Supreme Court reversed a Texas decision that required an officer to know that an item was evidence before seizing it. Justice Rehnquist's lead opinion said [probable cause](/terms-and-concepts/probable-cause) is enough.
+
+Justice Rehnquist wrote for four Justices, so his opinion is a plurality. The other five Justices agreed with the result but wrote separately.
 
 ## The Facts
 
-During a routine driver's license checkpoint at night, Fort Worth police officer Maples stopped Brown's vehicle. When Brown began to reach for his driver's license, Maples shined his flashlight into the car and observed Brown withdraw his hand from his right pants pocket and let a green party balloon, knotted near the tip, fall to the seat beside his leg. Maples was aware that narcotics were frequently packaged in such balloons. He also observed small plastic vials, loose white powder, and an open bag of party balloons in the car.
+Shortly before midnight at a routine driver's license checkpoint, Fort Worth police officer Tom Maples stopped a car driven by Clifford Brown, who was alone. Maples asked for his license and shined a flashlight into the car. He saw Brown pull his hand from his pants pocket holding an opaque green party balloon, knotted near the tip. Brown let the balloon fall to the seat and opened the glove compartment.
 
-Maples reached into the car and retrieved the balloon from the seat. It was later determined to contain heroin. The Texas Court of Criminal Appeals suppressed the evidence, holding that the plain view doctrine required the officer to know immediately and with certainty that the item seized was contraband.
+Maples knew from earlier drug arrests that narcotics were often packaged in balloons like that one. He shifted position and saw small plastic vials, loose white powder, and an open bag of party balloons in the glove compartment. Brown said he had no license with him. Maples told him to get out, then reached into the car and picked up the balloon. It contained heroin.
+
+The Texas Court of Criminal Appeals reversed Brown's conviction. It held that Maples had to know that incriminating evidence was in front of him when he seized the balloon.
 
 ## What the Court Decided
 
-The Supreme Court reversed, holding that the plain view doctrine does not require certainty. The Court established that the "immediately apparent" requirement means only that the officer must have [probable cause](/terms-and-concepts/probable-cause) to associate the object with criminal activity—the same standard of "reasonable cause to believe" that applies in other probable cause contexts.
+The Supreme Court reversed and sent the case back to the Texas courts.
 
-The Court explained that probable cause is a "flexible, common-sense standard" that "merely requires that the facts available to the officer would warrant a man of reasonable caution in the belief that certain items may be contraband or stolen property or useful as evidence of a crime." The officer need not know the item is contraband—a reasonable belief is sufficient.
+The plurality said the phrase "immediately apparent" was "very likely an unhappy choice of words" because it suggested too high a degree of certainty. Probable cause to associate the property with criminal activity is enough.
 
-Applying this standard, the Court found that Officer Maples had probable cause to believe the balloon contained narcotics: he knew such balloons were commonly used to package drugs, he saw the balloon knotted in a way consistent with drug packaging, and he observed other drug paraphernalia in the car.
+The plurality described probable cause as "a flexible, common-sense standard." It requires facts that would "warrant a man of reasonable caution in the belief" that items may be contraband, stolen property, or useful evidence of a crime. It does not require that the belief be "correct or more likely true than false."
+
+Maples met that standard. He knew how drug balloons were tied, and he could see the contents of the glove compartment. The plurality also said that shining the flashlight into the car and changing position to see inside were not searches.
+
+**The separate opinions:** Justice Powell, joined by Justice Blackmun, agreed that probable cause was clear but objected that the plurality gave too little weight to the Warrant Clause. Justice Stevens, joined by Justices Brennan and Marshall, agreed that the seizure was proper but stressed that opening the balloon was a separate question. A closed container generally may not be opened without a warrant, even when it is in plain view.
 
 ## Why This Case Matters for Your § 1983 Case
 
-**Plain view seizures require only probable cause.** If officers seize evidence or property under the plain view doctrine during an encounter with you, the "immediately apparent" requirement does not mean the officers must be certain the item is evidence of a crime. They need only have probable cause—a reasonable belief.
+**The defense needs probable cause for a plain view seizure.** Expect the officer to point to training and experience. Ask what specific facts linked your property to a crime before the officer took it.
 
-**The doctrine has three requirements.** For a plain view seizure to be lawful: (1) the officer must be lawfully present in a position to view the object; (2) the incriminating character of the object must be "immediately apparent" (probable cause); and (3) the officer must have lawful access to the object.
+**Check how the officer got to the item.** Plain view supports a seizure only when the officer already had a lawful reason to be where the item could be seen and reached. The plurality said the question "must turn on the legality of the intrusion" that let police see and take the property.
 
-**Challenging plain view seizures in § 1983.** If you believe officers unlawfully seized your property under the plain view doctrine, focus on whether: the officer was lawfully positioned, probable cause existed to believe the item was evidence of a crime, and the officer had lawful access. If any element is missing, the seizure was unconstitutional.
+**Separate the seizure from the search.** Taking a closed container and opening it are two different acts. If an officer opened your bag or container without a warrant, ask what justified that step.
 
-**Officer training and experience count.** An officer's training and experience—such as knowledge that certain packaging is commonly associated with drugs—can support the probable cause determination for plain view seizures.
+**Know the later cases.** _Brown_ discussed an older three-part test that included "inadvertent" discovery. The Supreme Court dropped that requirement in _Horton v. California_, 496 U.S. 128 (1990). Use the current test on the [plain view doctrine](/terms-and-concepts/plain-view-doctrine) page.
 
 ## Key Takeaway
 
-The plain view doctrine allows officers to seize items without a warrant when they are lawfully present and have probable cause to believe the items are evidence of a crime. Probable cause is a practical, common-sense standard—not a requirement of certainty. If a reasonable person with the officer's training and experience would believe the item is associated with criminal activity, the seizure is lawful. This relatively low standard makes plain view seizures difficult to challenge in § 1983 cases unless the officer clearly lacked any reasonable basis to believe the item was evidence.
+An officer who is lawfully in position to see and reach an item may seize it with probable cause to connect it to a crime. To challenge the seizure, focus on how the officer got there, what the officer knew before taking the item, and whether opening it needed its own justification.

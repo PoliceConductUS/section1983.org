@@ -14,25 +14,31 @@ tags:
   - "fourth-amendment"
   - "wrongful-arrest"
   - "plaintiff-won"
-cites: []
-citedBy: []
+cites:
+  - "heck-v-humphrey"
+  - "mcdonough-v-smith"
+  - "nieves-v-bartlett"
+citedBy:
+  - "escalante-v-hammel"
+  - "hughes-v-garcia"
+  - "winegarner-v-city-of-irving"
 ---
 
 ## What Happened
 
-Larry Thompson lived in Brooklyn with his fiancée and their newborn daughter. His sister-in-law, who had a mental illness, called 911 and reported that Thompson was sexually abusing the one-week-old baby. Emergency medical technicians arrived, and Thompson told them no one had called and asked them to leave. They returned with four police officers. Thompson told the officers they could not enter without a warrant. The officers entered anyway, and a scuffle followed. Thompson was handcuffed and arrested. Medical professionals examined the baby, found that the marks were diaper rash, and found no signs of abuse.
+Larry Thompson lived in Brooklyn with his fiancée and their newborn daughter. His sister-in-law, who had a mental illness, called 911 and reported that Thompson was sexually abusing the one-week-old baby. Emergency medical technicians arrived, and Thompson asked why they were there and denied that anyone had called 911. They left and returned with four police officers. Thompson told the officers they could not enter without a warrant. The officers entered anyway, and a scuffle followed. Thompson was handcuffed and arrested. Medical professionals examined the baby, found that the marks were diaper rash, and found no signs of abuse.
 
-Thompson was charged with obstructing governmental administration and resisting arrest and held for two days. The prosecutor later dismissed the charges without explaining why.
+Thompson was charged with obstructing governmental administration and resisting arrest and held for two days. Before trial, the prosecutor moved to dismiss the charges and the judge dismissed the case. Neither explained why.
 
 Thompson sued under § 1983, alleging among other things a Fourth Amendment claim for malicious prosecution. Under Second Circuit precedent at the time, that claim required a "favorable termination" that affirmatively indicated the plaintiff's innocence. Because the dismissal came without explanation, the district court ruled that Thompson could not satisfy that element. The Second Circuit affirmed.
 
 ## What the Court Decided
 
-The Supreme Court reversed. Justice Kavanaugh wrote for the Court.
+The Supreme Court reversed, 6-3. Justice Kavanaugh wrote for the Court. Justice Alito dissented, joined by Justices Thomas and Gorsuch.
 
 The Court held that the favorable-termination element of a Fourth Amendment malicious-prosecution claim requires only that the prosecution ended without a conviction. The plaintiff does not need an acquittal, a dismissal that states a reason, or any other affirmative indication of innocence.
 
-The Court reached that result by looking at American tort law as of 1871, when § 1983 was enacted. Most courts at that time held that a malicious-prosecution plaintiff satisfied the favorable-termination element by showing the prosecution ended without a conviction. The Court also noted that requiring an affirmative indication of innocence would be unworkable because prosecutors often dismiss charges without giving any reason, and defendants have no way to force them to explain.
+The Court reached that result by looking at American tort law as of 1871, when § 1983 was enacted. Most courts at that time held that a malicious-prosecution plaintiff satisfied the favorable-termination element by showing the prosecution ended without a conviction. The Court also said that the right to sue over a wrongful prosecution "cannot reasonably turn on the fortuity of whether the prosecutor or court happened to explain why the charges were dismissed." Requiring proof of innocence would block claims when the government's case was so weak it was dropped without explanation, yet allow them when the evidence was strong enough for trial.
 
 The Court expressly left open whether Thompson was seized as a result of the prosecution, whether he was charged without probable cause, and whether qualified immunity applied. It also said it "need not decide whether a plaintiff bringing a Fourth Amendment claim under §1983 for malicious prosecution must establish malice (or some other mens rea) in addition to the absence of probable cause."
 
@@ -46,7 +52,7 @@ The claim still has other elements. In the Fourth Amendment version, you must sh
 
 - **A dismissal for any reason qualifies.** Nolle prosequi, dismissal for want of prosecution, dismissal "in the interest of justice," and an unexplained dismissal all satisfy the favorable-termination element.
 - **Plead it alongside false arrest.** False arrest covers the detention before legal process. Malicious prosecution covers the detention and prosecution after. They have different accrual dates. See [_Wallace v. Kato_](/cases/wallace-v-kato).
-- **Key quote**: "To demonstrate a favorable termination of a criminal prosecution for purposes of the Fourth Amendment claim under §1983 for malicious prosecution, a plaintiff need only show that his prosecution ended without a conviction." 596 U.S. 36 (2022) (slip op., at 1).
+- **Key quote**: "To demonstrate a favorable termination of a criminal prosecution for purposes of the Fourth Amendment claim under §1983 for malicious prosecution, a plaintiff need only show that his prosecution ended without a conviction." 596 U.S. 36 (2022) (slip op., at 2).
 - **Pair with _McDonough_.** If fabricated evidence drove the prosecution, plead a due-process fabricated-evidence claim too. See [_McDonough v. Smith_](/cases/mcdonough-v-smith).
 
 ## How It Can Be Used Against You

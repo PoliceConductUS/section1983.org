@@ -433,7 +433,7 @@ export const TOPICS: TopicMeta[] = [
       "Section 1983 cases about denied or delayed medical care in jail: deliberate indifference, pretrial detainees under the Fourteenth Amendment, intake screening, and suicide.",
     intro:
       "A pretrial detainee's medical-care claim requires a serious medical need and an official who knew of the risk and disregarded it. The Fifth Circuit separates claims about a specific jailer's act from claims about the jail's conditions and customs, which run against the county under Monell. These cases show both tracks, including the intake-screening failures that have produced county liability.",
-    tags: ["ignored-medical-needs", "mental-health-crisis", "jail-suicide"],
+    tags: ["ignored-medical-needs", "jail-suicide"],
     articles: [
       "jail-due-process-after-arrest",
       "monell-what-a-monell-claim-is-and-how-to-plead-it",

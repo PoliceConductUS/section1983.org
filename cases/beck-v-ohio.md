@@ -3,8 +3,8 @@ title: "Beck v. Ohio"
 citation: "379 U.S. 89 (1964)"
 court: "U.S. Supreme Court"
 dateDecided: 1964-11-23
-docketNumber: "No. 13"
-courtlistener: "https://www.courtlistener.com/opinion/106853/beck-v-ohio/"
+docketNumber: "18"
+courtlistener: "https://www.courtlistener.com/c/U.S./379/89/"
 holding: "An arrest without a warrant must be based on probable cause, and where officers lacked sufficient facts to justify an arrest—relying only on the suspect's prior record and an unverified tip—the arrest violated the Fourth Amendment and evidence obtained in a search incident to that arrest must be suppressed."
 tags:
   - "national"
@@ -13,34 +13,36 @@ tags:
   - "probable-cause"
   - "searched-illegally"
   - "wrongful-arrest"
-cites:
-  - "terry-v-ohio"
-citedBy: []
+cites: []
+citedBy:
+  - "mendenhall-v-riser"
+  - "simpson-v-state"
+  - "united-states-v-tinkle"
 ---
 
 ## What This Case Is About
 
-William Beck was stopped and arrested by Cleveland police officers who knew he had a prior gambling record and had received an unverified "tip" that he was involved in illegal activity. Officers searched him incident to the arrest and found clearing-house slips (evidence of illegal gambling). The Supreme Court held that the arrest lacked [probable cause](/terms-and-concepts/probable-cause) because the officers relied only on Beck's reputation and an unverified tip, and therefore the evidence found in the search must be suppressed.
+William Beck was stopped and arrested by Cleveland police officers who knew he had a prior gambling record and had received an unverified "tip" that he was involved in illegal activity. Officers then took him to a police station, searched him, and found clearing-house slips (evidence of illegal gambling). The Supreme Court held that the arrest lacked [probable cause](/terms-and-concepts/probable-cause) because the officers relied only on Beck's reputation and an unverified tip, and therefore the evidence found in the search must be suppressed.
 
 ## The Facts
 
-On November 10, 1961, Cleveland police officers spotted William Beck driving his car in the city. The officers knew Beck and were aware that he had prior arrests and convictions related to gambling offenses (specifically, operating a clearing house for illegal numbers games).
+On November 10, 1961, Cleveland police officers spotted William Beck driving his car in the city. One officer knew what Beck looked like from a police picture and knew he had a record for clearing-house (illegal numbers game) violations. The Court noted the record was unclear on whether Beck had been convicted or only arrested.
 
-The officers pulled Beck over and arrested him. At trial, the officers testified that they had acted on "information" and "reports" that Beck was involved in gambling, but they did not specify the source of this information or provide any details that would allow a court to evaluate its reliability. They also acknowledged that they had no warrant.
+The officers pulled Beck over and arrested him without a warrant. At the suppression hearing, the only witness was one of the arresting officers. He testified that he had "information" and had "heard reports," but he did not say what the information was, and he would not name its source.
 
-After arresting Beck, the officers searched him and found clearing-house slips in his sock—direct evidence of gambling activity. Beck was charged and convicted based on this evidence.
+The officers searched Beck's car and found nothing of interest. They took him to a police station, searched him, and found an envelope of clearing-house slips beneath his sock. The trial court refused to suppress the slips, and Beck was convicted of possessing them.
 
-Beck challenged the conviction, arguing that the arrest lacked probable cause and that the search incident to arrest was therefore unconstitutional. The Ohio courts upheld the conviction, finding that the officers had probable cause based on their knowledge of Beck's prior criminal activity and the information they received.
+Beck challenged the conviction, arguing that the arrest lacked probable cause and that the search incident to arrest was therefore unconstitutional. The Ohio courts upheld the conviction, treating the search as incident to a lawful arrest.
 
 ## What the Court Decided
 
-The Supreme Court reversed, in an opinion by Justice Stewart.
+The Supreme Court reversed, in an opinion by Justice Stewart. Justices Clark, Black, and Harlan dissented.
 
 The Court held that the [Fourth Amendment](/terms-and-concepts/fourth-amendment) requires that a warrantless arrest be supported by **probable cause**—defined as facts and circumstances within the officer's knowledge that are sufficient to warrant a person of reasonable caution to believe that an offense has been or is being committed.
 
 Applying this standard, the Court found the officers' justification for the arrest wholly inadequate:
 
-- **Prior criminal record alone is not probable cause.** The fact that Beck had previous gambling arrests and convictions did not, by itself, provide probable cause to believe he was currently engaged in criminal activity. A person's past does not create a perpetual basis for arrest.
+- **Prior criminal record alone is not probable cause.** The fact that Beck had a gambling record did not, by itself, provide probable cause to believe he was currently engaged in criminal activity. A person's past does not create a perpetual basis for arrest.
 
 - **Unverified tips without detail are insufficient.** The officers referenced vague "information" and "reports" but provided no specifics—no informant's identity, no basis for the informant's knowledge, no corroborating details. Without more, these bare assertions could not establish probable cause.
 
@@ -60,4 +62,4 @@ Because the arrest lacked probable cause, the [search incident to arrest](/terms
 
 ## Key Takeaway
 
-An arrest based solely on an officer's knowledge of a suspect's criminal history and unverified tips does not satisfy the Fourth Amendment's probable cause requirement. Officers must have specific, articulable facts suggesting current criminal activity—not just a hunch or a record. _Beck v. Ohio_ remains a cornerstone case for challenging warrantless arrests that rest on reputation rather than evidence.
+An arrest based solely on an officer's knowledge of a suspect's criminal history and unverified tips does not satisfy the Fourth Amendment's probable cause requirement. The facts the officers know must be enough to make a prudent person believe the suspect committed or was committing an offense, and they must be able to tell the court what those facts were. _Beck v. Ohio_ remains a cornerstone case for challenging warrantless arrests that rest on reputation rather than evidence.

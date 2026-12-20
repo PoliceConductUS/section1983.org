@@ -11,7 +11,7 @@ related:
 
 ## What It Is
 
-The Saucier sequence was the mandatory two-step analysis for [qualified immunity](/terms-and-concepts/qualified-immunity) established in [Saucier v. Katz, 533 U.S. 194 (2001)](https://www.courtlistener.com/opinion/118445/saucier-v-katz/):
+The Saucier sequence was the mandatory two-step analysis for [qualified immunity](/terms-and-concepts/qualified-immunity) established in [Saucier v. Katz, 533 U.S. 194 (2001)](https://www.courtlistener.com/c/U.S./533/194/):
 
 **Step 1**: Did the officer violate a constitutional right?
 **Step 2**: Was that right clearly established at the time?
@@ -34,5 +34,5 @@ Even though the Saucier sequence is no longer mandatory, you can **argue that th
 
 ## Key Cases
 
-- [Saucier v. Katz, 533 U.S. 194 (2001)](https://www.courtlistener.com/opinion/118445/saucier-v-katz/) — Mandatory two-step sequence
-- [Pearson v. Callahan, 555 U.S. 223 (2009)](https://www.courtlistener.com/opinion/145906/pearson-v-callahan/) — Made it optional
+- [Saucier v. Katz, 533 U.S. 194 (2001)](https://www.courtlistener.com/c/U.S./533/194/) — Mandatory two-step sequence
+- [Pearson v. Callahan, 555 U.S. 223 (2009)](/cases/pearson-v-callahan) — Made it optional

@@ -4,10 +4,10 @@ citation: "948 F.3d 281 (5th Cir. 2020)"
 court: "United States Court of Appeals for the Fifth Circuit"
 dateDecided: 2020-01-15
 docketNumber: "19-40121"
-holding: "Deputies were entitled to qualified immunity where they shot a man five times after he refused to drop a loaded pistol during a domestic violence call, despite his later acquittal on criminal charges."
+holding: "A deputy who shot a man holding a loaded pistol after he ignored five orders to drop it had qualified immunity, even if the gun was never pointed at him."
 officers:
-  - name: "Deputy Scudder"
-  - name: "Deputy Sheffield"
+  - name: "Deputy Colby Scudder"
+  - name: "Deputy Raymond Sheffield"
 tags:
   - "louisiana"
   - "mississippi"
@@ -20,7 +20,19 @@ tags:
   - "qualified-immunity"
   - "suing-the-city"
   - "qi-granted"
-cites: []
+cites:
+  - "monell-v-dep-t-of-soc-servs"
+  - "bell-atlantic-corp-v-twombly"
+  - "ashcroft-v-iqbal"
+  - "leatherman-v-tarrant-cnty"
+  - "graham-v-connor"
+  - "mullenix-v-luna"
+  - "tolan-v-cotton"
+  - "hope-v-pelzer"
+  - "pe-a-v-city-of-rio-grande"
+  - "piotrowski-v-city-of-houston"
+  - "zarnow-v-city-of-wichita-falls"
+  - "freeman-v-gore"
 citedBy: []
 ---
 
@@ -34,7 +46,7 @@ At approximately 3:00 a.m. on March 24, 2015, Aransas County sheriff's deputies 
 
 Vannatter was reluctant to press charges but asked the deputies to get Ratliff to leave voluntarily. As they approached the front porch, Ratliff began shouting, "Get the f\*\*\* off my property." He was holding a loaded, semi-automatic pistol (though he had not chambered a round).
 
-The deputies issued five commands to drop the weapon. Ratliff refused, responding "shoot me . . . shoot me" and "hey, you're on my property." The entire encounter lasted about twenty-five seconds. Deputy Scudder fired nine shots, hitting Ratliff five times. Ratliff survived.
+The deputies issued five commands to drop the weapon. Ratliff refused, responding "shoot me . . . shoot me" and "hey, you're on my property." Whether he ever pointed the pistol at the deputies was disputed, and the video did not settle it. The entire encounter lasted about twenty-five seconds. Deputy Scudder fired nine shots, hitting Ratliff five times. Ratliff survived.
 
 Texas authorities charged Ratliff with aggravated assault on a police officer, but he was acquitted by a jury. Ratliff then sued both deputies and the county under [§ 1983](/terms-and-concepts/section-1983).
 
@@ -42,26 +54,26 @@ Texas authorities charged Ratliff with aggravated assault on a police officer, b
 
 The Fifth Circuit affirmed summary judgment for the deputies and dismissal of the county.
 
-**Deadly force was reasonable**: Applying the [Graham factors](/terms-and-concepts/graham-factors), the court found:
+**Deadly force was reasonable**: The court relied on its recent decision in _Garza v. Briones_. Officers may use deadly force against an armed suspect, whichever way the gun is pointed, when the suspect has ignored orders to drop it and shown erratic or aggressive behavior suggesting an imminent threat. The deputies had been told that Ratliff was drunk and had nearly killed someone that night. He cursed at them, dared them to shoot, and ignored five orders to disarm.
 
-- **Severity of the crime**: The deputies responded to a violent domestic assault — a serious crime.
-- **Immediate threat**: Ratliff was holding a loaded firearm and refused multiple commands to disarm. This posed an immediate, serious threat to the deputies' lives.
-- **Resistance**: Ratliff was actively resisting by refusing to drop his weapon and telling deputies to shoot him.
+**The disputed fact did not matter**: The court accepted that the direction of the gun was genuinely disputed. It still ruled for the deputies because, under _Garza_, the answer would not change the result.
 
-The deputies' use of deadly force was objectively reasonable under these circumstances. The court emphasized that officers need not wait until a suspect actually fires before defending themselves.
+**The officer's view controlled**: Ratliff said he did not know who was approaching his home. The court said the question is what a reasonable officer on the scene would believe. The deputies were in uniform, and squad car lights lit the area.
 
-**Criminal acquittal is irrelevant**: Ratliff's acquittal on criminal charges did not establish that the force was unconstitutional. The standards for criminal conviction (beyond a reasonable doubt) and civil liability (objective reasonableness) are entirely different.
+**His criminal trial testimony did not help**: The district court had excluded Ratliff's testimony from his criminal trial. The Fifth Circuit held that any error was harmless because the testimony would not have changed the result.
 
-**Municipal liability dismissed**: Ratliff's claims against Aransas County were dismissed at the pleading stage because he failed to plausibly allege a policy, custom, or [failure to train](/terms-and-concepts/failure-to-train) that caused the violation under [_Monell_](/terms-and-concepts/monell-liability).
+**The claim against Sheffield was abandoned**: Ratliff sued Sheffield for failing to prevent the shooting, but did not argue that claim in his opening brief.
+
+**Municipal liability dismissed**: Ratliff's claims against Aransas County were dismissed at the pleading stage under [_Monell_](/terms-and-concepts/monell-liability). His only specific facts were about his own shooting, so he did not plausibly allege a custom. His [failure-to-train](/terms-and-concepts/failure-to-train) claim did not include facts showing that poor training caused the shooting.
 
 ## Why This Case Matters for Your § 1983 Case
 
-- **Armed suspects face the highest threshold**: When you are holding a weapon during a police encounter, the [Graham factors](/terms-and-concepts/graham-factors) almost always favor the officers. The presence of a firearm is the single most important factor in deadly force analysis.
-- **Commands to disarm are critical moments**: If officers issue repeated commands to drop a weapon and you refuse, courts will view the subsequent use of force as reasonable. Each refused command strengthens the officers' justification.
-- **"Shoot me" statements undercut your claim**: Telling officers to shoot you can be interpreted as threatening behavior or evidence that you were creating the dangerous situation.
-- **Criminal acquittal ≠ civil victory**: Being found not guilty of criminal charges does not mean officers violated your rights. Different legal standards apply.
-- **Twenty-five seconds is a long time for officers**: The entire encounter lasted less than half a minute, but five commands were issued. Courts recognize that officers must make split-second decisions in rapidly evolving situations.
+- **Holding a gun and ignoring orders to drop it is very hard to overcome**: The defense will cite _Ratliff_ to argue that the direction of the gun is irrelevant. Look for facts that separate your case, such as no orders, no time to obey, or no aggressive behavior.
+- **A factual dispute must matter to the outcome**: Show the judge how the disputed fact changes the legal result under Fifth Circuit law.
+- **An acquittal does not win the civil case**: A jury acquitted Ratliff of assaulting the deputies, and he still lost his § 1983 suit. The civil question was whether the force was unreasonable from an officer's perspective.
+- **A county claim needs facts beyond your own incident**: Boilerplate about a "persistent, widespread practice" gets dismissed. Plead other incidents, reports, or policies.
+- **Argue every defendant in your opening brief**: Claims left out of the opening brief on appeal are treated as abandoned.
 
 ## Key Takeaway
 
-When officers encounter an armed, intoxicated suspect during a domestic violence call and issue multiple commands to disarm that are refused, [deadly force](/terms-and-concepts/deadly-force) is almost always deemed objectively reasonable under the [Fourth Amendment](/terms-and-concepts/fourth-amendment). Criminal acquittal does not change this analysis, and [qualified immunity](/terms-and-concepts/qualified-immunity) will shield the officers from [§ 1983](/terms-and-concepts/section-1983) liability.
+In the Fifth Circuit, an officer can get [qualified immunity](/terms-and-concepts/qualified-immunity) for using [deadly force](/terms-and-concepts/deadly-force) against an armed person who ignores repeated orders to drop the weapon and behaves aggressively, even when it is disputed whether the gun was ever pointed at anyone.

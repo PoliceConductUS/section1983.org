@@ -4,30 +4,34 @@ citation: "477 U.S. 561 (1986)"
 court: "U.S. Supreme Court"
 dateDecided: 1986-06-27
 docketNumber: "85-224"
-holding: "Attorney's fees under Section 1988 do not have to be proportional to the damages recovered in a civil-rights case."
+holding: "The Supreme Court upheld $245,456.25 in attorney's fees on a $33,350 recovery. Fees under Section 1988 do not have to be proportional to the damages recovered in a civil-rights case."
 tags:
   - "national"
   - "landmark"
   - "attorneys-fees"
   - "section-1988"
   - "economics"
+  - "plaintiff-won"
 cites: []
-citedBy: []
+citedBy:
+  - "farrar-v-hobby"
 ---
 
 ## What Happened
 
-Police officers in Riverside broke up a party without a warrant, used tear gas and unnecessary force, and made arrests that later fell apart.
+Police officers in Riverside, California, broke up a party at the Rivera home without a warrant. They used tear gas and unnecessary physical force. They arrested many of the guests, and the charges were later dismissed for lack of probable cause.
 
-The victims sued under federal civil-rights law and related state-law theories. They recovered $33,350 in damages and then sought attorney's fees under [Section 1988](/terms-and-concepts/section-1988).
+Eight people who were at the party sued under federal civil-rights law and state law. A jury ruled for them against the city and five officers. They recovered $33,350 in damages and then sought attorney's fees under [Section 1988](/terms-and-concepts/section-1988).
 
-The fee request was about $245,456.25, which was much larger than the damages award.
+They asked for $245,456.25, about seven times the damages. The district court awarded the full amount.
 
 ## What the Court Decided
 
-The Supreme Court upheld the fee award.
+The Supreme Court upheld the fee award by a 5-to-4 vote. No opinion had a majority.
 
-The Court rejected the idea that civil-rights attorney's fees must be proportional to the damages recovered. That mattered because Congress used fee shifting to make civil-rights enforcement possible even when the money judgment would not be large enough on its own to justify the work.
+Justice Brennan wrote for four justices. They rejected the idea that civil-rights attorney's fees must be proportional to the damages recovered. That mattered because Congress used fee shifting to make civil-rights enforcement possible even when the money judgment would not be large enough on its own to justify the work. The size of the damages still counts as one factor among many.
+
+Justice Powell supplied the fifth vote. He agreed that neither the Court's decisions nor the history of the statute supports a proportionality rule. He voted to affirm because the trial judge had made detailed findings that supported the award. He also said that when money damages are the purpose of the case, the judge must give primary consideration to the amount awarded compared with the amount sought.
 
 ## What It Means in Practice
 
@@ -43,6 +47,11 @@ That matters in civil-rights cases because:
 
 - **Use it to understand why fee shifting exists.** Congress did not expect civil-rights enforcement to depend only on large damages awards.
 - **Use it when the defense acts as if a modest verdict means the fees must also be modest.** _Rivera_ rejects that kind of automatic proportionality rule.
+- **Ask the judge for detailed findings.** The award survived because the judge found that the hours and rates were reasonable, that the successful and unsuccessful claims shared a common core of facts, and that the results were excellent.
+
+## How It Can Be Used Against You
+
+The defense will point out that Brennan's opinion speaks for only four justices. They will quote Powell's concurrence to argue that a small recovery should reduce the fee.
 
 ## How It Fits with Farrar
 

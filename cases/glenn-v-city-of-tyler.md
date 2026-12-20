@@ -19,7 +19,10 @@ tags:
   - "excessive-force"
 cites:
   - "graham-v-connor"
-citedBy: []
+citedBy:
+  - "freeman-v-gore"
+  - "spencer-v-rau"
+  - "tarver-v-city-of-edna"
 ---
 
 ## What This Case Is About

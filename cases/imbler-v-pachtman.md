@@ -4,7 +4,7 @@ citation: "424 U.S. 409 (1976)"
 court: "U.S. Supreme Court"
 dateDecided: 1976-03-02
 docketNumber: "74-5435"
-courtlistener: "https://www.courtlistener.com/opinion/112327/imbler-v-pachtman/"
+courtlistener: "https://www.courtlistener.com/c/U.S./424/409/"
 holding: "A state prosecutor has absolute immunity from Section 1983 damages claims for acts tied to initiating and pursuing a criminal prosecution and presenting the State's case."
 tags:
   - "national"
@@ -13,7 +13,19 @@ tags:
   - "prosecutorial-immunity"
   - "section-1983"
 cites: []
-citedBy: []
+citedBy:
+  - "baxter-v-bracey"
+  - "bevill-v-wheeler"
+  - "city-of-newport-v-fact-concerts-inc"
+  - "culbertson-v-lykos"
+  - "harlow-v-fitzgerald"
+  - "hartman-v-moore"
+  - "kentucky-v-graham"
+  - "malley-v-briggs"
+  - "meade-v-grubbs"
+  - "owen-v-city-of-independence"
+  - "tower-v-glover"
+  - "wyatt-v-cole"
 ---
 
 ## What Happened
@@ -39,7 +51,7 @@ It is why prosecutors are so hard to sue for damages when the complaint is reall
 - making arguments in court
 - handling the prosecution as the government's lawyer
 
-That immunity is not about whether the prosecutor did something harmful. It is about whether the act falls inside the protected prosecutorial role.
+That immunity depends on whether the act falls inside the protected prosecutorial role, even when the act caused harm.
 
 ## How You Can Use It
 

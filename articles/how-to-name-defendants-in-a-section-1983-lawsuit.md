@@ -61,7 +61,7 @@ Some pro se litigants put the municipality first because it feels like naming th
 
 **Your Name v. the City** tells you nothing about which officers were involved. The city has been sued many times. Your case is one line in a long docket.
 
-**Your Name v. Winegarner** tells you exactly which officer is accused of violating constitutional rights. That name is now permanently linked to a § 1983 case. Every future search for "Officer Winegarner" surfaces the lawsuit.
+**Your Name v. Smith** tells you exactly which officer is accused of violating constitutional rights. That name is now permanently linked to a § 1983 case. Every future search for "Officer Smith" surfaces the lawsuit.
 
 The municipality doesn't care about its name in a case caption — it has institutional resources and legal departments. The individual officer _should_ care. That's the point.
 

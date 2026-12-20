@@ -2,12 +2,13 @@
 title: "Collins v. Bauer"
 citation: "No. 3:11-CV-00887-B (N.D. Tex. 2012)"
 court: "United States District Court for the Northern District of Texas"
-dateDecided: 2012-01-23
+dateDecided: 2012-02-10
 docketNumber: "3:11-CV-00887-B"
-holding: "A motorcyclist's § 1983 excessive force and conspiracy claims against Dallas police officers survived motions to dismiss where the complaint alleged officers chased the plaintiff in violation of department policy, rammed his motorcycle, and beat him while he lay spread-eagled on the ground."
+holding: "Three Dallas officers failed to end a motorcyclist's § 1983 claims early. The bystander claim overcame qualified immunity, and the conspiracy claim fit exceptions to the rule that coworkers cannot conspire with each other."
 officers:
   - name: "Officer Paul Bauer"
   - name: "Officer Kevin Randolph"
+  - name: "Officer Henry Duetsch"
 tags:
   - "beaten-by-police"
   - "conspiracy"
@@ -19,51 +20,59 @@ tags:
   - "texas"
 cites:
   - "ashcroft-v-iqbal"
+  - "baker-v-putnal"
   - "bell-atlantic-corp-v-twombly"
-  - "graham-v-connor"
+  - "benningfield-v-city-of-houston"
+  - "club-retro-v-hilton"
+  - "hale-v-townley"
+  - "harlow-v-fitzgerald"
+  - "hilliard-v-ferguson"
+  - "malley-v-briggs"
+  - "nelson-radio-supply-co-v-motorola-inc"
+  - "pearson-v-callahan"
+  - "pfannstiel-v-city-of-marion"
+  - "thompson-v-city-of-galveston"
+  - "walters-v-mcmahen"
 citedBy: []
 ---
 
 ## What This Case Is About
 
-Collins v. Bauer involves a motorcyclist who was chased, rammed, and allegedly beaten by Dallas police officers. The case tests the sufficiency of § 1983 excessive force and conspiracy claims at the motion-to-dismiss stage, with the court largely ruling in favor of the plaintiff.
+Andrew Collins alleged that Dallas police officers chased him on his motorcycle, hit it with their patrol car, and beat him after he surrendered. Three officers asked the court to throw out the claims for failure to intervene and conspiracy. The magistrate judge recommended denying their motions, and District Judge Jane J. Boyle accepted that recommendation in February 2012.
 
 ## The Facts
 
-On September 25, 2010, Dallas Police Officers Bauer and Randolph were in their patrol car when they spotted Andrew Collins on his motorcycle. Although Collins rode away when the officers activated their lights, a police sergeant ordered the officers not to pursue — and the city had a no-chase policy. The officers ignored both the order and the policy.
+These facts come from Collins's complaint, which the court had to accept as true at this stage.
 
-The officers chased Collins through residential streets and drove the wrong way on a service road. A dashboard camera recorded the officers' comments during the chase. Either Bauer or Randolph was heard saying: "Keep us going. I'm going to kick the [expletive] out of him."
+On September 25, 2010, Officers Paul Bauer and Kevin Randolph turned on their lights, and Collins rode away. A sergeant ordered them not to chase him. They chased him anyway, against the order and the city's no-chase policy. Their dashboard camera recorded one of them saying, "Keep us going. I'm going to kick the [expletive] out of him."
 
-The chase ended when the patrol car struck Collins's motorcycle. Although Collins immediately dropped to the ground and spread his arms and legs in surrender, he alleged that Bauer and Randolph began beating him. Collins also alleged that additional officers — Duetsch and John Does — arrived at the scene, witnessed the beating, and failed to intervene.
+The patrol car ran into the motorcycle. Collins dropped to the ground and spread his arms and legs. The video showed Randolph hitting him at least four times with a baton while Bauer punched, kneed, and choked him. Officers kept hurting him after he was handcuffed.
 
-Collins filed suit under § 1983, asserting excessive force, conspiracy, assault and battery under state law, and bystander liability against the witnessing officers.
+Officer Henry Duetsch arrived and "can be seen and heard whistling" as he moved the dashboard camera on another patrol car so it would not record what the officers were doing. Other officers stood by.
+
+Collins was charged with resisting arrest, and the charge was dropped. The department fired Bauer, Randolph, and Duetsch, and all three faced felony charges.
 
 ## What the Court Decided
 
-The magistrate judge recommended denying the motions to dismiss and for judgment on the pleadings in most respects.
+**Failure to intervene — the claim against Duetsch went forward.** An officer who sees excessive force and has a realistic chance to stop it must take reasonable steps to do so, under [_Hale v. Townley_](/cases/hale-v-townley). Presence alone is not enough. The facts supported an inference that Duetsch saw at least part of the beating and could have stopped it. That defeated [qualified immunity](/terms-and-concepts/qualified-immunity) at this stage.
 
-**Excessive force claims survived.** Collins alleged that he was spread-eagled and compliant when officers beat him. Under [_Graham v. Connor_](/cases/graham-v-connor), force against a non-resisting, compliant suspect is clearly excessive. The dashboard camera recording of the officers' stated intent to "kick the [expletive] out of him" strengthened the claim.
+**Conspiracy — the claim against Bauer and Randolph went forward.** The officers relied on the [intracorporate conspiracy doctrine](/terms-and-concepts/intracorporate-conspiracy-doctrine), which says employees of one organization cannot conspire with each other. The court agreed that the rule generally covers police officers, even when they are sued individually. It then found that the complaint fit two exceptions:
 
-**Conspiracy claims survived.** The court found that Collins adequately alleged an agreement among the officers to use excessive force, supported by the recorded comments and the officers' joint actions in defying the no-chase order.
+- **Unauthorized acts.** The officers defied a direct order and the no-chase policy.
+- **Personal purposes.** Moving Collins out of the camera's view, turning another camera away, and filing a false report served the officers' own interests.
 
-**Bystander liability claims survived.** Collins alleged that Officer Duetsch and the John Doe defendants observed the beating and had a reasonable opportunity to intervene but failed to do so. Under Fifth Circuit precedent, officers who witness excessive force and fail to intervene can be held liable under § 1983.
-
-**Qualified immunity was not resolved at this stage.** The court found that at the motion-to-dismiss stage, the factual allegations, taken as true, described conduct that violated clearly established law.
+**Excessive force was not at issue in these motions.** The court assumed excessive force for the purpose of deciding the bystander claim. No officer had asked to dismiss the force claim itself.
 
 ## Why This Case Matters for Your § 1983 Case
 
-Collins v. Bauer illustrates several important principles:
+**Expect the "coworkers cannot conspire" defense.** When officers from one department are accused of acting together, the defense will raise it. Plead facts showing they broke orders or policy, or acted to protect themselves.
 
-- **Dashboard camera evidence is powerful.** Officers' own recorded statements can be devastating evidence of intent to use excessive force.
+**Plead what each bystander officer saw and could have done.** State when the officer arrived, where the officer stood, how long the force continued, and what the officer did instead of stopping it.
 
-- **No-chase policies matter.** When officers violate their own department's no-chase policy, it can be evidence that their conduct was unreasonable.
+**Name the right statute.** Duetsch attacked a § 1985 conspiracy claim, but Collins had sued under § 1983. The court denied that part of the motion as moot. The two kinds of conspiracy claim have different requirements.
 
-- **Bystander officers can be liable.** Officers who stand by and watch while their colleagues use excessive force — without intervening — can be held liable under § 1983.
-
-- **Conspiracy claims require an agreement.** But that agreement can be inferred from coordinated action and recorded statements.
-
-- **Compliance defeats force.** When a suspect has surrendered and is lying prone and compliant, any use of significant force is clearly excessive.
+**A cover-up can support a conspiracy claim.** Moved cameras and false reports helped show a personal motive here. Ask early for every dashboard and body camera recording.
 
 ## Key Takeaway
 
-Collins v. Bauer shows that when officers announce their intent to beat a suspect, ignore orders not to chase, and then use force against a compliant, surrendering individual, all of the officers involved — including bystanders who fail to intervene — can be held liable under § 1983. Dashboard camera footage and recorded statements can be the most powerful evidence in an excessive force case.
+Officers from the same department can face a § 1983 conspiracy claim when the complaint shows unauthorized acts or personal motives. Officers who watch can face a claim when the facts show they had a real chance to step in.
