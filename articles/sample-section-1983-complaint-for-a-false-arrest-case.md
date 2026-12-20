@@ -222,7 +222,7 @@ COUNT III
 Municipal Liability: Widespread Custom
 (Against City of Exampleville)
 
-36. Plaintiff incorporates paragraphs 7 through 21.
+36. Plaintiff incorporates paragraphs 5 through 21.
 
 37. Before March 3, 2025, Exampleville officers had a widespread
     and persistent custom of arresting or threatening people for
@@ -239,7 +239,7 @@ COUNT IV
 Municipal Liability: Failure to Train
 (Against City of Exampleville)
 
-40. Plaintiff incorporates paragraphs 7 through 20, 22, and 23.
+40. Plaintiff incorporates paragraphs 5 through 20, 22, and 23.
 
 41. The City's training on recording and disorderly conduct was
     inadequate for the situations patrol officers regularly face.
@@ -297,7 +297,7 @@ That sequence makes the [probable cause](/terms-and-concepts/probable-cause) pro
 
 ### Name both officers
 
-The sample has no "John Doe." In most circuits, replacing a placeholder after the filing deadline usually fails, so learn every name first. Read [how to find the names](/articles/how-to-name-defendants-in-a-section-1983-lawsuit#avoid-john-doe-defendants).
+The sample names both officers. In most circuits, replacing a placeholder after the filing deadline usually fails, so learn every name first. Read [how to find the names](/articles/how-to-name-defendants-in-a-section-1983-lawsuit#avoid-john-doe-defendants).
 
 ### Ask only for relief your facts support
 

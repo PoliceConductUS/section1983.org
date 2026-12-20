@@ -15,7 +15,7 @@ tags:
 
 ## What It Is
 
-Ratification is one path to [municipal liability](/terms-and-concepts/municipal-liability) under [Monell](/terms-and-concepts/monell-liability). It applies when a city's [final policymaker](/terms-and-concepts/final-policymaker) reviews an employee's unconstitutional conduct and **approves it** — and approves the reason for it. Courts read this path narrowly.
+Ratification is one path to [municipal liability](/terms-and-concepts/municipal-liability) under [Monell](/terms-and-concepts/monell-liability). It applies when a city's [final policymaker](/terms-and-concepts/final-policymaker) reviews an employee's unconstitutional conduct and **approves both the conduct and the reason for it**. Courts read this path narrowly.
 
 The key case is [City of St. Louis v. Praprotnik, 485 U.S. 112 (1988)](/cases/city-of-st-louis-v-praprotnik).
 
@@ -29,9 +29,9 @@ To prove ratification, you must show:
 
 ## What Counts as Ratification?
 
-- A police chief reviews body camera footage of an officer beating a handcuffed suspect and **declares the force was appropriate** ✅
+- A police chief with final authority reviews footage of an officer beating a handcuffed suspect, knows what happened, and **declares the force and the reason for it proper**. This is the stronger kind of case, but some courts limit it to extreme facts ✅
 - The city council reviews a complaint about an unconstitutional arrest policy and **votes to keep the policy** ✅
-- A supervisor conducts a perfunctory investigation and **clears the officer without meaningfully reviewing the evidence** — courts are split, but some find this sufficient ⚠️
+- A final policymaker **clears the officer without meaningfully reviewing the evidence** — courts are split, and many find this insufficient ⚠️
 
 ## What Does NOT Count
 
@@ -49,7 +49,7 @@ To prove ratification, you must show:
 
 - **Identify the final policymaker.** This is determined by state or local law — it might be the police chief, city manager, or city council depending on the jurisdiction. See [final policymaker](/terms-and-concepts/final-policymaker).
 - **Get the investigation file.** Request internal affairs records during [discovery](/terms-and-concepts/discovery) to show what the policymaker knew and decided.
-- **Look for public statements.** Did the chief or mayor publicly defend the officer's actions? That can be powerful evidence of ratification.
+- **Look for public statements.** Did the chief or mayor publicly defend the officer's actions? That helps only if the speaker is the final policymaker, knew what happened, and approved the reason for it.
 - **Ratification is claim-specific.** The policymaker must have ratified the specific constitutional violation, not just general job performance.
 
 ## Key Takeaway

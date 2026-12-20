@@ -89,16 +89,16 @@ The most famous example: the case that became [_Taylor v. Riojas_](/cases/taylor
 
 ## Avoid John Doe defendants
 
-Learn every officer's name before you file. A "John Doe" placeholder looks like a way to buy time. In most circuits it buys nothing, and it can cost you the claim against the officer who hurt you.
+Learn every officer's name before you file. A "John Doe" placeholder looks like a way to buy time. In most circuits it buys little, and it can cost you the claim against the officer who hurt you.
 
 ### What goes wrong with a John Doe
 
-- **The deadline keeps running.** The [statute of limitations](/terms-and-concepts/statute-of-limitations) runs until you name the real officer. Suing "John Doe" on time does not protect you.
+- **The deadline usually keeps running.** In most circuits, the [statute of limitations](/terms-and-concepts/statute-of-limitations) runs until you name the real officer. A few states have a rule that can save a "John Doe" claim, but only if you follow it exactly.
 - **The real name usually comes too late.** After the deadline, a new defendant must [relate back](/terms-and-concepts/relation-back) to your first complaint. Most circuits, including the Fifth, say that not knowing a name is different from making a mistake about it, so the swap fails.
 - **You cannot serve a placeholder.** The court has no power over an officer until you [serve](/process/service) a real person, and you have 90 days from filing to do it.
 - **The facts get thinner.** A judge wants to know what each officer did. Claims against "John Doe #1" and "John Doe #2" often read like [group pleading](/terms-and-concepts/personal-participation).
 - **You spend your case on the search.** Time and court filings that should build your claims go to finding a name.
-- **The public record stays blank.** Nobody searching the officer's name will find your case.
+- **The public record stays blank.** A search for the officer's name will miss your case.
 
 This happened in [_Graham v. City of Irving_](/cases/graham-v-city-of-irving). April Graham sued two years to the day after an officer's taser use and a death, and named the officer only as "John Doe." By the time she named him, the deadline had passed. The court dismissed her claims and the estate's claims against him with prejudice, so they cannot be refiled.
 
@@ -106,17 +106,20 @@ This happened in [_Graham v. City of Irving_](/cases/graham-v-city-of-irving). A
 
 Start the week of the incident. Work down this list, and write down what you asked for, the date, and the answer.
 
-1. **Read every paper you were given.** Citations, property receipts, bond papers, tow slips, and trespass warnings often show an officer's name, signature, or badge number.
-2. **Get the court file if you were charged.** Look at the complaint, the probable-cause affidavit, the witness list, subpoenas, and hearing transcripts. Ask your criminal defense lawyer which officers appear in the records the prosecutor turned over, and what you are allowed to use.
-3. **Request the incident and arrest reports.** Ask for supplements and use-of-force reports from every officer who was there. Reports often name the officers who helped.
-4. **Request the dispatch records.** The CAD log lists the units sent to the call and when they arrived. Ask for the unit assignments or shift roster for that date, which connect a unit number to a person.
-5. **Request body-camera and dash-camera video.** Ask for the video and the log showing which officer each camera was assigned to. Listen for names, and look for badges, name tags, and car numbers.
-6. **Request the jail records.** Booking sheets usually name the arresting and transporting officers.
-7. **Check your own evidence.** Look through your phone video, photos, and messages. Ask witnesses, nearby businesses, and anyone who posted video.
-8. **Match a badge or unit number to a name.** Request the department roster with names, badge numbers, and assignments. Local news stories, city payroll data, and the state's police licensing agency can help confirm a name.
-9. **File a complaint with the department.** The notice you get back may name the officer. Anything you say in it can be used against you, so talk to your lawyer first if charges are pending.
-10. **Search earlier lawsuits.** Filings against the same department on [CourtListener](https://www.courtlistener.com/) can connect badge numbers, units, and partners to names.
-11. **Check for a court petition before suit.** Some states let you ask a court to order testimony that identifies a possible defendant. Texas uses Rule 202 of the Texas Rules of Civil Procedure. The city may fight it by claiming immunity.
+Keep counting your deadline while you do this. A pending records request or department complaint leaves the clock running. Plan as if a court petition does too.
+
+1. **Send a preservation letter.** Ask the department to keep all video, audio, dispatch logs, and camera assignment records for your incident. Video can be erased on a schedule while your request is pending.
+2. **Read every paper you were given.** Citations, property receipts, bond papers, tow slips, and trespass warnings often show an officer's name, signature, or badge number.
+3. **Get the court file if you were charged.** Look at the complaint, the probable-cause affidavit, the witness list, subpoenas, and hearing transcripts. Ask your criminal defense lawyer which officers appear in the records the prosecutor turned over, and what you are allowed to use.
+4. **Request the incident and arrest reports.** Ask for supplements and use-of-force reports from every officer who was there. Reports often name the officers who helped.
+5. **Request the dispatch records.** The CAD log lists the units sent to the call and when they arrived. Ask for the unit assignments or shift roster for that date, which connect a unit number to a person.
+6. **Request body-camera and dash-camera video.** Ask for the video and the log showing which officer each camera was assigned to. Listen for names, and look for badges, name tags, and car numbers.
+7. **Request the jail records.** Booking sheets usually name the arresting and transporting officers.
+8. **Check your own evidence.** Look through your phone video, photos, and messages. Ask witnesses, nearby businesses, and anyone who posted video.
+9. **Match a badge or unit number to a name.** Request the department roster with names, badge numbers, and assignments. Local news stories, city payroll data, and the state's police licensing agency can help confirm a name.
+10. **File a complaint with the department.** The notice you get back may name the officer. Anything you say in it can be used against you, so talk to your lawyer first if charges are pending.
+11. **Search earlier lawsuits.** Filings against the same department on [CourtListener](https://www.courtlistener.com/) can connect badge numbers, units, and partners to names.
+12. **Check for a court petition before suit.** Some states let you ask a court to order testimony that identifies a possible defendant. Texas uses Rule 202 of the Texas Rules of Civil Procedure. The city may fight it by claiming immunity.
 
 **In Texas:** a police department can withhold many records about an open case, but it must release "basic information" about an arrest. [Tex. Gov't Code § 552.108(c)](https://statutes.capitol.texas.gov/Docs/GV/htm/GV.552.htm). Attorney general rulings treat the names of the arresting and investigating officers as basic information, citing Open Records Decision No. 127 (1976). Ask for basic information by that name, and ask for the officers' names. A request for body-camera video must give the date and approximate time, the specific location, and the name of at least one person in the recording. Tex. Occ. Code § 1701.661(a). Your own name works if you are in it.
 
@@ -125,10 +128,10 @@ The [records request guide](/process/foia-and-records-requests) covers the wordi
 ### If the deadline is close and a name is still missing
 
 1. **File on time and name everyone you know.** Claims against the officers you can identify are safe only if you file before the deadline.
-2. **Describe the unknown officer in detail.** Give the place, time, unit or car number, appearance, and exactly what that officer did. This helps identify the person. It leaves the deadline running.
+2. **List the unknown officer as a defendant, and describe that officer in detail.** Use "Officer John Doe #1" in the caption and the parties section. Say that you do not know the name and what you did to find it. Give the date, time, place, unit or car number, appearance, and exactly what the officer did. In most circuits this leaves the deadline running. In some states, including New York and California, a timely and detailed placeholder can save the claim, and leaving the officer out can lose it.
 3. **Ask for early discovery the same day.** File a motion under Rule 26(d)(1) for limited discovery to identify the officer. Ask for something narrow, such as a subpoena to the department for the names of the officers sent to your call. List the requests you already made and the answers you got.
 4. **Amend before the deadline.** Add the real name as soon as you have it, then serve that officer.
-5. **If the deadline passes first, check your state's rules.** Some states allow relation back or pause the clock when a defendant's identity was hidden. Plead the facts: what you asked for, when, who answered, and what they said. Read [Adding a defendant after the limitations period](/articles/how-to-amend-a-section-1983-complaint#adding-a-defendant-after-the-limitations-period).
+5. **If the deadline passes first, check your state's rules.** Some states have a rule for unknown defendants, such as N.Y. C.P.L.R. 1024 and Cal. Code Civ. Proc. § 474. Some pause the clock when a defendant's identity was hidden. Federal courts can apply the state's rule through Rule 15(c)(1)(A). Plead the facts: what you asked for, when, who answered, and what they said. Read [Adding a defendant after the limitations period](/articles/how-to-amend-a-section-1983-complaint#adding-a-defendant-after-the-limitations-period).
 
 File early enough to leave months for these steps. A complaint filed on the last day leaves none.
 

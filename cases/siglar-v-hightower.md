@@ -51,4 +51,4 @@ Turning to the PLRA's physical injury requirement—which bars federal civil act
 
 ## Key Takeaway
 
-_Siglar_ matters most for its PLRA rule: a prisoner suing for mental or emotional injury needs a physical injury that is more than de minimis, and a bruised ear that was sore for three days did not qualify. Document every injury, how long it lasted, and any treatment. For an excessive force claim, focus on the force used and why it was used, because _Wilkins_ makes that the main question.
+_Siglar_ matters most for its PLRA rule: a prisoner suing for mental or emotional injury needs a physical injury that is more than de minimis, and a bruised ear that was sore for three days did not qualify. Since 2013, a sexual act also satisfies the rule. Document every injury, how long it lasted, and any treatment. For an excessive force claim, focus on the force used and why it was used, because _Wilkins_ makes that the main question.

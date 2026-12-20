@@ -31,7 +31,9 @@ The court reviews the affidavit and decides whether you qualify. There's no hard
 
 ## What IFP Does Not Cover
 
-If you lose, the court can order you to pay the defendants' court costs, such as deposition transcripts and copies. IFP status does not protect you from that order. Fed. R. Civ. P. 54(d)(1); 28 U.S.C. § 1915(f). These costs are separate from the defendants' [attorney's fees](/terms-and-concepts/attorneys-fees), which a losing plaintiff pays only if the case was frivolous, unreasonable, or without foundation.
+If you lose, the court can order you to pay the defendants' court costs, such as deposition transcripts and copies. IFP status does not protect you from that order. Fed. R. Civ. P. 54(d)(1); 28 U.S.C. § 1915(f). If the clerk taxes costs against you, you have 7 days to serve a motion asking the judge to review them. Fed. R. Civ. P. 54(d)(1).
+
+These costs are separate from the defendants' [attorney's fees](/terms-and-concepts/attorneys-fees), which a losing plaintiff pays only if the case was frivolous, unreasonable, or without foundation.
 
 ## What IFP Triggers
 

@@ -42,7 +42,7 @@ Leave to amend can be denied for:
 
 - **Ask for leave to amend** if the court is inclined to dismiss. Many courts grant it, at least once.
 - **Have an amended complaint ready** — Don't just ask for permission; show the court what the amended version would look like
-- **Relate back (Rule 15(c))** — If you're adding a new defendant after the statute of limitations has run, the amendment may "relate back" to the original filing date. The new defendant must have known about the lawsuit within the 90-day service period, and must have known you would have sued them but for a mistake about identity
+- **Relate back (Rule 15(c))** — If you're adding a new defendant after the statute of limitations has run, the amendment may "relate back" to the original filing date. Within the 90-day service period, the new defendant must have received enough notice of the lawsuit to defend it fairly. That defendant also must have known, or should have known, that you would have sued them but for a mistake about identity
 
 ## The Doe Defendant Problem
 

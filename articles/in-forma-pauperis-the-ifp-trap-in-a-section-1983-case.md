@@ -92,7 +92,7 @@ That is one reason `IFP` fits the broader theme of this site: the system has fil
 
 `IFP` waives paying the filing fee up front. If you lose, the court can order you to pay the defendants' court costs, such as deposition transcripts and copies, and `IFP` status does not protect you from that order. Fed. R. Civ. P. 54(d)(1); 28 U.S.C. § 1915(f).
 
-A deposition transcript alone can cost hundreds of dollars or more. Count that risk before you file.
+A deposition transcript alone can cost hundreds of dollars or more. Count that risk before you file. If the clerk taxes costs against you, you have 7 days to serve a motion asking the judge to review them. Fed. R. Civ. P. 54(d)(1).
 
 ## The three-strikes problem
 

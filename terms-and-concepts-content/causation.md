@@ -107,6 +107,4 @@ Sometimes you genuinely can't identify which officer did what — you were face-
 - **Allege joint action** — if officers acted together as a unit, you can argue they're all liable for the collective use of force.
 - **Use discovery** — [interrogatories](/terms-and-concepts/interrogatories) and [requests for production](/terms-and-concepts/requests-for-production) can force the department to identify who was present and what each person did.
 
-Avoid suing a "John Doe." In most circuits, including the Fifth, you usually cannot add the real name once the deadline has passed.
-
 Investigate before filing. Get the police report, FOIA the incident records, obtain body camera footage. The more you know before you file, the stronger your causation allegations will be.

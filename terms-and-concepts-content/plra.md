@@ -16,7 +16,9 @@ The Prison Litigation Reform Act of 1996 (42 U.S.C. § 1997e) imposes special re
 
 **Exhaustion requirement** (§ 1997e(a)): Prisoners must exhaust all available administrative remedies (grievance systems) before filing. [See exhaustion of remedies.](/terms-and-concepts/exhaustion-of-remedies)
 
-**Physical injury requirement** (§ 1997e(e)): No federal civil action can be brought "for mental or emotional injury suffered while in custody without a prior showing of physical injury or the commission of a sexual act." The physical injury must be more than de minimis. If you were sexually abused, you do not need a separate physical injury. The statute uses the definition of "sexual act" in 18 U.S.C. § 2246. This means if guards psychologically torture you but never leave a mark, you may not recover compensatory damages.
+**Physical injury requirement** (§ 1997e(e)): No federal civil action can be brought "for mental or emotional injury suffered while in custody without a prior showing of physical injury or the commission of a sexual act." The physical injury must be more than de minimis. This means if guards psychologically torture you but never leave a mark, you may not recover compensatory damages.
+
+A "sexual act" meets the requirement without a separate physical injury, but 18 U.S.C. § 2246 defines it narrowly. It covers penetration and certain genital, oral, or anal contact. Groping through clothing usually falls outside it, so plead any physical injury too.
 
 **Filing fees**: Prisoners must pay the full filing fee, even if in installments. No waiver of fees for indigent prisoners — just a payment plan deducted from their prison account.
 

@@ -46,9 +46,9 @@ The most common scenario: Your § 1983 claims get dismissed on [qualified immuni
 
 - suing the city and the officer together can end the state claim against the officer
 - suing only the city usually bars a later state claim against the officer
-- suing only the officer for on-duty conduct lets the officer move to be dismissed, and you then have until the 30th day after that motion is filed to name the city
+- suing only the officer for on-duty conduct lets the officer move to be dismissed, and by the 30th day after that motion is filed you must file an amended complaint that drops the state claim against the officer and names the city
 
-Texas cities are usually immune from claims for intentional acts. So a Texas assault or false arrest claim over on-duty conduct often fails against both. Negligent driving is the main exception. Your § 1983 claim is unaffected.
+Texas cities are usually immune from claims for intentional acts. So a Texas assault or false arrest claim over on-duty conduct often fails against both. The state claims that usually can go forward against a Texas city involve negligence, mainly negligent driving. Your § 1983 claim is unaffected.
 
 ## Key Cases
 

@@ -100,24 +100,24 @@ violation, and whether the law was clearly established at the time.
 Sections III and IV answer the first for each officer.
 
 On the second, the right to record police in public was clearly
-established before March 3, 2025. [Fifth Circuit: Turner v. Driver,
-848 F.3d 678 (5th Cir. 2017).] [For the false arrest claim, name a
-binding case decided before the arrest and compare its facts, for
-each officer. Cite the paragraph of the Complaint where you pleaded
-it.]
+established before March 3, 2025. ¶ 34. [Fifth Circuit: Turner v.
+Driver, 848 F.3d 678 (5th Cir. 2017).] The law on the false arrest
+was clearly established too. ¶ 27. [Name the binding case you
+pleaded and compare its facts, for each officer.]
 
 VI. THE COMPLAINT STATES CLAIMS AGAINST THE CITY (COUNTS III AND IV)
 
 Custom. The Complaint identifies the final policymaker (¶ 18),
 lists earlier incidents of the same kind with dates and sources (¶
 19), says how the policymaker knew of them (¶ 20), and says what
-the policymaker did next (¶ 21). It ties that custom to this
-arrest. ¶ 39.
+the policymaker did next (¶ 21). The policymaker knew of the custom
+and accepted it. ¶ 38. The custom caused this arrest. ¶ 39.
 
 Failure to train. The Complaint says what the training covered and
 what it left out (¶ 22), and that the City kept it unchanged after
-notice of the earlier incidents (¶ 23). It explains how that gap
-caused this arrest. ¶ 43.
+notice of the earlier incidents (¶ 23). Keeping it unchanged after
+that notice was deliberate indifference. ¶ 42. The gap caused this
+arrest. ¶ 43.
 
 VII. IN THE ALTERNATIVE, PLAINTIFF REQUESTS LEAVE TO AMEND
 
@@ -164,7 +164,9 @@ A paragraph number lets the judge check you in seconds. If a fact has no number,
 
 ### Ask for leave to amend, and say what you would add
 
-A bare request is easy to deny. List the new facts and the claim each one supports. Check whether your court wants a separate motion with the proposed complaint attached. See the [sample motion for leave to amend](/articles/sample-motion-for-leave-to-amend).
+**Check your 21-day window first.** You can usually amend once without permission within 21 days after the motion to dismiss is served. Fed. R. Civ. P. 15(a)(1)(B). If you can fix the problem, file the amended complaint in that window. Read [How and When to Amend](/articles/how-to-amend-a-section-1983-complaint).
+
+After that window, ask in your response. A bare request is easy to deny. List the new facts and the claim each one supports. Check whether your court wants a separate motion with the proposed complaint attached. See the [sample motion for leave to amend](/articles/sample-motion-for-leave-to-amend).
 
 ### Use the pleading standard correctly
 

@@ -99,7 +99,7 @@ If you want to appeal the judgment (or any final order), you must file a notice 
 
 The notice of appeal is a simple document — typically one page — filed in the district court. It states that you are appealing [specific orders/judgment] to the [circuit] court of appeals.
 
-**Some post-trial motions move the appeal deadline.** If you file a timely Rule 50(b) or Rule 59 motion, the 30-day appeal clock starts when the court rules on the last such motion. A Rule 60 motion has the same effect only if you file it within 28 days after judgment. Fed. R. App. P. 4(a)(4)(A).
+**Some post-trial motions move the appeal deadline.** If you file a timely Rule 50(b), Rule 52(b), or Rule 59 motion, the 30-day appeal clock starts when the court rules on the last such motion. A Rule 60 motion has the same effect only if you file it within 28 days after judgment. Fed. R. App. P. 4(a)(4)(A).
 
 A Rule 60(b) motion filed on day 29 can still be a valid motion, but the appeal clock keeps running while it is pending. File the notice of appeal within 30 days of the judgment.
 

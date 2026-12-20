@@ -185,7 +185,7 @@ COUNT III
 Municipal Liability: Widespread Custom
 (Against City of Exampleville)
 
-36. Plaintiff incorporates paragraphs 7 through 21.
+36. Plaintiff incorporates paragraphs 5 through 21.
 
 37. Before March 3, 2025, Exampleville officers had a widespread
     and persistent custom of arresting or threatening people for
@@ -202,7 +202,7 @@ COUNT IV
 Municipal Liability: Failure to Train
 (Against City of Exampleville)
 
-40. Plaintiff incorporates paragraphs 7 through 20, 22, and 23.
+40. Plaintiff incorporates paragraphs 5 through 20, 22, and 23.
 
 41. The City's training on recording and disorderly conduct was
     inadequate for the situations patrol officers regularly face.

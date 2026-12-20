@@ -1,7 +1,7 @@
 ---
 title: "Declaratory Judgment"
 term: "Declaratory Judgment"
-description: "A court ruling that declares your rights — establishing that the government violated the Constitution, even without damages."
+description: "A court ruling that states your rights in a live dispute. You need a continuing harm or a real threat of future harm."
 category: "remedies"
 related:
   - "injunctive-relief"
