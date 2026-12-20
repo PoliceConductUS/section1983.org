@@ -4,7 +4,7 @@ _These stories start with someone who got hurt by the government and doesn't kno
 
 ## About This File
 
-**Purpose.** Each story states one need. This file covers who the site serves and why. [`requirements.md`](requirements.md) covers the planned content in detail. It is background: read the matching part when a story is chosen. Where it disagrees with this file, [`README-STYLE.md`](README-STYLE.md) or a published page on status, timing or what to tell readers, it loses. A story chosen for new site behavior becomes an OpenSpec change, which holds its design and acceptance criteria. A story that needs only content goes straight to a pull request.
+**Purpose.** Each story states one need. This file covers who the site serves and why. [`requirements.md`](requirements.md) covers the planned content in detail. It is background: read the matching part when a story is chosen. Where it disagrees with this file on status or timing, or with [`README-STYLE.md`](README-STYLE.md), it loses. Where it disagrees with a published page on the law, the statute, rule or opinion decides. A story chosen for new site behavior becomes an OpenSpec change, which holds its design and acceptance criteria. A story that needs only content goes straight to a pull request.
 
 **Primary reader.** A pro se litigant under stress. Attorneys, law students, journalists and advocates are secondary readers.
 
