@@ -21,6 +21,7 @@ citedBy:
   - "babb-v-dorman"
   - "bevill-v-wheeler"
   - "burns-toole-v-byrne"
+  - "collins-v-bauer"
   - "esquivel-v-eastburn"
   - "estate-of-davis-ex-rel-mccully-v-city-of-n-richland-hills"
   - "eugene-v-alief-ind-sch-dist"

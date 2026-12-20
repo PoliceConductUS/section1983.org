@@ -29,6 +29,7 @@ citedBy:
   - "babb-v-dorman"
   - "baker-v-putnal"
   - "campbell-v-city-of-san-antonio"
+  - "collins-v-bauer"
   - "estate-of-davis-ex-rel-mccully-v-city-of-n-richland-hills"
   - "fraire-v-city-of-arlington"
   - "harmon-v-city-of-arlington"

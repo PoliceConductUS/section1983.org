@@ -72,6 +72,7 @@ citedBy:
   - "snyder-v-trepagnier"
   - "spiller-v-harris-county"
   - "stephenson-v-mcclelland"
+  - "tamborello-v-town-of-highland-park"
   - "tennessee-v-garner"
   - "valle-v-city-of-houston"
   - "wafer-v-molina"

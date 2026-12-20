@@ -36,6 +36,7 @@ citedBy:
   - "mullenix-v-luna"
   - "pearson-v-callahan"
   - "ratliff-v-aransas-county"
+  - "tamborello-v-town-of-highland-park"
   - "taylor-v-riojas"
   - "tolan-v-cotton"
   - "winfrey-v-rogers"

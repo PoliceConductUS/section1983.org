@@ -34,6 +34,7 @@ cites:
 citedBy:
   - "alexander-v-city-of-round-rock"
   - "carroll-v-ellington"
+  - "collins-v-bauer"
   - "ramirez-v-martinez"
 ---
 

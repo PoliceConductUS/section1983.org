@@ -31,6 +31,7 @@ citedBy:
   - "gonzales-v-westbrook"
   - "harmon-v-city-of-arlington"
   - "peterson-v-city-of-fort-worth"
+  - "tamborello-v-town-of-highland-park"
 ---
 
 ## What This Case Is About

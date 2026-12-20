@@ -23,6 +23,7 @@ citedBy:
   - "harmon-v-city-of-arlington"
   - "kelson-v-clark"
   - "kostic-v-texas-am"
+  - "tamborello-v-town-of-highland-park"
   - "turner-v-driver"
   - "vincent-v-city-of-sulphur"
 ---

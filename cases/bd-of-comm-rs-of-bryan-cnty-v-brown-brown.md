@@ -27,12 +27,14 @@ citedBy:
   - "estate-of-davis-ex-rel-mccully-v-city-of-n-richland-hills"
   - "gonzales-v-westbrook"
   - "gros-v-city-of-grand-prairie"
+  - "hicks-v-stahl"
   - "keenan-v-tejeda"
   - "littell-v-hous-indep-sch-dist"
   - "pagan-negron-v-seguin-indep-sch-dist"
   - "pineda-v-city-of-houston"
   - "piotrowski-v-city-of-houston"
   - "snyder-v-trepagnier"
+  - "tamborello-v-town-of-highland-park"
   - "wafer-v-molina"
 ---
 

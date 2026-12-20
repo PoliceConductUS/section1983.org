@@ -13,6 +13,7 @@ tags:
   - "conspiracy"
 cites: []
 citedBy:
+  - "collins-v-bauer"
   - "hilliard-v-ferguson"
 ---
 

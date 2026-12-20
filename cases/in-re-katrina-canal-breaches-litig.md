@@ -12,6 +12,7 @@ cites:
 citedBy:
   - "escalante-v-hammel"
   - "lone-star-fund-v-u-s-l-p-v-barclays-bank-plc"
+  - "tamborello-v-town-of-highland-park"
   - "young-v-city-of-irving"
 ---
 

@@ -18,6 +18,7 @@ tags:
   - "qualified-immunity"
 cites: []
 citedBy:
+  - "collins-v-bauer"
   - "kostic-v-texas-am"
   - "spiller-v-harris-cnty-texas"
   - "swilley-v-city-of-houston"

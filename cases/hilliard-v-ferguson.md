@@ -20,6 +20,7 @@ cites:
   - "nelson-radio-supply-co-v-motorola-inc"
   - "salas-v-carpenter"
 citedBy:
+  - "collins-v-bauer"
   - "thompson-v-city-of-galveston"
 ---
 

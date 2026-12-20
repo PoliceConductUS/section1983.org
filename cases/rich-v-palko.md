@@ -27,7 +27,8 @@ cites:
   - "malley-v-briggs"
   - "pearson-v-callahan"
   - "scott-v-harris"
-citedBy: []
+citedBy:
+  - "tamborello-v-town-of-highland-park"
 ---
 
 ## What This Case Is About

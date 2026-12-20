@@ -16,6 +16,7 @@ cites:
 citedBy:
   - "brown-v-bryan-county-bryan-county"
   - "burge-v-st-tammany-parish"
+  - "hicks-v-stahl"
   - "pineda-v-city-of-houston"
   - "piotrowski-v-city-of-houston"
   - "sligh-v-city-of-conroe"

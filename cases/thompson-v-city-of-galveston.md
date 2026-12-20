@@ -28,7 +28,8 @@ cites:
   - "heck-v-humphrey"
   - "hilliard-v-ferguson"
   - "salas-v-carpenter"
-citedBy: []
+citedBy:
+  - "collins-v-bauer"
 ---
 
 ## What This Case Is About

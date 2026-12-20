@@ -35,6 +35,7 @@ citedBy:
   - "gros-v-city-of-grand-prairie"
   - "peterson-v-city-of-fort-worth"
   - "piotrowski-v-city-of-houston"
+  - "tamborello-v-town-of-highland-park"
 ---
 
 ## What This Case Is About

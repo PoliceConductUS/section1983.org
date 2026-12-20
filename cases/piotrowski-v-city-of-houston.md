@@ -46,6 +46,7 @@ citedBy:
   - "sanchez-v-young-county"
   - "skyy-v-city-of-arlington"
   - "swilley-v-city-of-houston"
+  - "tamborello-v-town-of-highland-park"
   - "valle-v-city-of-houston"
   - "wafer-v-molina"
   - "winegarner-v-city-of-irving"

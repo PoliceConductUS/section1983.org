@@ -23,6 +23,7 @@ cites:
   - "anderson-v-creighton"
   - "lewis-v-city-of-new-orleans"
 citedBy:
+  - "hicks-v-stahl"
   - "pe-a-v-city-of-rio-grande"
   - "spencer-v-rau"
 ---

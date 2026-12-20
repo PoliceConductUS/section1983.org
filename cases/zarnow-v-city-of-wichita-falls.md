@@ -27,6 +27,7 @@ citedBy:
   - "graham-v-city-of-irving"
   - "pinedo-v-city-of-dallas"
   - "ratliff-v-aransas-county"
+  - "tamborello-v-town-of-highland-park"
   - "westfall-v-luna"
   - "winegarner-v-city-of-irving"
   - "young-v-city-of-irving"

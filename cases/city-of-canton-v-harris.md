@@ -32,6 +32,7 @@ citedBy:
   - "fraire-v-city-of-arlington"
   - "gonzales-v-westbrook"
   - "goodman-v-harris-cnty"
+  - "hicks-v-stahl"
   - "huong-v-city-of-port-arthur"
   - "keenan-v-tejeda"
   - "leatherman-v-tarrant-cnty"

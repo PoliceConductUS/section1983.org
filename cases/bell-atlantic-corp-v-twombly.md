@@ -42,6 +42,7 @@ citedBy:
   - "pe-a-v-city-of-rio-grande"
   - "pinedo-v-city-of-dallas"
   - "ratliff-v-aransas-county"
+  - "tamborello-v-town-of-highland-park"
   - "vanderbrook-v-unitrin-preferred-ins-co-in-re-katrina-canal-breaches-litig"
   - "wafer-v-molina"
   - "walters-v-mcmahen"

@@ -28,7 +28,8 @@ cites:
   - "kentucky-v-graham"
   - "harlow-v-fitzgerald"
   - "texas-dps-v-petta"
-citedBy: []
+citedBy:
+  - "hicks-v-stahl"
 ---
 
 ## What This Case Is About

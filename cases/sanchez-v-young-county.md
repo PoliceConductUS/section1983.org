@@ -19,7 +19,8 @@ tags:
 cites:
   - "monell-v-dep-t-of-soc-servs"
   - "piotrowski-v-city-of-houston"
-citedBy: []
+citedBy:
+  - "tamborello-v-town-of-highland-park"
 ---
 
 ## What This Case Is About

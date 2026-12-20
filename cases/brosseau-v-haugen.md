@@ -27,6 +27,7 @@ citedBy:
   - "mullenix-v-luna"
   - "ramirez-v-martinez"
   - "roque-v-harvel"
+  - "tamborello-v-town-of-highland-park"
   - "tolan-v-cotton"
   - "vincent-v-city-of-sulphur"
   - "zavala-v-harris-county"

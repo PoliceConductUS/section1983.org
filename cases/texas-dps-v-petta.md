@@ -19,6 +19,7 @@ cites:
   - "will-v-michigan-department-of-state-police"
 citedBy:
   - "goodman-v-harris-cnty"
+  - "hicks-v-stahl"
   - "spencer-v-rau"
 ---
 

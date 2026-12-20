@@ -20,6 +20,7 @@ cites:
   - "owen-v-city-of-independence"
 citedBy:
   - "escalante-v-hammel"
+  - "tamborello-v-town-of-highland-park"
 ---
 
 ## What Happened

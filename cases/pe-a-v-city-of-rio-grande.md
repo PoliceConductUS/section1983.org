@@ -32,6 +32,7 @@ cites:
 citedBy:
   - "graham-v-city-of-irving"
   - "ratliff-v-aransas-county"
+  - "tamborello-v-town-of-highland-park"
 ---
 
 ## What This Case Is About

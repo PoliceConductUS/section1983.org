@@ -26,7 +26,8 @@ cites:
   - "mullenix-v-luna"
   - "tennessee-v-garner"
   - "tolan-v-cotton"
-citedBy: []
+citedBy:
+  - "tamborello-v-town-of-highland-park"
 ---
 
 ## What This Case Is About

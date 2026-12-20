@@ -15,7 +15,8 @@ tags:
   - "plaintiff-won"
 cites:
   - "bell-atlantic-corp-v-twombly"
-citedBy: []
+citedBy:
+  - "hicks-v-stahl"
 ---
 
 ## What Happened

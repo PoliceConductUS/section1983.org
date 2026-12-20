@@ -35,7 +35,6 @@ citedBy:
   - "case-v-city-of-new-york"
   - "chacon-v-copeland"
   - "cole-v-carson"
-  - "collins-v-bauer"
   - "county-of-sacramento-v-lewis"
   - "curran-v-aleshire"
   - "deville-v-marcantel"

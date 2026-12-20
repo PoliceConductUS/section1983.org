@@ -33,6 +33,7 @@ cites:
   - "cole-v-carson"
 citedBy:
   - "escalante-v-hammel"
+  - "tamborello-v-town-of-highland-park"
 ---
 
 ## What This Case Is About

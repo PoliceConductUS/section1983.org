@@ -18,6 +18,7 @@ cites:
   - "hope-v-pelzer"
 citedBy:
   - "degenhardt-v-bintliff"
+  - "tamborello-v-town-of-highland-park"
 ---
 
 ## What Happened

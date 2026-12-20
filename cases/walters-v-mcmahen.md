@@ -13,7 +13,8 @@ tags:
 cites:
   - "bell-atlantic-corp-v-twombly"
   - "ashcroft-v-iqbal"
-citedBy: []
+citedBy:
+  - "collins-v-bauer"
 ---
 
 ## What This Case Is About

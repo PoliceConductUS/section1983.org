@@ -13,6 +13,7 @@ tags:
   - "landmark"
 cites: []
 citedBy:
+  - "hicks-v-stahl"
   - "krupski-v-costa-crociere"
 ---
 

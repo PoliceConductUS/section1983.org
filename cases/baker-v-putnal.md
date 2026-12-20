@@ -32,6 +32,7 @@ cites:
   - "benavides-v-county-of-wilson"
 citedBy:
   - "cole-v-carson"
+  - "collins-v-bauer"
   - "huong-v-city-of-port-arthur"
 ---
 

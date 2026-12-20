@@ -52,6 +52,7 @@ citedBy:
   - "pinedo-v-city-of-dallas"
   - "ratliff-v-aransas-county"
   - "spiller-v-harris-county"
+  - "tamborello-v-town-of-highland-park"
   - "turner-v-driver"
   - "wafer-v-molina"
   - "walters-v-mcmahen"

@@ -25,6 +25,7 @@ tags:
 cites: []
 citedBy:
   - "blackburn-v-city-of-marshall"
+  - "collins-v-bauer"
   - "hale-v-townley"
   - "spencer-v-rau"
 ---

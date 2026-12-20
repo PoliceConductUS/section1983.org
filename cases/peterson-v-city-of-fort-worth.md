@@ -32,6 +32,7 @@ citedBy:
   - "fuentes-v-nueces-county"
   - "hutcheson-v-dallas-county"
   - "skyy-v-city-of-arlington"
+  - "tamborello-v-town-of-highland-park"
   - "winegarner-v-city-of-irving"
   - "young-v-city-of-irving"
   - "zarnow-v-city-of-wichita-falls"

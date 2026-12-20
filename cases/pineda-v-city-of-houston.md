@@ -35,6 +35,7 @@ citedBy:
   - "fuentes-v-nueces-county"
   - "hutcheson-v-dallas-county"
   - "peterson-v-city-of-fort-worth"
+  - "tamborello-v-town-of-highland-park"
   - "valle-v-city-of-houston"
   - "young-v-city-of-irving"
 ---
