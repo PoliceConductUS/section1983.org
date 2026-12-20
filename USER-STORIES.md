@@ -4,7 +4,7 @@ _These stories start with someone who got hurt by the government and doesn't kno
 
 ## About This File
 
-**Purpose.** Each story states one need. This file covers who the site serves and why. [`requirements.md`](requirements.md) covers the planned content in detail. It is background until a story is chosen. Where the two disagree on status, timing or what to tell readers, this file and [`README-STYLE.md`](README-STYLE.md) win. A story chosen for new site behavior becomes an OpenSpec change, which holds its design and acceptance criteria.
+**Purpose.** Each story states one need. This file covers who the site serves and why. [`requirements.md`](requirements.md) covers the planned content in detail. It is background until a story is chosen. Where the two disagree on status, timing or what to tell readers, this file and [`README-STYLE.md`](README-STYLE.md) win. A story chosen for new site behavior becomes an OpenSpec change, which holds its design and acceptance criteria. A story that needs only content goes straight to a pull request.
 
 **Primary reader.** A pro se litigant under stress. Attorneys, law students, journalists and advocates are secondary readers.
 
@@ -12,12 +12,12 @@ _These stories start with someone who got hurt by the government and doesn't kno
 
 **Related site.** This site's case library holds court rulings to cite. The Institute's policeconduct.org holds documented incidents and cases about officers and departments. A story that needs that data starts there.
 
-**Status.** Checked against the site on December 20, 2026. A pull request that changes a page also updates the status of its stories. The open stories have no set order.
+**Status.** Each status is a snapshot from December 20, 2026. The open stories have no set order.
 
 - **Complete**: a page or site-wide feature meets the need.
 - **In progress**: the site meets part of the need, and the gap is listed.
-- **Not started**: nothing on the site meets the need.
-- **Later**: the story needs uploads, user accounts or submissions, an AI service or a data set. The site is static today, so each one starts with its own proposal. This status applies even when a page already helps, and a "Today" line names that page.
+- **Not started**: nothing on the site meets the need, and the gap is listed.
+- **Later**: the story needs uploads, user accounts, submissions stored by the site, an AI service or a data set. The site is static today, so each one starts with its own proposal. This status applies even when a page already helps, and a "Today" line names that page.
 
 **Ids.** An id is permanent and is never reused. A new story takes the next free number, wherever it is placed.
 
@@ -28,7 +28,7 @@ _These stories start with someone who got hurt by the government and doesn't kno
 - **US-002** As someone in crisis, I want information in plain language — not legalese — so I can understand it without a law degree.
   **Complete**: `src/pages/terms-and-concepts/index.astro`, `articles/how-to-sue-the-police-section-1983-guide.md`.
 - **US-003** As someone who speaks AAVE or English as a second language, I want English that meets me where I am linguistically, so I don't feel excluded by how the information is written.
-  **In progress**: `src/pages/terms-and-concepts/index.astro`. Gap: plain language only; nothing written with AAVE speakers or English learners in mind.
+  **In progress**: `src/pages/terms-and-concepts/index.astro`. Gap: no glossary that pairs everyday phrases with their court-language versions, and nothing written for English learners.
 - **US-004** As someone who's scared and angry, I want honest information about what I'm up against — not false hope and not despair — so I can make an informed decision.
   **Complete**: `articles/you-will-probably-lose-you-might-sue-anyway-heres-why-that-still-matters.md`.
 - **US-005** As someone who's overwhelmed by the amount of information, I want a "start here" flow that asks me 5-10 questions and points me to exactly the sections I need, so I don't have to read everything to find what's relevant.
@@ -37,7 +37,7 @@ _These stories start with someone who got hurt by the government and doesn't kno
 ## Do I Have a Case? — "Is This Worth Fighting?"
 
 - **US-006** As someone who was arrested but charges were dropped, I want to understand what that means for a civil case, so I know my options.
-  **Complete**: `articles/false-arrest-claim-elements-and-defenses-in-a-section-1983-case.md`.
+  **Complete**: `articles/false-arrest-claim-elements-and-defenses-in-a-section-1983-case.md`, `terms-and-concepts-content/favorable-termination.md`, `terms-and-concepts-content/malicious-prosecution.md`.
 - **US-007** As someone who pled guilty or was convicted, I want to know which civil claims I can still bring and which are blocked by the Heck bar, so I don't file something that gets immediately dismissed.
   **Complete**: `articles/heck-when-a-section-1983-claim-is-barred.md`.
 - **US-008** As someone whose incident happened over a year ago, I want to know if I've run out of time (statute of limitations) and whether anything tolls the clock, so I can act before it's too late.
@@ -59,9 +59,9 @@ _These stories start with someone who got hurt by the government and doesn't kno
 - **US-016** As someone who was charged because of a false police report or warrant affidavit, I want to know what I have to prove, so I can decide whether to sue.
   **Complete**: `articles/how-to-plead-a-false-police-report-or-warrant-affidavit.md`.
 - **US-017** As someone who was questioned by police or jail staff, I want to understand Miranda and my right to stay silent, so I know what they could and could not do.
-  **Complete**: `articles/miranda-when-police-actually-have-to-warn-you.md`, `articles/fifth-amendment-questioning-after-you-invoke.md`, `articles/silence-when-it-can-still-be-used-against-you.md`.
+  **Complete**: `articles/miranda-when-police-actually-have-to-warn-you.md`, `articles/fifth-amendment-questioning-after-you-invoke.md`, `articles/silence-when-it-can-still-be-used-against-you.md`, `articles/fifth-amendment-what-counts-as-a-clear-invocation.md`, `articles/fifth-amendment-booking-questions-and-other-exceptions.md`, `articles/fifth-amendment-can-police-or-jail-staff-punish-you-for-staying-silent.md`.
 - **US-018** As someone hurt while serving a sentence, I want to understand my rights and the extra rules for prisoner lawsuits, so my case isn't thrown out on a technicality.
-  **In progress**: `terms-and-concepts-content/plra.md`, `terms-and-concepts-content/eighth-amendment.md`. Gap: short definitions; no guide for convicted prisoners.
+  **In progress**: `terms-and-concepts-content/plra.md`, `terms-and-concepts-content/eighth-amendment.md`, `terms-and-concepts-content/exhaustion-of-remedies.md`. Gap: short definitions; no guide for convicted prisoners.
 - **US-019** As someone hurt by police, prosecutors, judges or federal agents, I want to know who cannot be sued under § 1983, so I don't waste time on a claim that can't win.
   **Complete**: `articles/who-you-cannot-sue-under-section-1983.md`, `terms-and-concepts-content/bivens-action.md`.
 - **US-020** As someone deciding whether to sue, I want to know what else I can do, so the lawsuit isn't my only path.
@@ -87,9 +87,9 @@ _These stories start with someone who got hurt by the government and doesn't kno
 ## Before I File — "How Do I Prepare?"
 
 - **US-028** As someone about to file a lawsuit, I want a checklist of everything I should do BEFORE filing — FOIA requests, evidence preservation, body cam requests — so I don't lose access to critical evidence.
-  **Complete**: `process/preparing-your-case.md`.
+  **Complete**: `process/preparing-your-case.md`, `articles/how-to-get-police-records-before-filing-a-section-1983-case.md`.
 - **US-029** As someone who doesn't know what FOIA is, I want a plain-language guide to requesting public records from the police department, so I can get the data I need.
-  **Complete**: `process/foia-and-records-requests.md`.
+  **Complete**: `process/foia-and-records-requests.md`, `articles/how-to-get-police-records-before-filing-a-section-1983-case.md`.
 - **US-030** As someone building a Monell claim, I want to know how to search PACER for prior lawsuits against the same department, so I can show a pattern.
   **Complete**: `articles/monell-finding-evidence-before-discovery.md`, `terms-and-concepts-content/pacer.md`.
 - **US-031** As someone who wants to organize my case, I want a suggested folder structure and document naming system, so I don't lose track of my own evidence.
@@ -101,7 +101,7 @@ _These stories start with someone who got hurt by the government and doesn't kno
 - **US-034** As someone who wants to understand my damages, I want a guide to calculating and documenting what I've lost — medical, wages, emotional, property — so I can make a credible demand.
   **Complete**: `articles/damages-and-how-to-document-them-in-a-section-1983-case.md`, `terms-and-concepts-content/demand-letter.md`.
 - **US-035** As someone researching the officers who arrested me, I want to know how to look up their state licensing records (TCOLE in Texas, POST elsewhere), complaint history, and involvement in prior lawsuits, so I can build my case around their track record.
-  **In progress**: `process/foia-and-records-requests.md`, `articles/monell-finding-evidence-before-discovery.md`. Gap: no officer license lookup.
+  **In progress**: `process/foia-and-records-requests.md`, `articles/monell-finding-evidence-before-discovery.md`, `articles/how-to-get-police-records-before-filing-a-section-1983-case.md`. Gap: no officer license lookup.
 - **US-036** As someone researching my judge, I want to find and read their § 1983 rulings, so I can write for the judge who will decide my case.
   **Complete**: `articles/how-to-research-your-federal-judge.md`.
 - **US-037** As someone using AI on my case, I want to know what it does well and where it fails, so I don't file fake citations or expose confidential information.
@@ -131,17 +131,23 @@ _These stories start with someone who got hurt by the government and doesn't kno
   **Complete**: `articles/how-to-review-your-own-section-1983-filing-before-you-file.md`.
 - **US-048** As someone putting medical records and police reports in a public filing, I want to know what to black out, so I don't expose my private information or break the rules.
   **Complete**: `terms-and-concepts-content/rule-5-2-redaction.md`.
+- **US-125** As someone hurt because of how a department operates, I want to know the ways a city can be held responsible and what each one requires, so I plead the right theory.
+  **Complete**: `articles/monell-what-a-monell-claim-is-and-how-to-plead-it.md`, `articles/monell-custom-or-practice-claims.md`, `articles/monell-failure-to-train-claims.md`, `articles/monell-who-is-the-final-policymaker.md`, `articles/monell-pleading-multiple-theories.md`, `articles/monell-why-claims-get-dismissed-at-rule-12.md`.
+- **US-126** As someone whose officers covered for each other, I want to know what a conspiracy claim requires, so I can decide whether to plead one.
+  **Complete**: `terms-and-concepts-content/section-1983-conspiracy.md`, `terms-and-concepts-content/section-1985.md`, `terms-and-concepts-content/intracorporate-conspiracy-doctrine.md`.
+- **US-127** As someone who also has claims under state law, I want to know whether I can bring them in the same case, so I don't lose them.
+  **Complete**: `terms-and-concepts-content/supplemental-jurisdiction.md`.
 
 ## Filing — "How Does This Actually Work?"
 
 - **US-049** As someone who's never been in a federal courthouse, I want a step-by-step guide to filing a complaint — from the civil cover sheet to ECF to service of process, so I don't get tripped up by paperwork.
-  **In progress**: `process/filing.md`, `process/service.md`. Gap: no civil cover sheet or e-filing walkthrough.
+  **In progress**: `process/filing.md`, `process/service.md`. Gap: no link to the official civil cover sheet, and no walkthrough of it or of e-filing.
 - **US-050** As someone filing IFP, I want to know exactly what information the court needs about my finances and what the application looks like, so I'm not embarrassed or surprised.
-  **In progress**: `terms-and-concepts-content/in-forma-pauperis.md`. Gap: no example application.
+  **In progress**: `terms-and-concepts-content/in-forma-pauperis.md`. Gap: no link to the official application, and no help filling it in.
 - **US-051** As someone who doesn't know what ECF/CM is, I want a walkthrough of the electronic filing system, so I can file my documents without calling the clerk in a panic.
   **In progress**: `terms-and-concepts-content/pacer.md`, `articles/local-rules-and-standing-orders-in-a-section-1983-case.md`. Gap: a definition, not a walkthrough.
 - **US-052** As someone filing in a specific district, I want the local rules for that district — page limits, font, margins, filing deadlines — so I don't get my filing struck for the wrong font size.
-  **In progress**: `articles/local-rules-and-standing-orders-in-a-section-1983-case.md`. Gap: a worksheet and one N.D. Tex. example.
+  **In progress**: `articles/local-rules-and-standing-orders-in-a-section-1983-case.md`. Gap: gives a worksheet and one N.D. Tex. example; no links to each district's rules page.
 - **US-053** As someone who needs to serve the City of Irving (or any city), I want to know exactly who to serve and how, so I don't waste my 90-day service window on the wrong person.
   **In progress**: `process/service.md`. Gap: general steps only.
 - **US-054** As someone who filed a complaint, I want to understand what happens next — screening, scheduling order, initial disclosures, the defendant's response deadline — so I'm not blindsided.
@@ -166,7 +172,7 @@ _These stories start with someone who got hurt by the government and doesn't kno
 - **US-062** As someone who needs to respond to an MTD, I want a framework for structuring my response, so the judge can read my answer to each defense argument side by side.
   **Complete**: `articles/sample-response-to-a-motion-to-dismiss-in-a-section-1983-case.md`, `articles/how-to-review-your-own-section-1983-filing-before-you-file.md`.
 - **US-063** As someone facing a qualified immunity argument, I want to find cases with facts similar to mine where QI was denied, so I can cite them in my response.
-  **Complete**: `src/pages/cases/topic/[topic].astro`, `articles/how-to-research-clearly-established-law-in-a-section-1983-case.md`.
+  **Complete**: `src/pages/cases/topic/[topic].astro`, `articles/how-to-research-clearly-established-law-in-a-section-1983-case.md`, `src/pages/cases/index.astro`.
 - **US-064** As someone facing a Monell challenge, I want to point to the prior lawsuits, complaint records, and policy failures I gathered in pre-filing investigation, so I can show the pattern is real.
   **Complete**: `articles/sample-response-to-a-motion-to-dismiss-in-a-section-1983-case.md`.
 - **US-065** As someone whose MTD response is due soon under my court's rules, I want a template and checklist — not a law review article — so I can produce something the court can work with under deadline pressure.
@@ -176,7 +182,7 @@ _These stories start with someone who got hurt by the government and doesn't kno
 - **US-067** As someone who received a magistrate judge's report and recommendation (R&R) for dismissal, I want to understand that I have 14 days to file specific objections and that failing to object means the recommendation becomes the ruling, so I don't lose by default.
   **Complete**: `process/report-and-recommendation.md`.
 - **US-068** As someone who lost on the MTD, I want to understand the difference between "with prejudice" and "without prejudice" and what my options are — amend, object to the R&R, appeal — so I know it's not necessarily over.
-  **Complete**: `terms-and-concepts-content/motion-to-dismiss.md`, `process/report-and-recommendation.md`, `articles/how-to-amend-a-section-1983-complaint.md`.
+  **Complete**: `terms-and-concepts-content/motion-to-dismiss.md`, `process/report-and-recommendation.md`, `articles/how-to-amend-a-section-1983-complaint.md`, `process/post-trial-and-appeal.md`.
 - **US-069** As someone whose MTD was converted to summary judgment because the defense attached outside materials, I want to understand what happened and how to invoke Rule 56(d) to get time for discovery, so I'm not ambushed.
   **Complete**: `terms-and-concepts-content/rule-12d-conversion.md`, `terms-and-concepts-content/rule-56d-declaration.md`.
 - **US-070** As someone whose case was dismissed, I want to know when to ask the judge to reconsider under Rule 59(e), so I use every option before I appeal.
@@ -197,7 +203,7 @@ _These stories start with someone who got hurt by the government and doesn't kno
 - **US-076** As someone who discovered the defense destroyed evidence (deleted body cam, lost records), I want to know about spoliation sanctions and adverse inference instructions, so the destruction works against them, not me.
   **Complete**: `terms-and-concepts-content/spoliation.md`.
 - **US-077** As someone receiving thousands of pages of document production, I want strategies for organizing and finding the relevant evidence buried in the dump, so I'm not overwhelmed.
-  **In progress**: `articles/how-to-use-ai-in-your-section-1983-case.md`. Gap: no method for working through a large production.
+  **In progress**: `articles/how-to-use-ai-in-your-section-1983-case.md`, `articles/how-to-audit-discovery-responses-in-a-section-1983-case.md`, `process/organizing-your-war-room.md`. Gap: no method for working through a large production.
 - **US-078** As someone who received discovery responses, I want to check what was withheld and why, so I can challenge it.
   **Complete**: `articles/how-to-audit-discovery-responses-in-a-section-1983-case.md`, `articles/privilege-logs-in-a-section-1983-case.md`.
 
@@ -211,11 +217,13 @@ _These stories start with someone who got hurt by the government and doesn't kno
   **Complete**: `process/pretrial.md`.
 - **US-082** As someone trying my own case, I want to know how a trial runs from jury selection to verdict, so I can present my case.
   **Complete**: `process/trial.md`.
+- **US-128** As someone who needs a doctor or a police-practices expert, I want to know what an expert witness does and what the court requires, so my expert's testimony gets in.
+  **Complete**: `terms-and-concepts-content/expert-witness.md`.
 
 ## Dealing with the Other Side — "Their Lawyer Is Playing Games"
 
 - **US-083** As someone whose opposing counsel keeps requesting extensions, I want to know when to agree and how to create a record showing the pattern of delay, so I maintain the moral high ground while protecting my interests.
-  **In progress**: `articles/pro-se-how-to-avoid-looking-like-the-problem.md`. Gap: nothing on recording a pattern of delay.
+  **In progress**: `articles/pro-se-how-to-avoid-looking-like-the-problem.md`, `articles/sample-meet-and-confer-letter-discovery.md`. Gap: no guide to recording a pattern of extension requests; the only sample log is for discovery disputes.
 - **US-084** As someone who received a Rule 11 threat letter, I want to understand that it's often a scare tactic, what the 21-day safe harbor means, and how to respond professionally, so I don't panic or cave.
   **In progress**: `terms-and-concepts-content/rule-11.md`. Gap: no guide to answering a threat letter.
 - **US-085** As someone being painted as "unreasonable" in filings, I want to understand that the narrative game is part of the defense strategy and that staying professional is the best counter, so I don't take the bait.
@@ -241,11 +249,11 @@ _These stories start with someone who got hurt by the government and doesn't kno
 ## Settlement — "They Want to Make This Go Away"
 
 - **US-093** As someone who received a settlement offer, I want to understand what it means, what the terms actually say, and what I'm giving up by accepting, so I make an informed decision.
-  **In progress**: `terms-and-concepts-content/settlement.md`. Gap: nothing on the release of claims or non-disparagement clauses.
+  **In progress**: `terms-and-concepts-content/settlement.md`, `process/organizing-your-war-room.md`. Gap: does not explain the release of claims or non-disparagement clauses.
 - **US-094** As someone who cares more about change than money, I want to know I can demand policy changes, an admission of wrongdoing, or a public apology as conditions of settlement, so the next person doesn't go through what I did.
-  **In progress**: `terms-and-concepts-content/settlement.md`, `process/pretrial.md`, `process/organizing-your-war-room.md`. Gap: no guide to asking for non-money terms, and mixed advice on whether an admission is realistic.
+  **In progress**: `terms-and-concepts-content/settlement.md`, `process/pretrial.md`, `process/organizing-your-war-room.md`, `terms-and-concepts-content/demand-letter.md`. Gap: no guide to asking for non-money terms, and mixed advice on whether an admission is realistic.
 - **US-095** As someone under financial pressure, I want an honest assessment of whether the offer is fair relative to my damages and the cost of continuing, so I'm not exploited but also not leaving money on the table.
-  **In progress**: `process/pretrial.md`, `process/organizing-your-war-room.md`. Gap: no method for weighing an offer.
+  **In progress**: `process/pretrial.md`, `process/organizing-your-war-room.md`, `articles/damages-and-how-to-document-them-in-a-section-1983-case.md`, `terms-and-concepts-content/settlement.md`. Gap: the pieces are scattered; no step-by-step way to compare an offer with damages, odds and the cost of continuing.
 - **US-096** As someone who was offered money with a confidentiality clause, I want to understand what the clause hides, that I can reject it and still negotiate the dollar amount, and which terms to strike, so silence isn't the price of resolution.
   **In progress**: `terms-and-concepts-content/settlement.md`, `process/organizing-your-war-room.md`. Gap: says confidentiality can be negotiated but not how, or which terms to strike.
 
@@ -256,23 +264,25 @@ _These stories start with someone who got hurt by the government and doesn't kno
 - **US-098** As someone who lost, I want to understand my appeal options, deadlines (30 days!), and what "preserving issues" means, so I don't lose my right to challenge the ruling.
   **Complete**: `process/post-trial-and-appeal.md`.
 - **US-099** As someone whose case revealed a pattern of misconduct, I want to know how to share my evidence with the DOJ, advocacy organizations, and journalists, so my case contributes to broader reform.
-  **In progress**: `terms-and-concepts-content/consent-decree.md`, `articles/you-will-probably-lose-you-might-sue-anyway-heres-why-that-still-matters.md`. Gap: names the DOJ and advocacy groups but no press contact, and does not say how to share evidence.
+  **In progress**: `terms-and-concepts-content/consent-decree.md`, `articles/you-will-probably-lose-you-might-sue-anyway-heres-why-that-still-matters.md`, `terms-and-concepts-content/protective-order.md`. Gap: names the DOJ and advocacy groups and points to policeconduct.org; gives no steps for sending evidence to the DOJ, advocacy groups or journalists.
 
 ## Using the Site
 
 - **US-100** As someone who wants to find cases similar to mine, I want to search by claim type (4A arrest, 1A retaliation, excessive force), circuit, and outcome (survived MTD, won at trial), so I find the precedent I need.
   **In progress**: `src/pages/cases/index.astro`. Gap: circuit is a separate page, not a filter, and the closest outcome, "plaintiff won", also covers appeals and reversals.
 - **US-101** As someone who needs a template, I want downloadable, fillable templates for complaints, IFP applications, civil cover sheets, MTD responses, and discovery requests, so I have a starting point that's correctly formatted.
-  **In progress**: `src/pages/downloads/index.astro`, `process/discovery.md`. Gap: no IFP application or civil cover sheet; discovery requests can be copied but not downloaded.
+  **In progress**: `src/pages/downloads/index.astro`, `process/discovery.md`. Gap: no links to the official IFP application and civil cover sheet; discovery requests can be copied but not downloaded.
 - **US-102** As someone who hit a legal word I don't know, I want to look it up in plain language, so I can keep reading.
   **Complete**: `src/pages/terms-and-concepts/index.astro`.
+- **US-129** As someone who knows what I'm looking for, I want to search every article, case, term and guide at once, so I can find it fast.
+  **Complete**: `src/pages/search.astro`.
 
 ## Accessibility and Inclusion
 
 - **US-103** As a person with a visual disability, I want the site to be screen-reader accessible, so I can navigate it independently.
   **Complete**: `src/pages/accessibility.astro`, `docs/accessibility-testing.md`.
 - **US-104** As someone with limited internet access (library, phone data), I want the site to load fast and work on slow connections, so I can use it even without great infrastructure.
-  **Complete**: `docs/seo-audit-2026-09-05.md` (mobile speed test), `src/layouts/Base.astro`.
+  **Complete**: `docs/seo-audit-2026-09-05.md` (mobile speed test from September 5, 2026, before the home page video), `src/layouts/Base.astro`.
 - **US-105** As someone in jail or prison (pre-trial or post-conviction), I want printable versions of the guides, so I can access them even without internet.
   **Not started**. Gap: no print layout; only sample filings download.
 - **US-106** As someone who learns better by listening than reading, I want audio versions of key sections, so I can absorb the material in the way that works for me.
@@ -293,11 +303,14 @@ _These stories start with someone who got hurt by the government and doesn't kno
 
 ## Later — Tools That Need Their Own Proposal
 
-Every proposal for a tool in this section must say what happens to the case facts, documents and posts people submit, including how long they are kept.
+Every proposal for a tool in this section must say what happens to the case facts, documents and posts people submit, including how long they are kept. It must also name the existing services that already do this and say what they do not cover.
+
+The AI stories (US-112 to US-117) describe one possible AI tool, called "the bot" below. They share one proposal.
 
 A tool that generates answers must also tell the user when it does not know something. It helps the user find and apply the law to their facts. It does not generate legal conclusions.
 
 - **US-112** As someone who was arrested, I want to describe what happened in my own words and get feedback on which § 1983 claims fit, so I don't waste years on something that can't work.
+  Today: `articles/how-to-use-ai-in-your-section-1983-case.md` shows how to do this with a general AI tool.
 - **US-113** As someone who drafted a complaint, I want the bot to attack it the way a defense attorney would — flag conclusory statements, QI vulnerabilities, Monell gaps — so I can strengthen it before filing.
   Today: `articles/how-to-use-ai-in-your-section-1983-case.md` shows how to do this with a general AI tool.
 - **US-114** As someone who received an MTD, I want to paste it and have the bot help me understand each argument and suggest responses grounded in real case law, so I'm not guessing at the law.
@@ -305,15 +318,18 @@ A tool that generates answers must also tell the user when it does not know some
 - **US-115** As someone who speaks Spanish/Mandarin/Arabic, I want the bot to communicate in my language while producing output in court-ready English, so language isn't a barrier to justice.
 - **US-116** As someone who just wants to vent, I want the bot to listen, acknowledge what I'm going through, and gently redirect to actionable steps, so I feel heard without wasting time.
 - **US-117** As someone who's been told by ChatGPT that I have a great case (when I might not), I want this bot to be honest with me about weaknesses, not just tell me what I want to hear, so I make real decisions based on real analysis.
+  Today: `articles/how-to-use-ai-in-your-section-1983-case.md` shows how to do this with a general AI tool.
 - **US-118** As someone drafting a filing, with or without AI, I want to upload it and have every citation checked against CourtListener, so I don't file a brief citing a case that doesn't exist.
   Today: `articles/how-to-use-ai-in-your-section-1983-case.md` shows how to check citations by hand. It also promises this tool once funding allows, built on eyecite.
 - **US-119** As someone who found a helpful PACER document but can't afford it, I want to post a request ("prayer for a document") and have someone with RECAP pull it so it's freed to CourtListener, so cost doesn't block my research.
+  Today: `terms-and-concepts-content/pacer.md` explains CourtListener and RECAP.
 - **US-120** As someone suing a department that has been sued before, I want to find those cases, their filings and their outcomes, so I'm building on what came before instead of starting from scratch.
-  Today: policeconduct.org documents and searches § 1983 cases. The proposal must say what it does not cover.
+  Today: policeconduct.org documents and searches § 1983 cases.
 - **US-121** As an attorney who does pro bono § 1983 work, I want to find litigants whose cases have merit but need help, so I can contribute where it matters most.
+  Today: `articles/how-to-sue-the-police-section-1983-guide.md` links to a lawyer referral list.
 - **US-122** As a journalist covering police misconduct, I want pattern evidence across cases and departments, so I can tell stories that drive accountability.
-  Today: the public case library (`src/pages/cases/index.astro`) and policeconduct.org. The proposal must say what they do not cover.
+  Today: the public case library (`src/pages/cases/index.astro`) and policeconduct.org.
 - **US-123** As an advocacy organization, I want aggregate data on § 1983 outcomes by department, circuit, and claim type, so I can target reform efforts where they're needed most.
-  Today: policeconduct.org documents cases by department. The proposal must say what it does not cover.
+  Today: policeconduct.org documents cases by department.
 - **US-124** As a pro se litigant who survived an MTD, I want to submit my filings as a model for others, so my hard work helps the next person.
-  Today: `src/pages/get-involved.astro` invites articles by email.
+  Today: `src/pages/get-involved.astro` invites articles by email, and policeconduct.org documents cases.
