@@ -31,7 +31,8 @@ extra_dns_records = [
     type = "TXT"
     ttl  = 3600
     records = [
-      "v=DKIM1; k=rsa; p=MIGfMA0GCSqGSIb3DQEBAQUAA4GNADCBiQKBgQCYx2I18oUWunYu7aUALsPILhjOWdha1GxexYK+AzqvJUY2P5wm5uquqvdhSmIe2jNkEQnrVAoTMcT0hsyK5z6wzcEdwPqVsJoMtqLkwesOiFjSLGXdy4cErYDC3C0UPy3BPga/T+UN7yQeXZDNf7sOTymJrE5DltynoQk1iIA+6QIDAQAB"
+      # Over the 255-character limit for one TXT string, so it is split at \"\".
+      "v=DKIM1; k=rsa; p=MIIBIjANBgkqhkiG9w0BAQEFAAOCAQ8AMIIBCgKCAQEAq9NE9pB1yu/xH/54RlsjxCmwh2nRQZVdhR4ZojDMecu8E0G6NREVvjx134QmnOL0wt5z7G8by1QNbKXZz9fpjdfhxm065W/ZFvQvXxMzmU4TfwQhZxhjUSH2GW9zer/5VzyotyQxjwTkMXWtb889HRY4zrE6YrZL6xXzGQWxVoobmwXy+Aik8ktnANTrmst9c\"\"WkPCCzm2oj0UnW/6PzCTkQrpo8fFCZrdx47pY4sufGar1loSQxUqLXQco29RdW9y9Wk6JyXMGbqMz7z0y5e0LndOJ2nxMiD9WM3btoWz28jZLgjw2G+Ya2h0gJmDT/Mzjj0PZ4Y1BsAkevROOsINwIDAQAB"
     ]
   }
 ]
