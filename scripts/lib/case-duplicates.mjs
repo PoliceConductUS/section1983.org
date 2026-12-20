@@ -19,25 +19,45 @@ const ABBREVIATIONS = {
 };
 
 const IGNORED_WORDS = new Set(
-  "a al city co corp county department et ex in inc llc lp no of police re rel texas the town v".split(
-    " ",
-  ),
+  "a al co corp et ex in inc llc lp no of re rel state the".split(" "),
 );
 
-const compact = (text) => text.toLowerCase().replace(/[^a-z0-9]/g, "");
+// "Harris" and "Harris County" are different parties.
+const GOVERNMENT_WORDS = ["city", "county", "town"];
 
-/** The volume, reporter, and page ("495 F.3d 191"), or null if unreported. */
+const REPORTERS = [
+  "U\\. ?S\\.",
+  "S\\. ?Ct\\.",
+  "F\\. ?R\\. ?D\\.",
+  "B\\. ?R\\.",
+  "F\\. ?App['’]x",
+  "F\\. ?Supp\\.(?: ?[23]d)?",
+  "F\\. ?(?:[23]d|4th)?",
+  "S\\. ?W\\. ?(?:[23]d)?",
+  "WL",
+].join("|");
+const CITATION = new RegExp(`\\b(\\d+) (${REPORTERS}) ?(\\d+)`);
+
+const DISTRICT_DOCKET =
+  /^(?:(\d+|[a-z]+)[:-])?(\d\d)[ -]+(civ|cv|ca|cr|m)[ .-]+0*(\d+)/;
+const CASE_TYPES = { civ: "cv", ca: "cv" };
+
+const compact = (text) => text.toLowerCase().replace(/[^a-z0-9]/g, "");
+const isSubset = (short, long) => [...short].every((word) => long.has(word));
+
+/** The volume, reporter, and page ("495 f3d 191"), or null if unreported. */
 export function reportedCitation(citation) {
-  const match = citation.match(
-    /\b(\d+) (U\.S\.|S\. ?Ct\.|F\. ?App['’]x|F\. ?Supp\.(?: ?[23]d)?|F\. ?(?:[23]d|4th)?|S\.W\. ?(?:[23]d)?|WL) (\d+)/,
-  );
+  const match = citation.match(CITATION);
   return match ? `${match[1]} ${compact(match[2])} ${match[3]}` : null;
 }
 
-/** The words that identify the parties, with abbreviations spelled out. */
-export function nameWords(title) {
-  const words = title
+/** The words that identify a party, with spelling differences removed. */
+function partyWords(party) {
+  const words = party
+    .normalize("NFD")
+    .replace(/\p{Diacritic}/gu, "")
     .toLowerCase()
+    .replace(/\bu\. ?s\./g, "united states")
     .replace(/['’.]/g, "")
     .split(/[^a-z0-9]+/)
     .map((word) => ABBREVIATIONS[word] ?? word)
@@ -45,20 +65,65 @@ export function nameWords(title) {
   return new Set(words);
 }
 
-function sameName(a, b) {
-  const [short, long] = [nameWords(a), nameWords(b)].sort(
-    (x, y) => x.size - y.size,
+function sameParty(a, b) {
+  const [short, long] = [a, b].toSorted((x, y) => x.size - y.size);
+  return (
+    short.size > 0 &&
+    isSubset(short, long) &&
+    GOVERNMENT_WORDS.every((word) => a.has(word) === b.has(word))
   );
-  return short.size > 1 && [...short].every((word) => long.has(word));
+}
+
+function sameName(titleA, titleB) {
+  const [a, b] = [titleA, titleB].map((title) =>
+    title.split(/ vs?\.? /i).map(partyWords),
+  );
+  return (
+    a.length === b.length &&
+    a.every((party, index) => sameParty(party, b[index]))
+  );
+}
+
+/** Each docket number on the page. Ignores the judge's initials and padding. */
+function dockets(docketNumber) {
+  return docketNumber
+    .toLowerCase()
+    .replace(/\bnos?\. ?/g, "")
+    .split(/[,;&]| and /)
+    .map((part) => part.trim())
+    .filter((part) => /\d/.test(part))
+    .map((part) => {
+      const match = part.match(DISTRICT_DOCKET);
+      if (!match) return { number: compact(part) };
+      const [, division, year, type, number] = match;
+      return {
+        division,
+        number: `${year}-${CASE_TYPES[type] ?? type}-${number}`,
+      };
+    });
+}
+
+// One division can be written as a number or as letters: "3:" and "EP-" are
+// both El Paso. Only two numbers, or two sets of letters, can conflict.
+function divisionsConflict(a, b) {
+  if (!a || !b || a === b) return false;
+  return /\d/.test(a) === /\d/.test(b);
 }
 
 function sameDocket(a, b) {
   // Supreme Court docket numbers repeat from one term to the next.
-  return (
-    a.court === b.court &&
-    a.court !== "U.S. Supreme Court" &&
-    compact(a.docketNumber) === compact(b.docketNumber)
+  if (a.court !== b.court || a.court === "U.S. Supreme Court") return false;
+  return dockets(a.docketNumber).some((x) =>
+    dockets(b.docketNumber).some(
+      (y) =>
+        x.number === y.number && !divisionsConflict(x.division, y.division),
+    ),
   );
+}
+
+function sameCitation(a, b) {
+  const citation = reportedCitation(a.citation);
+  return citation !== null && citation === reportedCitation(b.citation);
 }
 
 /**
@@ -67,23 +132,19 @@ function sameDocket(a, b) {
  * @returns {string[]} one message for each pair that looks like the same ruling
  */
 export function findDuplicateCases(cases, separateRulings = []) {
-  const allowed = new Set(
-    separateRulings.map((pair) => pair.toSorted().join()),
-  );
-  const found = [];
-  cases.forEach((a, index) => {
-    for (const b of cases.slice(index + 1)) {
-      if (allowed.has([a.id, b.id].toSorted().join())) continue;
-      const citation = reportedCitation(a.citation);
+  const pairKey = (pair) => pair.toSorted().join();
+  const allowed = new Set(separateRulings.map(pairKey));
+  return cases.flatMap((a, index) =>
+    cases.slice(index + 1).flatMap((b) => {
+      if (allowed.has(pairKey([a.id, b.id]))) return [];
       const reasons = [
-        citation && citation === reportedCitation(b.citation) && "citation",
+        sameCitation(a, b) && "citation",
         sameDocket(a, b) && "docket number",
         sameName(a.title, b.title) && "case name",
       ].filter(Boolean);
-      if (reasons.length) {
-        found.push(`${a.id} and ${b.id}: same ${reasons.join(", ")}`);
-      }
-    }
-  });
-  return found;
+      return reasons.length
+        ? [`${a.id} and ${b.id}: same ${reasons.join(", ")}`]
+        : [];
+    }),
+  );
 }
