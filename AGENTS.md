@@ -24,6 +24,11 @@ For article changes, do a brief explicit review for:
 - second-person and training-oriented voice
 - `Check Your Understanding` questions that do not match the article's learning objectives
 
+## User Stories
+
+- `USER-STORIES.md` states each need, its status and its gap. When a change meets or narrows a need, update that story's status, paths and gap in the same pull request.
+- `requirements.md` holds background for open stories. Before editing a published page, check its "Fix Now" list. Delete an entry when its fix ships.
+
 ## Goal
 
 The goal is not just to make the repo pass lint. The goal is to make sure new content:

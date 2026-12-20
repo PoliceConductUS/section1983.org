@@ -191,7 +191,7 @@ _These stories start with someone who got hurt by the government and doesn't kno
   **Complete**: `articles/sample-response-to-a-motion-to-dismiss-in-a-section-1983-case.md`, `articles/monell-finding-evidence-before-discovery.md`.
 - **US-065** As someone whose MTD response is due soon under my court's rules, I want a template and checklist — not a law review article — so I can produce something the court can work with under deadline pressure.\
   **Complete**: `articles/sample-response-to-a-motion-to-dismiss-in-a-section-1983-case.md`, `articles/how-to-review-your-own-section-1983-filing-before-you-file.md`.
-- **US-066** As someone who suspects the city filed a template MTD (the same brief they use in every case), I want to know how to identify template reuse and use it against them, so their laziness becomes evidence of a pattern.\
+- **US-066** As someone who suspects the city filed a template MTD (the same brief they use in every case), I want to spot the reuse, show the judge where the motion ignores my facts, and use the earlier lawsuits as leads, so I answer the motion they filed and find prior incidents the city knew about.\
   **Not started**. Gap: nothing on spotting a reused defense brief.
 - **US-067** As someone who received a magistrate judge's report and recommendation (R&R) for dismissal, I want to understand that I have 14 days to file specific objections and that failing to object means the recommendation becomes the ruling, so I don't lose by default.\
   **Complete**: `process/report-and-recommendation.md`.

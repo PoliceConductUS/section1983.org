@@ -29,7 +29,7 @@ The system is rigged. You are suing the government. The government writes the ru
 
 - **Write for people in crisis.** They're scared, angry, overwhelmed. Short sentences. Clear structure. No legalese without explanation.
 - **Be honest about the odds.** Don't sell false hope. Do give real tools.
-- **Judge-liftable content.** Every legal statement on this site should be accurate enough that a judge could rely on it.
+- **Say what the site is.** No practicing attorney or person with legal training has reviewed this content. Check every rule at its source anyway, link the source, and tell readers to read it themselves. Never call a page verified.
 - **Earned trust.** Cite everything. Link to sources. Show your work.
 - **No unexplained legal terms.** On first use, link a term to `/terms-and-concepts/{slug}/` and a case to `/cases/{slug}/`. Explain a term in the sentence when no page exists yet.
 - **Free and open.** No paywalls and no sign-ups for core content. The code and content can be forked.
@@ -168,7 +168,7 @@ Explain why the second version works better. The goal is to carry the meaning ov
 
 ## Motions and Discovery
 
-**US-066: the reused motion.** Show how to find the same office's earlier motions on CourtListener and compare them. A generic motion often misses the reader's facts, so answer it with the complaint's paragraphs. Reusing a brief does not prove a city policy or custom by itself. The earlier lawsuits behind those motions can also point to earlier, similar incidents, which can be pleaded as notice to the city if they happened before the reader's own and the city knew of them. Adding them after filing takes an amended complaint.
+**US-066: the reused motion.** Present a reused brief as something to look for, and as a lead. Show how to find the same office's earlier motions on CourtListener and compare them. A generic motion often misses the reader's facts, so answer it with the complaint's paragraphs. Reusing a brief does not prove a city policy or custom by itself. The earlier lawsuits behind those motions can also point to earlier, similar incidents, which can be pleaded as notice to the city if they happened before the reader's own and the city knew of them. Adding them after filing takes an amended complaint.
 
 **US-077: a large production.** Give a method: keep an untouched copy, log every Bates range, sort by request, search by name and time, and list what is missing.
 

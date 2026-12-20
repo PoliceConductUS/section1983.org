@@ -1,8 +1,8 @@
 # Case Audit Instructions
 
-**Project**: `/Users/dalelotts/dev/PoliceConduct-org/section1983.org/`
+**Project**: the root of this repository
 **Cases directory**: `cases/` (at project root)
-**Authority files**: `/Users/dalelotts/Library/CloudStorage/GoogleDrive-dale@dalelotts.com/My Drive/3-25-CV-03329-S-BN/sources/authorities/verified/cases/{slug}/authority.md`
+**Authority files**: `$AUTHORITIES_DIR/cases/{slug}/authority.md`, where `AUTHORITIES_DIR` is your local folder of verified opinions
 
 ## For each case:
 
