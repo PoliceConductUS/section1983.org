@@ -8,7 +8,8 @@ Each note below says what a page must cover to close an open story. Find the sto
 
 - **Finished work is not described here.** The published pages and the code are the record. `src/content.config.ts` defines the fields for articles, cases, terms and process pages.
 - **Check every rule at its source.** Read the rule, statute or opinion before it goes on a page. A case named in an article needs a page in the case library.
-- **Designs live elsewhere.** New site behavior gets an OpenSpec change, which holds its alternatives, risks and acceptance criteria.
+- **Designs live elsewhere.** A story that adds a route, a data field, a player or a page control gets an OpenSpec change, which holds its alternatives, risks and acceptance criteria. The known ones are US-005, US-100, US-105, US-106, US-107 and US-129, and the state rules in US-035, US-053 and US-127.
+- **State rules share one design.** Each entry needs the rule, its source and the date it was checked. Start with Texas. One OpenSpec change decides where the entries are stored and shown, so three stories do not build three systems. Each story stays open until every state has an entry.
 
 ## Purpose
 
@@ -18,7 +19,7 @@ A free, static website that helps pro se litigants navigate 42 U.S.C. § 1983 ci
 
 The system is rigged. You are suing the government. The government writes the rules, the laws, and funds the judges. The deck is stacked against you from day one. Know this going in.
 
-- If you lose, the court can order you to pay the defendants' court costs, even when your case was reasonable and your filing fee was waived. If your case is found **frivolous**, they may also seek attorney's fees. Having little money makes a judgment harder to collect, but it can last for years.
+- If you lose, the court can order you to pay the defendants' court costs, even when your case was reasonable and your filing fee was waived. If the court finds your case **frivolous, unreasonable or without foundation**, they may also seek attorney's fees. Having little money makes a judgment harder to collect, but it can last for years.
 - You have a constitutional right to access the courts.
 - § 1983 exists because the government violates people's rights. You're not the anomaly.
 - If your facts are real, your complaint is thorough, and you prepare for what's coming, you can survive.
@@ -37,11 +38,11 @@ The system is rigged. You are suing the government. The government writes the ru
 
 **US-003: language.** Pair what people say with what a court needs to read, in both directions. The court version states facts and leaves out the legal label:
 
-| What someone says                        | What the filing says                                                                                                                      |
-| ---------------------------------------- | ----------------------------------------------------------------------------------------------------------------------------------------- |
-| "The cop grabbed me up for no reason."   | "Officer Doe grabbed Plaintiff's arm and handcuffed him. Plaintiff was standing on the sidewalk. He was not blocking or touching anyone." |
-| "They arrested me because I complained." | "Plaintiff said, 'I am going to file a complaint.' Within 30 seconds, Officer Doe handcuffed him and said, 'We'll see about that.'"       |
-| "They lied in the report."               | "The report states Plaintiff 'lunged at the officer.' The body camera video shows Plaintiff standing still with both hands visible."      |
+| What someone says                        | What the filing says                                                                                                                 |
+| ---------------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------ |
+| "They roughed me up."                    | "Plaintiff was handcuffed and lying face down. Officer Doe kicked him twice in the ribs."                                            |
+| "They arrested me because I complained." | "Plaintiff said, 'I am going to file a complaint.' Within 30 seconds, Officer Doe handcuffed him and said, 'We'll see about that.'"  |
+| "They lied in the report."               | "The report states Plaintiff 'lunged at the officer.' The body camera video shows Plaintiff standing still with both hands visible." |
 
 Explain why the second version works better. The goal is to carry the meaning over, not to correct anyone. Annotate sample filings so readers learn the pattern instead of copying words. For English learners, use common words and short sentences, and explain idioms.
 
@@ -49,15 +50,15 @@ Explain why the second version works better. The goal is to carry the meaning ov
 
 **US-005: start here.** Ask 5 to 10 questions, such as what happened, when, whether charges are pending, and whether a suit is filed. Send the reader to the few pages that fit. Put the deadline question first.
 
-**US-010: recording and retaliation by circuit.** For each circuit the published pages leave out, answer two questions from its own opinions. Is there a clearly established right to record police, and from what date? What proof does a retaliation claim need when probable cause existed, after _Nieves v. Bartlett_ and _Gonzalez v. Trevino_?
+**US-010: recording and retaliation by circuit.** Answer two questions from each circuit's own opinions. For the 2nd, 4th, 6th, 8th and D.C. Circuits: is there a clearly established right to record police, and from what date? For every circuit except the Fifth: what proof does a retaliatory arrest claim need when probable cause existed, after _Nieves v. Bartlett_ and _Gonzalez v. Trevino_?
 
 **US-055: the reader's circuit.** Let readers start from their state, which the state deadline pages already support. Add a short "how this circuit rules" section to each circuit page, starting with the circuits that have the most cases in the library. Publish a section when its sources are checked, and date it.
 
-**US-012: a death caused by police.** Cover who can sue, how the estate is set up, and the difference between a survival claim for what the person suffered and a wrongful death claim for what the family lost. State law usually controls both. Cover the circuits' disagreement over a family member's own due process claim.
+**US-012: a death caused by police.** Cover who can sue, how the estate is set up, and the difference between a survival claim for what the person suffered and a wrongful death claim for what the family lost. State law usually controls both. Cover the circuits' disagreement over a family member's own due process claim. Say early that a person without a lawyer can usually bring only their own claims. Courts often require a lawyer for an estate with other beneficiaries or creditors, and for a child's claims. Give the rule by circuit, starting with the Fifth, and tell the reader to settle this before the deadline to sue.
 
-**US-018: prisoners.** Give one path in order: write down the grievance deadline and the deadline to sue, finish every step of the grievance process, choose the claim, then file and apply to pay the fee in installments. Say whether the deadline to sue pauses during the grievance process. Explain screening, and the limit on emotional injury claims with its exceptions for physical injury and sexual acts. The three-strikes rule applies to people who are prisoners when they file. These rules also cover people in jail awaiting trial.
+**US-018: prisoners.** Give one path in order: write down the grievance deadline and the deadline to sue, finish every step of the grievance process, choose the claim, then file and apply to pay the fee in installments. Say whether the deadline to sue pauses during the grievance process. Explain screening, and the limit on emotional injury claims with its exceptions for physical injury and sexual acts. The three-strikes rule applies to people who are prisoners when they file. These rules also cover people in jail awaiting trial. Add the sexual act exception to `terms-and-concepts-content/plra.md` in the same change.
 
-**US-136: unequal treatment.** Explain that the reader must show a discriminatory purpose as well as an unequal result. Cover the proof that helps: statements, comparisons with people treated differently, stop and arrest data, and departures from policy.
+**US-136: unequal treatment.** Explain that an unequal result alone is usually not enough. The reader must show a discriminatory purpose, unless the policy or order openly treats people differently by race or another protected trait. Cover the proof that helps: statements, comparisons with people treated differently, stop and arrest data, and departures from policy.
 
 ## Finding Help and Free Records
 
@@ -69,14 +70,14 @@ Explain why the second version works better. The goal is to carry the meaning ov
 
 **US-033: a criminal case at the same time.**
 
-- The deadline to sue can keep running while charges are pending. A reader near the deadline files on time and asks the court to pause the civil case.
+- The deadline to sue can keep running while charges are pending. Link the state deadline pages, which list the claims that keep running and the advice to file on time and ask for a pause.
 - Anything the reader says about the incident can be used in the criminal case. That includes the complaint, sworn or not, declarations, discovery answers and a deposition. Outside the lawsuit, it includes an internal affairs interview and a written complaint to the department.
 - A reader can refuse to answer under the Fifth Amendment in a civil case, but the court may let the jury draw a conclusion from it.
 - Decisions in the criminal case belong with the criminal lawyer.
 
-**US-035: officer records.** Add each state's officer licensing agency to the state data in `src/lib/sol-data.ts`, starting with TCOLE in Texas. Say which agencies publish discipline and which need a records request. Cover moves between departments.
+**US-035: officer records.** Give each state's officer licensing agency, such as TCOLE in Texas. Say which agencies publish discipline and which need a records request. Cover moves between departments.
 
-**US-130: a win in criminal court.** The law of the state whose court ruled decides what the ruling settles, so start with Texas. Cover the main limit: officers and the city usually were not parties to the prosecution, and courts disagree on whether the ruling binds them. Warn that a suppression motion the reader lost can be used against the reader. Explain what still helps: the transcript, the order, and the officer's sworn testimony. A dropped charge does not show that probable cause was missing. Correct `terms-and-concepts-content/collateral-estoppel.md` in the same change.
+**US-130: a win in criminal court.** The law of the state whose court ruled decides what the ruling settles, so start with Texas. Federal law decides for a federal criminal case. Cover the main limit: officers and the city usually were not parties to the prosecution, and courts disagree on whether the ruling binds them. Warn that a suppression motion the reader lost can be used against the reader. Explain what still helps: the transcript, the order, and the officer's sworn testimony. A dropped charge does not show that probable cause was missing. Correct `terms-and-concepts-content/collateral-estoppel.md` in the same change.
 
 **US-134: social media.**
 
@@ -91,15 +92,15 @@ Explain why the second version works better. The goal is to carry the meaning ov
 **US-043: what to plead and what to save.**
 
 - **Plead every fact each claim needs.** The judge decides a motion to dismiss on the complaint. New facts in a response usually do not count. Plead every similar incident that supports a claim against the city, with its date, the conduct, and how the city knew.
-- **Save strategy.** Keep deposition plans, weak points, extra cases and answers to expected defenses in private notes. Qualified immunity is the exception: the complaint states the clearly established right, the lead case and the comparison of facts for each officer.
+- **Save strategy.** Keep deposition plans, weak points, extra cases and legal argument in private notes. Facts that answer an expected defense go in the complaint: why there was no probable cause, the objective evidence for the _Nieves_ exception, and the facts that make a late-looking claim timely. In the Fifth Circuit, the complaint also states the clearly established right, the lead case and the comparison of facts for each officer. Check what other circuits require.
 - **Watch the video first.** If the complaint relies on a recording, the judge may watch it at the motion to dismiss.
 - **Disclose on time.** Saving an argument never means hiding evidence that discovery rules require the reader to produce.
 
 **US-044: the Fifth Circuit.** Qualified immunity pleading is already published, so link it. Write the city half: a written policy, a custom, one decision by a final policymaker, and a failure to train, supervise or discipline. Say how much detail Fifth Circuit courts have accepted and rejected for each, with a real complaint as the example.
 
-**US-046: what a court can order.** Cover money, a declaration, and an order to act or stop. An order about the future needs a real and immediate threat that the harm will happen again to the reader. Check what a declaration needs on the same point. Apologies and admissions come from settlement.
+**US-046: what a court can order.** Cover money, a declaration, and an order to act or stop. An order about the future needs a real and immediate threat that the harm will happen again to the reader. Check what a declaration needs on the same point, and correct `terms-and-concepts-content/declaratory-judgment.md` if it disagrees. Apologies and admissions come from settlement.
 
-**US-127: state claims.** Many states require written notice to the government within months. The deadline can be far shorter than the deadline to sue, and missing it can end the state claim in federal court too. These notice rules do not apply to the § 1983 claim. Add each state's statute, deadline and recipient to the state data, starting with Texas. For Texas, cover shorter city charter deadlines, the bar on most intentional tort claims, and how suing the city can end the state claim against the officer.
+**US-127: state claims.** Many states require written notice to the government within months. The deadline can be far shorter than the deadline to sue, and missing it can end the state claim in federal court too. These notice rules do not apply to the § 1983 claim. Give each state's statute, deadline and recipient. For Texas, cover shorter city charter deadlines, the bar on most intentional tort claims, and how suing the city can end the state claim against the officer.
 
 ## Filing and Service
 
@@ -107,7 +108,7 @@ Explain why the second version works better. The goal is to carry the meaning ov
 
 **US-052: local rules.** Link each district's official rules page and date the link. Send readers to the published worksheet to record page limits, fonts, margins, deadlines and the judge's standing orders. Do not copy the rules themselves, because a stale deadline can cost a reader the case.
 
-**US-053: serving a city.** Federal Rule 4(j)(2) allows service on the city's chief executive officer or by the method state law allows. Add each state's method and officials to the state data, starting with Texas. Tell the reader how to confirm the person's name with the city. Serving the city does not serve an individual officer. The reader still tracks the 90 days when the Marshal serves.
+**US-053: serving a city.** Federal Rule 4(j)(2) allows service on the city's chief executive officer or by the method state law allows. Give each state's method and officials. Tell the reader how to confirm the person's name with the city. Serving the city does not serve an individual officer. The reader still tracks the 90 days when the Marshal serves. Correct `process/service.md` and `terms-and-concepts-content/service-of-process.md` in the same change.
 
 ## Motions and Discovery
 
@@ -117,29 +118,29 @@ Explain why the second version works better. The goal is to carry the meaning ov
 
 **US-128: experts.** Explain what an expert adds and when a case needs one. Cover Rule 26(a)(2): which experts must write a report, what a treating doctor's disclosure needs, and the default dates when the court sets none. Cover cost. An expert's pay cannot depend on the result.
 
-**US-132: answering the defense's requests.** Responses are due in 30 days unless the court or an agreement changes it, and a request for admission not answered on time is treated as admitted. Answer every part that is relevant, proportional and not privileged, even when the answer hurts. Object to the rest with a specific reason. For documents, say whether anything is being withheld because of the objection. Interrogatory answers are signed under oath. Cover medical records, phones and social media. Say what to do after a missed deadline.
+**US-132: answering the defense's requests.** Responses are due 30 days after service unless the court or an agreement changes it. Document requests delivered before the Rule 26(f) conference are due 30 days after that conference. A request for admission not answered on time is treated as admitted. Answer every part that is relevant, proportional and not privileged, even when the answer hurts. Object to the rest with a specific reason. For documents, say whether anything is being withheld because of the objection. Interrogatory answers are signed under oath. Cover medical records, phones and social media. Say what to do after a missed deadline. If charges are pending or possible, the reader talks to the criminal lawyer first. Link the US-033 guidance.
 
-**US-133: sitting for a deposition.** Cover the oath, the court reporter, the usual seven-hour limit, breaks and objections. Practice short, true answers. "I don't know" and "I don't remember" are complete answers when true. Cover reviewing the transcript, which must be requested before the deposition ends.
+**US-133: sitting for a deposition.** Cover the oath, the court reporter, the usual seven-hour limit, breaks and objections. Practice short, true answers. "I don't know" and "I don't remember" are complete answers when true. Cover reviewing the transcript, which must be requested before the deposition ends. If charges are pending or possible, the reader talks to the criminal lawyer first. Link the US-033 guidance.
 
 ## The Other Side
 
 **US-083: repeated extensions.** Agree to a first short request that does not hurt the case. For each later request, ask the reason, then agree, agree in part or oppose. Oppose when it would cost evidence, a hearing or trial date, or time the reader needs. Put every answer in writing with the count and the new date. Many deadlines move only when the court orders it. Give a sample log.
 
-**US-084: the Rule 11 letter.** Under the rule's text, serving the actual motion starts the 21 days, and a letter does not. The Seventh Circuit has sometimes accepted a letter, so check the circuit. The court can also act on its own. Treat any letter as a reason to check each challenged claim now. Fix or withdraw a weak one, and send a short, calm reply.
+**US-084: the Rule 11 letter.** Under the rule's text, serving the actual motion starts the 21 days, and a letter does not. The Seventh Circuit has sometimes accepted a letter, so check the circuit. The court can also act on its own. Treat any letter as a reason to check each challenged claim now. Fix or withdraw a weak one, and send a short, calm reply. Correct "safe-harbor letter" in `terms-and-concepts-content/rule-11.md` in the same change.
 
 **US-086, US-087: letters and calls.** Prefer email, and take part in any call the court or local rules require. After a call, send an email that says what was discussed. On an informal call, make no admissions and agree to nothing on the spot. Evidence the rules require goes through formal disclosure. Give a sample email for each case.
 
 ## In Court
 
-**US-088, US-089, US-090, US-092: hearings.** Cover clothing, arriving early, standing, "Your Honor," waiting for a turn, and what to bring. For argument, give a one-page outline: the ruling wanted, the two best points, and the hardest question with its answer. For cross-examination, practice with a friend who tries to provoke. Say what the room looks like, who sits where, and that the reader belongs there.
+**US-088, US-089, US-090, US-092: hearings.** Cover clothing, arriving early, standing, "Your Honor," waiting for a turn, and what to bring. For argument, give a one-page outline: the ruling wanted, the two best points, and the hardest question with its answer. Say how to find out how much time each side gets, and how to answer a question directly before returning to the outline. For cross-examination, practice with a friend who tries to provoke. Say what the room looks like, who sits where, and that the reader belongs there.
 
-**US-091: a hostile judge.** Keep every request in writing, object on the record, and ask for a ruling. Explain the route for each ruling. A magistrate judge's order or recommendation needs written objections to the district judge within 14 days. Most of a district judge's rulings wait for an appeal after final judgment. Explain why unfair rulings rarely support recusal.
+**US-091: a hostile judge.** Keep every request in writing, object on the record, and ask for a ruling. Explain the route for each ruling. Unless the parties consented to the magistrate judge, an order or recommendation needs specific written objections to the district judge within 14 days of service. If they consented, the route is an appeal to the circuit court, usually within 30 days of final judgment. Most of a district judge's rulings wait for an appeal after final judgment. Explain why unfair rulings rarely support recusal.
 
 ## Settlement
 
-**US-093: the terms.** Explain the release of claims, confidentiality, non-disparagement, fee waivers, who pays, and when. A release of all claims means exactly that. Cover Rule 68 offers, which have a 14-day deadline and can shift later costs.
+**US-093: the terms.** Explain the release of claims and non-disparagement, with sample wording for each. A release of all claims means exactly that. Link `terms-and-concepts-content/settlement.md` for fee waivers, confidentiality and Rule 68 offers.
 
-**US-094: change over money.** Policy changes, training and a statement are all things to ask for. Agreements usually deny fault, so treat an admission as a hard request with a fallback. Cover how a promise gets enforced, including a court-approved agreement.
+**US-094: change over money.** Policy changes, training and a statement are all things to ask for. Agreements usually deny fault, so treat an admission as a hard request with a fallback. Cover how a promise gets enforced, including a court-approved agreement. Correct the advice to refuse no-admission clauses in `process/organizing-your-war-room.md` in the same change.
 
 **US-095: is the offer fair?** Give a worksheet: documented losses, the chance of winning each stage, the cost and time left, and what the reader wants besides money. Pressure alone is no reason to accept. Check the offer's deadline, compare it with the worksheet, then accept, refuse or counter with a number backed by proof.
 
@@ -153,11 +154,9 @@ Explain why the second version works better. The goal is to carry the meaning ov
 
 ## Using the Site
 
-US-005, US-100, US-129 and US-105 change how the site behaves, so each needs an OpenSpec change.
+**US-100, US-129: search.** Search the full text of every page, including state deadline pages and downloads. Add a circuit filter to the case library, and split "plaintiff won" into a trial win, an appeal and a reversal.
 
-**US-100, US-129: search.** Search the full text of every page, including state deadline pages and downloads. Filter cases by claim, circuit and outcome, with separate outcomes for a trial win, an appeal and a reversal.
-
-**US-101: templates.** Link the official court form first. Offer a sample download where no official form exists or where the sample teaches something the form does not, as the sample complaint does. Add the discovery requests.
+**US-101: templates.** Link the official court form first, including the Pro Se 15 and Pro Se 1 complaint forms, the fee waiver application and the civil cover sheet. The filing walkthrough links to the same list. Offer a sample download where no official form exists or where the sample teaches something the form does not, as the sample complaint does. Add the discovery requests.
 
 **US-105: print.** Use a layout that prints in black and white, spells out link addresses, and drops menus and video.
 
@@ -173,7 +172,8 @@ No story covers these in full. Each entry names only what is missing. Add a stor
 - **Work and family.** Missing: time off for hearings, childcare, and an employer who learns of the case.
 - **Court-ready documents.** What to redact is covered. Missing: searchable PDFs, tools that remove text instead of covering it, exhibits, and tables of contents and authorities.
 - **The clerk's office.** Missing: what clerks can answer, how to ask, and where a pro se help desk exists.
-- **Rewriting a dismissed complaint.** The library already collects dismissed cases. Missing: 10 to 20 breakdowns that show how each complaint could have been written.
+- **Costs if you lose.** Missing: the winner's court costs, what they include, and that a fee waiver does not prevent them.
+- **Rewriting a dismissed complaint.** The library already collects dismissed cases. Missing: breakdowns that show how a complaint could have been written. `docs/backlog/pro-se-case-examples.md` tracks examples.
 
 ## Tools That Need a Proposal
 
