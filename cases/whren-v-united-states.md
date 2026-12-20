@@ -28,7 +28,7 @@ Whren v. United States is a unanimous Supreme Court decision. It definitively se
 
 ## The Facts
 
-On the evening of June 10, 1993, plainclothes vice-squad officers patrolled a "high drug area" in an unmarked vehicle. The officers worked for the District of Columbia Metropolitan Police Department. They passed a dark Pathfinder truck with temporary license plates and youthful occupants. The truck waited at a stop sign for an unusually long time—more than 20 seconds. This made the officers suspicious. The driver was looking down into the lap of the passenger.
+On the evening of June 10, 1993, plainclothes vice-squad officers patrolled a "high drug area" in an unmarked vehicle. The officers worked for the District of Columbia Metropolitan Police Department. They passed a dark Pathfinder truck with temporary license plates and youthful occupants. The truck waited at a stop sign for an unusually long time—more than 20 seconds. These details made the officers suspicious. The driver was looking down into the lap of the passenger.
 
 The police car made a U-turn to head back toward the truck. The Pathfinder then turned suddenly without signaling and sped off at an "unreasonable" speed. The officers followed and pulled alongside the truck when it stopped at a red light. Officer Ephraim Soto stepped out and approached the driver's window. Officer Soto immediately saw two large plastic bags of what appeared to be crack cocaine in petitioner Michael Whren's hands. Both Whren and the driver, James Brown, were arrested.
 

@@ -45,11 +45,7 @@ Gentilello kept his tenured professorship. His complaint did not allege that any
 
 The court applied the [_Ashcroft v. Iqbal_](/cases/ashcroft-v-iqbal) pleading standard. It noted that conclusory assertions of a property right are insufficient. A plaintiff must plead specific facts establishing the legal basis for the claimed entitlement. Gentilello said he had letters from the defendants that gave him the right, but he never told either court what the letters said.
 
-The court also upheld the refusal to let him amend. The court gave three reasons:
-
-- The pleading deadline had passed.
-- He kept insisting his complaint was good enough.
-- He never gave the district court a proposed amended complaint or the facts he would add.
+The court also upheld the refusal to let him amend. The pleading deadline had passed, he kept insisting his complaint was good enough, and he never gave the district court a proposed amended complaint or the facts he would add.
 
 ## Why This Case Matters for Your § 1983 Case
 

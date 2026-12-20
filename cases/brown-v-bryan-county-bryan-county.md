@@ -54,7 +54,7 @@ The court asked three questions about the sheriff's decision to put Burns on the
 
 **Did it cause the injury?** Yes. Experts testified that Burns broke basic standards taught in any police training. The jury could find that the lack of training, made worse by the lack of supervision, was the "moving force" behind the injury.
 
-The court explained why the training claim could succeed after the hiring claim had failed. The Supreme Court itself had compared the two. The results of failing to train an officer in a specific skill are far easier to predict than the results of a single hiring decision.
+The court explained why the training claim could succeed after the hiring claim had failed. The Supreme Court itself had compared the two. It had said that the results of failing to train an officer in a specific skill are far easier to predict than the results of a single hiring decision.
 
 **Damages.** The court restored the jury's awards of $36,000 for lost income and $180,000 for lost earning capacity. The trial court had struck those awards without being asked. It left in place the cut of a separate $100,000 award to a nominal $1. The abstract value of a constitutional right cannot support [compensatory damages](/terms-and-concepts/compensatory-damages).
 

@@ -36,7 +36,7 @@ Lewis's family brought a § 1983 action alleging that Smith's conduct during the
 
 The Supreme Court reversed the Ninth Circuit and held that Smith did not violate substantive due process.
 
-**The Fourth Amendment does not apply.** The Court first addressed whether the Fourth Amendment — which governs seizures — applied to the case. It held that the Fourth Amendment covers only intentional seizures, and Smith did not intentionally seize Lewis. The motorcycle crash was not an intentional application of force to stop Lewis's movement. Therefore, the claim had to be analyzed under the Fourteenth Amendment's substantive due process clause.
+**The Fourth Amendment does not apply.** The Court first addressed whether the Fourth Amendment — which governs seizures — applied to the case. It held that the Fourth Amendment covers only intentional seizures, and Smith did not intentionally seize Lewis. The motorcycle crash was not an intentional application of force to terminate Lewis's movement. Therefore, the claim had to be analyzed under the Fourteenth Amendment's substantive due process clause.
 
 **The "shocks the conscience" test governs.** The Court held that an officer's abuse of power violates substantive due process only when it "shocks the conscience." Negligence is never enough. Conduct meant to injure with no legitimate government purpose is the most likely to qualify. Recklessness and deliberate indifference fall in the middle, and whether they are enough depends on the setting.
 

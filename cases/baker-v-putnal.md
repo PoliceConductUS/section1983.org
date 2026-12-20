@@ -64,7 +64,7 @@ Baker's parents and his minor son, through a next friend, sued Putnal, the City,
 
 **The chiefs and the City won.** Chief Freddie Poor and Dale Rogers, who was then a captain, kept qualified immunity on the training and supervision claims. The family's main evidence was an expert affidavit that the court called "more aspersion than evidence." It offered unsupported conclusions and no proof of [deliberate indifference](/terms-and-concepts/deliberate-indifference). The [failure-to-train](/terms-and-concepts/failure-to-train) claim against the City rested on the same affidavit and failed for the same reason.
 
-**Family members had standing.** Some people may recover under Texas's wrongful death statute, including parents and children. When a relative is killed in violation of the Constitution, those people may sue under § 1983 for their own injuries.
+**Family members had standing.** The people who may recover under Texas's wrongful death statute include parents and children. When a relative is killed in violation of the Constitution, those people may sue under § 1983 for their own injuries.
 
 ## Why This Case Matters for Your § 1983 Case
 

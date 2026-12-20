@@ -94,7 +94,7 @@ Second, it established that **a judge's signature on a warrant does not immunize
 
 ## How It Can Be Used Against You
 
-- **"Officers of reasonable competence could disagree"**: The probable cause question may be close, so that reasonable officers could disagree about whether the affidavit was sufficient. In that case, the officer gets immunity. _Malley_ leaves "ample room for mistaken judgments."
+- **"Officers of reasonable competence could disagree"**: Suppose the probable cause question is close: reasonable officers could disagree about whether the affidavit was sufficient. In that case, the officer gets immunity. _Malley_ leaves "ample room for mistaken judgments."
 - **Magistrate's determination as evidence**: The majority said an officer cannot be held liable when the magistrate makes a mistake that a competent magistrate could make. Justice Powell's separate opinion argued that the magistrate's finding should receive "substantial evidentiary weight." Expect the defense to lean on the judge's approval.
 - **Subjective good faith**: The defense may argue that the officer honestly believed the facts in the affidavit. _Malley_ rejected the argument that this is enough. The test is whether a reasonably well-trained officer would have known those facts fell short of probable cause.
 

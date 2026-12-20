@@ -12,7 +12,7 @@ related:
 
 ## What It Is
 
-A First Amendment retaliation claim alleges that a government official took adverse action against you **because** you exercised a constitutionally protected right. The protected rights here are speech, press, petition, assembly, and religion.
+A First Amendment retaliation claim alleges that a government official took adverse action against you **because** you exercised a constitutionally protected right. That right can be speech, press, petition, assembly, or religion.
 
 In the § 1983 context, this usually means you said something and they punished you for it. For example, you criticized police, filed a complaint, recorded an officer, or protested. Then they arrested you, charged you, harassed you, or retaliated through official channels.
 

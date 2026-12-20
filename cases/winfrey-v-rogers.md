@@ -82,7 +82,7 @@ The corrected affidavit would have revealed:
 
 The court concluded that **a reasonable magistrate would not have issued the warrant based on the corrected affidavit**.
 
-The omitted blood and hair results did not count. The August opinion held that they were not "material." The record did not support that any blood but the victim's was at the scene. And a single hair that did not match Megan did not change the analysis.
+The omitted blood and hair results did not count. The August opinion held that they were not "material" because the record did not support that any blood but the victim's was at the scene. A single hair that did not match Megan did not change the analysis.
 
 The court also rejected Johnson's reliance on the **independent intermediary doctrine**. Under that doctrine, if all facts are placed before an independent intermediary like a grand jury, the intermediary's decision breaks the causal chain. But here, the record did not show that the material omitted information was ever presented to either the grand jury or the state trial judge. The doctrine did not apply.
 

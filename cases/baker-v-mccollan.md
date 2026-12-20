@@ -45,7 +45,7 @@ The Supreme Court reversed, in an opinion by Justice Rehnquist joined by five ot
 
 The Court established a foundational principle: **§ 1983 requires a deprivation of a right "secured by the Constitution and laws."** The threshold question is whether the plaintiff's injury amounted to a constitutional violation. An injury alone is not enough. Not every tort committed by a state official rises to the level of a constitutional deprivation.
 
-McCollan was arrested on a facially valid warrant that he did not challenge, so the Court treated the warrant as meeting [Fourth Amendment](/terms-and-concepts/fourth-amendment) requirements. It held that "a detention of three days over a New Year's weekend does not and could not amount to" a deprivation of liberty without due process. The Court left room for a longer detention. It assumed for argument that a detention could violate due process "after the lapse of a certain amount of time." The assumption covered holding someone on a valid warrant despite repeated protests of innocence.
+McCollan was arrested on a facially valid warrant that he did not challenge, so the Court treated the warrant as meeting [Fourth Amendment](/terms-and-concepts/fourth-amendment) requirements. It held that "a detention of three days over a New Year's weekend does not and could not amount to" a deprivation of liberty without due process. The Court left room for a longer detention. It assumed for argument that holding someone on a valid warrant despite repeated protests of innocence could violate due process "after the lapse of a certain amount of time."
 
 The Court further held that a sheriff executing a valid arrest warrant **is not constitutionally required to investigate independently every claim of innocence**. This rule applies whether the claim rests on mistaken identity or on a substantive defense. The official holding the prisoner is likewise not required to perform an error-free investigation. The judge and jury decide claims of innocence.
 
@@ -57,7 +57,7 @@ Justice Stevens, joined by Justices Brennan and Marshall, dissented. He counted 
 
 ## Why This Case Matters for Your § 1983 Case
 
-**§ 1983 covers constitutional violations, not every tort.** You must identify a specific constitutional right that was violated. A wrong committed by a government official does not always create a constitutional claim.
+**§ 1983 is not a general tort statute.** You must identify a specific constitutional right that was violated. A wrong committed by a government official does not always create a constitutional claim.
 
 **A valid warrant helps the defense.** If you leave the warrant unchallenged, the defense will use _Baker_ to say a short detention under it violated no constitutional right. Check whether you have facts to attack the warrant itself.
 

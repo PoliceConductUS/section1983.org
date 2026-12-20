@@ -23,7 +23,7 @@ Jose Gonzalez allegedly owed $448.97 on a Sprint PCS Wireless cell phone bill, t
 
 But a crucial disclaimer was buried on the back of the letter. It used the same font and typeface as the front. It said: "At this point in time, no attorney with this firm has personally reviewed the particular circumstances of your account."
 
-Gonzalez argued that the letter was a false, deceptive, or misleading representation under the FDCPA. It came on law firm letterhead, which created the impression that an attorney was involved in the collection effort. At the same time, the reverse side disclaimed any attorney involvement.
+Gonzalez argued that the letter was a false, deceptive, or misleading representation under the FDCPA. He argued that the law firm letterhead created the impression that an attorney was involved in the collection effort, while the reverse side disclaimed any attorney involvement.
 
 ## What the Court Decided
 

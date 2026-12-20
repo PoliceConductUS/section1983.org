@@ -95,7 +95,7 @@ This is the hardest amendment in a Section 1983 case. You sued "Officer John Doe
 
 The answer turns on [relation back](/terms-and-concepts/relation-back) under Rule 15(c). An amendment that relates back is treated as filed on the original filing date.
 
-For a new defendant, Rule 15(c)(1)(C) has a timing requirement. Within the 90-day service period of [Rule 4(m)](/terms-and-concepts/rule-4m-service-deadline), the new defendant must have:
+For a new defendant, Rule 15(c)(1)(C) requires both of these. Within the 90-day service period of [Rule 4(m)](/terms-and-concepts/rule-4m-service-deadline), the new defendant must have:
 
 - received notice of the suit
 - known or should have known that the suit would have been brought against them but for a mistake about identity

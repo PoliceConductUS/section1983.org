@@ -37,7 +37,7 @@ On November 17, 2000, Ivonne Padilla and her fiancé Rafael Ramirez went to a ni
 
 Mason asked if someone else could drive. When he learned Padilla had also been drinking, Mason decided to test whether she was capable of driving — but didn't explain his purpose. He asked Padilla to exit the vehicle and perform a field sobriety test. Padilla became upset and argumentative because she wasn't the driver and didn't understand why she was being tested. Mason used an "angry, condescending tone" that made her fearful.
 
-Due to Padilla's demeanor, Mason asked whether she had her service weapon. When she hesitated, Mason feared for his safety and decided to conduct a pat-down. By Mason's account, he reached for her elbow to turn her around. Padilla pulled away and brought her arm up toward his head, saying "You will not arrest me." Mason quickly secured her in an arm bar. During the struggle, Mason heard a "pop." Padilla had suffered a spiral oblique fracture of her humerus bone requiring surgery and a metal plate.
+Due to Padilla's demeanor, Mason asked whether she had her service weapon. When she hesitated, Mason feared for his safety and decided to conduct a pat-down. By Mason's account, he reached for her elbow to turn her around. He said Padilla pulled away and brought her arm up toward his head, saying "You will not arrest me." Mason quickly secured her in an arm bar. During the struggle, Mason heard a "pop." Padilla had suffered a spiral oblique fracture of her humerus bone requiring surgery and a metal plate.
 
 Padilla disputed much of this. She said:
 

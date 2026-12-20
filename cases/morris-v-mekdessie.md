@@ -44,7 +44,7 @@ The Fifth Circuit affirmed in an unpublished opinion.
 
 **_Heck_ barred the arrest claims, even though the charges were dismissed.** The court called diversion "essentially a middle ground between conviction and exoneration." It relied on its older decision in _Taylor v. Gregg_, 36 F.3d 453 (5th Cir. 1994), which a later case overruled on other grounds. _Taylor_ said that people who enter diversion "acknowledge responsibility for their actions." It also said that the agreement does not end the case in their favor. The false arrest, unlawful seizure, and [malicious prosecution](/terms-and-concepts/malicious-prosecution) claims were therefore barred.
 
-**_Heck_ did not bar the force claim.** The court explained that "a challenge to the means of arrest does not challenge the validity of the arrest." Morris lost that claim against Mekdessie for a different reason. The court granted [qualified immunity](/terms-and-concepts/qualified-immunity), because Morris resisted. He also could not show that clearly established law made the force unreasonable.
+**_Heck_ did not bar the force claim.** The court explained that "a challenge to the means of arrest does not challenge the validity of the arrest." Morris lost that claim against Mekdessie for a different reason. The court granted [qualified immunity](/terms-and-concepts/qualified-immunity) because Morris resisted and could not show that the force was unreasonable under clearly established law.
 
 **The city claims fell with the rest.** With no underlying violation, the city and its chief could not be liable.
 

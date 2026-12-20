@@ -36,7 +36,7 @@ Vena told Lawrence he would receive a citation in the mail. Lawrence sued Vena a
 
 The Seventh Circuit affirmed. Lawrence lost every claim, even with the facts taken in his favor.
 
-- **Seizure**: Vena seized Lawrence when he grabbed his arm. He had [probable cause](/terms-and-concepts/probable-cause). He could reasonably believe Lawrence was knowingly resisting or obstructing an officer, a Wisconsin misdemeanor, by refusing to show his license. Vena's visible badge, weapon, and hat made it reasonable to think Lawrence knew he was an officer.
+- **Seizure**: Vena seized Lawrence when he grabbed his arm. He had [probable cause](/terms-and-concepts/probable-cause) because he could reasonably believe Lawrence was knowingly resisting or obstructing an officer, a Wisconsin misdemeanor, by refusing to show his license. Vena's visible badge, weapon, and hat made it reasonable to think Lawrence knew he was an officer.
 - **Force**: Applying _Graham v. Connor_, the court held that the force was reasonable. Lawrence had refused to show his license, was "combative and irrationally angry," and was in a moving vehicle near pedestrians and stopped traffic.
 - **Kenosha County**: A letter from the sheriff defending Vena's actions was "simply a response to a citizen's complaint." It did not prove a policy or widespread practice under _Monell v. Department of Social Services_.
 - **State negligence claim**: Wisconsin's governmental immunity statute barred it.

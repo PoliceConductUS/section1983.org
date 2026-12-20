@@ -15,7 +15,7 @@ This guide is about the research workflow. Use it with [Terms and Concepts: Qual
 
 ## What clearly established law really means
 
-Usually, you need precedent from the Supreme Court or your federal circuit. Its facts must be close enough to yours that a reasonable officer would have understood the conduct was unlawful.
+Usually, you need precedent from the Supreme Court or your federal circuit. The precedent's facts must be close enough to yours that a reasonable officer would have understood the conduct was unlawful.
 
 Not morally wrong. Not generally unconstitutional. Unlawful under facts the court will view as materially similar.
 

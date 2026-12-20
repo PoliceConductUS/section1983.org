@@ -59,7 +59,7 @@ All four were charged with disorderly conduct, and some faced more charges. Case
 
 **These claims went forward:**
 
-- **False arrest.** Only Kushneir still had this claim, because the other three had withdrawn theirs. The complaint did not establish [probable cause](/terms-and-concepts/probable-cause). He alleged that the dispersal order was not properly communicated and that he had no chance to obey it. The claim went forward against Officer Maldonado and Chief Esposito.
+- **False arrest.** Only Kushneir still had this claim, because the other three had withdrawn theirs. The complaint did not establish [probable cause](/terms-and-concepts/probable-cause), because he alleged that the dispersal order was not properly communicated and that he had no chance to obey it. The claim went forward against Officer Maldonado and Chief Esposito.
 - **Excessive detention.** Holding someone for less than 48 hours is presumed reasonable. The protesters overcame that at the pleading stage by alleging that police delayed their release to keep them away from another protest that evening.
 - **Right to a fair trial.** The claims that four officers swore to false statements went forward against those officers.
 - **[First Amendment retaliation](/terms-and-concepts/first-amendment-retaliation).** Catlin, Klein, and Kushneir could proceed.
@@ -78,7 +78,7 @@ The court refused to grant [qualified immunity](/terms-and-concepts/qualified-im
 
 - **Explain how the dispersal order was given.** State what police said, whether you could hear it, how much time you had, and what you did. The court looked at whether the order reached the crowd and whether people had an opportunity to comply.
 - **Know how your criminal charge ended.** Case's guilty plea ended his retaliation claim. Kushneir's ACD left his false arrest claim open.
-- **Connect each defendant to each violation.** Catlin alleged a serious use of force but lost the claim. She said only that she "cannot rule out" that Officer Conforti was the one who stepped on her.
+- **Connect each defendant to each violation.** Catlin alleged a serious use of force but lost the claim because she said only that she "cannot rule out" that Officer Conforti was the one who stepped on her.
 - **Plead the details that make cuffing excessive.** Say that you complained, who ignored you, and what injury the cuffs caused.
 - **Use earlier cases to show a pattern.** Past judgments, rulings, and lawsuits about the same police practice helped the claim against the City survive. The court warned that pending lawsuits and settlements alone would not be enough at summary judgment.
 

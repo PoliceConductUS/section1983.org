@@ -28,7 +28,7 @@ Cleveland police officers stopped and arrested William Beck. They knew he had a 
 
 On November 10, 1961, Cleveland police officers spotted William Beck driving his car in the city. One officer knew what Beck looked like from a police picture and knew he had a record for clearing-house (illegal numbers game) violations. The Court noted the record was unclear on whether Beck had been convicted or only arrested.
 
-The officers pulled Beck over and arrested him without a warrant. At the suppression hearing, the only witness was one of the arresting officers. He testified that he had "information" and had "heard reports". But he did not say what the information was, and he would not name its source.
+The officers pulled Beck over and arrested him without a warrant. At the suppression hearing, the only witness was one of the arresting officers. He testified that he had "information" and had "heard reports." But he did not say what the information was, and he would not name its source.
 
 The officers searched Beck's car and found nothing of interest. They took him to a police station, searched him, and found an envelope of clearing-house slips beneath his sock. The trial court refused to suppress the slips, and Beck was convicted of possessing them.
 

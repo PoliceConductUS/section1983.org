@@ -27,7 +27,7 @@ Robert Raisor, an enforcement officer for Kentucky's Department of Alcoholic Bev
 
 Raisor watched Pyles and two other adults carry six glasses of beer to their seats with two German exchange students, then sat behind them. He testified that he saw one of the students, a 17-year-old, sip from a beer-colored glass. She had no identification and tried to move a glass of beer toward Pyles with her foot. Raisor did not see Pyles hand her a beer. The charge was later dismissed.
 
-At trial, the judge rejected Pyles's excessive force claim and dismissed the claims against the other defendants. Pyles did not appeal those rulings. On the arrest claim, the judge ruled for Pyles. Kentucky law allowed this kind of warrantless misdemeanor arrest only when the offense was committed in the officer's presence. A jury awarded her $35,000, and Raisor appealed.
+At trial, the judge rejected Pyles's excessive force claim and dismissed the claims against the other defendants. Pyles did not appeal those rulings. On the arrest claim, the judge ruled for Pyles on the ground that Kentucky law allowed this kind of warrantless misdemeanor arrest only when the offense was committed in the officer's presence. A jury awarded her $35,000, and Raisor appealed.
 
 ## What the Court Decided
 

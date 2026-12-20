@@ -28,7 +28,7 @@ citedBy: []
 
 ## What This Case Is About
 
-Sixteen Jamaican stowaways were discovered aboard a grain barge heading up the Mississippi River. The New Orleans Harbor Police held them. They alleged that the police beat them, forced them to work, and drugged them. The police also hosed them with fire hoses and confined them in a steel shipping container. The Fifth Circuit held that even excludable aliens are entitled to due process protection from gross physical abuse. It rejected the argument that the officers had [qualified immunity](/terms-and-concepts/qualified-immunity) because no court had spelled out that right. But it required the stowaways to plead what each officer did and how badly each person was hurt.
+Sixteen Jamaican stowaways were discovered aboard a grain barge heading up the Mississippi River. The New Orleans Harbor Police held them. They alleged that the police beat them, forced them to work, hosed them with fire hoses, drugged them, and confined them in a steel shipping container. The Fifth Circuit held that even excludable aliens are entitled to due process protection from gross physical abuse. It rejected the argument that the officers had [qualified immunity](/terms-and-concepts/qualified-immunity) because no court had spelled out that right. But it required the stowaways to plead what each officer did and how badly each person was hurt.
 
 ## The Facts
 

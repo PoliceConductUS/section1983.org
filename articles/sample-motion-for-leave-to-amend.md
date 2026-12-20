@@ -148,7 +148,7 @@ Dated: ________________               ______________________________
 
 **If the court or the R&R identified a defect.** Quote the defect the court identified and point to the exact paragraphs in Exhibit A that cure it. This is the single most persuasive paragraph you can write in a motion for leave.
 
-**If a motion to dismiss is pending.** Add a sentence with two alternative requests. The court can deny the pending motion as moot, or allow the defendants to file a new motion directed at the amended pleading.
+**If a motion to dismiss is pending.** Add a sentence that asks the court to deny the pending motion as moot or to allow the defendants to file a new motion directed at the amended pleading.
 
 ## What not to do
 

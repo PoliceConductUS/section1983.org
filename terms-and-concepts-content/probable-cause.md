@@ -11,7 +11,7 @@ related:
 
 ## What It Is
 
-Probable cause exists when the facts and circumstances known to the officer would lead a reasonable person to believe one of two things:
+Probable cause exists when the facts and circumstances known to the officer would lead a reasonable person to believe the following, depending on what the officer does:
 
 - for an arrest: that a crime has been, is being, or is about to be committed
 - for a search: that evidence of a crime will be found in a particular place

@@ -20,7 +20,7 @@ citedBy:
 
 ## What Happened
 
-Edward McDonough was a commissioner of the county board of elections in Rensselaer County, New York. After forged absentee ballots turned up in a 2009 primary election in Troy, Youel Smith was appointed special prosecutor to investigate. McDonough alleged that Smith fabricated evidence against him. The evidence included falsified affidavits, coached witness testimony, and a suspect DNA analysis. Smith allegedly used that evidence to secure a grand jury indictment and to prosecute him through two trials. The first ended in a mistrial. The second ended in acquittal on December 21, 2012.
+Edward McDonough was a commissioner of the county board of elections in Rensselaer County, New York. After forged absentee ballots turned up in a 2009 primary election in Troy, Youel Smith was appointed special prosecutor to investigate. McDonough alleged that Smith fabricated evidence against him. He alleged that the evidence included falsified affidavits, coached witness testimony, and a suspect DNA analysis. Smith allegedly used that evidence to secure a grand jury indictment and to prosecute him through two trials. The first ended in a mistrial. The second ended in acquittal on December 21, 2012.
 
 On December 18, 2015, just under three years after the acquittal, McDonough sued Smith under § 1983. He claimed that the use of fabricated evidence violated his right to due process. New York's limitations period for § 1983 claims is three years.
 

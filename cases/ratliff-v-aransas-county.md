@@ -54,7 +54,7 @@ Texas authorities charged Ratliff with aggravated assault on a police officer, b
 
 The Fifth Circuit affirmed summary judgment for the deputies and dismissal of the county.
 
-**Deadly force was reasonable**: The court relied on its recent decision in _Garza v. Briones_. Officers may use deadly force against an armed suspect, whichever way the gun is pointed, in one situation. The suspect has ignored orders to drop it and shown erratic or aggressive behavior suggesting an imminent threat. The deputies had been told that Ratliff was drunk and had nearly killed someone that night. He cursed at them, dared them to shoot, and ignored five orders to disarm.
+**Deadly force was reasonable**: The court relied on its recent decision in _Garza v. Briones_. Officers may use deadly force against an armed suspect, whichever way the gun is pointed, when the suspect has ignored orders to drop it and has shown erratic or aggressive behavior suggesting an imminent threat. The deputies had been told that Ratliff was drunk and had nearly killed someone that night. He cursed at them, dared them to shoot, and ignored five orders to disarm.
 
 **The disputed fact did not matter**: The court accepted that the direction of the gun was genuinely disputed. It still ruled for the deputies because, under _Garza_, the answer would not change the result.
 
@@ -76,4 +76,4 @@ The Fifth Circuit affirmed summary judgment for the deputies and dismissal of th
 
 ## Key Takeaway
 
-In the Fifth Circuit, an officer can get [qualified immunity](/terms-and-concepts/qualified-immunity) for using [deadly force](/terms-and-concepts/deadly-force) against an armed person. That person ignores repeated orders to drop the weapon and behaves aggressively. The officer can get immunity even when it is disputed whether the gun was ever pointed at anyone.
+In the Fifth Circuit, an officer can get [qualified immunity](/terms-and-concepts/qualified-immunity) for using [deadly force](/terms-and-concepts/deadly-force) against an armed person who ignores repeated orders to drop the weapon and behaves aggressively. That is true even when it is disputed whether the gun was ever pointed at anyone.

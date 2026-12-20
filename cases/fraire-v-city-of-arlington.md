@@ -40,7 +40,7 @@ A plainclothes Arlington officer followed a suspected drunk driver into a reside
 
 ## The Facts
 
-On a Sunday afternoon in 1987, Officer James Lowery was on duty as a warrants officer in plain clothes and an unmarked car. He saw a pickup make an extremely wide turn out of a convenience store parking lot and nearly hit oncoming traffic. Javier Fraire was driving and Jose Rodriguez was his passenger. Each held an open can of beer. Lowery followed for about half a mile, saw the truck swerve between lanes, and radioed for a marked car to stop it.
+On a Sunday afternoon in 1987, Officer James Lowery, a warrants officer, was in plain clothes and an unmarked car. He saw a pickup make an extremely wide turn out of a convenience store parking lot and nearly hit oncoming traffic. Javier Fraire was driving and Jose Rodriguez was his passenger. Each held an open can of beer. Lowery followed for about half a mile, saw the truck swerve between lanes, and radioed for a marked car to stop it.
 
 Fraire turned onto a side street and pulled into the first driveway. Lowery said he walked up, showed his badge, and identified himself as a police officer three times. He said he told Fraire to park and turn off the truck. Rodriguez denied that this conversation took place. Fraire backed out and sped into the neighborhood.
 

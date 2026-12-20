@@ -32,7 +32,7 @@ Stephanie Zavala was arrested for misdemeanor criminal trespass and booked into 
 
 ## The Facts
 
-On September 12, 2017, Zavala was arrested for misdemeanor criminal trespass and booked into the Harris County Jail. She alleged that, while she was in custody, other inmates punched, kicked, and threw her on the floor. Her head struck the concrete. She alleged that two unidentified jailers looked on for several minutes without intervening.
+On September 12, 2017, Zavala was arrested for misdemeanor criminal trespass and booked into the Harris County Jail. She alleged that, while she was in custody, other inmates punched, kicked, and threw her on the floor. She alleged that her head struck the concrete and that two unidentified jailers looked on for several minutes without intervening.
 
 On an earlier occasion, Zavala asked Jailer Harmon for water. Instead of providing water, he placed her in a cell and used a hog-tie restraint, shackling her wrists to her ankles. She alleged he was "annoyed with" her. Zavala filed a complaint with the Harris County Sheriff's Office of the Inspector General. She claimed that when she asked for water, Harmon pointed to the toilet area and told her she could drink from there. The combined toilet-and-sink area was unsanitary, though she did eventually drink from the sink.
 

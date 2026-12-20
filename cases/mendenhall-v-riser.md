@@ -82,11 +82,11 @@ This case illustrates how high the bar is for [false arrest](/terms-and-concepts
 - **Subsequent exoneration is irrelevant**: The Fourth Amendment is "not violated by an arrest based on probable cause, even though the wrong person is arrested." Your acquittal or dismissal of charges does not prove the arrest was unlawful.
 - **Subjective motive doesn't matter**: Even if officers had personal animosity or political motivation, qualified immunity turns on objective reasonableness, not the officer's actual intent.
 - **The totality of circumstances controls**: Courts look at the full picture available to officers at the time of arrest. They do not look at individual pieces of evidence in isolation.
-- **Check the warrant affidavit for a [Franks](/terms-and-concepts/franks-violation) challenge**: The dissent would have let Mendenhall's case continue. The affidavit said witnesses saw him fire. But Cropper admitted that no witness had told him so before the arrest. That argument lost here. Compare your own affidavit line by line with what the witnesses actually told police.
+- **Check the warrant affidavit for a [Franks](/terms-and-concepts/franks-violation) challenge**: The dissent would have let Mendenhall's case continue because the affidavit said witnesses saw him fire. Cropper admitted that no witness had told him so before the arrest. That argument lost here. Compare your own affidavit line by line with what the witnesses actually told police.
 
 ## Key Takeaway
 
-Officers may obtain an arrest warrant based on multiple pieces of circumstantial evidence, such as eyewitness identifications, physical evidence, and suspicious behavior. They will then likely receive [qualified immunity](/terms-and-concepts/qualified-immunity) even if the suspect is ultimately exonerated. To defeat qualified immunity in a false arrest case, you must show one of two things:
+Suppose officers obtain an arrest warrant based on multiple pieces of circumstantial evidence, such as eyewitness identifications, physical evidence, and suspicious behavior. They will then likely receive [qualified immunity](/terms-and-concepts/qualified-immunity) even if the suspect is ultimately exonerated. To defeat qualified immunity in a false arrest case, you must show one of two things:
 
 - No reasonable officer could have believed probable cause existed under the totality of the circumstances.
 - The officers knowingly or recklessly included false information in their warrant application.

@@ -29,7 +29,7 @@ The Supreme Court laid out the test in [Horton v. California, 496 U.S. 128 (1990
 
 ## What "Immediately Apparent" Means
 
-This is where many plain view claims fail. The officer can't pick up an object, open a container, or move things around to figure out what something is. In [Arizona v. Hicks, 480 U.S. 321 (1987)](https://www.courtlistener.com/c/U.S./480/321/), an officer was lawfully inside an apartment responding to a shooting. The officer moved stereo equipment to read serial numbers. Even so, the Supreme Court held that moving the equipment was a "search," not plain view.
+This is where many plain view claims fail. The officer can't pick up an object, open a container, or move things around to figure out what something is. In [Arizona v. Hicks, 480 U.S. 321 (1987)](https://www.courtlistener.com/c/U.S./480/321/), an officer was lawfully inside an apartment responding to a shooting. The officer moved stereo equipment to read serial numbers. The Supreme Court held that moving the equipment was a "search," not plain view, even though the officer was lawfully inside the apartment.
 
 Suppose an officer says they saw drugs "in plain view," but the drugs were actually inside a closed bag or hidden under clothing. Then the doctrine doesn't apply.
 

@@ -49,7 +49,7 @@ The practical lesson is larger than "qualified immunity is unfair." Your case wi
 
 ### Iqbal and Twombly will test your complaint before anyone reads the facts
 
-Your complaint cannot just say "the officer violated my [Fourth Amendment](/terms-and-concepts/fourth-amendment) rights." It has to allege specific facts that, taken as true, give the court a real reason to let the claim go forward. Your factual allegations may be too thin or too conclusory. Then the case may be dismissed at the [motion to dismiss](/terms-and-concepts/motion-to-dismiss) stage, before discovery and before anyone answers for what they did. If you need a concrete model, compare your draft against the [sample Section 1983 complaint for a false arrest case](/articles/sample-section-1983-complaint-for-a-false-arrest-case).
+Your complaint cannot just say "the officer violated my [Fourth Amendment](/terms-and-concepts/fourth-amendment) rights." It has to allege specific facts that, taken as true, give the court a real reason to let the claim go forward. If your factual allegations are too thin or too conclusory, the case may be dismissed at the [motion to dismiss](/terms-and-concepts/motion-to-dismiss) stage, before discovery and before anyone answers for what they did. If you need a concrete model, compare your draft against the [sample Section 1983 complaint for a false arrest case](/articles/sample-section-1983-complaint-for-a-false-arrest-case).
 
 **Here's what failing looks like:**
 

@@ -93,7 +93,7 @@ Run the universal checklist, then exactly one of these.
 - Is every piece of your evidence competent for what you use it for? Personal knowledge, authentication, completeness. Is your declaration limited to what you saw and did? See [How to Write a Declaration](/articles/how-to-write-a-declaration-in-a-section-1983-case).
 - For each attacked element, which evidence creates a genuine dispute of material fact?
 - Both qualified immunity prongs, with record cites and pre-incident authority, for each defendant?
-- Do you lack evidence because discovery was not allowed or not complete? Then did you file a Rule 56(d) declaration? It must say what facts you need, why you cannot present them, and how you would get them.
+- Do you lack evidence because discovery was not allowed or not complete? Then did you file a Rule 56(d) declaration? Does it say what facts you need, why you cannot present them, and how you would get them?
 - Do the fact response, the additional facts, the brief, and the proposed order all ask for the same disposition?
 
 ### Motion for leave to amend

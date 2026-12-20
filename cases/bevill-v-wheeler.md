@@ -37,7 +37,7 @@ _Bevill v. Wheeler_ is the continuation of Terry Bevill's [§ 1983](/terms-and-c
 
 ## The Facts
 
-The underlying facts are the same as in [_Bevill v. Fletcher_](/cases/bevill-v-fletcher). Bevill, a captain with the Quitman Police Department, signed an affidavit supporting a venue transfer in a criminal case. The affidavit stated that the defendant could not get a fair trial. The reason was the close relationships among Judge Jeff Fletcher, District Attorney James Wheeler, and Sheriff Tom Castloo. Wheeler texted the affidavit to Castloo, who forwarded it to a city administrator. Wheeler met with Quitman Mayor David Dobbs. He said the affidavit would hurt his legal career and finances. He also showed Dobbs an old video. Dobbs took the video as an effort to paint Bevill as a dirty cop. Bevill also alleged that Wheeler threatened to stop prosecuting the city's cases. Fletcher did not attend that meeting, but he wrote in his journal that the police department was "about to be terminated as a department."
+The underlying facts are the same as in [_Bevill v. Fletcher_](/cases/bevill-v-fletcher). Bevill, a captain with the Quitman Police Department, signed an affidavit supporting a venue transfer in a criminal case. The affidavit stated that the defendant could not get a fair trial because of the close relationships among Judge Jeff Fletcher, District Attorney James Wheeler, and Sheriff Tom Castloo. Wheeler texted the affidavit to Castloo, who forwarded it to a city administrator. Wheeler met with Quitman Mayor David Dobbs. He said the affidavit would hurt his legal career and finances. He also showed Dobbs an old video. Dobbs took the video as an effort to paint Bevill as a dirty cop. Bevill also alleged that Wheeler threatened to stop prosecuting the city's cases. Fletcher did not attend that meeting, but he wrote in his journal that the police department was "about to be terminated as a department."
 
 Dobbs fired Bevill and confirmed that the affidavit was the reason. Fletcher later issued a warrant for Bevill's arrest for aggravated perjury, and a grand jury declined to indict. Bevill sued under § 1983.
 
@@ -51,7 +51,7 @@ The Fifth Circuit affirmed the denial of summary judgment for all four officials
 
 **On the conspiracy claim**, the district court found a genuine factual dispute over whether the officials agreed to have Bevill fired. The Fifth Circuit held that it lacked jurisdiction at this stage to review that finding.
 
-**On qualified immunity**, the court considered whether the right to be free from retaliatory termination for speech on matters of public concern was clearly established. The court held that it was. Its earlier decision in _Kinney v. Weaver_ gave officials fair warning. Officials could not fire a public employee, or pressure an employer to fire one, for testimony alleging official misconduct in a court case.
+**On qualified immunity**, the court considered whether the right to be free from retaliatory termination for speech on matters of public concern was clearly established. The court held that it was. Its earlier decision in _Kinney v. Weaver_ gave officials fair warning of this rule: officials could not fire a public employee, or pressure an employer to fire one, for testimony alleging official misconduct in a court case.
 
 **On absolute immunity**, the court held that District Attorney Wheeler was not entitled to prosecutorial immunity. The prosecutor has the burden of showing that the challenged conduct is the kind that immunity protects. Threatening to use prosecutorial power to influence a city's employment decision fell outside that protection.
 
@@ -67,7 +67,7 @@ The Fifth Circuit affirmed the denial of summary judgment for all four officials
 
 ## Key Takeaway
 
-_Bevill v. Wheeler_ demonstrates that First Amendment retaliation claims based on conspiracies among public officials can survive repeated qualified immunity challenges. Such claims can survive when the plaintiff establishes that:
+_Bevill v. Wheeler_ demonstrates that First Amendment retaliation claims based on conspiracies among public officials can survive repeated qualified immunity challenges. Such claims can survive when the plaintiff establishes all three of these points:
 
 - the speech addressed a matter of public concern
 - the officials coordinated retaliatory action

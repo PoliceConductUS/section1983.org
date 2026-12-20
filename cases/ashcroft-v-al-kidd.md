@@ -43,7 +43,7 @@ After the September 11th terrorist attacks, Abdullah al-Kidd was arrested at an 
 
 ## The Facts
 
-Al-Kidd alleged that Attorney General Ashcroft adopted a policy in the wake of September 11, 2001. The policy authorized federal officials to use the federal material-witness statute, 18 U.S.C. § 3144, to preventively detain certain individuals. These were individuals the government suspected of terrorist ties but lacked probable cause to arrest for criminal conduct.
+Al-Kidd alleged that Attorney General Ashcroft adopted a policy in the wake of September 11, 2001. He alleged that the policy authorized federal officials to use the federal material-witness statute, 18 U.S.C. § 3144, to preventively detain individuals the government suspected of terrorist ties but lacked probable cause to arrest for criminal conduct.
 
 Al-Kidd, a native-born U.S. citizen, was arrested in March 2003 pursuant to a material-witness warrant. Federal officials told a Magistrate Judge that al-Kidd had information crucial to al-Hussayen's prosecution. They said this information would be lost if al-Kidd boarded his flight to Saudi Arabia. The majority treated the warrant as valid because al-Kidd's argument against Ashcroft assumed its validity. Three concurring Justices questioned that premise, noting allegations that the affidavit omitted and misstated important facts.
 

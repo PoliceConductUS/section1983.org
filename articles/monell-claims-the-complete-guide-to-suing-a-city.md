@@ -69,7 +69,7 @@ A final policymaker approved a subordinate's act and the basis for it. This is t
 
 ### 5. Failure to train
 
-This path has four parts:
+You must show all four of these:
 
 - The city's training was deficient in a specific way.
 - The city was on notice of the deficiency.

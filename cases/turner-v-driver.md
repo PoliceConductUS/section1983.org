@@ -63,7 +63,7 @@ Judge Clement dissented on the unlawful arrest ruling. Judge Clement also called
 
 ## What It Means in Practice
 
-_Turner v. Driver_ is the foundational Fifth Circuit case for the right to record police. Use it to argue that officers in Texas, Louisiana, and Mississippi have been on notice since February 2017. Since then, they have known that people may record police in public, subject to reasonable restrictions.
+_Turner v. Driver_ is the foundational Fifth Circuit case for the right to record police. Use it to argue that officers in Texas, Louisiana, and Mississippi have been on notice since February 2017 that people may record police in public, subject to reasonable restrictions.
 
 The case also reinforces that police cannot arrest someone solely for refusing to provide identification when the person has not been lawfully arrested. This is a powerful Fourth Amendment holding for anyone detained while exercising First Amendment rights.
 

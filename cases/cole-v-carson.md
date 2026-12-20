@@ -69,9 +69,9 @@ On the fabrication-of-evidence claims, the court split its ruling:
 
 ## What It Means in Practice
 
-_Cole v. Carson_ is one of the Fifth Circuit's most important excessive force decisions. _Mullenix_ raised the bar for clearly established law. Even after _Mullenix_, officers violate clearly established law when they shoot without warning, they have time to warn, and the suspect poses no immediate threat. The "obvious case" doctrine from _Garner_ still has teeth.
+_Cole v. Carson_ is one of the Fifth Circuit's most important excessive force decisions. _Mullenix_ raised the bar for clearly established law. Even after _Mullenix_, officers violate clearly established law when they shoot without warning even though they had time to warn and the suspect posed no immediate threat. The "obvious case" doctrine from _Garner_ still has teeth.
 
-The case is equally significant for its fabrication-of-evidence holding. Some officers concoct false narratives to justify a shooting, then use those lies to bring criminal charges against the victim. Those officers can face Fourteenth Amendment liability.
+The case is equally significant for its fabrication-of-evidence holding. Officers can face Fourteenth Amendment liability if they concoct false narratives to justify a shooting and then use those lies to bring criminal charges against the victim.
 
 ## How You Can Use It
 
@@ -85,6 +85,6 @@ The case is equally significant for its fabrication-of-evidence holding. Some of
 
 - **Disputed facts**: The officers in _Cole_ had a dramatically different version of events. If the facts in your case aren't disputed — if video or other evidence supports the officers' account — _Cole_'s holding won't help. The case turned on the existence of genuine factual disputes that precluded summary judgment.
 - **Mullenix specificity**: Defendants will argue that _Cole_ is limited to its extreme facts — a suicidal teenager, facing away, shot without warning. If your facts differ significantly, they'll argue the law wasn't clearly established for _your_ scenario.
-- **Facts before the shooting**: Seven judges dissented. Judge Duncan, joined by four others, argued that undisputed pre-encounter facts supported immunity. Ryan was armed and distraught. He had refused police orders to drop his gun. He had threatened to shoot anyone who came near him. The majority answered that only what Hunter and Cassidy knew when they fired counts, and that what they knew was disputed.
+- **Facts before the shooting**: Seven judges dissented. Judge Duncan, joined by four others, argued that undisputed pre-encounter facts supported immunity. The dissent pointed to these facts: Ryan was armed and distraught, had refused police orders to drop his gun, and had threatened to shoot anyone who came near him. The majority answered that only what Hunter and Cassidy knew when they fired counts, and that what they knew was disputed.
 
 **How to counter**: Focus on what the officers knew _at the moment they fired_, not what they learned later or what other officers knew. Cite _White v. Pauly_, 137 S. Ct. 548, 550 (2017): "the Court considers only the facts that were knowable to the defendant officers." If the officers' post-hoc story contradicts physical evidence, emphasize the evolving narrative as evidence of fabrication.

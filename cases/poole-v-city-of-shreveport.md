@@ -68,7 +68,7 @@ A patrol car camera recorded most of these events. Poole sued under [§ 1983](/t
 
 **The City and former chief won too.** Poole claimed that the City and former Chief Mike VanSant failed to adopt a policy against using public office for private gain. The court found no evidence of [deliberate indifference](/terms-and-concepts/deliberate-indifference). Poole identified no other incident involving excessive force.
 
-**The partial dissent.** Judge Elrod agreed with the result on every claim except the one against Creighton. She read the same video differently. In her reading, Creighton twisted Poole's arm until he screamed that it was breaking. Only then did an officer command Poole to give up his arm. She would have let a jury decide.
+**The partial dissent.** Judge Elrod agreed with the result on every claim except the one against Creighton. She read the same video differently. In her reading, Creighton twisted Poole's arm until he screamed that it was breaking, and only then did an officer command Poole to give up his arm. She would have let a jury decide.
 
 ## Why This Case Matters for Your § 1983 Case
 

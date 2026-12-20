@@ -53,7 +53,7 @@ _Atwater_ is devastating for § 1983 plaintiffs challenging arrests. Suppose an 
 
 This creates enormous power for officers to make pretextual arrests. Under [_Whren v. United States_](/cases/whren-v-united-states) (1996), an officer's hidden motive does not undo a traffic stop supported by probable cause. Together, the two cases let an officer use a minor offense as a pretext for an arrest made for another purpose.
 
-The one safety valve is for unusual arrests. The Court noted that some arrests are "conducted in an extraordinary manner, unusually harmful to [the person's] privacy or even physical interests." Courts give those arrests individual review. The question turns on how the arrest was carried out. The Court's examples were deadly force, unannounced or warrantless entry into a home, and physical penetration of the body. But Atwater's arrest — despite being humiliating — did not meet that bar.
+The one safety valve: the Court noted that if an arrest is "conducted in an extraordinary manner, unusually harmful to [the person's] privacy or even physical interests," courts give it individual review. The question turns on how the arrest was carried out. The Court's examples were deadly force, unannounced or warrantless entry into a home, and physical penetration of the body. But Atwater's arrest — despite being humiliating — did not meet that bar.
 
 ## How You Can Use It
 

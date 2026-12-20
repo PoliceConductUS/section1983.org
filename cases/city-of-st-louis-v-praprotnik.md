@@ -44,7 +44,7 @@ The plurality set out these principles for identifying municipal policymakers un
 
 1. **State law controls**: Identifying officials with "final policymaking authority" is a question of state and local law, not a question of fact for the jury. Federal courts must look to state statutes, city charters, and local ordinances to determine who has the authority to set policy.
 
-2. **"Final" means truly final**: A subordinate's discretionary decisions may be constrained by higher-level policies. Or those decisions may be subject to review by authorized policymakers. In either case, the reviewers — not the subordinate — have final authority. Simply "going along" with a subordinate's decisions does not constitute delegation.
+2. **"Final" means truly final**: Sometimes a subordinate's discretionary decisions are constrained by higher-level policies. Sometimes those decisions are subject to review by authorized policymakers. In either case, the reviewers — not the subordinate — have final authority. Simply "going along" with a subordinate's decisions does not constitute delegation.
 
 3. **Acquiescence ≠ delegation**: The mere failure to investigate the basis of a subordinate's decisions does not amount to delegating policymaking authority. This is especially true when the subordinate's wrongful conduct stems from a "retaliatory motive or other unstated rationale."
 

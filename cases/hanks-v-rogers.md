@@ -79,7 +79,7 @@ _Hanks_ is one of the strongest Fifth Circuit cases for plaintiffs in [excessive
 
 ## Key Takeaway
 
-An officer violates [clearly established law](/terms-and-concepts/clearly-established-law) by physically taking down a person who:
+An officer violates [clearly established law](/terms-and-concepts/clearly-established-law) by physically taking down a person when all of these are true. The person:
 
 - is passively resisting
 - poses no immediate threat

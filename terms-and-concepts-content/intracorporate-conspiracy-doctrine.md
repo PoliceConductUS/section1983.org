@@ -41,7 +41,7 @@ If defendants raise the intracorporate conspiracy doctrine, you have several arg
 
 **2. Officers acted outside their scope.** Suppose the conduct itself was unauthorized, meaning the department didn't sanction falsifying reports, planting evidence, or using excessive force. Then the officers weren't acting within the scope of employment when they conspired. Illegal acts aren't part of anyone's job description.
 
-**3. Mixed actors.** Your conspiracy may involve anyone outside the department, such as officers from a different agency, private individuals, or prosecutors acting outside their role. Then the doctrine doesn't apply because the conspirators aren't all part of the same entity.
+**3. Mixed actors.** Suppose your conspiracy involves anyone outside the department, such as officers from a different agency, private individuals, or prosecutors acting outside their role. Then the doctrine doesn't apply because the conspirators aren't all part of the same entity.
 
 **4. Challenge the doctrine itself.** Argue that applying it to civil rights conspiracies defeats the purpose of §§ 1983 and 1985. These statutes were specifically designed to address coordinated government misconduct. Letting a police department shield its officers from conspiracy liability by saying "they're all one entity" undermines the statutes' core function.
 

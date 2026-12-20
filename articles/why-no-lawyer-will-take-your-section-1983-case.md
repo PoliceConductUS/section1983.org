@@ -108,7 +108,7 @@ Cities know this. Their lawyers often focus on minimizing your damages and then 
 - **Novel facts** — the officer's conduct doesn't match existing case law closely enough, which means qualified immunity is likely
 - **Small municipality with no insurance** — even if you win, you can't collect
 - **Primarily emotional harm, humiliation, or loss of dignity** — real harm, but hard to quantify in a way that moves juries
-- **Credibility problems the defense can exploit** — prior criminal history, inconsistent statements, or anything else the defense can use. The defense wants to make the trial about _you_ instead of the officer.
+- **Credibility problems the defense can exploit** — prior criminal history, inconsistent statements, or anything else the defense can use to make the trial about _you_ instead of the officer
 
 These facts do not necessarily mean your rights were not violated. They mean the system often does not offer a workable remedy for lower-damages violations.
 
@@ -120,7 +120,7 @@ The government writes the rules. If more lower-damages constitutional cases rout
 
 The practical result is ugly. Constitutional violations often bring very few real consequences. That holds as long as the case does not involve serious physical injury, death, or unusually strong facts. A [wrongful arrest](/terms-and-concepts/false-arrest) that lasts a few hours? An illegal search that turns up nothing? Retaliation for [filming](/terms-and-concepts/right-to-record-police) that does not leave bruises? Those violations are real. They happen often. And they often do not make it through the system.
 
-Cases with low damages often do not make it through the system. They are expensive to litigate, and the legal rules make them hard to win, even when the harm is real. [How Minor Arrests Escape Section 1983](/articles/how-minor-arrests-escape-section-1983) shows how that protects the same kind of arrest over and over.
+Cases with low damages often do not make it through the system because they are expensive to litigate and the legal rules make them hard to win, even when the harm is real. [How Minor Arrests Escape Section 1983](/articles/how-minor-arrests-escape-section-1983) shows how that protects the same kind of arrest over and over.
 
 ## What to do when no lawyer will take your § 1983 case
 
@@ -128,7 +128,7 @@ Cases with low damages often do not make it through the system. They are expensi
 
 The lawyer who said no may believe you. They may even think the officers acted badly. But they still may not be able to justify working for free for years on a case that may never pay.
 
-You need to understand that reality if you are deciding what to do next. Your choices are to keep looking for a lawyer, go pro se, or change your strategy.
+You need to understand that reality if you are deciding what to do next. The choices include: keep looking for a lawyer, go pro se, or change your strategy.
 
 ### Your options
 

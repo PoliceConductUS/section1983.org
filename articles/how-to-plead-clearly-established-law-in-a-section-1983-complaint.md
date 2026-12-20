@@ -68,7 +68,7 @@ Three paragraphs. Every sentence does a job.
 
 ## One lead case per right
 
-Pick the single best binding case for each distinct right and lead with it. Add a second case only if it does a separate job. For example, the second case establishes a different element or answers a distinction the defense is sure to draw.
+Pick the single best binding case for each distinct right and lead with it. Add a second case only if it does a separate job, such as establishing a different element or answering a distinction the defense is sure to draw.
 
 A string of six citations in the complaint does not make the right more clearly established. It signals that you could not find one case that fits.
 
@@ -82,11 +82,11 @@ Save the full case stack, the later history, and the discussion of competing aut
 - the Fifth Circuit's published opinions
 - in some cases, a robust consensus of other circuits
 
-A district court opinion or an unpublished Fifth Circuit decision does not clearly establish anything. You may cite one to show how a rule has been applied. If you do, say what it is, and do not present it as the source of the right.
+A district court opinion or an unpublished Fifth Circuit decision does not clearly establish anything. You may cite one to show how a rule has been applied, but only if you say what it is and do not present it as the source of the right.
 
 **Using a case decided after the incident.** The question is what the officer had fair warning of on the day. A case decided a month later is irrelevant to prong two, however helpful it is on prong one.
 
-**Stating the right too generally.** "The Fourth Amendment prohibits unreasonable seizures" is true and useless. The Supreme Court has said repeatedly that the right must be defined at the level of the specific conduct. The Fifth Circuit enforces that rule strictly. Sometimes you cannot find a case with materially similar facts. Then say so honestly. Argue the narrow exception for conduct so obviously unconstitutional that no prior case is needed. See [_Taylor v. Riojas_](/cases/taylor-v-riojas) and [_Hope v. Pelzer_](/cases/hope-v-pelzer). That exception is real but rarely successful. Do not rely on it if a factually similar case exists.
+**Stating the right too generally.** "The Fourth Amendment prohibits unreasonable seizures" is true and useless. The Supreme Court has said repeatedly that the right must be defined at the level of the specific conduct. The Fifth Circuit enforces that rule strictly. Sometimes you cannot find a case with materially similar facts. Then say so honestly and argue the narrow exception for conduct so obviously unconstitutional that no prior case is needed. See [_Taylor v. Riojas_](/cases/taylor-v-riojas) and [_Hope v. Pelzer_](/cases/hope-v-pelzer). That exception is real but rarely successful. Do not rely on it if a factually similar case exists.
 
 ## Explain differences instead of hiding them
 

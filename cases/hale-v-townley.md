@@ -60,7 +60,7 @@ The officers disputed his account. They said they reasonably perceived that Hale
 
 **Excessive force: the claims continued.** The court dismissed the appeals of Fox, Stroud, and Fant from the denial of [qualified immunity](/terms-and-concepts/qualified-immunity). The two sides disputed whether Hale resisted or threatened anyone and how much force was used. The court could not review those factual disputes in an early immunity appeal.
 
-The court also reinstated the excessive force claims against Officers Larry Townley and Scaife. Evidence identified them as taking part in the March 15 raid and using excessive force. It affirmed the dismissal of Officer Lewis.
+The court also reinstated the excessive force claims against Officers Larry Townley and Scaife, because evidence identified them as taking part in the March 15 raid and using excessive force. It affirmed the dismissal of Officer Lewis.
 
 **Bystander liability: officers can be liable for standing by.** An officer who is present and does not take reasonable measures to protect a suspect from another officer's excessive force may be liable under § 1983. Working for a different agency did not automatically protect Fant. The evidence raised a fact question about whether he had a reasonable opportunity to realize the force was excessive and stop it.
 

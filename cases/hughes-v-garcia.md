@@ -35,13 +35,13 @@ citedBy: []
 
 ## What This Case Is About
 
-This [§ 1983](/terms-and-concepts/section-1983) case is about police officers who arrested the wrong man. Austin Thompson Hughes, a former police officer driving for Uber, called 911 to report a dangerously drunk driver on I-610 in Houston. After the drunk driver crashed, Hughes made a lawful citizen's arrest. When officers arrived, they let the drunk driver go and instead arrested Hughes for felony impersonation of a police officer. The only basis was the drunk driver's rambling, self-contradictory, intoxicated statement. The Fifth Circuit affirmed the denial of [qualified immunity](/terms-and-concepts/qualified-immunity), because Hughes's complaint alleged a clearly established [Franks](/terms-and-concepts/franks-violation) violation.
+This [§ 1983](/terms-and-concepts/section-1983) case is about police officers who arrested the wrong man. Austin Thompson Hughes, a former police officer driving for Uber, called 911 to report a dangerously drunk driver on I-610 in Houston. After the drunk driver crashed, Hughes made a lawful citizen's arrest. When officers arrived, they let the drunk driver go and instead arrested Hughes for felony impersonation of a police officer. The arrest was based on the drunk driver's rambling, self-contradictory, intoxicated statement. The Fifth Circuit affirmed the denial of [qualified immunity](/terms-and-concepts/qualified-immunity), because Hughes's complaint alleged a clearly established [Franks](/terms-and-concepts/franks-violation) violation.
 
 ## The Facts
 
 The case was decided on a motion to dismiss, so the court accepted these facts from Hughes's complaint as true.
 
-At approximately 2:37 a.m. on March 23, 2019, Hughes was driving for Uber. He saw a white GMC Sierra swerving erratically, hitting barriers on both sides of I-610. Hughes dialed 911 and followed with his flashers on, his passengers audibly confirming his observations. After the truck crashed, Hughes approached and found the driver "obviously intoxicated." He took the driver's keys and license. The driver tried to stumble into oncoming traffic, so Hughes restrained him with handcuffs from his former law enforcement career. At no point did Hughes identify himself as a current police officer.
+At approximately 2:37 a.m. on March 23, 2019, Hughes was driving for Uber. He saw a white GMC Sierra swerving erratically, hitting barriers on both sides of I-610. Hughes dialed 911 and followed with his flashers on, his passengers audibly confirming his observations. After the truck crashed, Hughes approached and found the driver "obviously intoxicated." He took the driver's keys and license. After the driver tried to stumble into oncoming traffic, Hughes restrained him with handcuffs from his former law enforcement career. At no point did Hughes identify himself as a current police officer.
 
 When Officers Garcia and Few arrived 17 minutes later, they re-handcuffed the drunk driver and took statements. The drunk driver told a "crazy" story (the officers' own lawyer's word). In that story, he:
 

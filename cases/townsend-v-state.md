@@ -29,7 +29,7 @@ Townsend v. State is a Texas state criminal appeal involving a DWI conviction. I
 
 ## The Facts
 
-The stop happened in the early morning hours of September 7, 1989. Houston Police Officer Miles Scott observed Townsend's car traveling westbound in the 8300 block of Westheimer in Houston. Officer Scott testified about what he saw. The car weaved from the center lane to the left lane, and then across traffic to the far right lane. Based on this observed weaving, Officer Scott stopped the vehicle.
+The stop happened in the early morning hours of September 7, 1989. Houston Police Officer Miles Scott observed Townsend's car traveling westbound in the 8300 block of Westheimer in Houston. Officer Scott testified that he saw the car weave from the center lane to the left lane and then across traffic to the far right lane. Based on this observed weaving, Officer Scott stopped the vehicle.
 
 Upon approaching the car, the officer noticed that the driver smelled strongly of alcohol and had red, glassy eyes. The driver failed four field sobriety tests. Officer Scott arrested Townsend for suspicion of driving while intoxicated and transported him to the Westside Police Station. There he was given an intoxilyzer test. It registered a .20 blood-alcohol concentration. He was also given a videotape skills test. After the trial court refused to suppress the evidence, he pleaded no contest and appealed that ruling.
 

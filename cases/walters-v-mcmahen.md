@@ -54,7 +54,7 @@ Neither applied. The plaintiffs alleged that management directed the hiring prac
 
 **Exceptions exist but are narrow.** The doctrine may not apply if an officer's acts were unauthorized or the officer had a personal stake "wholly separable" from the employer's interests. Hoping for a raise or bonus because the employer does well was not enough here.
 
-**Conspiracy claims require specific factual allegations.** Beyond the intracorporate doctrine, conspiracy claims under § 1983 require you to allege specific facts showing an agreement between defendants. It is not enough to show that they were present or acted in similar ways. Parallel conduct is not enough.
+**Conspiracy claims require specific factual allegations.** Beyond the intracorporate doctrine, conspiracy claims under § 1983 require you to allege specific facts showing an agreement between defendants. It is not enough to allege that they were present or acted in similar ways. Parallel conduct is not enough.
 
 **Plausibility matters for conspiracy claims.** The court rejected the plaintiffs' attenuated theory of harm. That shows conspiracy claims must be grounded in plausible factual allegations, not speculative chains of causation.
 

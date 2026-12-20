@@ -50,7 +50,7 @@ The court found no constitutional violation, so the family lost at the first ste
 
 **Discovery: denied.** The family asked for limited discovery to look for evidence that might contradict the officers. The court upheld the denial. A plaintiff must first assert facts that, if true, would overcome immunity.
 
-**[Failure to train](/terms-and-concepts/failure-to-train): the county won.** The complaint said only that "[i]f Dallas County failed to train" its personnel, it acted with [deliberate indifference](/terms-and-concepts/deliberate-indifference). The court held that this never actually alleged a lack of training. The family also conceded that they alleged no pattern of similar violations. The narrow single-incident exception did not apply. The complaint itself said the county's General Orders covered safe restraint and people under the influence of drugs.
+**[Failure to train](/terms-and-concepts/failure-to-train): the county won.** The complaint said only that "[i]f Dallas County failed to train" its personnel, it acted with [deliberate indifference](/terms-and-concepts/deliberate-indifference). The court held that this never actually alleged a lack of training. The family also conceded that they alleged no pattern of similar violations. The narrow single-incident exception did not apply because the complaint itself said the county's General Orders covered safe restraint and people under the influence of drugs.
 
 **A second chance to amend: denied.** The family had already amended once and did not explain how they would fix the complaint.
 

@@ -56,7 +56,7 @@ So your job is to look for the exceptions before you name that defendant. The ma
 
 Judges have **absolute immunity** for acts done in their role as judges. It does not matter if the judge was biased, wrong, or even corrupt. If they were doing judge work, like ruling on motions, issuing orders, or running your case, the court will usually dismiss the claim under § 1983.
 
-That rule comes from _[Pierson v. Ray](/cases/pierson-v-ray)_, 386 U.S. 547 (1967). In real life, it means that part of your case ends even if you say the ruling was malicious or wildly wrong. The only condition is that the judge was acting within the court's general power.
+That rule comes from _[Pierson v. Ray](/cases/pierson-v-ray)_, 386 U.S. 547 (1967). In real life, it means that part of your case ends even if you say the ruling was malicious or wildly wrong. That holds as long as the judge was acting within the court's general power.
 
 **What does "clear absence of all jurisdiction" mean?** Almost nothing defeats it. A traffic court judge sentencing someone to death would be acting without jurisdiction. A family court judge issuing a criminal warrant might be. But a judge who makes a terrible, biased ruling within their general jurisdiction? Immune.
 

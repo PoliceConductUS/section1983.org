@@ -47,7 +47,7 @@ The moment-of-threat rule "prevents that sort of attention to context, and thus 
 - the earlier interactions between Barnes and Felix
 - whether the final two seconds would look different when set within a longer timeframe
 
-The Court left one question open. It **did not address** whether or how an officer's own "creation of a dangerous situation" factors into the reasonableness analysis. Jumping onto a moving car is one example of such a situation. That question was not the basis of the petition for certiorari and was left for the lower courts on remand.
+The Court left one question open. It **did not address** whether or how an officer's own "creation of a dangerous situation" factors into the reasonableness analysis. The question covers conduct such as jumping onto a moving car. That question was not the basis of the petition for certiorari and was left for the lower courts on remand.
 
 Justice Kavanaugh filed a concurrence, joined by Justices Thomas, Alito, and Barrett. He wrote about the dangers officers face in traffic stops, especially when a driver pulls away. The defense will cite his concurrence to argue that flight raises the risk to the officer and the public.
 

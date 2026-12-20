@@ -61,7 +61,7 @@ Ramirez was charged with disorderly conduct. The charge was later dismissed.
 **Excessive force: no qualified immunity.** Applying the [_Graham_ factors](/terms-and-concepts/graham-factors) to Ramirez's version, the court held:
 
 - **Severity of the crime:** this factor weighed slightly against Martinez, because the only resistance Ramirez admitted was pulling his arm away.
-- **Immediate threat:** a reasonable officer could not have seen a threat in Ramirez questioning why officers were at his business. Nor could the officer have seen a threat in Ramirez lying handcuffed on the ground. Pulling his arm away, without more, was not enough.
+- **Immediate threat:** a reasonable officer could not have seen a threat in Ramirez questioning why officers were at his business. Nor could a reasonable officer have seen a threat in Ramirez lying handcuffed on the ground. Pulling his arm away, without more, was not enough.
 - **Resistance:** on Ramirez's account, the arm pull was his only resistance.
 
 The law was [clearly established](/terms-and-concepts/clearly-established-law) even without an earlier case on the same taser facts. The court relied on _Bush v. Strain_, where an officer slammed a handcuffed, subdued woman's face into a vehicle. It also quoted _Newman v. Guedry_: "Lawfulness of force, however, does not depend on the precise instrument used to apply it." A jury had to decide what happened.

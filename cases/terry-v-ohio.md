@@ -46,7 +46,7 @@ Terry and Chilton were charged with carrying concealed weapons. Terry moved to s
 
 ## What the Court Decided
 
-Chief Justice Warren wrote the 8-1 decision. The Supreme Court held that the Fourth Amendment lets a police officer conduct a limited pat-down search for weapons, even without probable cause for arrest. This is allowed when the officer can point to "specific and articulable facts" that reasonably lead him to conclude two things:
+Chief Justice Warren wrote the 8-1 decision. The Supreme Court held that the Fourth Amendment lets a police officer conduct a limited pat-down search for weapons, even without probable cause for arrest. This is allowed when the officer can point to "specific and articulable facts" that reasonably lead him to conclude both of these things:
 
 - criminal activity "may be afoot"
 - the person may be "armed and presently dangerous"

@@ -29,7 +29,7 @@ On Thanksgiving evening 1998, 12-year-old Tony Gonzales was at a friend's home. 
 
 Deputy Westbrook, who weighed about 270 pounds, caught up with the 87-pound boy. What happened next is sharply disputed. Tony and his parents said the boy was on the ground. They said Westbrook then intentionally fell on him and struck him on the head with a flashlight. Westbrook and the county denied this. They said Westbrook simply tackled Tony to arrest the fleeing suspect. Tony's leg was fractured in the encounter.
 
-The family sued Deputy Westbrook individually and Frio County under § 1983. The county moved for summary judgment, arguing that plaintiffs could not show the county's customs and policies were inadequate. The plaintiffs countered that the county's personnel records were in the custody of the FBI. Without those records, they couldn't fully demonstrate a custom or policy of abuse.
+The family sued Deputy Westbrook individually and Frio County under § 1983. The county moved for summary judgment, arguing that plaintiffs could not show the county's customs and policies were inadequate. The plaintiffs countered that the county's personnel records were in the custody of the FBI. They said that without those records, they couldn't fully demonstrate a custom or policy of abuse.
 
 ## What the Court Decided
 
@@ -47,7 +47,7 @@ The individual excessive force claim against Deputy Westbrook remained pending. 
 
 ## Why This Case Matters for Your § 1983 Case
 
-_Gonzales_ illustrates two important points. First, the officer and the suspect differed greatly in size: a 270-pound deputy versus an 87-pound child. That kind of fact makes an [excessive force](/terms-and-concepts/excessive-force) claim compelling against the individual officer. Under [_Graham v. Connor_](/cases/graham-v-connor), the seriousness of the crime and the threat the suspect posed both matter. The court left open whether the force here was excessive.
+_Gonzales_ illustrates two important points. First, the officer and the suspect differed greatly in size: a 270-pound deputy versus an 87-pound child. That kind of fact makes an [excessive force](/terms-and-concepts/excessive-force) claim compelling against the individual officer. Under [_Graham v. Connor_](/cases/graham-v-connor), the seriousness of the crime and the threat the suspect posed both matter. The court did not decide whether the force here was excessive.
 
 But second, even the most sympathetic facts against an individual officer do not automatically translate into [municipal liability](/terms-and-concepts/municipal-liability). Without evidence of deficient policies, a pattern of similar incidents, or deliberate indifference in [training](/terms-and-concepts/failure-to-train) or supervision, the county walks free.
 

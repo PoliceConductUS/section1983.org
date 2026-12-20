@@ -135,7 +135,7 @@ That can support policy, training, notice, and final-policymaker theories at onc
 
 Three cautions when you read policy documents:
 
-- **Adoption is not the same as existence.** A document becomes department policy only when the department adopts it. That includes a model policy from a national association, an accreditation standard, a training slide deck, or a form. Look for the adoption evidence. Examples: a signature, an effective date, a general order number, a reference in the department manual. Without it, plead the document as a comparison point or a training material, not as the policy.
+- **Adoption is not the same as existence.** A model policy from a national association, an accreditation standard, a training slide deck, or a form becomes department policy only when the department adopts it. Look for the adoption evidence. Examples: a signature, an effective date, a general order number, a reference in the department manual. Without it, plead the document as a comparison point or a training material, not as the policy.
 - **Version matters.** Policies are revised. The version in force on the date of your incident is the one that counts. Get the effective date and the revision history, and never apply a later version to an earlier event. If you cannot pin the version, say so rather than guessing.
 - **Classify the source.** An ordinance, a state statute, a collective-bargaining agreement, an accreditation standard, and a department general order are different kinds of documents with different legal effects. Say which one you are quoting.
 

@@ -64,7 +64,7 @@ She had none. The cases she cited involved people who were compliant, subdued, s
 
 **On First Amendment retaliation**, the court held that Batyukova had no evidence that her protected speech caused the shooting. Doege did not fire when she cursed at him or walked toward him. He fired when she reached behind her back.
 
-**On failure to provide medical aid**, the court held that the Fourteenth Amendment required reasonable medical care once Doege shot her. It also held that he knew she faced a serious medical risk. The claim failed for three reasons:
+**On failure to provide medical aid**, the court held that the Fourteenth Amendment required reasonable medical care once Doege shot her. It also held that he knew she faced a serious medical risk. The claim failed because:
 
 - he called for help immediately
 - another deputy attended to her
@@ -82,4 +82,4 @@ She had none. The cases she cited involved people who were compliant, subdued, s
 
 ## Key Takeaway
 
-Doege won the [deadly force](/terms-and-concepts/deadly-force) claim. Batyukova could not point to a case prohibiting deadly force against a person who ignored commands and then reached toward her waistband. Find the closest case with a similar movement and similar commands, and protect your version of the facts by answering discovery on time.
+Doege won the [deadly force](/terms-and-concepts/deadly-force) claim because Batyukova could not point to a case prohibiting deadly force against a person who ignored commands and then reached toward her waistband. Find the closest case with a similar movement and similar commands, and protect your version of the facts by answering discovery on time.

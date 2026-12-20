@@ -23,7 +23,7 @@ Public intoxication is a good example, because the charge can rest almost entire
 
 In Texas, the state has to prove two things. You were in a public place, and you were intoxicated "to the degree that the person may endanger the person or another." [Tex. Penal Code § 49.02](https://texas.public.law/statutes/tex._penal_code_section_49.02). The statute requires no breath test, blood test, or field sobriety test.
 
-For an adult 21 or older, the usual maximum is a [$500 fine](https://texas.public.law/statutes/tex._penal_code_section_12.23) plus court costs. You can still be handcuffed and jailed. The Supreme Court allowed this in [_Atwater v. City of Lago Vista_](/cases/atwater-v-city-of-lago-vista). An officer with [probable cause](/terms-and-concepts/probable-cause) can make a full arrest for an offense punishable only by a fine.
+For an adult 21 or older, the usual maximum is a [$500 fine](https://texas.public.law/statutes/tex._penal_code_section_12.23) plus court costs. You can still be handcuffed and jailed. In [_Atwater v. City of Lago Vista_](/cases/atwater-v-city-of-lago-vista), the Supreme Court held that an officer with [probable cause](/terms-and-concepts/probable-cause) can make a full arrest for an offense punishable only by a fine.
 
 So a small charge can mean a night in jail on little more than the officer's word. Disorderly conduct and failure to identify can rest mostly on the officer's word too. So can resisting arrest, which carries jail time.
 
@@ -47,7 +47,7 @@ The Fifth Circuit is the federal appeals court for Texas, Louisiana, and Mississ
 
 ### Who benefits from the deal
 
-The [Institute for Justice](https://ij.org/issues/project-on-immunity-and-accountability/the-heck-bar/) warns that officials can stop a civil rights lawsuit before anyone files it. They do this when they pressure the victim to plead guilty. It also reports that courts used the rule against people who were never convicted.
+The [Institute for Justice](https://ij.org/issues/project-on-immunity-and-accountability/the-heck-bar/) warns that officials can stop a civil rights lawsuit before anyone files it. This happens when the victim is pressured to plead guilty. It also reports that courts used the rule against people who were never convicted.
 
 A [2025 report to a United Nations expert panel](https://kennedyhumanrights.org/report/submission-to-the-international-independent-expert-mechanism-to-advance-racial-justice-and-equality-in-law-enforcement-emler-on-barriers-to-accountability-for-police-brutality/) goes further. It comes from Robert F. Kennedy Human Rights, the ACLU, the ACLU of Louisiana, and the Juror Project. It says the rule "incentivizes police officers to charge people with crimes" to avoid accountability for misconduct.
 

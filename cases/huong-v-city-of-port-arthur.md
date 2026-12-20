@@ -43,7 +43,7 @@ The family sued the City of Port Arthur. They alleged that the shooting constitu
 
 The court granted summary judgment for the city on all claims. On the [excessive force](/terms-and-concepts/excessive-force) claim, the court applied [_Graham v. Connor_](/cases/graham-v-connor)'s objective reasonableness standard. Truong had been armed with a knife for over two hours and repeatedly refused commands to disarm. In the final moments, he held both a knife and hot grease in front of an officer who was backed up against a door. The officer had warned Truong multiple times not to approach. Under [_Tennessee v. Garner_](/cases/tennessee-v-garner), when an officer has probable cause to believe a suspect poses a threat of serious physical harm, deadly force is not constitutionally unreasonable.
 
-On [failure to train](/terms-and-concepts/failure-to-train), the court applied [_City of Canton v. Harris_](/cases/city-of-canton-v-harris). That case requires a plaintiff to show that:
+On [failure to train](/terms-and-concepts/failure-to-train), the court applied [_City of Canton v. Harris_](/cases/city-of-canton-v-harris). That case requires a plaintiff to show all three of these:
 
 - training procedures were inadequate
 - the city was [deliberately indifferent](/terms-and-concepts/deliberate-indifference) in adopting the policy
@@ -59,7 +59,7 @@ The family's state law claims failed too. The court held that the Texas Tort Cla
 
 _Huong_ is relevant to cases involving police use of [deadly force](/terms-and-concepts/deadly-force) against mentally ill individuals. The case shows that even when officers are dealing with someone in a mental health crisis, the [_Graham_](/cases/graham-v-connor) objective reasonableness standard applies. This court focused on the moment Leger fired. Since [_Barnes v. Felix_](/cases/barnes-v-felix), courts must consider the whole encounter, including what led up to the shot. So the two hours before a shooting like this one now matter more.
 
-For [failure-to-train](/terms-and-concepts/failure-to-train) claims, the case reinforces that you must show the training deficiency existed at the time of the incident and directly caused the violation. An officer requested more training after the incident, and the department refused to pay for it. That did not prove that the earlier training was inadequate. The court also relied on a Fifth Circuit case. It said that a city defeats an inadequate-training claim by showing that it met the state's training standards. Expect the defense to lead with the officer's training certificates.
+For [failure-to-train](/terms-and-concepts/failure-to-train) claims, the case reinforces that you must show the training deficiency existed at the time of the incident and directly caused the violation. An officer requested more training after the incident, and the department refused to pay for it. That did not prove that the earlier training was inadequate. Relying on a Fifth Circuit case, the court also said that a city defeats an inadequate-training claim by showing that it met the state's training standards. Expect the defense to lead with the officer's training certificates.
 
 ## Key Takeaway
 

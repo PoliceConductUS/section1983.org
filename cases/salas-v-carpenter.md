@@ -47,11 +47,7 @@ The Fifth Circuit reversed the district court's denial of Carpenter's motions to
 
 **Training and equipment.** The Constitution did not require Carpenter to train or equip his department for SWAT or hostage negotiation work.
 
-**Qualified immunity.** As a second ground, the court held that Carpenter was immune even if a right had been violated. The court gave three reasons:
-
-- The law on state-created danger and gross negligence was unsettled in August 1989.
-- The plaintiffs had no admissible evidence of deliberate indifference.
-- A reasonable official would not have known that relying on sheriff's personnel was unlawful.
+**Qualified immunity.** As a second ground, the court held that Carpenter was immune even if a right had been violated. The law on state-created danger and gross negligence was unsettled in August 1989. The plaintiffs had no admissible evidence of deliberate indifference. A reasonable official would not have known that relying on sheriff's personnel was unlawful.
 
 The court added: "We do not say that this crisis was properly handled or that Sheriff Carpenter made no mistakes." Tarrant County remained a defendant in the district court.
 
@@ -72,4 +68,4 @@ This is a high bar that failed rescue efforts generally do not meet.
 
 ## Key Takeaway
 
-Police rescue operations can fail without violating the Constitution. Law enforcement officers make tactical decisions during a crisis, and some of those decisions prove tragically wrong. Qualified immunity generally protects those judgments. The exception is conduct that shocks the conscience or violates a clearly established constitutional right. The Due Process Clause limits government power. It does not require the government to protect every citizen from every private act of violence.
+Police rescue operations can fail without violating the Constitution. Law enforcement officers make tactical decisions during a crisis. Qualified immunity generally protects those judgments, even decisions that prove tragically wrong. The exception is conduct that shocks the conscience or violates a clearly established constitutional right. The Due Process Clause limits government power. It does not require the government to protect every citizen from every private act of violence.

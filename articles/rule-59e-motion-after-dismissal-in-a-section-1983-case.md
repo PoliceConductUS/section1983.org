@@ -32,7 +32,7 @@ If you are anywhere near day 28 and unsure, file the notice of appeal too. A not
 
 Rule 59(e) has no list of grounds in its text. Courts recognize three: a manifest error of law or fact, newly discovered evidence, and an intervening change in controlling law. In the Fifth Circuit, some motions are treated as Rule 59(e) motions whatever they are called. That covers any motion filed within 28 days of judgment that asks the court to change its ruling.
 
-Rule 59(e) is for those three grounds, not a second chance to argue the motion to dismiss. Repeating your response brief with "the court erred" in front of each paragraph will be denied. Courts say so in almost every order denying one.
+Rule 59(e) is not a second chance to argue the motion to dismiss. Repeating your response brief with "the court erred" in front of each paragraph will be denied. Courts say so in almost every order denying one.
 
 ## The most common real error
 

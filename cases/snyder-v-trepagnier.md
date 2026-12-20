@@ -60,7 +60,7 @@ The Fifth Circuit reversed the city's liability, applying the "rigorous requirem
 
 On **hiring/screening**, Trepagnier's only blemishes were admitting to stealing a jacket and smoking marijuana. Those nonviolent offenses were insufficient to make a shooting the "plainly obvious consequence" of hiring him.
 
-On the **code of silence**, the main evidence was a single prior incident six years earlier and expert testimony about it. There were also assorted policy papers and reports. The court found this insufficient, distinguishing the extreme facts of _Grandstaff v. City of Borger_.
+On the **code of silence**, the main evidence was a single prior incident six years earlier, expert testimony about it, and assorted policy papers and reports. The court found this insufficient, distinguishing the extreme facts of _Grandstaff v. City of Borger_.
 
 On **stress management/failure to train**, expert testimony suggested Trepagnier's hand injuries indicated a quick temper and that an early-warning system might have caught this. But the court found:
 

@@ -30,7 +30,7 @@ A frisk is limited to:
 
 ## When a Stop Becomes an Arrest
 
-Police can exceed the bounds of a Terry stop in these ways:
+Police exceed the bounds of a Terry stop if they do any of these things:
 
 - Detaining you too long
 - Moving you to a new location

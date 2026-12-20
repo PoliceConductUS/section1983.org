@@ -43,9 +43,9 @@ The Fifth Circuit affirmed in part and reversed in part.
 
 On the **excessive force claim**, the court affirmed qualified immunity at the first step. It held that Yorka's use of force did not violate the Fourth Amendment. The court weighed the [Graham v. Connor](/cases/graham-v-connor) factors.
 
-On the **unlawful arrest claim**, the court affirmed immunity. Yorka had probable cause to arrest Traylor for interfering with public duties under Texas Penal Code § 38.15. Uncontested evidence showed that Traylor failed to comply with Yorka's numerous orders to leave.
+On the **unlawful arrest claim**, the court affirmed immunity because Yorka had probable cause to arrest Traylor for interfering with public duties under Texas Penal Code § 38.15. Uncontested evidence showed that Traylor failed to comply with Yorka's numerous orders to leave.
 
-On the **fabrication-of-evidence claim**, the court reversed the district court's denial of qualified immunity and ordered summary judgment for Yorka. Traylor relied only on [_Cole v. Carson_](/cases/cole-v-carson). The court held that _Cole_ did not clearly establish his right. _Cole_ involved officers who had time to confer and a felony charge with serious consequences. Traylor's case involved "a quick and chaotic incident," and his charge was reduced to a misdemeanor the same night.
+On the **fabrication-of-evidence claim**, the court reversed the district court's denial of qualified immunity and ordered summary judgment for Yorka. Traylor relied only on [_Cole v. Carson_](/cases/cole-v-carson). The court held that _Cole_ did not clearly establish his right, because _Cole_ involved officers who had time to confer and a felony charge with serious consequences. Traylor's case involved "a quick and chaotic incident," and his charge was reduced to a misdemeanor the same night.
 
 ## Why This Case Matters for Your § 1983 Case
 

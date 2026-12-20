@@ -54,7 +54,7 @@ This testimonial response should have been suppressed.
 ## Why This Case Matters for Your § 1983 Case
 
 - **Know the booking exception**: Police can ask routine biographical questions (name, address, date of birth) without _Miranda_ warnings. Don't expect suppression of responses to these standard questions.
-- **Content-based questions require warnings**: Some booking questions go beyond basic biographical data. They are designed to test your mental state or elicit an incriminating factual response. If police ask you such a question and you weren't Mirandized, your answer may be suppressible.
+- **Content-based questions require warnings**: Some booking questions go beyond basic biographical data and are designed to test your mental state or elicit an incriminating factual response. If police ask you such a question and you weren't Mirandized, your answer may be suppressible.
 - **Physical characteristics aren't testimonial**: Slurred speech, unsteady gait, bloodshot eyes — these are physical observations that officers can use regardless of _Miranda_. The Fifth Amendment protects testimonial communications, not physical characteristics.
 - **Voluntary statements remain admissible**: Suppose you spontaneously make incriminating statements during sobriety tests or booking without being asked a direct question. _Miranda_ generally does not protect those statements.
 - **Booking video can be used against you**: The Court rejected suppression of the entire audio track. Only the answer to the sixth birthday question had to come out.

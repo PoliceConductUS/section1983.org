@@ -83,7 +83,7 @@ Your response has three parts:
 
 1. **Object.** The recording is outside the pleadings. It is not attached to the complaint, and if you did not rely on it, it is not incorporated.
 2. **Ask the court to exclude it.** Decide the motion on the complaint's allegations, which are taken as true.
-3. **In the alternative, demand conversion.** The court may decide to consider the recording. If it does, Rule 12(d) requires that the motion be treated as one for summary judgment. You must also be given a reasonable opportunity to present your own evidence, including discovery under Rule 56(d).
+3. **In the alternative, demand conversion.** If the court considers the recording, Rule 12(d) requires that the motion be treated as one for summary judgment. Rule 12(d) also requires that you be given a reasonable opportunity to present your own evidence, including discovery under Rule 56(d).
 
 Do not respond to their video with your own declaration about what it shows unless you want the motion converted. Submitting evidence can waive the objection.
 

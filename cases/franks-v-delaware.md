@@ -43,7 +43,7 @@ The trial court refused to let Franks present evidence that the affidavit was fa
 
 ## What the Court Decided
 
-The Supreme Court reversed in a 7-2 decision by Justice Blackmun. The Court held that the Fourth Amendment sometimes requires a hearing. The defendant must make a "substantial preliminary showing" that the affiant included false statements in the warrant affidavit. The affiant must have done so knowingly, intentionally, or with reckless disregard for the truth.
+The Supreme Court reversed in a 7-2 decision by Justice Blackmun. The Court held that the Fourth Amendment requires a hearing when the defendant makes a "substantial preliminary showing." The showing must be that the affiant included false statements in the warrant affidavit knowingly, intentionally, or with reckless disregard for the truth.
 
 The framework is precise:
 

@@ -32,7 +32,7 @@ Brooklyn Patrolman Anthony Martin, in uniform and on his beat, watched Nelson Si
 
 While Sibron was eating, Martin told him to come outside. There he said, "You know what I am after." Sibron mumbled something and reached into his pocket. Martin thrust his hand into the same pocket and found envelopes of heroin. The trial court refused to suppress the heroin, and Sibron pleaded guilty while preserving his right to appeal that ruling.
 
-Martin mentioned a weapon only once. Sibron's own lawyer asked a leading question, and Martin answered that he "thought he [Sibron] might have been" reaching for a gun. The Court found that Martin had been looking for narcotics throughout.
+Martin mentioned a weapon only once, in answer to a leading question from Sibron's own lawyer. Martin said he "thought he [Sibron] might have been" reaching for a gun. The Court found that Martin had been looking for narcotics throughout.
 
 In the companion case, Officer Samuel Lasky, at home in his apartment, saw two strangers tiptoeing in the hallway of his apartment building. They ran when he came out. He caught Peters on the stairs and patted him down. He felt a hard object that might have been a knife, and removed an envelope of burglar's tools.
 

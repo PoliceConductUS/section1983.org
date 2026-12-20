@@ -14,7 +14,7 @@ citedBy: []
 
 ## What This Case Is About
 
-Lone Star Fund sued Barclays Bank for allegedly misrepresenting the quality of mortgage-backed securities. Barclays had claimed that the underlying mortgage pools contained no delinquent loans. In fact, hundreds were delinquent. The Fifth Circuit affirmed dismissal. It read the contracts as a whole. They included "repurchase or substitute" clauses that provided the sole remedy for any delinquent loans. So Barclays had not made an actionable misrepresentation.
+Lone Star Fund sued Barclays Bank for allegedly misrepresenting the quality of mortgage-backed securities. Lone Star alleged that Barclays claimed the underlying mortgage pools contained no delinquent loans when in fact hundreds were delinquent. The Fifth Circuit affirmed dismissal. It held that the contracts, read as a whole, included "repurchase or substitute" clauses that provided the sole remedy for any delinquent loans. So Barclays had not made an actionable misrepresentation.
 
 ## The Facts
 

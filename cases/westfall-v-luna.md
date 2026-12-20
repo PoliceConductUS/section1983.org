@@ -64,7 +64,7 @@ Westfall landed on her back on the corner of the porch. Luna and Trevino held he
 
 **Excessive force against Luna – REVERSED.** Taking the facts in Westfall's favor, the offense was minor, she was not an immediate threat, and she was not fleeing. The audio recordings did not show how, or whether, she resisted. A jury could find that slamming her onto a brick porch did not match any need for force. Her spinal injury also supported the claim.
 
-**Excessive force against Trevino – AFFIRMED.** Trevino only helped hold Westfall down after the body slam. Some injuries may have come from that, including abrasions, bruises, bloody urine, and high blood pressure. Those injuries were _de minimis_, meaning too minor under Fifth Circuit case law.
+**Excessive force against Trevino – AFFIRMED.** Trevino only helped hold Westfall down after the body slam. The injuries that may have come from that included abrasions, bruises, bloody urine, and high blood pressure. Those injuries were _de minimis_, meaning too minor under Fifth Circuit case law.
 
 **First Amendment retaliation – AFFIRMED.** Under either side's account, Luna reacted to Westfall's attempt to enter the house. His comments telling her to be quiet came earlier, before anyone went inside. She did not show that her speech substantially motivated him.
 
