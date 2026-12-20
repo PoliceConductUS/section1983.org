@@ -1,44 +1,81 @@
 ---
 title: "Livingston v. DeSoto Independent School District"
-citation: "No. 3:20-CV-00764 (N.D. Tex.)"
+citation: "391 F. Supp. 2d 463 (N.D. Tex. 2005)"
 court: "United States District Court for the Northern District of Texas"
-dateDecided: 2021-03-15
-docketNumber: "3:20-CV-00764"
-holding: "A school district employee's § 1983 claims for retaliation and due process violations were dismissed where she failed to show that her speech addressed a matter of public concern and failed to allege deprivation of a protected property interest without adequate process."
+dateDecided: 2005-05-12
+docketNumber: "3:04-CV-1818-G"
+holding: "A coach, a trainer, and a school district were not liable for a student's death after a training run, because the evidence showed at most negligence."
 tags:
-  - "arrested-for-speech"
+  - "texas"
   - "case-dismissed"
   - "due-process"
-  - "retaliation"
+  - "fourteenth-amendment"
+  - "ignored-medical-needs"
+  - "qi-granted"
+  - "qualified-immunity"
   - "school-case"
-  - "texas"
+  - "section-1983"
+  - "suing-the-city"
+  - "summary-judgment"
 cites:
-  - "ashcroft-v-iqbal"
+  - "piotrowski-v-city-of-houston"
+  - "leatherman-v-tarrant-cnty"
+  - "monell-v-dep-t-of-soc-servs"
+  - "campbell-v-city-of-san-antonio"
+  - "city-of-canton-v-harris"
+  - "webster-v-city-of-houston"
 citedBy: []
 ---
 
 ## What This Case Is About
 
-A school district employee sued the DeSoto Independent School District and individual officials under [§ 1983](/terms-and-concepts/section-1983), alleging she was retaliated against for speaking out and terminated without adequate [due process](/terms-and-concepts/fourteenth-amendment). The court dismissed her claims, finding her speech did not address a matter of public concern and she failed to allege a protected property interest.
+Kourtni Livingston, a high school freshman, died after a two-mile training run for her school's girls' basketball program. Her parents sued the basketball coach, the head athletic trainer, and the DeSoto Independent School District under [§ 1983](/terms-and-concepts/section-1983), saying the school failed to get her adequate medical care. The district court granted [summary judgment](/terms-and-concepts/summary-judgment) to all three on May 12, 2005. The evidence pointed at most to negligence, and the Constitution requires proof of [deliberate indifference](/terms-and-concepts/deliberate-indifference). The Fifth Circuit affirmed in an unpublished opinion on March 2, 2006 (No. 05-10778).
 
 ## The Facts
 
-The plaintiff worked for the DeSoto Independent School District in Texas. She alleged that after she voiced complaints about workplace conditions and reported concerns to district officials, she was subjected to adverse employment actions, including ultimately losing her position. She claimed this constituted [First Amendment retaliation](/terms-and-concepts/first-amendment-retaliation) and that her termination without adequate process violated her [Fourteenth Amendment](/terms-and-concepts/fourteenth-amendment) due process rights.
+On August 23, 2002, Kourtni ran around the outdoor track at DeSoto Freshman High School as part of basketball training. She became seriously ill after she finished.
+
+Her parents' account of what followed included these points:
+
+- Coach Larry Goad left teammates to look after Kourtni for about the first five minutes and did not respond for several minutes to their cries that she was having trouble breathing.
+- Goad "slapped Kourtni on the face" and told her that she should not show these symptoms during a game.
+- Two teammates helped her to the training room. She arrived about seventeen minutes after the run ended.
+- Trainer Scott Galloway shined a light into her eyes, said they were not tracking, and left the room to call 911 about a possible heat stroke. He did not take her temperature.
+- Galloway put a wet towel on her face. Neither man performed CPR.
+- Paramedics arrived within five minutes of the 911 call.
+
+The medical examiner concluded that Kourtni "died of a sudden cardiac death due to widespread sickled thrombi associated with physical exertion, due to sickle cell trait (heterozygous)." The court saw no indication in that report that heat illness caused her death.
 
 ## What the Court Decided
 
-The court dismissed the claims. On the [First Amendment retaliation](/terms-and-concepts/first-amendment-retaliation) claim, the court applied the _Pickering-Connick_ framework governing public employee speech. Under this framework, a government employee's speech is protected only if it addresses a "matter of public concern" — as opposed to purely personal grievances about workplace conditions. The court found the plaintiff's speech related primarily to her own employment situation and internal workplace disputes rather than matters of broader public interest.
+**The coach and the trainer – [qualified immunity](/terms-and-concepts/qualified-immunity) granted.** Students have a Fourteenth Amendment liberty interest in bodily integrity. To prove that a school employee violated it here, the parents had to show deliberate indifference, meaning that the employee consciously disregarded a known and excessive risk to Kourtni's health and safety.
 
-On the [due process](/terms-and-concepts/fourteenth-amendment) claim, the court found the plaintiff failed to adequately allege that she had a constitutionally protected property interest in her continued employment. Under Texas law and the district's employment policies, the plaintiff needed to show that she had more than a unilateral expectation of continued employment — she needed a legitimate claim of entitlement created by contract, policy, or state law.
+The court said a genuine factual dispute "might exist if this were a simple negligence case." Goad attended to Kourtni about five minutes after the run and got her to the training room. Galloway called 911 within minutes of her arrival. Even viewed in the parents' favor, those facts did not show conscious disregard. Because the court found no constitutional violation, it stopped there and did not decide whether the conduct was objectively reasonable.
+
+**The school district – summary judgment granted.** The parents argued that the school board never officially adopted a policy for heat-related illness. The court applied three rules:
+
+- A failure to adopt a policy counts only when it is an intentional choice made with deliberate indifference.
+- The missing policy must be the [moving force](/terms-and-concepts/moving-force-causation) behind the constitutional violation.
+- The evidence must support both points.
+
+The district had a written policy of providing first aid "in case of accident or sudden illness." The autopsy traced the death to an undetected sickle cell condition. The parents' evidence did not create a factual dispute on deliberate indifference or causation.
+
+**The district's shortcut argument – rejected.** The district argued that it had to win if the coach and trainer had qualified immunity. The court disagreed, because an individual's qualified immunity does not protect a local government.
+
+**The state tort claim against the district – summary judgment granted.** Under the Texas Tort Claims Act, a school district can be sued in tort only for claims involving motor vehicles.
 
 ## Why This Case Matters for Your § 1983 Case
 
-_Livingston v. DeSoto ISD_ illustrates the hurdles government employees face when bringing [§ 1983](/terms-and-concepts/section-1983) claims:
+**Prove what each person knew.** Comparing the coach to a reasonable coach, or to University Interscholastic League guidelines, made this sound like a negligence case. For your claim, look for evidence that the defendant knew about a serious danger and chose to ignore it: what people told them, what they saw, and what they said back.
 
-- **Public concern requirement**: Government employees do not have unlimited First Amendment protection for workplace speech. To state a [retaliation](/terms-and-concepts/first-amendment-retaliation) claim, your speech must address a "matter of public concern" — such as corruption, safety risks, or constitutional violations — not just personal grievances about your job.
-- **Property interest in employment**: Not all government jobs create a constitutionally protected property interest. You must show a "legitimate claim of entitlement" — typically from a contract, tenure, or civil service protections — not just a hope or expectation of continued employment.
-- **Practical tips**: If you are a government employee planning to raise concerns, frame your speech around matters of public concern (public safety, corruption, civil rights violations) rather than personal workplace disputes. Document everything and, if possible, make your complaints in writing.
+**The defense will point to everything the defendant did.** A 911 call, a trip to the training room, and a wet towel were enough to defeat deliberate indifference here. Build a minute-by-minute timeline and be ready to explain why those steps still show conscious disregard.
+
+**Get the medical cause of death early.** The parents' policy theory was about heat illness. The autopsy pointed to sickle cell trait. If your theory of the missing policy does not match the medical evidence, causation fails.
+
+**A missing policy takes more than its absence.** You need evidence that policymakers made a deliberate choice, and that a constitutional violation was the obvious result.
+
+**Keep the local government in the case when an officer gets qualified immunity.** The immunity belongs to the individual. You still have to prove an underlying constitutional violation and a policy that caused it.
 
 ## Key Takeaway
 
-Government employees bringing [§ 1983](/terms-and-concepts/section-1983) [First Amendment retaliation](/terms-and-concepts/first-amendment-retaliation) claims must show their speech addressed a matter of public concern — personal workplace complaints are not protected — and due process claims require a legitimate property interest in continued employment, not merely a subjective expectation.
+A slow or mistaken response to a medical emergency is negligence, and negligence does not win a § 1983 case. You need evidence that the person in charge knew of a serious risk and consciously disregarded it. To reach the school district, you also need a deliberate policy choice that caused the harm.

@@ -29,6 +29,6 @@ In practice, the combination of [qualified immunity](/terms-and-concepts/qualifi
 
 ## Key Cases
 
-- [Hensley v. Eckerhart, 461 U.S. 424 (1983)](https://www.courtlistener.com/opinion/110904/hensley-v-eckerhart/) — Lodestar method
-- [Farrar v. Hobby, 506 U.S. 103 (1992)](https://www.courtlistener.com/opinion/112798/farrar-v-hobby/) — Nominal damages may yield zero fees
-- [Buckhannon Board & Care Home v. West Virginia DHHR, 532 U.S. 598 (2001)](https://www.courtlistener.com/opinion/118418/buckhannon-board-care-home-inc-v-west-virginia-department-of-health-and/) — "Prevailing party" requires court-ordered change
+- [Hensley v. Eckerhart, 461 U.S. 424 (1983)](https://www.courtlistener.com/c/U.S./461/424/) — Lodestar method
+- [Farrar v. Hobby, 506 U.S. 103 (1992)](/cases/farrar-v-hobby) — Nominal damages may yield zero fees
+- [Buckhannon Board & Care Home v. West Virginia DHHR, 532 U.S. 598 (2001)](https://www.courtlistener.com/c/U.S./532/598/) — "Prevailing party" requires court-ordered change

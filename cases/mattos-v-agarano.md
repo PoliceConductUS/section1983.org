@@ -4,7 +4,7 @@ citation: "661 F.3d 433 (9th Cir. 2011)"
 court: "United States Court of Appeals for the Ninth Circuit"
 dateDecided: 2011-10-17
 docketNumber: "08-15567"
-courtlistener: "https://www.courtlistener.com/opinion/615433/mattos-v-agarano/"
+courtlistener: "https://www.courtlistener.com/c/F.3d/661/433/"
 holding: "Two women tased by police alleged excessive force, but the officers received qualified immunity because the law was not clearly established in 2004 or 2006. The en banc Ninth Circuit let Malaika Brooks's state-law assault and battery claims go forward."
 tags:
   - "alaska"
@@ -31,6 +31,8 @@ officers:
   - name: "Officer Darren Agarano"
   - name: "Officer Stuart Kunioka"
   - name: "Officer Halayudha MacKnight"
+citedBy:
+  - "carroll-v-ellington"
 ---
 
 ## What Happened

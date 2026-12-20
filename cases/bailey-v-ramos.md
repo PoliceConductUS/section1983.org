@@ -4,7 +4,7 @@ citation: "No. 23-50185 (5th Cir. 2025)"
 court: "United States Court of Appeals for the Fifth Circuit"
 dateDecided: 2025-01-10
 docketNumber: "23-50185"
-holding: "Officer was entitled to qualified immunity on unlawful arrest, seizure, First Amendment retaliation, and excessive force claims where plaintiff went to downtown San Antonio specifically to confront police and the officer had arguable probable cause for the arrest."
+holding: "An officer who arrested a man filming at a crime scene and took him to the ground won qualified immunity, and the man's retaliation claim failed. The officer could reasonably have believed he had probable cause, no clearly established law barred the takedown, and the man had no evidence that retaliation caused the arrest."
 officers:
   - name: "Officer Christopher Dech"
   - name: "Officer Oscar Ramos"
@@ -26,13 +26,16 @@ tags:
 cites:
   - "graham-v-connor"
   - "nieves-v-bartlett"
-  - "pearson-v-callahan"
+  - "scott-v-harris"
+  - "turner-v-driver"
+  - "gonzalez-v-trevino"
+  - "buehler-v-dear"
 citedBy: []
 ---
 
 ## What This Case Is About
 
-David Bailey and his friends went to downtown San Antonio specifically "to film the police" and provoke a confrontation. When their hostile behavior near an active crime scene led to Bailey's arrest for interfering with the duties of a public servant, he brought [§ 1983](/terms-and-concepts/section-1983) claims against Officer Oscar Ramos, including unlawful arrest, unlawful seizure, [First Amendment retaliation](/terms-and-concepts/first-amendment-retaliation), and [excessive force](/terms-and-concepts/excessive-force). The Fifth Circuit reversed the denial of [qualified immunity](/terms-and-concepts/qualified-immunity) and ordered summary judgment for Ramos.
+David Bailey and his friends went to downtown San Antonio specifically "to film the police" and provoke a confrontation. An officer arrested Bailey for interfering with the duties of a public servant, and the charge was later dismissed for lack of evidence. Bailey brought [§ 1983](/terms-and-concepts/section-1983) claims against Officer Oscar Ramos, including unlawful arrest, unlawful seizure, [First Amendment retaliation](/terms-and-concepts/first-amendment-retaliation), and [excessive force](/terms-and-concepts/excessive-force). The Fifth Circuit reversed the denial of [qualified immunity](/terms-and-concepts/qualified-immunity) and ordered summary judgment for Ramos.
 
 ## The Facts
 
@@ -42,28 +45,35 @@ Officers Oscar Ramos and Christopher Dech were on bike patrol and had responded 
 
 Bailey and his group were immediately hostile, giving officers the middle finger and saying "f*** off." After the initial confrontation, most of the group wandered away. Bailey's friend Jack Miller then approached Ramos while openly carrying a gun, asking aggressively, "What are you shaking your f***ing head at?" When Dech returned, he told Bailey and Miller the area was an active crime scene and instructed them to stand behind a line on the sidewalk. Miller complied and moved away, but Bailey did not immediately comply.
 
-Body camera footage showed Bailey continuing to film and remaining in the restricted area near the ambulance. When Bailey did not follow the direction to move back, he was arrested for interfering with the duties of a public servant.
+Video showed Bailey stop and turn to face Ramos while still in front of the line. What happened next was disputed. Ramos said Bailey swatted his arm away and clenched a fist. Bailey denied both. Ramos pushed Bailey and took him to the ground, and Dech handcuffed him. The district court found that Ramos moved on Bailey about one second after Dech's instruction, possibly before Bailey had a chance to comply.
+
+The officers then stood Bailey against a wall and repeatedly told him to sit down. He did not, and Ramos swept his legs to seat him. Bailey had evidence of abrasions, neck pain, and a concussion.
 
 ## What the Court Decided
 
 The Fifth Circuit reversed the district court's denial of summary judgment and ordered the case dismissed in Ramos's favor on all claims.
 
-**Unlawful arrest and seizure.** The court found Ramos had at least arguable [probable cause](/terms-and-concepts/probable-cause) to arrest Bailey for interfering with a public servant's duties. Bailey was at an active crime scene, had been told to move back, and unlike his companion Miller, did not comply. A reasonable officer could have concluded Bailey was interfering with the investigation.
+**Unlawful arrest and seizure.** The court assumed Ramos lacked [probable cause](/terms-and-concepts/probable-cause) and asked whether he could reasonably, even if mistakenly, have believed he had it. Bailey was talking over the officers at an active crime scene, did not move when Miller did, and turned back toward Ramos. An officer could reasonably have thought he was ignoring the order to step back. That was enough for qualified immunity on the arrest. The claim over Bailey's seized phone and belongings fell with it.
 
-**First Amendment retaliation.** Applying _[Nieves v. Bartlett](/cases/nieves-v-bartlett)_, the court held that the existence of probable cause generally defeats a retaliatory arrest claim. While _Nieves_ recognizes a narrow exception for cases where officers typically exercise discretion not to arrest, Bailey's conduct—confrontational behavior at a crime scene while refusing to move back—was not the type where officers would typically decline to act. The retaliation claim failed.
+**First Amendment retaliation.** Both sides agreed that Bailey was engaged in protected activity, and the court agreed that his injuries would discourage an ordinary person from filming. The claim failed on motive. Bailey argued that Ramos left alone the passersby who were not recording. The video showed that those people did not stop near the ambulance, and that other people who were recording were not arrested. Bailey had no other evidence that retaliation was the reason for the arrest.
 
-**Excessive force.** The court analyzed the force under [_Graham v. Connor_](/cases/graham-v-connor)'s objective reasonableness standard and found that the force used to arrest Bailey was not clearly excessive given the confrontational circumstances at an active crime scene.
+**Excessive force.** The court split the force into two parts under [_Graham v. Connor_](/cases/graham-v-connor):
+
+- **The push and takedown.** The court agreed that real factual disputes kept it from deciding whether this force was excessive. Ramos still won, because no earlier case clearly established that this amount of force was unlawful against someone who was not yet handcuffed or subdued.
+- **The leg sweep after handcuffing.** The video showed Bailey ignoring orders to sit down, so the court held this force was reasonable.
+
+Chief Judge Elrod dissented on the takedown. The dissent would have dismissed that part of the appeal because the facts were disputed, and it read earlier cases as clearly establishing that tackling a compliant person is excessive.
 
 ## Why This Case Matters for Your § 1983 Case
 
 **The [right to record police](/terms-and-concepts/right-to-record-police) has limits.** While the First Amendment protects the right to film police in public, that right does not include the right to interfere with active police operations. Remaining in a restricted area near a crime scene after being told to move back can constitute interference.
 
-**Hostile intent can undermine your claims.** Bailey's group went out specifically to provoke police, and this was documented on their own recordings. Courts may view claims more skeptically when the plaintiff deliberately sought the confrontation.
+**What you say and do at the scene becomes evidence.** The court relied on the cursing, the middle finger, and Miller's openly carried gun to explain why an officer could see the scene as tense and dangerous.
 
-**Probable cause defeats retaliation claims.** Under _[Nieves v. Bartlett](/cases/nieves-v-bartlett)_, if officers have probable cause to arrest, a First Amendment retaliation claim will generally fail—even if the arrest was also motivated by the plaintiff's protected speech. The narrow exception applies only where officers would normally exercise discretion not to arrest.
+**A retaliation claim needs evidence of motive.** Look for what the officer said, and for people in the same position who were not speaking or filming and were left alone. Separately, probable cause defeats most retaliatory arrest claims under _[Nieves v. Bartlett](/cases/nieves-v-bartlett)_, with a narrow exception for arrests officers usually do not make.
 
-**Comply first, litigate later.** Bailey's companion Miller complied with the officer's direction to move back and was not arrested. Bailey did not comply and was arrested. Compliance with lawful orders—even if you believe they are wrong—can prevent an arrest and preserve your ability to challenge the order through legal channels.
+**Bring a closely similar force case.** Bailey relied on one case, and the court found its facts too different. The court compared how much force was used, whether the person was already handcuffed or subdued, and whether officers had given an order. Match your cases to your facts on those same points.
 
 ## Key Takeaway
 
-Going out to deliberately provoke police and then refusing to comply with directions at an active crime scene is a recipe for arrest, not a winning § 1983 case. While the right to film police is real, it does not extend to interfering with active investigations. When officers have arguable probable cause for an arrest, qualified immunity will shield them from claims of unlawful arrest, retaliation, and excessive force.
+An officer who reasonably but mistakenly believes he has probable cause gets qualified immunity on the arrest claim. Force and retaliation are separate claims with separate tests. For force, you need a closely similar earlier case. For retaliation, you need evidence that your speech or filming was the reason for the arrest.

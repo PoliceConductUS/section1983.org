@@ -6,15 +6,16 @@ dateDecided: 1984-11-26
 docketNumber: "84-1274"
 holding: "Where an officer used four choke holds and caused bruises and scrapes during an arrest for public intoxication, the force constituted assault and battery under state law but did not rise to the level of a Section 1983 excessive force violation under then-existing precedent requiring severe injuries."
 officers:
-  - name: "Officer Fraser"
+  - name: "Officer Thomas Fraser"
+  - name: "Officer Gary Trupe"
 tags:
   - "louisiana"
   - "mississippi"
   - "texas"
   - "attorneys-fees"
   - "beaten-by-police"
-  - "police-shooting"
-  - "prisoner-case"
+  - "case-dismissed"
+  - "excessive-force"
   - "probable-cause"
   - "section-1983"
   - "wrongful-arrest"
@@ -24,7 +25,7 @@ citedBy: []
 
 ## What This Case Is About
 
-_Raley v. Fraser_ is an older Fifth Circuit case that illustrates the former (and now-overruled) requirement that a plaintiff must suffer "sufficiently severe injuries" to state a § 1983 excessive force claim. While the severity requirement has since been abandoned, this case remains instructive on the relationship between state tort claims and federal civil rights claims, and on the [attorneys' fees](/terms-and-concepts/attorneys-fees) implications of prevailing on one but not the other.
+_Raley v. Fraser_ is an older Fifth Circuit case that illustrates the former (and now-abandoned) requirement that a plaintiff must suffer "sufficiently severe injuries" to win a § 1983 excessive force claim. While the severity requirement has since been abandoned, this case remains instructive on the relationship between state tort claims and federal civil rights claims, and on the [attorneys' fees](/terms-and-concepts/attorneys-fees) implications of prevailing on one but not the other.
 
 ## The Facts
 
@@ -38,22 +39,22 @@ Raley sued under [§ 1983](/terms-and-concepts/section-1983) for excessive force
 
 After a bench trial, the district court found for Raley only on his state assault and battery claim, awarding $1,000 in actual damages against Fraser alone. The court rejected the § 1983 claims and denied [attorneys' fees](/terms-and-concepts/attorneys-fees).
 
-**§ 1983 excessive force claim — denied**: Under the then-prevailing _Shillingford_ standard, the court held that Raley's injuries — bruises, scrapes, welts, and a sore throat — were not "sufficiently severe" to constitute a § 1983 violation. The court also found the officers acted without malice. The Fifth Circuit affirmed, finding the record supported the district court's findings.
+**§ 1983 excessive force claim — denied**: Under the then-prevailing _Shillingford_ standard, the court held that Raley's injuries — bruises, scrapes, welts, and a sore throat — were not "sufficiently severe" to constitute a § 1983 violation. The court also found the officers acted without malice, and it did not find the force so grossly disproportionate that § 1983 applied. The Fifth Circuit affirmed, concluding that the record supported those findings.
 
-**State assault and battery — $1,000 awarded**: The district court found that Raley's "minimal resistance did not justify Officer Fraser's draconian measures" — four choke holds during an arrest for public intoxication. This was enough for state tort liability but not federal constitutional liability.
+**State assault and battery — $1,000 awarded**: The district court found that Raley's "minimal resistance ... did not justify Officer Fraser's draconian measures." This was enough for state tort liability but not federal constitutional liability. The Fifth Circuit also upheld the refusal to award punitive damages, noting that each choke hold "came in response to resistance by Raley."
 
-**Unlawful arrest claim — denied**: The officers had [probable cause](/terms-and-concepts/probable-cause) to arrest Raley for public intoxication and acted in good faith.
+**Unlawful arrest claim — denied**: The officers had [probable cause](/terms-and-concepts/probable-cause) to arrest Raley for public intoxication. Because probable cause existed, the Fifth Circuit did not review the separate finding that they acted in good faith.
 
-**Attorneys' fees denied**: Because Raley did not prevail on his § 1983 claims, the court denied fees under [§ 1988](/terms-and-concepts/section-1988), even though he prevailed on the state claim.
+**Attorneys' fees denied**: The trial court reached Raley's § 1983 claims and ruled against him on them, so he was not entitled to fees under [§ 1988](/terms-and-concepts/section-1988) even though he prevailed on the state claim.
 
 ## Why This Case Matters for Your § 1983 Case
 
-- **The severity requirement is gone**: After _Graham v. Connor_ (1989) and _Hudson v. McMillian_ (1992), the Supreme Court abandoned the requirement that injuries be "severe" for an excessive force claim. Today, four choke holds during a public intoxication arrest would likely support a § 1983 claim — not just a state tort claim.
+- **The severity requirement is gone**: [_Graham v. Connor_](/cases/graham-v-connor) (1989) replaced the malice and shock-the-conscience test for arrests with objective reasonableness, and _Hudson v. McMillian_ (1992) rejected a significant-injury requirement for prisoners. The Fifth Circuit still requires more than a trivial injury. Today, a court would ask whether four choke holds were reasonable given the minor offense and how much Raley was resisting.
 - **State tort claims provide a backup**: Even if your federal claim fails, your state law assault and battery claim may succeed under a lower threshold. Always plead both federal and state claims.
-- **Attorneys' fees require prevailing on § 1983**: Under [§ 1988](/terms-and-concepts/attorneys-fees), you can recover fees only if you prevail on a federal civil rights claim. Winning a state tort claim alone won't get you fees.
-- **"Draconian measures" language is useful**: The court's finding that "minimal resistance did not justify Officer Fraser's draconian measures" — while insufficient for § 1983 at the time — would likely support a federal claim today. This proportionality language aligns with modern [Graham factors](/terms-and-concepts/graham-factors) analysis.
+- **Losing the § 1983 claim costs you fees**: Under [§ 1988](/terms-and-concepts/attorneys-fees), a state tort win will not get you fees if the court rejected your federal claim. The opinion preserves one exception: fees may be available when you win on a related state claim and the court never reaches a substantial constitutional claim.
+- **"Draconian measures" language is useful**: The trial court's finding that "minimal resistance ... did not justify Officer Fraser's draconian measures" was insufficient for § 1983 at the time. A similar finding would carry real weight today. This proportionality language aligns with modern [Graham factors](/terms-and-concepts/graham-factors) analysis.
 - **Choke holds are increasingly scrutinized**: Multiple applications of choke holds are now widely recognized as dangerous and potentially deadly force, making claims based on their use more viable today than in 1984.
 
 ## Key Takeaway
 
-While _Raley v. Fraser_ denied the § 1983 claim under an outdated severity requirement, the case's facts — four choke holds during a public intoxication arrest causing only minor injuries — would likely succeed under today's standards. The case illustrates why you should always plead parallel state tort claims and why the evolution of [excessive force](/terms-and-concepts/excessive-force) law since _Graham v. Connor_ has dramatically expanded plaintiffs' ability to recover for police violence.
+While _Raley v. Fraser_ denied the § 1983 claim under an outdated severity requirement, the case's facts — four choke holds during a public intoxication arrest — would be judged today by whether the force was objectively reasonable. The case illustrates why you should always plead parallel state tort claims and why the evolution of [excessive force](/terms-and-concepts/excessive-force) law since _Graham v. Connor_ has expanded plaintiffs' ability to recover for police violence.

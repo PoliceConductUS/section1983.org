@@ -4,7 +4,7 @@ citation: "290 F.3d 252 (5th Cir. 2002)"
 court: "United States Court of Appeals for the Fifth Circuit"
 dateDecided: 2002-04-23
 docketNumber: "01-50360"
-holding: "Citizens who reported a constable's wrongdoing and were then subjected to a retaliatory felony traffic stop and prosecution stated a First Amendment retaliation claim under § 1983, and fact questions precluded qualified immunity."
+holding: "Two men who exposed a constable to the DA and a TV station can sue him and a deputy for a retaliatory gunpoint stop and prosecution. The county is not liable, and qualified immunity depends on disputed facts about probable cause."
 officers:
   - name: "Constable Ruben Tejeda"
   - name: "Deputy Constable Joseph Martinez"
@@ -12,44 +12,65 @@ tags:
   - "louisiana"
   - "mississippi"
   - "texas"
+  - "arrested-for-filming"
   - "arrested-for-speech"
+  - "first-amendment"
   - "malicious-prosecution"
+  - "plaintiff-won"
   - "qi-defeated"
   - "qualified-immunity"
   - "retaliation"
   - "suing-the-city"
-cites: []
-citedBy: []
+  - "summary-judgment"
+  - "traffic-stop"
+cites:
+  - "monell-v-dep-t-of-soc-servs"
+  - "city-of-canton-v-harris"
+  - "bd-of-comm-rs-of-bryan-cnty-v-brown-brown"
+citedBy:
+  - "hartman-v-moore"
+  - "westfall-v-luna"
 ---
 
 ## What This Case Is About
 
-Richard Keenan and Ray Przybylski reported a Bexar County constable's possible wrongdoing to the district attorney and a television station. After the station aired a critical report, the constable retaliated: Keenan and Przybylski were subjected to a "felony" traffic stop with guns drawn, and Keenan was unsuccessfully prosecuted for "deadly conduct." They sued under [§ 1983](/terms-and-concepts/section-1983) for [First Amendment retaliation](/terms-and-concepts/first-amendment-retaliation). The Fifth Circuit reversed summary judgment for the defendants on the retaliation claim.
+Richard Keenan and Ray Przybylski reported a Bexar County constable's possible wrongdoing to the district attorney and a television station. After the station aired a critical report, they were held at gunpoint in a "felony" traffic stop, and Keenan was unsuccessfully prosecuted for "deadly conduct." They sued under [§ 1983](/terms-and-concepts/section-1983) for [First Amendment retaliation](/terms-and-concepts/first-amendment-retaliation). The Fifth Circuit reversed summary judgment for the constable and his deputy and affirmed it for the county.
 
 ## The Facts
 
-In 1995, Keenan and Przybylski worked as bail bond agents and came across evidence of possible wrongdoing by Bexar County Constable Ruben Tejeda. They reported what they found to the Bexar County district attorney and provided information to a San Antonio television station, which aired a critical segment about the constable.
+Keenan and Przybylski worked for several months in 1995 as reserve deputy constables for Bexar County's Precinct Five. They saw on-duty deputies serving notices to vacate and providing private security while Constable Ruben Tejeda collected a small fee. After resigning, they reported this to the Bexar County district attorney and to KENS-TV in San Antonio. In November 1996 the station aired a six-part investigative report called "Constable Cash," with Keenan appearing in disguise.
 
-Shortly afterward, while driving, Keenan and Przybylski were subjected to a "felony" traffic stop by numerous officers with guns drawn — a response disproportionate to any traffic offense. Keenan was subsequently charged with "deadly conduct" for allegedly pointing a gun at the constable. The prosecution was unsuccessful. Keenan and Przybylski sued Constable Tejeda, Deputy Constable Joseph Martinez, and Bexar County.
+Two incidents followed:
+
+- **The traffic stop.** In June 1997, Deputy Constable Joseph Martinez stopped Przybylski's car late on a Sunday night. The chief deputy constable said he heard a deputy say over the radio that he had "spotted Keenan and Przybylski," and that Martinez said, "Let's get them." Martinez and three other deputies held the two men at gunpoint. They were detained for roughly 30 minutes to an hour. Przybylski got a ticket for a license-plate light, which was later dismissed.
+- **The prosecution.** In December 1997, Keenan tried to videotape Tejeda using constable employees for private security work. Tejeda ordered Martinez to arrest him for misdemeanor "deadly conduct," claiming Keenan had pointed a gun at him. Keenan said it was a video camera. He was tried and found not guilty.
+
+The district court granted summary judgment for every defendant. It reasoned that the two men kept speaking out, so their speech had not been chilled.
 
 ## What the Court Decided
 
-The Fifth Circuit held that the plaintiffs stated a viable [First Amendment retaliation](/terms-and-concepts/first-amendment-retaliation) claim. To prove such a claim, a plaintiff must show (1) they engaged in constitutionally protected activity, (2) the defendant took an adverse action against them, and (3) the adverse action was motivated by the protected activity. Here, reporting government corruption to authorities and the media is clearly protected speech, the felony traffic stop and prosecution were adverse actions, and the temporal proximity between the TV report and the retaliation supported an inference of retaliatory motive.
+**The elements.** A private citizen claiming First Amendment retaliation must show that (1) they were engaged in constitutionally protected activity, (2) the defendants' actions caused an injury that "would chill a person of ordinary firmness from continuing to engage in that activity," and (3) the actions were "substantially motivated" by the protected activity. The appeal was about the second element.
 
-The court held that fact questions precluded [qualified immunity](/terms-and-concepts/qualified-immunity) for Tejeda and Martinez. It was clearly established that government officials cannot retaliate against citizens for exercising First Amendment rights, and a reasonable officer would have known that orchestrating a retaliatory traffic stop and prosecution violated the Constitution.
+**The stop and the prosecution were serious enough.** The court held that these events, if proved, would chill a person of ordinary firmness.
 
-However, the court affirmed summary judgment for Bexar County, finding no evidence that the county had a [policy or custom](/terms-and-concepts/monell-liability) of retaliating against citizens who reported constable misconduct.
+**Partial silence is enough injury.** A retaliation claim requires some showing that your speech was curtailed. Both men swore that they pulled back from exposing the constable's office. They did not have to stop criticizing officials altogether.
+
+**The prosecution claim turns on probable cause.** A claim for retaliatory prosecution requires proof that the charge lacked probable cause. The evidence conflicted: neither of the other two officers present saw Keenan point a gun, and a re-enactment by deputies suggested Tejeda could not have seen it from where he was. That dispute had to go back to the trial court.
+
+**[Qualified immunity](/terms-and-concepts/qualified-immunity) stayed open.** If no reasonable officer could have believed there was probable cause for the stop and arrest, the retaliation violated clearly established law. If reasonable officers could have believed there was probable cause, Tejeda and Martinez are immune. The conflicting affidavits made that impossible to decide on appeal.
+
+**The county won.** Under Texas law, a county constable is not a [policymaker](/terms-and-concepts/final-policymaker) for the county in law enforcement. The county's "zero tolerance" traffic policy did not cause the gunpoint tactics or the long detention, and the plaintiffs had no evidence of deficient training or supervision.
+
+**Two claims were lost by silence.** The plaintiffs pleaded due process and equal protection but never argued them at summary judgment. The court refused to consider them on appeal.
 
 ## Why This Case Matters for Your § 1983 Case
 
-_Keenan v. Tejeda_ is a strong precedent for [First Amendment retaliation](/terms-and-concepts/first-amendment-retaliation) claims:
-
-- **Protected activity**: Reporting police misconduct to prosecutors, internal affairs, or the media is constitutionally protected speech. You cannot be punished for it.
-- **Adverse action**: A "felony" traffic stop, arrest, or prosecution can all constitute adverse actions sufficient to support a retaliation claim.
-- **Temporal proximity**: Close timing between your protected speech and the retaliatory act supports an inference of retaliatory motive.
-- **[Qualified immunity](/terms-and-concepts/qualified-immunity)**: The right to be free from government retaliation for protected speech is clearly established. Officers cannot claim they didn't know retaliation was unconstitutional.
-- **County liability**: Even when individual officers retaliate, the municipality is not liable unless you can show a [policy or custom](/terms-and-concepts/monell-liability) of tolerating or encouraging such retaliation.
+- **Show the chill in your own affidavit.** Say what you stopped doing because of the retaliation. Keenan's and Przybylski's affidavits on this point kept their claim alive.
+- **Use the timing.** The harassment began a few months after the broadcast, which the court treated as evidence of motive, along with the political and financial damage the report did to Tejeda.
+- **Attack probable cause head-on.** The defense will say the officers had a lawful reason for the stop or arrest. Gather the dismissed ticket, the acquittal, other officers' statements, and anything showing the officer could not have seen what they claimed.
+- **Raise every claim in your summary judgment response.** A claim you do not argue there is waived.
+- **Know the later Supreme Court cases.** [_Hartman v. Moore_](/cases/hartman-v-moore) (2006) adopted the no-probable-cause requirement for retaliatory prosecution, citing _Keenan_. [_Nieves v. Bartlett_](/cases/nieves-v-bartlett) (2019) governs retaliatory arrest.
 
 ## Key Takeaway
 
-Citizens who report police misconduct to authorities or the media are exercising clearly established First Amendment rights — and officers who retaliate with traffic stops, arrests, or prosecutions cannot hide behind [qualified immunity](/terms-and-concepts/qualified-immunity), though [municipal liability](/terms-and-concepts/municipal-liability) still requires proof of a policy or custom.
+Officers who stop you at gunpoint or have you prosecuted because you exposed misconduct can be sued for First Amendment retaliation. Expect the case to turn on probable cause, and be ready to prove how the retaliation curtailed your speech.

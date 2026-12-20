@@ -4,8 +4,8 @@ citation: "577 U.S. 7 (2015)"
 court: "U.S. Supreme Court"
 dateDecided: 2015-11-09
 docketNumber: "14-1143"
-courtlistener: "https://www.courtlistener.com/opinion/3105025/mullenix-v-luna/"
-holding: "Qualified immunity protects officers in the 'hazy border between excessive and acceptable force,' and courts must not define clearly established law at a high level of generality — especially in Fourth Amendment excessive-force cases."
+courtlistener: "https://www.courtlistener.com/c/U.S./577/7/"
+holding: "A trooper who shot and killed a fleeing driver received qualified immunity because no precedent put the unlawfulness of the shooting beyond debate."
 officers:
   - name: "Trooper Chadrin Mullenix"
   - name: "Sergeant Randy Baker"
@@ -21,9 +21,30 @@ tags:
   - "police-shooting"
   - "qi-granted"
   - "qualified-immunity"
-cites: []
+cites:
+  - "anderson-v-creighton"
+  - "ashcroft-v-al-kidd"
+  - "brosseau-v-haugen"
+  - "graham-v-connor"
+  - "harlow-v-fitzgerald"
+  - "hope-v-pelzer"
+  - "malley-v-briggs"
+  - "pearson-v-callahan"
+  - "scott-v-harris"
+  - "tennessee-v-garner"
 citedBy:
-  - cole-v-carson
+  - "allen-v-cisneros"
+  - "batyukova-v-doege"
+  - "bevill-v-fletcher"
+  - "cole-v-carson"
+  - "degenhardt-v-bintliff"
+  - "hanks-v-rogers"
+  - "harmon-v-city-of-arlington"
+  - "kelson-v-clark"
+  - "ratliff-v-aransas-county"
+  - "roque-v-harvel"
+  - "winfrey-v-rogers"
+  - "ziglar-v-abbasi"
 ---
 
 ## What Happened
@@ -46,14 +67,14 @@ Justice Sotomayor dissented, arguing that Mullenix fired without any training, a
 
 ## What It Means in Practice
 
-_Mullenix_ is the defense bar's favorite qualified immunity case. It dramatically raised the bar for what counts as "clearly established law" in excessive force cases. After _Mullenix_, plaintiffs must identify precedent with closely analogous facts — general principles like "deadly force requires a sufficient threat" are not enough.
+_Mullenix_ demands specificity about what counts as "clearly established law" in excessive force cases. After _Mullenix_, plaintiffs usually must identify precedent with closely analogous facts — general principles like "deadly force requires a sufficient threat" are not enough.
 
 For [§ 1983](/terms-and-concepts/section-1983) plaintiffs, this means:
 
 - You need case law involving facts substantially similar to yours — not just the same legal rule
 - The more "hazy" the border between acceptable and excessive force in your fact pattern, the more likely QI will be granted
 - Courts will examine the totality of the specific circumstances the officer confronted, not abstract principles
-- Even reckless conduct (no training, disobeying a supervisor) can be shielded if no prior case addressed that exact scenario
+- Even reckless conduct (no training, disobeying a supervisor) can be shielded if existing precedent did not put its unlawfulness beyond debate
 
 ## How You Can Use It
 
@@ -66,10 +87,10 @@ Despite being a defense case, _Mullenix_ contains language useful to plaintiffs:
 
 ## How It Can Be Used Against You
 
-_Mullenix_ is the most commonly cited case by defense counsel seeking qualified immunity in excessive force cases:
+Defense counsel can use _Mullenix_ to seek qualified immunity in excessive force cases:
 
 - **Specificity requirement**: Defense will argue that no prior case involved facts sufficiently similar to yours, making the law not "clearly established" for _your_ officer's particular conduct.
 - **"Hazy border"**: Defense will invoke _Mullenix_'s holding that QI protects actions in the "hazy border between excessive and acceptable force." Any ambiguity in your facts works in the officer's favor.
-- **Alternative tactics**: _Mullenix_ rejected the argument that officers must try less-lethal alternatives first — "[t]he dissent can cite no case from this Court denying qualified immunity because officers entitled to terminate a high-speed chase selected one dangerous alternative over another."
+- **Alternative tactics**: The Court found no clearly established rule requiring Mullenix to wait for the spike strips — "[t]he dissent can cite no case from this Court denying qualified immunity because officers entitled to terminate a high-speed chase selected one dangerous alternative over another."
 
-**How to counter**: Find factually analogous precedent — from the Fifth Circuit, Supreme Court, or a "robust consensus of persuasive authority" from other circuits. If the conduct is truly egregious, argue the "obvious case" exception recognized in _Hope v. Pelzer_ and applied by the Fifth Circuit in _Cole v. Carson_. The en banc _Cole_ decision shows that _Mullenix_ does not foreclose QI denials in obvious cases.
+**How to counter**: Find factually analogous precedent — from the Supreme Court, your own circuit, or a robust "consensus of cases of persuasive authority" from other courts. [_Ashcroft v. al-Kidd_](/cases/ashcroft-v-al-kidd), 563 U.S. at 742. If the conduct is truly egregious, argue the "obvious case" exception recognized in [_Hope v. Pelzer_](/cases/hope-v-pelzer) and applied by the Fifth Circuit in [_Cole v. Carson_](/cases/cole-v-carson). The en banc _Cole_ decision shows that _Mullenix_ does not foreclose QI denials in obvious cases.

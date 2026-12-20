@@ -9,7 +9,8 @@ tags:
   - "national"
   - "overruled-precedent"
   - "substantive-due-process"
-cites: []
+cites:
+  - "roe-v-wade"
 citedBy: []
 ---
 

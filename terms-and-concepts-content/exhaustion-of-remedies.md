@@ -14,7 +14,7 @@ Exhaustion requires a plaintiff to pursue available administrative or state reme
 
 ## The General Rule: No Exhaustion Required
 
-For most § 1983 cases, **no exhaustion is required**. [Patsy v. Board of Regents, 457 U.S. 496 (1982)](https://www.courtlistener.com/opinion/110831/patsy-v-board-of-regents-of-florida/) — The Supreme Court held that § 1983 plaintiffs do not need to exhaust state administrative remedies before filing in federal court.
+For most § 1983 cases, **no exhaustion is required**. [Patsy v. Board of Regents, 457 U.S. 496 (1982)](https://www.courtlistener.com/c/U.S./457/496/) — The Supreme Court held that § 1983 plaintiffs do not need to exhaust state administrative remedies before filing in federal court.
 
 You don't need to:
 
@@ -37,6 +37,6 @@ For prisoners: the exhaustion requirement is a significant barrier. Grievance sy
 
 ## Key Cases
 
-- [Patsy v. Board of Regents, 457 U.S. 496 (1982)](https://www.courtlistener.com/opinion/110831/patsy-v-board-of-regents-of-florida/) — No exhaustion required for § 1983
-- [Woodford v. Ngo, 548 U.S. 81 (2006)](https://www.courtlistener.com/opinion/145637/woodford-v-ngo/) — PLRA requires "proper exhaustion" of all available administrative remedies
-- [Ross v. Blake, 578 U.S. 632 (2016)](https://www.courtlistener.com/opinion/3571860/ross-v-blake/) — Exhaustion required only of "available" remedies; if the grievance system is effectively unavailable, exhaustion isn't required
+- [Patsy v. Board of Regents, 457 U.S. 496 (1982)](https://www.courtlistener.com/c/U.S./457/496/) — No exhaustion required for § 1983
+- [Woodford v. Ngo, 548 U.S. 81 (2006)](https://www.courtlistener.com/c/U.S./548/81/) — PLRA requires "proper exhaustion" of all available administrative remedies
+- [Ross v. Blake, 578 U.S. 632 (2016)](https://www.courtlistener.com/c/U.S./578/632/) — Exhaustion required only of "available" remedies; if the grievance system is effectively unavailable, exhaustion isn't required

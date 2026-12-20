@@ -62,5 +62,5 @@ Courts give pro se litigants some leeway on discovery procedures, but you still 
 
 ## Key Cases
 
-- [Hickman v. Taylor, 329 U.S. 495 (1947)](https://www.courtlistener.com/opinion/104383/hickman-v-taylor/) — Work product doctrine
-- [Oppenheimer Fund, Inc. v. Sanders, 437 U.S. 340 (1978)](https://www.courtlistener.com/opinion/109844/oppenheimer-fund-inc-v-sanders/) — Scope of discovery under Rule 26
+- [Hickman v. Taylor, 329 U.S. 495 (1947)](https://www.courtlistener.com/c/U.S./329/495/) — Work product doctrine
+- [Oppenheimer Fund, Inc. v. Sanders, 437 U.S. 340 (1978)](https://www.courtlistener.com/c/U.S./437/340/) — Scope of discovery under Rule 26

@@ -21,7 +21,7 @@ A declaratory judgment is a court ruling that declares the legal rights and obli
 
 ## Advantages
 
-- **Lower standing threshold than injunctions** — You may not need to show the violation will recur (required for injunctive relief under [Lyons](https://www.courtlistener.com/opinion/110896/city-of-los-angeles-v-lyons/))
+- **Lower standing threshold than injunctions** — You may not need to show the violation will recur (required for injunctive relief under [Lyons](https://www.courtlistener.com/c/U.S./461/95/))
 - **Establishes the record** — Even if you get no money, a declaratory judgment establishes that the violation occurred — which can support future litigation
 - **Prevailing party status** — A favorable declaratory judgment may make you a prevailing party for [attorney fees](/terms-and-concepts/attorneys-fees) under § 1988
 
@@ -32,4 +32,4 @@ A declaratory judgment is a court ruling that declares the legal rights and obli
 
 ## Key Cases
 
-- [Steffel v. Thompson, 415 U.S. 452 (1974)](https://www.courtlistener.com/opinion/108977/steffel-v-thompson/) — Declaratory judgment appropriate even when injunction might not be
+- [Steffel v. Thompson, 415 U.S. 452 (1974)](https://www.courtlistener.com/c/U.S./415/452/) — Declaratory judgment appropriate even when injunction might not be

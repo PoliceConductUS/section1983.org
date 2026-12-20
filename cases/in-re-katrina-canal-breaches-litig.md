@@ -4,41 +4,59 @@ citation: "495 F.3d 191 (5th Cir. 2007)"
 court: "United States Court of Appeals for the Fifth Circuit"
 dateDecided: 2007-08-02
 docketNumber: "07-30119"
-holding: "A complaint must state a claim for relief that is plausible on its face, with all well-pleaded facts assumed true and viewed in the light most favorable to the plaintiff."
-tags: []
+holding: "Flood exclusions barred insurance recovery for New Orleans levee-breach damage, even if negligence caused the breaches. The court also applied the Twombly pleading standard: a complaint must state enough facts for a claim that is plausible on its face."
+tags:
+  - "how-to-plead"
 cites:
   - "bell-atlantic-corp-v-twombly"
 citedBy:
+  - "escalante-v-hammel"
   - "lone-star-fund-v-u-s-l-p-v-barclays-bank-plc"
+  - "young-v-city-of-irving"
 ---
 
 ## What This Case Is About
 
-After Hurricane Katrina devastated New Orleans in 2005, homeowners filed massive insurance claims. Insurers argued the damage was caused by flooding (excluded from most policies) rather than wind (covered). This Fifth Circuit case, while primarily about insurance coverage, became one of the earliest and most-cited applications of the Supreme Court's _Twombly_ [plausibility pleading](/terms-and-concepts/plausibility-pleading) standard in the Fifth Circuit, making it a key procedural citation in [§ 1983](/terms-and-concepts/section-1983) litigation.
+After levees failed in New Orleans during Hurricane Katrina in 2005, property owners sued their insurers for the water damage. The Fifth Circuit ruled for the insurers: the policies excluded "flood," and water pouring through broken levees is a flood even if negligence caused the break.
+
+This is an insurance case. It matters in [§ 1983](/terms-and-concepts/section-1983) litigation because the opinion sets out the Fifth Circuit's [motion to dismiss](/terms-and-concepts/motion-to-dismiss) standard shortly after the Supreme Court decided [_Bell Atlantic Corp. v. Twombly_](/cases/bell-atlantic-corp-v-twombly).
 
 ## The Facts
 
-Thousands of property owners in the New Orleans area whose homes were damaged or destroyed by Hurricane Katrina sued their insurance companies. The central dispute was whether the destruction was caused by wind — which was generally covered — or by flooding from the breach of levees and canal walls — which was generally excluded under the policies' water-damage exclusions. The cases were consolidated in a multi-district litigation proceeding before the Eastern District of Louisiana.
+On August 29, 2005, levees ruptured along the 17th Street, Industrial, and London Avenue Canals. About eighty percent of New Orleans was underwater at one point.
 
-The insurers moved to dismiss, arguing that the flood exclusion clauses in their policies barred coverage. The homeowners countered that the "efficient proximate cause" doctrine should apply, meaning that if wind (a covered peril) set in motion the chain of events leading to the flooding, coverage should exist. They also argued the flood exclusions were ambiguous.
+The appeal covered four lawsuits, which were among more than forty Katrina cases grouped together for pretrial work in the Eastern District of Louisiana. The plaintiffs included homeowners, renters, and Xavier University. Their policies excluded damage caused by flood. The plaintiffs argued that the word "flood" was ambiguous because it could mean only natural floods, and that their losses came from negligent design, construction, or maintenance of the levees.
+
+The district court agreed that most of the exclusions were ambiguous and let those claims continue. It dismissed the claims against State Farm, whose policy language was more explicit.
 
 ## What the Court Decided
 
-The Fifth Circuit addressed the [motion to dismiss](/terms-and-concepts/motion-to-dismiss) standard, articulating the test that would become standard in the circuit: "The ultimate question in a Rule 12(b)(6) motion is whether the complaint states a valid claim when all well-pleaded facts are assumed true and are viewed in the light most favorable to the plaintiff." The court applied the then-new [plausibility standard](/terms-and-concepts/plausibility-pleading) from [_Bell Atlantic Corp. v. Twombly_](/cases/bell-atlantic-corp-v-twombly) — decided just two months earlier — holding that a complaint must state enough facts to "raise a right to relief above the speculative level."
+**The flood exclusions applied.** Using Louisiana contract law, the court held that "flood" was unambiguous in this context: "When a body of water overflows its normal boundaries and inundates an area of land that is normally dry, the event is a flood." Negligence in building or maintaining the levees did not change the result.
 
-On the merits, the court analyzed the insurance policies' anti-concurrent-cause clauses and flood exclusions, ultimately ruling that the exclusions applied to bar coverage for flood damage regardless of whether wind was a concurrent cause. The court held that the policies' plain language excluded damage from flooding, even when it occurred alongside wind damage.
+**There was one cause of loss.** Some plaintiffs relied on the "efficient proximate cause" doctrine, which can allow coverage when a covered risk sets an excluded risk in motion. The court held that the doctrine did not apply because, as pleaded, flood was the only force that damaged the properties. For the same reason, the court left open whether insurers can contract around that doctrine.
+
+**The outcome.** The court affirmed the rulings for State Farm, vacated the rulings against the other insurers, and sent the cases back to the district court.
+
+## The Motion to Dismiss Standard
+
+The opinion states the rules a judge applies to a Rule 12(b)(6) motion:
+
+- The court accepts "all well-pleaded facts as true, viewing them in the light most favorable to the plaintiff."
+- The plaintiff must plead "enough facts to state a claim to relief that is plausible on its face."
+- "Factual allegations must be enough to raise a right to relief above the speculative level."
+
+The court was quoting earlier decisions, including _Twombly_. It also recognized that _Twombly_ had retired the older "no set of facts" test as the minimum pleading standard.
+
+**Documents the defense attaches can count.** The plaintiffs in one of the lawsuits did not attach their insurance policies to the complaint. The court considered the policies anyway because the defendants attached them to their motions, the complaint referred to them, and they were central to the claims.
 
 ## Why This Case Matters for Your § 1983 Case
 
-Although _In re Katrina_ is an insurance case, it matters for [§ 1983](/terms-and-concepts/section-1983) practitioners because it is one of the most frequently cited Fifth Circuit cases for the [motion to dismiss](/terms-and-concepts/motion-to-dismiss) standard. When courts in the Fifth Circuit evaluate a [motion to dismiss](/terms-and-concepts/motion-to-dismiss) your civil rights complaint, they routinely cite this case for the proposition that:
+The defense in a Fifth Circuit case may cite this decision when it moves to dismiss your complaint. Use the same standard to test your draft:
 
-- All well-pleaded facts are assumed true
-- Facts are viewed in the light most favorable to the plaintiff
-- The complaint must state a claim that is "plausible on its face"
-- The court's review is limited to the complaint, documents attached to it, and documents central to the claim referenced by the complaint
-
-This formulation appears in hundreds of Fifth Circuit opinions addressing [§ 1983](/terms-and-concepts/section-1983) claims, including cases involving [qualified immunity](/terms-and-concepts/qualified-immunity), [Monell liability](/terms-and-concepts/monell-liability), and [failure to train](/terms-and-concepts/failure-to-train).
+- **Plead facts.** The judge assumes your factual allegations are true, so state who did what, when, and how.
+- **Reach plausibility.** Your facts must support more than speculation. See [plausibility pleading](/terms-and-concepts/plausibility-pleading).
+- **Watch what you refer to.** If your complaint relies on a police report, a video, or a policy, the defense may attach it to the motion and ask the judge to read it. See [incorporation by reference](/terms-and-concepts/incorporation-by-reference).
 
 ## Key Takeaway
 
-_In re Katrina Canal Breaches Litigation_ is the Fifth Circuit's foundational articulation of the post-_Twombly_ [motion to dismiss](/terms-and-concepts/motion-to-dismiss) standard — requiring that a complaint's well-pleaded facts, taken as true, state a plausible claim for relief — and it is routinely cited in [§ 1983](/terms-and-concepts/section-1983) cases across the circuit.
+The policyholders lost because their policies excluded floods. For a § 1983 plaintiff, the useful part is the pleading standard: well-pleaded facts are taken as true and viewed in your favor, and they must add up to a claim that is plausible on its face.

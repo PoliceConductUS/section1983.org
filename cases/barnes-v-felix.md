@@ -10,14 +10,12 @@ tags:
   - "beaten-by-police"
   - "fourth-amendment"
   - "killed-by-police"
+  - "plaintiff-won"
   - "police-shooting"
-  - "qualified-immunity"
 cites:
   - "graham-v-connor"
   - "tennessee-v-garner"
   - "scott-v-harris"
-  - "tolan-v-cotton"
-  - "mullenix-v-luna"
 citedBy: []
 ---
 
@@ -31,7 +29,7 @@ Officer Roberto Felix, Jr., a law enforcement officer, pulled over Ashtian Barne
 
 Barnes's mother sued Felix on Barnes's behalf under [§ 1983](/terms-and-concepts/section-1983), alleging that Felix violated Barnes's [Fourth Amendment](/terms-and-concepts/fourth-amendment) right to be free from [excessive force](/terms-and-concepts/excessive-force).
 
-The District Court granted summary judgment to Felix, applying the Fifth Circuit's "moment-of-threat" rule. The Fifth Circuit affirmed, explaining that the rule required asking only whether the officer was "in danger at the moment of the threat that resulted in his use of deadly force." Under this rule, events "leading up to the shooting" were "not relevant." The court focused exclusively on the "two seconds" when Felix was clinging to a moving car and concluded that because Felix could reasonably have believed his life was in danger during those two seconds, the shooting was lawful.
+The District Court granted summary judgment to Felix, applying the Fifth Circuit's "moment-of-threat" rule. The Fifth Circuit affirmed, explaining that the rule required asking only whether the officer was "in danger at the moment of the threat that resulted in [his] use of deadly force." Under this rule, events "leading up to the shooting" were "not relevant." The court focused exclusively on the "two seconds" when Felix was clinging to a moving car and concluded that because Felix could reasonably have believed his life was in danger during those two seconds, the shooting was lawful.
 
 ## What the Court Decided
 
@@ -47,13 +45,13 @@ The moment-of-threat rule "prevents that sort of attention to context, and thus 
 
 Importantly, the Court **did not address** whether or how an officer's own "creation of a dangerous situation" (such as jumping onto a moving car) factors into the reasonableness analysis. That question was not the basis of the petition for certiorari and was left for the lower courts on remand.
 
-Justice Kavanaugh filed a concurrence, joined by Justices Thomas, Alito, and Barrett, emphasizing limits on the ruling.
+Justice Kavanaugh filed a concurrence, joined by Justices Thomas, Alito, and Barrett. He wrote about the dangers officers face in traffic stops, especially when a driver pulls away. The defense will cite his concurrence to argue that flight raises the risk to the officer and the public.
 
 ## Why This Case Matters for Your § 1983 Case
 
-**The full story matters.** Courts must consider everything that happened leading up to the use of force, not just the final instant. If an officer escalated a routine traffic stop into a deadly confrontation, that context is relevant to whether the force was reasonable.
+**The full story matters.** Courts must consider all the relevant circumstances, including events leading up to the use of force. If an officer escalated a routine traffic stop into a deadly confrontation, that context is relevant to whether the force was reasonable.
 
-**The "moment-of-threat" rule is dead.** The Fifth Circuit can no longer apply its bright-line rule that limited the analysis to the instant of the shooting. This is a major shift that benefits plaintiffs in excessive-force cases, particularly in the Fifth Circuit.
+**The "moment-of-threat" rule is dead.** The Fifth Circuit can no longer apply its bright-line rule that limited the analysis to the instant of the shooting. This helps plaintiffs whose strongest facts come before the final seconds. It can also help officers: the Court said context "may benefit either party," because earlier events can make a suspect's conduct look more threatening.
 
 **The "officer-created danger" question remains open.** The Court explicitly did not decide whether an officer who creates the dangerous situation—like jumping onto a moving car—should have that conduct weighed against him. This remains a live issue in the lower courts and could further benefit plaintiffs in future cases.
 

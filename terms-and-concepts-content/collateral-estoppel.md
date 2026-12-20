@@ -27,7 +27,7 @@ The typical test requires:
 - **Defensive**: Defendant uses a prior ruling to prevent plaintiff from relitigating an issue plaintiff already lost
 - **Offensive**: Plaintiff uses a prior ruling to prevent defendant from relitigating an issue defendant already lost
 
-[Parklane Hosiery Co. v. Shore, 439 U.S. 322 (1979)](https://www.courtlistener.com/opinion/109962/parklane-hosiery-co-v-shore/) — The Supreme Court approved offensive collateral estoppel, with the judge retaining discretion to deny it when it would be unfair.
+[Parklane Hosiery Co. v. Shore, 439 U.S. 322 (1979)](https://www.courtlistener.com/c/U.S./439/322/) — The Supreme Court approved offensive collateral estoppel, with the judge retaining discretion to deny it when it would be unfair.
 
 ## Using Criminal Proceedings in § 1983
 
@@ -45,5 +45,5 @@ If you won a suppression hearing or other pretrial ruling in your criminal case,
 
 ## Key Cases
 
-- [Allen v. McCurry, 449 U.S. 90 (1980)](https://www.courtlistener.com/opinion/110381/allen-v-mccurry/) — State court criminal rulings can have preclusive effect in federal § 1983 cases
-- [Parklane Hosiery Co. v. Shore, 439 U.S. 322 (1979)](https://www.courtlistener.com/opinion/109962/parklane-hosiery-co-v-shore/) — Offensive collateral estoppel approved
+- [Allen v. McCurry, 449 U.S. 90 (1980)](https://www.courtlistener.com/c/U.S./449/90/) — State court criminal rulings can have preclusive effect in federal § 1983 cases
+- [Parklane Hosiery Co. v. Shore, 439 U.S. 322 (1979)](https://www.courtlistener.com/c/U.S./439/322/) — Offensive collateral estoppel approved

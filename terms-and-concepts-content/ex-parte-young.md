@@ -16,7 +16,7 @@ tags:
 
 ## What It Is
 
-The Ex parte Young doctrine is a critical workaround to [sovereign immunity](/terms-and-concepts/sovereign-immunity). Under [Ex parte Young, 209 U.S. 123 (1908)](https://www.courtlistener.com/opinion/96846/ex-parte-young/), the Supreme Court held that when a state official violates the Constitution, they are **"stripped" of their official character** and can be sued in federal court for prospective (forward-looking) injunctive relief.
+The Ex parte Young doctrine is a critical workaround to [sovereign immunity](/terms-and-concepts/sovereign-immunity). Under [Ex parte Young, 209 U.S. 123 (1908)](https://www.courtlistener.com/c/U.S./209/123/), the Supreme Court held that when a state official violates the Constitution, they are **"stripped" of their official character** and can be sued in federal court for prospective (forward-looking) injunctive relief.
 
 The legal fiction: you are not suing the state — you are suing an individual who happens to be a state officer and is acting unconstitutionally.
 
@@ -33,9 +33,9 @@ You **cannot** use Ex parte Young to get **money damages** for past harm. That i
 
 ## Key Cases
 
-- [Ex parte Young, 209 U.S. 123 (1908)](https://www.courtlistener.com/opinion/96846/ex-parte-young/) — The foundational case establishing the doctrine.
-- [Edelman v. Jordan, 415 U.S. 651 (1974)](https://www.courtlistener.com/opinion/108912/edelman-v-jordan/) — Clarified that Ex parte Young does not permit retroactive monetary relief disguised as equitable relief.
-- [Verizon Maryland Inc. v. Public Service Commission, 535 U.S. 635 (2002)](https://www.courtlistener.com/opinion/118512/verizon-maryland-inc-v-public-serv-commn-of-md/) — Applied a straightforward inquiry: does the complaint allege an ongoing violation of federal law and seek prospective relief?
+- [Ex parte Young, 209 U.S. 123 (1908)](https://www.courtlistener.com/c/U.S./209/123/) — The foundational case establishing the doctrine.
+- [Edelman v. Jordan, 415 U.S. 651 (1974)](https://www.courtlistener.com/c/U.S./415/651/) — Clarified that Ex parte Young does not permit retroactive monetary relief disguised as equitable relief.
+- [Verizon Maryland Inc. v. Public Service Commission, 535 U.S. 635 (2002)](https://www.courtlistener.com/c/U.S./535/635/) — Applied a straightforward inquiry: does the complaint allege an ongoing violation of federal law and seek prospective relief?
 
 ## When It Applies in § 1983 Cases
 

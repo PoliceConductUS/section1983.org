@@ -4,7 +4,7 @@ citation: "164 F.3d 215 (4th Cir. 1999)"
 court: "United States Court of Appeals for the Fourth Circuit"
 dateDecided: 1999-01-14
 docketNumber: "98-1020"
-courtlistener: "https://www.courtlistener.com/opinion/7075237/carter-v-morris/"
+courtlistener: "https://www.courtlistener.com/c/F.3d/164/215/"
 holding: "The Fourth Circuit upheld summary judgment for a city and its police chief in a suit over a home raid, an arrest, and a search. Evidence of unrelated police misconduct did not prove a city policy or custom that caused the plaintiff's own injuries, or deliberate indifference by the chief."
 tags:
   - "maryland"
@@ -24,6 +24,7 @@ tags:
 officers:
   - name: "Chief T. Neal Morris"
   - name: "Unknown Officers"
+citedBy: []
 ---
 
 In _Carter v. Morris_, Danville, Virginia police raided Pamela Carter's home in June 1994 with an arrest warrant for Corey Carter and a search warrant for his person. A witness had also picked Pamela Carter out of a photo lineup as a getaway driver. By her account, officers broke open the front door with a sledgehammer, burst into her bedroom without warning, put guns to her ear and mouth, and handcuffed her. She said they interrogated her at the station, taunted her with racial epithets, and had her sign papers that included consent to search her house. The witness later saw her in person and said she was not the woman he had seen. She was never charged.

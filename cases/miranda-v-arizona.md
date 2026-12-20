@@ -12,7 +12,13 @@ tags:
   - "miranda"
 cites: []
 citedBy:
+  - "alford-v-state"
+  - "berkemer-v-mccarty"
+  - "gladden-v-roach"
   - "new-york-v-quarles"
+  - "pennsylvania-v-muniz"
+  - "townsend-v-state"
+  - "united-states-v-lugo"
   - "vega-v-tekoh"
 ---
 

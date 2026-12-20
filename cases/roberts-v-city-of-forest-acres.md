@@ -4,28 +4,59 @@ citation: "902 F. Supp. 662 (D.S.C. 1995)"
 court: "United States District Court for the District of South Carolina"
 dateDecided: 1995-08-21
 docketNumber: "3:94-1815-17"
-courtlistener: "https://www.courtlistener.com/opinion/2597277/roberts-v-city-of-forest-acres/"
-holding: "The court denied summary judgment for the city and officer on excessive force and municipal liability claims where evidence showed an officer used force significantly disproportionate to the threat posed during a traffic stop, and the city had inadequate training and supervision of its officers regarding use of force."
+courtlistener: "https://www.courtlistener.com/c/F.%20Supp./902/662/"
+holding: "An officer who arrested a National Guard member for speeding had qualified immunity because state military immunity from arrest was unclear. The city also won summary judgment because no policy, custom, or deliberately indifferent training was shown."
 tags:
   - "south-carolina"
-  - "beaten-by-police"
-  - "excessive-force"
-  - "fourth-amendment"
+  - "case-dismissed"
+  - "malicious-prosecution"
+  - "probable-cause"
+  - "qi-granted"
+  - "qualified-immunity"
   - "section-1983"
   - "suing-the-city"
-  - "survived-mtd"
+  - "summary-judgment"
+  - "traffic-stop"
+  - "wrongful-arrest"
 officers:
   - name: "Officer Daniel Jacko"
+cites:
+  - "harlow-v-fitzgerald"
+  - "anderson-v-creighton"
+  - "monell-v-dep-t-of-soc-servs"
+  - "city-of-canton-v-harris"
+  - "owen-v-city-of-independence"
+citedBy: []
 ---
 
 ## What This Case Is About
 
-John E. Roberts was stopped by Officer Daniel Jacko of the City of Forest Acres Police Department in Columbia, South Carolina. During the encounter, Officer Jacko used force that Roberts alleged was grossly disproportionate to any threat Roberts posed. Roberts filed suit under 42 U.S.C. § 1983 against both Officer Jacko individually and the City of Forest Acres, claiming excessive force in violation of the Fourth Amendment and arguing that the city was liable under _Monell v. Department of Social Services_ for inadequate training and supervision.
+John Roberts was arrested after a speeding stop while he was driving to a National Guard meeting. He sued the officer and the City of Forest Acres, arguing that South Carolina law made him immune from arrest on the way to military duty. The court granted summary judgment to the officer and the city on every claim.
+
+## The Facts
+
+On February 6, 1994, Officer Daniel Jacko stopped Roberts for speeding. Roberts was late for a National Guard staff meeting at Fort Jackson after spending the night at the hospital with his father. He tried to explain, Jacko insisted on writing the ticket, and words were exchanged. Jacko charged him with speeding and disorderly person, arrested him, and took him to jail. Roberts was released later that day on a $726 bond.
+
+A municipal judge found Roberts not guilty on the disorderly person charge. The judge dismissed the speeding charge on the ground that Roberts was immune from arrest because he was carrying out military duties.
+
+Roberts then sued under [§ 1983](/terms-and-concepts/section-1983) for wrongful arrest. He added state-law claims for false imprisonment, assault and battery, outrage, malicious prosecution, and negligence.
 
 ## What the Court Decided
 
-The federal district court in South Carolina denied summary judgment on both the individual excessive force claim against Officer Jacko and the municipal liability claim against the City of Forest Acres. The court applied the _Graham v. Connor_ objective reasonableness standard, examining the severity of the crime at issue, whether the suspect posed an immediate threat, and whether the suspect was actively resisting or attempting to evade arrest. The court found genuine issues of material fact existed regarding whether the force used was objectively reasonable under the circumstances. On the municipal liability claim, the court found sufficient evidence that the city's training and supervision practices could constitute deliberate indifference to the constitutional rights of citizens.
+**The officer had [qualified immunity](/terms-and-concepts/qualified-immunity).** South Carolina law protected Guard members from arrest while traveling to duty, except for "treason, felony or breach of the peace." No South Carolina case decided whether speeding was a breach of the peace, and the state attorney general had read similar language to cover all crimes. The court left that state-law question open. Because the law was uncertain, Jacko had violated no clearly established right.
 
-## Why This Case Matters for Pro Se Litigants
+**The city was not liable.** The court explained that a city cannot use the officer's qualified immunity as its own defense. Roberts still lost because he identified no policy or custom that caused the arrest. Saying that the officer "unlawfully arrested Mr. Roberts under city policy" was a "blanket allegation." He also failed to show that a lack of training on military immunity amounted to [deliberate indifference](/terms-and-concepts/deliberate-indifference).
 
-This South Carolina case demonstrates how excessive force claims survive summary judgment when there is a genuine factual dispute about whether the level of force was reasonable. It is a useful reference for anyone building a § 1983 case in South Carolina, as it applies the _Graham v. Connor_ factors in a straightforward traffic-stop context. It also shows how _Monell_ municipal liability works—a plaintiff can sue the city itself if they can show the city's policies, customs, or deliberate indifference to training caused the constitutional violation. For pro se litigants, this case illustrates that even at the summary judgment stage, if the facts are genuinely in dispute, the case should go to a jury.
+**The bail claim failed.** The $726 cash bail was not unconstitutionally excessive, and violating a state bail statute does not by itself support a § 1983 claim.
+
+**The state-law claims failed.** The court found probable cause for the speeding arrest, which defeated the false imprisonment, assault and battery, and malicious prosecution claims. The outrage and negligence claims also failed. The court noted that Roberts did not allege excessive force. He said only that the handcuffs "bruised them a little bit," referring to his wrists.
+
+## Why This Case Matters for Your § 1983 Case
+
+- **Winning the criminal case is a different fight.** Roberts beat both charges and still lost the civil case. The question for the officer was whether the law was clear when he made the arrest.
+- **A state-law right may be too little.** Section 1983 enforces the federal Constitution and federal law. Connect your arrest to a federal right, such as the [Fourth Amendment](/terms-and-concepts/fourth-amendment) rule requiring [probable cause](/terms-and-concepts/probable-cause).
+- **Name the city's policy.** A bare statement that the officer acted under city policy will fail. Identify the written rule, the repeated practice, or the specific training gap and the notice the city had. See [Monell liability](/terms-and-concepts/monell-liability).
+
+## Key Takeaway
+
+Roberts lost because the state-law immunity he relied on was unsettled and because he offered no evidence of a city policy behind his arrest. If your claim depends on a special protection from arrest, find authority that clearly established it before the arrest happened.

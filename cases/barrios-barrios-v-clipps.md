@@ -4,7 +4,7 @@ citation: "825 F. Supp. 2d 730 (E.D. La. 2011)"
 court: "United States District Court for the Eastern District of Louisiana"
 dateDecided: 2011-10-20
 docketNumber: "10-837"
-courtlistener: "https://www.courtlistener.com/opinion/2177576/barrios-barrios-v-clipps/"
+courtlistener: "https://www.courtlistener.com/c/F.%20Supp.%202d/825/730/"
 holding: "New Orleans won summary judgment on § 1983 claims over an off-duty officer's sexual assault during a home search, but state-law claims go to trial. The plaintiffs had no evidence of deliberate indifference in hiring, training, or supervision; their claims against the officer himself also remain."
 tags:
   - "fourth-amendment"

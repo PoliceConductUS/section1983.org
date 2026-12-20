@@ -15,7 +15,7 @@ Pro se (Latin: "for oneself") means representing yourself in a legal proceeding 
 
 ## Liberal Construction
 
-Courts are required to construe pro se filings "liberally" — reading them with more leniency than filings by attorneys. [Haines v. Kerner, 404 U.S. 519 (1972)](https://www.courtlistener.com/opinion/108464/haines-v-kerner/).
+Courts are required to construe pro se filings "liberally" — reading them with more leniency than filings by attorneys. [Haines v. Kerner, 404 U.S. 519 (1972)](https://www.courtlistener.com/c/U.S./404/519/).
 
 This means:
 
@@ -54,5 +54,5 @@ This site exists to help close that gap. But go in with clear eyes: you are figh
 
 ## Key Cases
 
-- [Haines v. Kerner, 404 U.S. 519 (1972)](https://www.courtlistener.com/opinion/108464/haines-v-kerner/) — Liberal construction of pro se filings
-- [Erickson v. Pardus, 551 U.S. 89 (2007)](https://www.courtlistener.com/opinion/145752/erickson-v-pardus/) — Pro se complaints held to less stringent standards
+- [Haines v. Kerner, 404 U.S. 519 (1972)](https://www.courtlistener.com/c/U.S./404/519/) — Liberal construction of pro se filings
+- [Erickson v. Pardus, 551 U.S. 89 (2007)](/cases/erickson-v-pardus) — Pro se complaints held to less stringent standards

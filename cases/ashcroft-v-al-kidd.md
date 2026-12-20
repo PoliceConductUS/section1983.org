@@ -4,7 +4,7 @@ citation: "563 U.S. 731 (2011)"
 court: "U.S. Supreme Court"
 dateDecided: 2011-05-31
 docketNumber: "10-98"
-courtlistener: "https://www.courtlistener.com/opinion/218815/ashcroft-v-al-kidd/"
+courtlistener: "https://www.courtlistener.com/c/U.S./563/731/"
 holding: "The objectively reasonable arrest and detention of a material witness pursuant to a validly obtained warrant cannot be challenged as unconstitutional on the basis of allegations that the arresting authority had an improper motive."
 tags:
   - "national"
@@ -16,28 +16,45 @@ cites:
   - "terry-v-ohio"
   - "ashcroft-v-iqbal"
   - "pearson-v-callahan"
-citedBy: []
+citedBy:
+  - "allen-v-cisneros"
+  - "bevill-v-wheeler"
+  - "brown-v-tarrant-county"
+  - "curran-v-aleshire"
+  - "degenhardt-v-bintliff"
+  - "kelson-v-clark"
+  - "kostic-v-texas-am"
+  - "mullenix-v-luna"
+  - "nieves-v-bartlett"
+  - "rich-v-palko"
+  - "sligh-v-city-of-conroe"
+  - "taylor-v-barkes"
+  - "turner-v-driver"
+  - "vincent-v-city-of-sulphur"
+  - "winfrey-v-rogers"
+  - "young-v-city-of-irving"
+  - "ziglar-v-abbasi"
 ---
 
 ## What This Case Is About
 
-After the September 11th terrorist attacks, Abdullah al-Kidd was arrested at a Dulles International Airport gate as he was about to board a flight to Saudi Arabia. The government obtained a material-witness warrant, claiming al-Kidd had information "crucial" to the prosecution of Sami Omar al-Hussayen. But prosecutors never called al-Kidd as a witness—and, he alleged, never intended to. Al-Kidd sued then-Attorney General John Ashcroft, claiming Ashcroft had authorized a policy of using the material-witness statute as a pretext to detain terrorism suspects. The Supreme Court held that an objectively reasonable arrest under a valid warrant cannot be challenged based on the arresting authority's alleged improper motives.
+After the September 11th terrorist attacks, Abdullah al-Kidd was arrested at an airport as he checked in for a flight to Saudi Arabia. The government obtained a material-witness warrant, claiming al-Kidd had information "crucial" to the prosecution of Sami Omar al-Hussayen. But prosecutors never called al-Kidd as a witness—and, he alleged, never intended to. Al-Kidd sued then-Attorney General John Ashcroft, claiming Ashcroft had authorized a policy of using the material-witness statute as a pretext to detain terrorism suspects. The Supreme Court held that an objectively reasonable arrest under a valid warrant cannot be challenged based on the arresting authority's alleged improper motives.
 
 ## The Facts
 
 In the wake of September 11, 2001, al-Kidd alleged that Attorney General Ashcroft authorized federal officials to use the federal material-witness statute, 18 U.S.C. § 3144, to preventively detain individuals the government suspected of terrorist ties but lacked probable cause to arrest for criminal conduct.
 
-Al-Kidd, a native-born U.S. citizen, was arrested in March 2003 pursuant to a material-witness warrant. Federal officials told a Magistrate Judge that al-Kidd had information crucial to al-Hussayen's prosecution and that this information would be lost if al-Kidd boarded his flight to Saudi Arabia. The warrant application was supported by an affidavit providing individualized reasons to believe al-Kidd was a material witness who would soon become unavailable.
+Al-Kidd, a native-born U.S. citizen, was arrested in March 2003 pursuant to a material-witness warrant. Federal officials told a Magistrate Judge that al-Kidd had information crucial to al-Hussayen's prosecution and that this information would be lost if al-Kidd boarded his flight to Saudi Arabia. The majority treated the warrant as valid because al-Kidd's argument against Ashcroft assumed its validity. Three concurring Justices questioned that premise, noting allegations that the affidavit omitted and misstated important facts.
 
-Al-Kidd was held for 16 days, initially in high-security conditions. After release, he was subjected to supervised release conditions for 14 months. Prosecutors never called him as a witness.
+Al-Kidd was held for 16 days. Justice Ginsburg's concurrence described high-security cells lit 24 hours a day, strip searches, and shackling. He then remained on supervised release until al-Hussayen's trial concluded 14 months later. Prosecutors never called him as a witness.
 
 Al-Kidd filed suit under _Bivens v. Six Unknown Federal Narcotics Agents_, challenging the constitutionality of Ashcroft's alleged policy. The Ninth Circuit held that the [Fourth Amendment](/terms-and-concepts/fourth-amendment) prohibits pretextual arrests absent probable cause of criminal wrongdoing and that Ashcroft was not entitled to qualified or absolute immunity.
 
 ## What the Court Decided
 
-The Supreme Court reversed in a decision by Justice Scalia, joined by Chief Justice Roberts and Justices Kennedy, Thomas, and Alito.
+The Supreme Court reversed in a decision by Justice Scalia, joined by Chief Justice Roberts and Justices Kennedy, Thomas, and Alito. Justices Ginsburg, Breyer, and Sotomayor agreed only that the law was not clearly established and objected to deciding the Fourth Amendment question. Justice Kagan took no part.
 
-**On the merits**, the Court held that Fourth Amendment reasonableness is "predominantly an objective inquiry." Courts ask whether "the circumstances, viewed objectively, justify the challenged action"—not whether the officer or official had an improper subjective motive. The Court emphasized that, outside the narrow contexts of special-needs searches and administrative searches, it has "almost uniformly rejected invitations to probe subjective intent."
+**On the merits**, the Court held that Fourth Amendment reasonableness is "predominantly an objective inquiry." Courts ask whether "the circumstances, viewed objectively, justify [the challenged] action"—not whether the officer or official had an improper subjective motive. The Court emphasized that, outside the narrow contexts of special-needs searches and administrative searches, it has "almost uniformly rejected invitations to probe subjective intent."
 
 The Court found the Ninth Circuit had misread _Indianapolis v. Edmond_, which invalidated suspicionless drug checkpoints. The _Edmond_ inquiry into "programmatic purpose" was triggered not by the absence of probable cause but by the checkpoints' failure to be based on individualized suspicion. Here, a neutral Magistrate Judge issued a warrant based on individualized reasons to believe al-Kidd was a material witness. That warrant provided more Fourth Amendment protection than existed in cases like _Whren v. United States_ and [_Terry v. Ohio_](/cases/terry-v-ohio), where the Court refused to probe subjective intent.
 
@@ -49,7 +66,7 @@ The Court found the Ninth Circuit had misread _Indianapolis v. Edmond_, which in
 
 **Qualified immunity is a high bar.** To overcome qualified immunity, the plaintiff must point to existing case law that clearly establishes the specific right at issue. A novel legal theory—even one with strong moral appeal—will not suffice if no prior court has recognized it.
 
-**Material-witness warrants are powerful tools.** This case confirms that material-witness warrants, when supported by individualized findings from a neutral magistrate, are treated like other valid warrants under the Fourth Amendment. Challenging them on pretext grounds is extremely difficult.
+**Attack the warrant itself when the facts support it.** The ruling rejects a challenge based on motive alone and assumes a validly obtained warrant. Justice Kennedy, joined in part by three other Justices, wrote that the decision "leaves unresolved whether the Government's use of the material-witness statute in this case was lawful." False statements or omissions in a warrant affidavit raise a separate claim. See [_Franks_ violations](/terms-and-concepts/franks-violation).
 
 **The _Bivens_/§ 1983 parallel.** While al-Kidd's claim arose under _Bivens_ (against a federal official), the qualified immunity analysis is identical to [§ 1983](/terms-and-concepts/section-1983) cases against state and local officials. The same clearly-established-law standard applies.
 

@@ -4,7 +4,7 @@ citation: "336 F.3d 363 (5th Cir. 2003)"
 court: "United States Court of Appeals for the Fifth Circuit"
 dateDecided: 2003-06-25
 docketNumber: "01-31017"
-holding: "The Fifth Circuit reversed a § 1983 judgment against a sheriff in his official capacity for depriving a criminal defendant of his right to a fair trial through spoliation of evidence, finding the evidence insufficient to establish the constitutional violation."
+holding: "The sheriff was not liable in his official capacity for a Brady violation because the evidence did not show that he was deliberately indifferent."
 officers:
   - name: "Sheriff Rodney Strain"
   - name: "Detective Gary Hale"
@@ -16,46 +16,64 @@ tags:
   - "mississippi"
   - "texas"
   - "case-dismissed"
+  - "brady-violation"
   - "destroyed-evidence"
   - "due-process"
   - "official-capacity"
   - "suing-the-city"
-cites: []
-citedBy: []
+cites:
+  - "brady-v-maryland"
+  - "city-of-canton-v-harris"
+  - "bennett-v-city-of-slidell"
+  - "piotrowski-v-city-of-houston"
+  - "pineda-v-city-of-houston"
+  - "brown-v-bryan-county-bryan-county"
+citedBy:
+  - "escalante-v-hammel"
+  - "westfall-v-luna"
 ---
 
 ## What This Case Is About
 
-Burge v. St. Tammany Parish examines whether a sheriff can be held liable under [§ 1983](/terms-and-concepts/section-1983) in his official capacity for depriving a criminal defendant of his constitutional right to a fair trial through the destruction or loss of evidence. The Fifth Circuit reversed the judgment against the sheriff, finding the evidence insufficient.
+Gerald Burge was convicted of murder after a key witness statement was withheld from his lawyer. He won a new trial, was acquitted, and sued. A jury found the sheriff liable in his official capacity under [§ 1983](/terms-and-concepts/section-1983), but the Fifth Circuit reversed. Burge had suffered a [_Brady_ violation](/terms-and-concepts/brady-violation), but he did not prove that the sheriff was [deliberately indifferent](/terms-and-concepts/deliberate-indifference) to the risk of one.
 
 ## The Facts
 
-In June 1991, Gerald Burge filed a § 1983 lawsuit against numerous defendants, including the sheriff of St. Tammany Parish, Louisiana. Burge claimed that law enforcement officials deprived him of his constitutional rights to due process and a fair trial by destroying or failing to preserve evidence relevant to the criminal charges against him.
+Douglas Frierson was shot to death in St. Tammany Parish, Louisiana, in October 1980. That day, his mother told Detective Gary Hale that she had not seen who picked up her son on the night he died.
 
-The case had a long procedural history — filed in 1991, it wound through the courts for years. The district court eventually entered judgment against the sheriff of St. Tammany Parish (by the time of the appeal, Rodney Jack Strain held the office) in his official capacity, finding that the spoliation of evidence had deprived Burge of his right to a fair trial.
+Burge was later charged with the murder. His lawyer asked for all exculpatory evidence, but the mother's statement was not turned over. At trial, she testified that she saw her son leave with Burge. Burge was convicted in 1986.
 
-Burge also asserted a state-law tort claim against the sheriff for spoliation of evidence. The district court dismissed that claim.
+Lieutenant Hermann testified that, right after the trial, Hale showed him original case documents stored in the trunk of Hale's car. Hermann said Hale told him, "If I would have turned this in, it would have caused us to lose — it could have caused us to lose the case."
+
+After the statement came to light, a state court granted Burge relief under [_Brady v. Maryland_](/cases/brady-v-maryland). He was tried again and acquitted in 1992.
+
+Burge sued in 1991. In 2001, a jury found for him against both Hale and Sheriff Rodney Strain, who had replaced Sheriff Patrick Canulette as the official-capacity defendant. Only the sheriff's appeal was before the court. Burge also brought a state-law [spoliation](/terms-and-concepts/spoliation) claim because the original paper file was destroyed in a routine purge after he sued. The district court granted summary judgment against him on that claim.
 
 ## What the Court Decided
 
-The Fifth Circuit reversed the judgment against Sheriff Strain on the § 1983 claim and affirmed the dismissal of Burge's state-law spoliation claim.
+**The § 1983 judgment against the sheriff was reversed.** The court said there was "no question" that the sheriff was a [final policymaker](/terms-and-concepts/final-policymaker) or that Burge suffered a _Brady_ violation. It assumed that the Sheriff's Office caused the violation by failing to send its whole file to the District Attorney. The remaining question was whether the sheriff knew of, or was deliberately indifferent to, the likelihood of a constitutional violation.
 
-On the § 1983 claim, the court found that the evidence was insufficient to establish that the sheriff's office had engaged in conduct that deprived Burge of his right to a fair trial. Under the Supreme Court's framework in _Arizona v. Youngblood_ and [_Brady v. Maryland_](/cases/brady-v-maryland), the government violates due process when it destroys evidence that is both material and exculpatory, or when it acts in bad faith in failing to preserve potentially useful evidence. The court found that Burge did not meet this standard.
+Burge argued that the office had a practice of incomplete file transfers and poor records training. The court found his evidence too weak:
 
-For the official-capacity claim against the sheriff, the court applied the [_Monell_](/cases/monell-v-dep-t-of-soc-servs) framework. A suit against a sheriff in his official capacity is effectively a suit against the governmental entity he represents. Liability requires showing that an official policy or custom was the "moving force" behind the constitutional violation. The evidence did not support such a finding.
+- Testimony that prosecutors sometimes had to ask for reports, or could not find documents, did not show that evidence was withheld from any other defendant.
+- The lack of a log of documents sent to the District Attorney was not deliberate indifference.
+- The records deputy had no formal training, but she had on-the-job training, and Burge did not show that it was inadequate.
+- Two other _Brady_ cases from the parish involved the District Attorney's Office. They were also never shown to the jury, so the court could not consider them.
 
-On the state-law claim, the court affirmed the dismissal, finding that Burge failed to establish the elements of a spoliation tort under Louisiana law.
+The court also refused to apply the narrow single-incident exception. It said a _Brady_ violation was not a highly probable consequence of the sheriff's policies.
+
+**The dismissal of the spoliation claim was affirmed.** Louisiana law required intentional destruction of evidence to deprive the other side of its use. Burge had no evidence of that purpose. He also had complete copies of the file and showed no harm.
 
 ## Why This Case Matters for Your § 1983 Case
 
-Burge v. St. Tammany Parish is relevant for several reasons:
+- **A proven violation is only the first step against a sheriff or city.** An [official-capacity](/terms-and-concepts/official-capacity) claim needs a policy or custom, and usually proof of deliberate indifference. The employer is not automatically liable for what a detective did.
+- **Look for other cases.** One violation usually is not enough. Find earlier cases in which the same agency withheld favorable evidence from a defendant.
+- **Match the pattern to the right agency.** _Brady_ violations by the prosecutor's office did not count against the sheriff.
+- **Get the evidence in at trial.** The appeals court will not consider evidence raised for the first time on appeal.
+- **Be specific about training.** Identify what training was missing and how it would have prevented the violation. See [failure to train](/terms-and-concepts/failure-to-train).
 
-- **Evidence preservation obligations are limited.** The government's duty to preserve evidence is not absolute. Under _Youngblood_, bad faith must be shown when the evidence is merely "potentially useful" rather than materially exculpatory.
-
-- **Official-capacity suits are entity suits.** A suit against a sheriff in his official capacity is really a suit against the county or parish. This means you must satisfy [_Monell_](/cases/monell-v-dep-t-of-soc-servs) requirements — identifying an official policy or custom that caused the violation.
-
-- **Due process fair-trial claims require strong evidence.** Allegations of evidence destruction must be supported by concrete proof of materiality and, in many cases, bad faith. Generalized claims that evidence was lost or mishandled may not suffice.
+**What the defense will say:** Office policy was to turn over everything, and this was one employee's mistake or misconduct.
 
 ## Key Takeaway
 
-If your case involves government officials destroying or losing evidence, Burge v. St. Tammany Parish warns that you must establish either that the evidence was materially exculpatory under _Brady_ or that the government acted in bad faith under _Youngblood_. Official-capacity claims against sheriffs require satisfying the demanding _Monell_ framework for municipal liability.
+Burge proved that his fair-trial right was violated and still lost against the sheriff. To hold an agency liable for hidden evidence, you need proof of a pattern of similar violations, or facts showing that the violation was a highly predictable result of its policies or training.

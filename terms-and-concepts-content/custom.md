@@ -15,7 +15,7 @@ tags:
 
 ## What It Is
 
-In [Monell v. Department of Social Services, 436 U.S. 658 (1978)](https://www.courtlistener.com/opinion/109881/monell-v-department-of-social-services-of-city-of-new-york/), the Supreme Court held that municipalities can be liable under [§ 1983](/terms-and-concepts/section-1983) when an unconstitutional **"policy or custom"** causes a constitutional violation. While a "policy" is a formal, officially adopted rule, a **"custom"** is something different — it's an informal practice so widespread and persistent that it carries the force of law, even though no one officially wrote it down.
+In [Monell v. Department of Social Services, 436 U.S. 658 (1978)](/cases/monell-v-dep-t-of-soc-servs), the Supreme Court held that municipalities can be liable under [§ 1983](/terms-and-concepts/section-1983) when an unconstitutional **"policy or custom"** causes a constitutional violation. While a "policy" is a formal, officially adopted rule, a **"custom"** is something different — it's an informal practice so widespread and persistent that it carries the force of law, even though no one officially wrote it down.
 
 This is important because cities rarely adopt written policies that say "violate people's rights." The real-world harm usually comes from unofficial but deeply ingrained practices.
 
@@ -49,6 +49,6 @@ Custom claims are related to but different from [failure to train](/terms-and-co
 
 ## Key Cases
 
-- [Monell v. Department of Social Services, 436 U.S. 658 (1978)](https://www.courtlistener.com/opinion/109881/monell-v-department-of-social-services-of-city-of-new-york/) — Municipalities liable for unconstitutional "policies or customs"
-- [Adickes v. S.H. Kress & Co., 398 U.S. 144 (1970)](https://www.courtlistener.com/opinion/108258/adickes-v-s-h-kress-co/) — Early recognition that a "custom" can form the basis of § 1983 liability
-- [Connick v. Thompson, 563 U.S. 51 (2011)](https://www.courtlistener.com/opinion/217011/connick-v-thompson/) — A single incident generally insufficient to establish custom or pattern
+- [Monell v. Department of Social Services, 436 U.S. 658 (1978)](/cases/monell-v-dep-t-of-soc-servs) — Municipalities liable for unconstitutional "policies or customs"
+- [Adickes v. S.H. Kress & Co., 398 U.S. 144 (1970)](https://www.courtlistener.com/c/U.S./398/144/) — Early recognition that a "custom" can form the basis of § 1983 liability
+- [Connick v. Thompson, 563 U.S. 51 (2011)](/cases/connick-v-thompson) — A single incident generally insufficient to establish custom or pattern

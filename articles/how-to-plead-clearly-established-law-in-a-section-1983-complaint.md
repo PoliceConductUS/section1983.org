@@ -29,7 +29,7 @@ Read this after [How to Research Clearly Established Law](/articles/how-to-resea
 
 ## Why the complaint has to do this
 
-Rule 8 requires a short and plain statement, and [_Johnson v. City of Shelby_](/cases/johnson-v-city-of-shelby) says a complaint need not contain a brief. Both are true. But the Fifth Circuit reads them alongside its own rule on qualified immunity.
+Rule 8 requires a short and plain statement, and [_Johnson v. City of Shelby_](/cases/johnson-v-city-of-shelby) says a complaint cannot be dismissed for an "imperfect statement of the legal theory." Both are true. But the Fifth Circuit reads them alongside its own rule on qualified immunity.
 
 In [_Kelson v. Clark_](/cases/kelson-v-clark) and again in [_Degenhardt v. Bintliff_](/cases/degenhardt-v-bintliff), the court explained that when qualified immunity is raised, the plaintiff must plead facts showing the violation and facts defeating the immunity "with equal specificity." A court reviewing a motion to dismiss decides prong two, whether the right was clearly established, on the complaint's allegations. If the complaint does not identify the right at the correct level of specificity and the authority that established it, the court has nothing to work with, and the count is dismissed.
 

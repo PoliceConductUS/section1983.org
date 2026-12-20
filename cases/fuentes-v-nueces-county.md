@@ -7,39 +7,62 @@ docketNumber: "16-41471"
 holding: "A county was not liable under § 1983 for a pretrial detainee's jail suicide where the plaintiffs failed to establish that any official county policy or custom was the moving force behind the constitutional violation."
 officers:
   - name: "Officer Erasmus Gomez"
-tags: []
+  - name: "Officer Aldo Garza"
+tags:
+  - "suing-the-city"
+  - "case-dismissed"
+  - "jail-suicide"
+  - "prisoner-case"
+  - "summary-judgment"
 cites:
   - "monell-v-dep-t-of-soc-servs"
-  - "city-of-canton-v-harris"
+  - "piotrowski-v-city-of-houston"
+  - "pineda-v-city-of-houston"
+  - "valle-v-city-of-houston"
+  - "zarnow-v-city-of-wichita-falls"
+  - "peterson-v-city-of-fort-worth"
+  - "webster-v-city-of-houston"
+  - "estate-of-davis-ex-rel-mccully-v-city-of-n-richland-hills"
+  - "snyder-v-trepagnier"
 citedBy: []
 ---
 
 ## What This Case Is About
 
-Sammuel Toomey committed suicide while in pretrial detention at the Nueces County Jail. His wife and children sued Nueces County under [42 U.S.C. § 1983](/terms-and-concepts/section-1983), alleging that the county's customs and policies regarding suicide watch and inmate monitoring were constitutionally inadequate. The Fifth Circuit affirmed [summary judgment](/terms-and-concepts/summary-judgment) for the county, holding that the plaintiffs failed to establish [municipal liability](/terms-and-concepts/municipal-liability) under [_Monell_](/cases/monell-v-dep-t-of-soc-servs).
+Sammuel Toomey committed suicide while in pretrial detention at the Nueces County Jail. His wife and children sued Nueces County under [42 U.S.C. § 1983](/terms-and-concepts/section-1983), arguing that the county had a custom of lax inmate supervision. The Fifth Circuit affirmed [summary judgment](/terms-and-concepts/summary-judgment) for the county, holding that the plaintiffs failed to establish [municipal liability](/terms-and-concepts/municipal-liability) under [_Monell_](/cases/monell-v-dep-t-of-soc-servs).
 
 ## The Facts
 
 Sammuel Toomey was arrested on September 14, 2014, following an altercation with his neighbor in which Toomey allegedly shot and killed three individuals. During intake processing at the Nueces County Jail, Toomey stated that he intended to kill himself. He was placed on suicide watch, requiring guards to check on him at regular 30-minute intervals, but was not required to wear the suicide smock reserved for higher-risk inmates.
 
-For most of his detention, Toomey was checked approximately every 30 minutes. On September 18, he was moved to a cell in the 4P unit. Officer Gomez conducted regular checks, and his last check at 11:00 p.m. showed Toomey lying on his side. During a shift change, Officer Garza and Gomez conducted a roll call between 11:09 and 11:20 p.m. Garza observed Toomey lying on his stomach, apparently sleeping and breathing, but admitted he did not check Toomey's arm band or observe his face — a violation of jail policy.
+Toomey was checked approximately every 30 minutes whenever he was in his cell. On September 18, he was moved to a cell in the 4P unit. Officer Gomez conducted regular checks, and his last check at 11:00 p.m. showed Toomey lying on his side. During a shift change, Officer Garza and Gomez conducted a roll call between 11:09 and 11:20 p.m. Garza observed Toomey lying on his stomach, apparently sleeping and breathing, but admitted he did not check Toomey's arm band or observe his face — a violation of jail policy.
 
-When Garza returned at 11:30 p.m. to release Toomey for his daily hour outside his cell, he found Toomey with his pants tied around his neck, unresponsive. Despite resuscitation efforts, Toomey was pronounced dead at 12:19 a.m. on September 19. An internal investigation found that "no violations of customs, regulations, or policies contributed to Toomey's death."
+When Garza returned at 11:30 p.m. to release Toomey for his daily hour outside his cell, he found Toomey with his pants tied around his neck, unresponsive. Despite resuscitation efforts, Toomey was pronounced dead at 12:19 a.m. on September 19. An internal investigation found that "no violations of customs, regulations, or policies . . . contributed to [Toomey's] death."
 
 ## What the Court Decided
 
 The Fifth Circuit affirmed summary judgment for Nueces County. The court applied the three-element test for [municipal liability](/terms-and-concepts/municipal-liability): (1) an official policy or custom, (2) a policymaker who can be charged with actual or constructive knowledge, and (3) a constitutional violation whose [moving force](/terms-and-concepts/moving-force-causation) was the policy or custom.
 
-The court found that the plaintiffs failed to satisfy these elements. The county had a suicide watch policy in place, and it was generally followed — Toomey was checked at regular intervals. While Officer Garza admittedly violated jail policy by not fully verifying Toomey's identity and condition during the roll call, an individual officer's deviation from policy is not the same as a policy or custom of [deliberate indifference](/terms-and-concepts/deliberate-indifference).
+The family lost on the first element. They did not rely on a written policy. They tried to prove a custom in two ways.
 
-The court also noted that the county's own internal investigation found no systemic policy failures. A single incident — even one with tragic consequences — does not establish the pattern of violations needed to prove an unconstitutional custom under [_City of Canton v. Harris_](/cases/city-of-canton-v-harris).
+**Three earlier suicides did not show a pattern.** The family pointed to inmate suicides at the jail in 1995, 1999, and 2008. The court said the incidents were too different. Only one involved an inmate who was unequivocally on suicide watch. All three involved gaps between inmate checks, and there was no gap in Toomey's checks. The violation in his case was the failure to make a proper face-to-face observation. The court also held that four suicides over 20 years were too few, and that the family offered no evidence that the rate was high compared to other jails of similar size. The jail had installed an electronic system to track inmate checks in the years before Toomey's death, which pointed toward improvement.
+
+**The county's response did not show [ratification](/terms-and-concepts/ratification).** The family argued that the county approved the violation by finding no policy breach that contributed to the death, disciplining no one, and changing nothing. The court limited that theory to extreme facts. It described this case as "the failure of one individual to conduct a single inmate check in the proper manner." It also said the investigation's finding meant only that any violation did not contribute to the death.
 
 ## Why This Case Matters for Your § 1983 Case
 
-This case illustrates the high bar for holding a county liable for a jail suicide under § 1983. Even when an individual jailer clearly makes a mistake (here, failing to properly check on a suicidal inmate), that alone doesn't establish [Monell liability](/terms-and-concepts/monell-liability). You must show that the county's policy itself was deficient, or that there was a pattern of similar violations amounting to a [custom](/terms-and-concepts/custom) of deliberate indifference.
+A jailer's mistake does not make the county liable by itself. You must show that the county's official policy caused the violation, or that similar violations were so common that they amounted to a [custom](/terms-and-concepts/custom).
 
-The case also demonstrates the importance of distinguishing between an officer's failure to follow an adequate policy (which is not Monell liability) and a policy that is itself constitutionally inadequate (which can be). If the county had a reasonable suicide watch policy and individual officers simply failed to follow it, the county is not liable — the remedy lies against the individual officers.
+If you rely on earlier incidents:
+
+- **Match the specific violation.** Other deaths in the same jail are weak evidence unless staff failed in the same way.
+- **Show that the number is high.** Compare the jail's rate with other jails of similar size.
+- **Use recent evidence.** The family's evidence that the jail exceeded the state's inmate-to-guard limit came from 2001 testimony about a 1995 incident. The court held that it did not show a pattern.
+
+Name the individual officers early. The family later asked to add two deputies as defendants, and the district court refused.
+
+The opinion is unpublished, so it is not binding precedent except in limited circumstances.
 
 ## Key Takeaway
 
-A single jail suicide, even where individual officers clearly failed to follow procedures, does not establish [municipal liability](/terms-and-concepts/municipal-liability) under § 1983. To hold a county liable for a detainee's death, you must prove that the county's official policy or an entrenched custom of inadequate monitoring was the [moving force](/terms-and-concepts/moving-force-causation) behind the constitutional violation — not merely that an individual officer made a tragic mistake.
+One officer's failure to do a proper check, followed by a suicide, did not establish [municipal liability](/terms-and-concepts/municipal-liability) under § 1983. To hold a county liable for a detainee's death, you need an official policy or a pattern of closely similar violations that was the [moving force](/terms-and-concepts/moving-force-causation) behind the harm.

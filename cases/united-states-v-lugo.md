@@ -2,53 +2,61 @@
 title: "United States v. Lugo"
 citation: "289 F. Supp. 2d 790 (S.D. Tex. 2003)"
 court: "United States District Court for the Southern District of Texas"
-dateDecided: 2003-10-17
-docketNumber: "B-03-1274"
-holding: "Denied motion to suppress statements made by a defendant who was questioned as part of the BORCAP program at a county jail, finding that Miranda warnings were properly administered and that the defendant's waiver of his right to counsel was knowing and voluntary."
+dateDecided: 2003-10-23
+docketNumber: "B-03-M-2677-1"
+holding: "Border Patrol agents did not need to give Miranda warnings before asking a county jail inmate routine questions about his citizenship."
 officers:
   - name: "Agent Brown"
   - name: "Agent Montalvo"
 tags:
   - "federal-agents"
   - "fifth-amendment"
-  - "mental-health-crisis"
   - "miranda"
   - "prisoner-case"
   - "texas"
-cites: []
+cites:
+  - "berkemer-v-mccarty"
+  - "miranda-v-arizona"
+  - "pennsylvania-v-muniz"
 citedBy: []
 ---
 
 ## What This Case Is About
 
-United States v. Lugo is a federal criminal case addressing the constitutionality of interrogation practices used by Border Patrol agents in the BORCAP (Border Patrol Criminal Alien Program) program. While not a [§ 1983](/terms-and-concepts/section-1983) case, Lugo is relevant to civil rights litigation because it examines important [Fifth Amendment](/terms-and-concepts/fifth-amendment) issues—specifically, when Miranda warnings are required, what constitutes a valid waiver of the right to counsel, and what happens when a suspect invokes and then allegedly waives that right. These issues frequently arise in § 1983 cases involving coerced confessions and custodial interrogation.
+This is a federal criminal case about when immigration agents must give [_Miranda_](/cases/miranda-v-arizona) warnings to someone already in jail. A magistrate judge held that a Border Patrol agent could ask a county jail inmate about his citizenship without warnings. The judge also refused to suppress the inmate's later statements at a Border Patrol station, where he had signed a waiver. The court then found him guilty of illegal entry.
+
+The case did not involve a [§ 1983](/terms-and-concepts/section-1983) claim. It is useful for understanding what counts as "custody" and "interrogation."
 
 ## The Facts
 
-Rafael Nambo Lugo was serving time in the Cameron County Jail on a state offense when, as part of the routine BORCAP program, he was interviewed by a Border Patrol agent. Under BORCAP, agents routinely visit local jails, line up inmates, and ask each one a series of questions including name, date of birth, citizenship, and alien status. Individuals determined to be in the United States illegally have a detainer placed on them.
+Rafael Nambo Lugo was in the Cameron County Jail on a state offense. Border Patrol agents visited the jail under the Border Patrol Criminal Alien Program, known as BORCAP. They lined up inmates and asked each one for a name, date of birth, citizenship, and alien status. An inmate who refused to answer was sent back to the cell to reconsider and then asked again.
 
-Based on his answers, a detainer was placed on Lugo. When released from jail, he was transported to the Border Patrol station for processing. At the station, agents read Lugo his Miranda rights in Spanish and provided a written copy. At 3:00 PM, Lugo signed a waiver of his right to an attorney. He subsequently admitted to entering the United States illegally by swimming the Rio Grande River. At some point, the interview was terminated when Lugo asked for an attorney.
+Nambo received no _Miranda_ warnings at the jail. His answers led agents to place a detainer on him, and he was taken to the Border Patrol station when he was released.
 
-Lugo's defense centered on the timing of events. He claimed he had asserted his right to an attorney immediately after being read his rights and before signing the waiver. He further claimed he signed the waiver only because he felt compelled to do so and did not understand what he was signing.
+At the station, agents read him his rights in Spanish and gave him a written copy. He signed a waiver of his right to an attorney at 3:00 PM and then described swimming or wading across the Rio Grande. The interview ended when he asked for a lawyer. Nambo testified that he had asked for a lawyer before he signed, did not know what he was signing, and felt he had to sign.
 
 ## What the Court Decided
 
-The court denied the motion to suppress and found Lugo guilty.
+**Questions at the jail.** Nambo was in custody. He was already locked up, and inmates were not free to refuse to answer. But the court held that the questions were not "interrogation," meaning questions that officers should know are reasonably likely to bring out an incriminating answer. It relied on four facts:
 
-On the Miranda issue, the court found that the agents properly administered Miranda warnings in Spanish and that Lugo's waiver was knowing and voluntary. The court credited the agents' testimony that Lugo signed the waiver before making any incriminating statements and that he only invoked his right to counsel later, at which point the interview was terminated.
+- The agents asked only for basic biographical information.
+- They asked every inmate the same questions.
+- The agent did not know what state charges Nambo faced.
+- The agents had no say in whether anyone was prosecuted.
 
-The court addressed the BORCAP program's routine questioning at jails, distinguishing between the initial screening questions (name, citizenship, alien status) and the subsequent custodial interrogation at the Border Patrol station. The court found that the initial jail screening did not require Miranda warnings because the questions were routine booking-type inquiries, but that the subsequent interview at the station did require Miranda—which was properly administered.
+With no interrogation, no warnings were required. The court followed the Ninth Circuit's decision in _United States v. Salgado_ because the Fifth Circuit had not decided the issue. It noted in a footnote that the separate exception for routine booking questions seemed inapplicable, since nothing suggested that Nambo had yet to be booked. It also said that agents could avoid the problem "simply by providing Miranda warnings."
+
+**Statements at the station.** The court found no reason to disbelieve either side, so it turned to the documents. The signed form showed a waiver at 3:00 PM, written in Spanish, which Nambo testified he could read. The interview record showed that questioning stopped when he asked for a lawyer. The court concluded that he gave his statements after the waiver and before the request.
+
+The court denied both motions to suppress and found Nambo guilty.
 
 ## Why This Case Matters for Your § 1983 Case
 
-**Miranda violations can support § 1983 claims.** While the exclusionary rule prevents use of un-Mirandized statements in criminal court, a pattern of deliberately ignoring Miranda requirements can support a § 1983 claim, particularly in failure-to-train cases against municipalities.
-
-**Routine booking questions are exempt from Miranda.** Standard biographical questions during booking—name, date of birth, address—do not require Miranda warnings. This distinction matters in § 1983 cases where plaintiffs allege their statements were coerced.
-
-**Waiver must be knowing and voluntary.** For a waiver of Miranda rights to be valid, the person must understand their rights and voluntarily choose to waive them. Language barriers, mental health issues, or coercive circumstances can undermine the validity of a waiver.
-
-**Invocation of counsel must be clear.** Once a suspect clearly invokes the right to counsel, interrogation must stop. Continuing to question a suspect after invocation can violate the Fifth Amendment and may support a § 1983 claim.
+- **A missing warning alone is too little for a § 1983 claim.** In [_Vega v. Tekoh_](/cases/vega-v-tekoh), decided in 2022, the Supreme Court held that a _Miranda_ violation does not by itself support a § 1983 suit. Focus on facts showing that officers coerced a statement and that it was used against you.
+- **Custody and interrogation are separate questions.** You can be in jail and still be asked some questions without warnings. The court looks at what the officer should have expected the question to produce.
+- **Paperwork can decide a conflict in testimony.** The signed form and the interview record settled the order of events here. Get the waiver form, the interview log, and any recording, and compare the times.
+- **This ruling has limited weight.** It is a trial-level decision that no other court has to follow. The court itself said that a program working more closely with prosecutors might have led to a different result.
 
 ## Key Takeaway
 
-Lugo demonstrates the importance of the timing and clarity of Miranda warnings and waivers in custodial settings. For § 1983 plaintiffs alleging coerced confessions or Miranda violations, the case illustrates that courts will closely examine whether warnings were given, whether the waiver was voluntary, and whether officers honored the suspect's invocation of the right to counsel. The credibility of conflicting accounts—the officer's versus the suspect's—is resolved by the trial court as factfinder.
+_Lugo_ held that routine citizenship questions to a jailed person were not interrogation, so no _Miranda_ warnings were required. When you evaluate questioning in your own case, write down who asked, what they already knew, what you said, and exactly when you asked for a lawyer.

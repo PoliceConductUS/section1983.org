@@ -1,50 +1,93 @@
 ---
 title: "Kostic v. Texas A&M University at Commerce"
-citation: "No. 3:19-CV-2865 (N.D. Tex.)"
+citation: "No. 3:10-cv-2265-M (N.D. Tex. Mar. 31, 2014)"
 court: "United States District Court for the Northern District of Texas"
-dateDecided: 2020-06-15
-docketNumber: "3:19-CV-2865"
-holding: "A university employee's due process and First Amendment claims were dismissed where she failed to allege facts sufficient to overcome the university's Eleventh Amendment immunity and failed to identify a final policymaker for Monell liability purposes."
+dateDecided: 2014-03-31
+docketNumber: "3:10-cv-02265-M"
+holding: "A fired professor lost his § 1983 speech claim at summary judgment, but his Title VII retaliation claim survived and he later won $300,000 from a jury."
 tags:
-  - "arrested-for-speech"
+  - "texas"
+  - "attorneys-fees"
   - "case-dismissed"
   - "due-process"
-  - "how-to-plead"
+  - "first-amendment"
+  - "qi-defeated"
+  - "qi-granted"
+  - "qualified-immunity"
   - "retaliation"
-  - "sovereign-immunity"
-  - "suing-the-city"
-  - "texas"
+  - "section-1983"
+  - "summary-judgment"
 cites:
-  - "ashcroft-v-iqbal"
+  - "harlow-v-fitzgerald"
+  - "pearson-v-callahan"
+  - "ashcroft-v-al-kidd"
+  - "michalik-v-hermann"
+  - "benningfield-v-city-of-houston"
+  - "bell-atlantic-corp-v-twombly"
+  - "mendenhall-v-riser"
+  - "malley-v-briggs"
+  - "anderson-v-creighton"
+  - "morgan-v-swanson"
+  - "hope-v-pelzer"
+  - "farrar-v-hobby"
 citedBy: []
 ---
 
 ## What This Case Is About
 
-A university employee sued Texas A&M University at Commerce and individual university officials, alleging she was retaliated against for exercising her [First Amendment](/terms-and-concepts/first-amendment-retaliation) rights and terminated without adequate [due process](/terms-and-concepts/fourteenth-amendment). The court dismissed most claims, finding that the [Eleventh Amendment](/terms-and-concepts/eleventh-amendment) barred claims against the university itself and that the complaint lacked sufficient factual specificity under [_Iqbal_](/cases/ashcroft-v-iqbal).
+Nenad Kostic was a tenured professor and former head of the chemistry department at Texas A&M University at Commerce. The university fired him in December 2010. He sued the university for retaliation under Title VII, the federal employment discrimination law. He also sued five officials and professors under [§ 1983](/terms-and-concepts/section-1983) for punishing his speech and denying him due process.
+
+The § 1983 claims all ended at [summary judgment](/terms-and-concepts/summary-judgment), in rulings issued in 2013 and 2014. The Title VII claim went to trial, and a jury found that the university had retaliated against him. This page is dated to the March 31, 2014 order that decided [qualified immunity](/terms-and-concepts/qualified-immunity) and the last § 1983 claim.
 
 ## The Facts
 
-The plaintiff was employed at Texas A&M University at Commerce. She alleged that after she engaged in protected speech — reporting misconduct or expressing views on matters of public concern — university officials retaliated against her, ultimately terminating her employment. She claimed she was denied procedural due process in connection with her termination and that the retaliation violated her First Amendment rights.
+Kostic became department head in June 2006. In April 2007, department faculty and staff filed a grievance against him. Professor Ben Jang took the lead in preparing it. Kostic agreed to resign as head in May 2007, and Jang replaced him.
 
-She sued the university itself and several individual officials in both their official and [individual capacities](/terms-and-concepts/individual-capacity).
+The summary-judgment record, viewed in Kostic's favor, showed these later events:
+
+- **January 2009:** Kostic helped a former postdoctoral assistant, Chunki Shi, draft a complaint that Jang had pressured Shi and his wife to take part in religious activities. Kostic filed his own complaint the same day.
+- **February 2010:** The university suspended Kostic with pay while a committee investigated student complaints against him.
+- **March and April 2010:** A fire broke out in a chemistry laboratory. The administration told faculty and students not to talk to the media. Kostic did anyway, accusing the university of hazardous practices and a cover-up.
+- **June 2010:** President Dan Jones sent Kostic a notice of dismissal. It listed twelve specific violations and a petition from more than 400 students.
+- **November 2010:** An appeals committee held a hearing that lasted more than twelve hours and voted 12 to 3 to uphold the dismissal.
+- **December 8, 2010:** Chancellor Michael McKinney terminated him.
 
 ## What the Court Decided
 
-The court dismissed the claims against the university under the [Eleventh Amendment](/terms-and-concepts/eleventh-amendment), which bars suits against state entities (including state universities) in federal court unless the state has waived its [sovereign immunity](/terms-and-concepts/sovereign-immunity) or Congress has abrogated it. Texas has not waived its immunity, and § 1983 does not abrogate state sovereign immunity.
+**March 2013: the due process claims ended, and the retaliation claims survived.** The court held that Kostic received the process a tenured professor is owed: notice of the reasons, the names of witnesses and what they would say, and a real hearing. A university's failure to follow its own rules "does not in and of itself implicate constitutional due process concerns." His reputation claim failed because he had not shown that he asked for a name-clearing hearing.
 
-For claims against individual officials in their [official capacity](/terms-and-concepts/official-capacity), the court applied the same analysis: official-capacity suits against state officials are effectively suits against the state itself and are barred by the Eleventh Amendment — unless the plaintiff seeks prospective injunctive relief under the [_Ex parte Young_](/terms-and-concepts/ex-parte-young) doctrine.
+The judge let the retaliation claims continue. The magistrate judge had concluded that the appeals committee's independent review broke the link to any retaliation. The district judge disagreed. The chancellor had testified that he relied "heavily on the recommendation of the president," so the committee's independence did not settle the question.
 
-For claims against officials in their [individual capacity](/terms-and-concepts/individual-capacity), the court found the complaint lacked sufficient factual allegations to state a plausible claim. The [First Amendment retaliation](/terms-and-concepts/first-amendment-retaliation) claim required showing that the plaintiff's speech was on a matter of public concern and that the speech was a substantial motivating factor in the adverse action. The complaint's allegations were too conclusory.
+**March 2014: the § 1983 speech claim ended.** Judge Barbara Lynn accepted the magistrate judge's 65-page [report](/terms-and-concepts/report-and-recommendation). It reached these conclusions:
+
+- **Some of the speech was protected.** That covered his statements about religious pressure and discrimination in the department, the promotion of one religion across the university, lab safety, and a cover-up after the fire.
+- **Some of it was unprotected.** That covered his complaints about scholarships, nepotism, and errors in the provost's résumé. He made those as part of his job, and they were tied to his own employment dispute.
+- **Two officials got full qualified immunity.** They were Dean Christine Evans and Provost Larry Lemanski.
+- **Three were denied qualified immunity on the firing.** Firing an employee for protected speech violated clearly established law, so Jang, Jones, and McKinney could not use immunity to defeat a claim based on the termination itself. They did get immunity for lesser actions.
+- **The § 1983 claim still failed on causation.** The university gave reasons for the firing that had nothing to do with speech. Kostic did not point to enough evidence that those reasons were a pretext. The report concluded that the evidence showed he "was terminated for his behavior, not his protected speech."
+
+**The Title VII claim went to trial.** The defendants had not briefed that claim separately, so the court had no basis to grant summary judgment on it.
+
+**December 2014: the verdict.** The jury found that the university retaliated against Kostic for activity protected by Title VII. It awarded $300,000 in back pay and nothing for emotional harm. The defamation claim against Jang was dismissed at trial.
+
+**August 2015: the judgment.** The court added $70,198.80 in prejudgment interest and $166,229 for two years of front pay, which is pay for future lost work.
+
+**February 2016: fees and costs.** The court awarded $433,745 in attorney's fees and $62,551.93 in costs. It cut the fee request by 20 percent, partly because of time spent on the claims he lost.
 
 ## Why This Case Matters for Your § 1983 Case
 
-_Kostic_ illustrates critical barriers in [§ 1983](/terms-and-concepts/section-1983) litigation against state entities:
+**Beating qualified immunity is only one step.** Three defendants lost immunity on the firing and still won the § 1983 claim. You also need evidence that your speech was the reason you were punished.
 
-- **[Eleventh Amendment](/terms-and-concepts/eleventh-amendment)**: State universities, state agencies, and the state itself cannot be sued for damages under § 1983 in federal court. You must sue individual officials instead.
-- **[Official vs. individual capacity](/terms-and-concepts/individual-capacity)**: Suing a state official in their official capacity is the same as suing the state — it's barred by the Eleventh Amendment. To seek damages, sue officials in their individual capacity. For injunctive relief, use the [_Ex parte Young_](/terms-and-concepts/ex-parte-young) doctrine.
-- **Pleading specificity**: For [First Amendment retaliation](/terms-and-concepts/first-amendment-retaliation) claims against government employers, you must allege (1) you spoke on a matter of public concern, (2) your interest in speaking outweighed the employer's interest in efficiency, (3) your speech motivated the adverse action, and (4) the employer would not have taken the same action absent the speech.
+**Timing alone will not prove pretext.** Kostic relied mostly on the order of events. Once the employer gives another reason, look for evidence that the reason is false and that the motive was retaliation. Address every reason the employer gave.
+
+**Point the judge to the exact page.** Kostic's response said his earlier filings were "so full of evidence of retaliation and causation" that page numbers were "unnecessary." The court answered that it has no duty to search the record for you.
+
+**Sort your speech before you plead it.** If you work for the government, separate what you said as part of your job from what you said as a citizen. Statements to the media about public safety were protected here. Complaints up the chain of command about job matters were not.
+
+**Plead every law that fits.** If you were punished at work for opposing discrimination, Title VII may protect you even when the § 1983 claim fails. The whole recovery here came from Title VII.
+
+**Follow the recommendation up the chain.** If the final decision-maker relied on someone with a retaliatory motive, get that person's testimony about how much the recommendation mattered.
 
 ## Key Takeaway
 
-State universities and agencies are shielded from [§ 1983](/terms-and-concepts/section-1983) damages suits by the [Eleventh Amendment](/terms-and-concepts/eleventh-amendment) — to pursue your claim, you must sue individual officials in their [individual capacity](/terms-and-concepts/individual-capacity) with specific factual allegations showing how each official personally violated your constitutional rights.
+Kostic lost every § 1983 claim and still won his case, because he also pleaded Title VII retaliation. For a § 1983 speech claim, you need protected speech, clearly established law, and specific evidence that the speech is why you were punished.

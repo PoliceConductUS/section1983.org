@@ -4,7 +4,7 @@ citation: "361 F.3d 772 (3d Cir. 2004)"
 court: "United States Court of Appeals for the Third Circuit"
 dateDecided: 2004-03-17
 docketNumber: "02-4188"
-courtlistener: "https://www.courtlistener.com/opinion/785479/michael-kopec-v-tyrone-tate-officer-township-of-whitemarsh/"
+courtlistener: "https://www.courtlistener.com/c/F.3d/361/772/"
 holding: "An officer accused of leaving painfully tight handcuffs on a man for about ten minutes despite repeated pleas was denied qualified immunity. The Third Circuit reversed summary judgment for Officer Tate and sent the Fourth Amendment excessive force claim back to the district court."
 tags:
   - "pennsylvania"
@@ -17,6 +17,7 @@ tags:
   - "qualified-immunity"
 officers:
   - name: "Officer Tyrone Tate"
+citedBy: []
 ---
 
 On the evening of February 2, 2000, Michael Kopec and his girlfriend trespassed onto a fenced-off frozen lake at an apartment complex in Whitemarsh Township, Pennsylvania. Officer Tyrone Tate told them to get off the ice, and they did. Kopec then refused to give his name and contact information for Tate's report. Tate arrested him for disorderly conduct and handcuffed him behind his back. By Kopec's account, he lost feeling in his right hand within about ten seconds, asked repeatedly for the cuffs to be loosened, and fell to the ground in pain. He said it took Tate about ten minutes to loosen them, and that he was left with permanent nerve damage in his wrist. Tate recalled four to eight minutes.

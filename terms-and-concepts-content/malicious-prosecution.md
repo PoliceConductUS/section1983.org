@@ -14,7 +14,7 @@ related:
 
 A § 1983 malicious prosecution claim alleges that the defendant initiated or continued criminal proceedings against you **without probable cause** and with **malice**, causing you to suffer a seizure of your person (arrest, pretrial detention, restrictions on liberty).
 
-After [Thompson v. Clark, 596 U.S. 36 (2022)](https://www.courtlistener.com/opinion/8560153/thompson-v-clark/), malicious prosecution claims under § 1983 are grounded in the **Fourth Amendment**.
+After [Thompson v. Clark, 596 U.S. 36 (2022)](/cases/thompson-v-clark), malicious prosecution claims under § 1983 are grounded in the **Fourth Amendment**.
 
 ## Mental State Standard: Objective (Plus Malice in Some Circuits)
 
@@ -59,6 +59,6 @@ Malicious prosecution is especially strong when:
 
 ## Key Cases
 
-- [Thompson v. Clark, 596 U.S. 36 (2022)](https://www.courtlistener.com/opinion/8560153/thompson-v-clark/) — Favorable termination doesn't require affirmative innocence indication
-- [Albright v. Oliver, 510 U.S. 266 (1994)](https://www.courtlistener.com/opinion/112960/albright-v-oliver/) — § 1983 malicious prosecution grounded in specific constitutional provisions, not substantive due process
-- [Manuel v. City of Joliet, 580 U.S. 357 (2017)](https://www.courtlistener.com/opinion/8403081/manuel-v-city-of-joliet-illinois/) — Pretrial detention without probable cause violates the Fourth Amendment
+- [Thompson v. Clark, 596 U.S. 36 (2022)](/cases/thompson-v-clark) — Favorable termination doesn't require affirmative innocence indication
+- [Albright v. Oliver, 510 U.S. 266 (1994)](https://www.courtlistener.com/c/U.S./510/266/) — § 1983 malicious prosecution grounded in specific constitutional provisions, not substantive due process
+- [Manuel v. City of Joliet, 580 U.S. 357 (2017)](https://www.courtlistener.com/c/U.S./580/357/) — Pretrial detention without probable cause violates the Fourth Amendment

@@ -15,7 +15,7 @@ tags:
 
 ## What It Is
 
-A Franks violation occurs when an officer includes **material false statements** — or omits critical facts — in a warrant affidavit, and the warrant would not have been issued without the falsehood. The name comes from [Franks v. Delaware, 438 U.S. 154 (1978)](https://www.courtlistener.com/opinion/109965/franks-v-delaware/).
+A Franks violation occurs when an officer includes **material false statements** — or omits critical facts — in a warrant affidavit, and the warrant would not have been issued without the falsehood. The name comes from [Franks v. Delaware, 438 U.S. 154 (1978)](/cases/franks-v-delaware).
 
 In plain terms: if a police officer lied to get a search warrant, or deliberately left out information that would have changed the judge's mind, the warrant — and everything found because of it — may be invalid.
 
@@ -40,7 +40,7 @@ You'll need evidence showing what the officer said in the affidavit versus what 
 
 ## Why It Matters in § 1983 Cases
 
-Officers who fabricate warrant affidavits are not protected by [qualified immunity](/terms-and-concepts/qualified-immunity) in most circuits — it has been [clearly established](/terms-and-concepts/clearly-established-law) for decades that lying to obtain a warrant violates the Fourth Amendment. See [Malley v. Briggs, 475 U.S. 335 (1986)](https://www.courtlistener.com/opinion/111627/malley-v-briggs/).
+Officers who fabricate warrant affidavits are not protected by [qualified immunity](/terms-and-concepts/qualified-immunity) in most circuits — it has been [clearly established](/terms-and-concepts/clearly-established-law) for decades that lying to obtain a warrant violates the Fourth Amendment. See [Malley v. Briggs, 475 U.S. 335 (1986)](/cases/malley-v-briggs).
 
 Common scenarios:
 
@@ -51,6 +51,6 @@ Common scenarios:
 
 ## Key Cases
 
-- [Franks v. Delaware, 438 U.S. 154 (1978)](https://www.courtlistener.com/opinion/109965/franks-v-delaware/) — Established the right to challenge warrant affidavits containing deliberate falsehoods
-- [Malley v. Briggs, 475 U.S. 335 (1986)](https://www.courtlistener.com/opinion/111627/malley-v-briggs/) — Officers can be liable for obtaining a warrant no reasonable officer would have sought
-- [Kalina v. Fletcher, 522 U.S. 118 (1997)](https://www.courtlistener.com/opinion/118174/kalina-v-fletcher/) — No absolute immunity for officers who prepare false warrant affidavits
+- [Franks v. Delaware, 438 U.S. 154 (1978)](/cases/franks-v-delaware) — Established the right to challenge warrant affidavits containing deliberate falsehoods
+- [Malley v. Briggs, 475 U.S. 335 (1986)](/cases/malley-v-briggs) — Officers can be liable for obtaining a warrant no reasonable officer would have sought
+- [Kalina v. Fletcher, 522 U.S. 118 (1997)](https://www.courtlistener.com/c/U.S./522/118/) — No absolute immunity for officers who prepare false warrant affidavits

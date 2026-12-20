@@ -12,7 +12,7 @@ related:
 
 ## What It Is
 
-An excessive force claim alleges that a law enforcement officer used more force than was reasonably necessary under the circumstances. For people who haven't been convicted (most § 1983 plaintiffs), the claim arises under the **Fourth Amendment** and is analyzed under the "objective reasonableness" standard from [Graham v. Connor, 490 U.S. 386 (1989)](https://www.courtlistener.com/opinion/112257/graham-v-connor/). For the litigation-focused version, read [excessive force claim elements and Graham factors](/articles/excessive-force-claim-elements-and-graham-factors-in-a-section-1983-case).
+An excessive force claim alleges that a law enforcement officer used more force than was reasonably necessary under the circumstances. For people who haven't been convicted (most § 1983 plaintiffs), the claim arises under the **Fourth Amendment** and is analyzed under the "objective reasonableness" standard from [Graham v. Connor, 490 U.S. 386 (1989)](/cases/graham-v-connor). For the litigation-focused version, read [excessive force claim elements and Graham factors](/articles/excessive-force-claim-elements-and-graham-factors-in-a-section-1983-case).
 
 This is the most plaintiff-friendly [mental state standard](/terms-and-concepts/state-of-mind) in § 1983 — you don't need to prove the officer intended to hurt you or acted with malice.
 
@@ -36,20 +36,20 @@ Courts give significant deference to officers. This is the hurdle you face.
 
 ## Types of Force Claims
 
-- **Deadly force**: Shooting, chokehold, vehicle ramming. Governed by [Tennessee v. Garner, 471 U.S. 1 (1985)](https://www.courtlistener.com/opinion/111423/tennessee-v-garner/) — deadly force is only justified when the suspect poses a significant threat of death or serious injury
+- **Deadly force**: Shooting, chokehold, vehicle ramming. Governed by [Tennessee v. Garner, 471 U.S. 1 (1985)](/cases/tennessee-v-garner) — deadly force is only justified when the suspect poses a significant threat of death or serious injury
 - **Less-lethal force**: Tasers, pepper spray, takedowns, tight handcuffing
 - **Force during arrest**: Slamming against vehicles, knee-on-neck, punching
 - **Force against compliant suspects**: This is where many winning claims arise — force used after the suspect is already subdued or cooperating
 
 ## The Practical Reality
 
-Excessive force cases are **fact-intensive**. Video evidence (body cameras, dashcams, bystander recordings) can make or break your claim. If video exists, courts are required to view the facts "in the light depicted by the videotape." [Scott v. Harris, 550 U.S. 372 (2007)](https://www.courtlistener.com/opinion/145721/scott-v-harris/).
+Excessive force cases are **fact-intensive**. Video evidence (body cameras, dashcams, bystander recordings) can make or break your claim. If video exists, courts are required to view the facts "in the light depicted by the videotape." [Scott v. Harris, 550 U.S. 372 (2007)](/cases/scott-v-harris).
 
 Without video, it's your word against theirs — and juries tend to believe officers.
 
 ## Key Cases
 
-- [Graham v. Connor, 490 U.S. 386 (1989)](https://www.courtlistener.com/opinion/112257/graham-v-connor/) — Objective reasonableness standard, the three Graham factors
-- [Tennessee v. Garner, 471 U.S. 1 (1985)](https://www.courtlistener.com/opinion/111423/tennessee-v-garner/) — Limits on deadly force
-- [Scott v. Harris, 550 U.S. 372 (2007)](https://www.courtlistener.com/opinion/145721/scott-v-harris/) — Video evidence standard
-- [Kingsley v. Hendrickson, 576 U.S. 389 (2015)](https://www.courtlistener.com/opinion/2807350/kingsley-v-hendrickson/) — Objective standard for pretrial detainee force claims (Fourteenth Amendment)
+- [Graham v. Connor, 490 U.S. 386 (1989)](/cases/graham-v-connor) — Objective reasonableness standard, the three Graham factors
+- [Tennessee v. Garner, 471 U.S. 1 (1985)](/cases/tennessee-v-garner) — Limits on deadly force
+- [Scott v. Harris, 550 U.S. 372 (2007)](/cases/scott-v-harris) — Video evidence standard
+- [Kingsley v. Hendrickson, 576 U.S. 389 (2015)](https://www.courtlistener.com/c/U.S./576/389/) — Objective standard for pretrial detainee force claims (Fourteenth Amendment)

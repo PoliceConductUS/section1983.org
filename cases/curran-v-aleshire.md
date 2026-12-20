@@ -4,7 +4,7 @@ citation: "800 F.3d 656 (5th Cir. 2015)"
 court: "United States Court of Appeals for the Fifth Circuit"
 dateDecided: 2015-08-25
 docketNumber: "15-30027"
-holding: "A school resource officer's interlocutory appeal of a denied qualified immunity claim was dismissed for lack of jurisdiction where the officer challenged the genuineness rather than the materiality of factual disputes regarding his use of force against a high school student."
+holding: "The Fifth Circuit dismissed a school officer's immunity appeal because disputed facts about slamming a student into walls were material. Slamming a student's head into a wall after her resistance ended violates clearly established law."
 officers:
   - name: "Deputy Phillip Aleshire"
 tags:
@@ -14,6 +14,7 @@ tags:
   - "beaten-by-police"
   - "fourth-amendment"
   - "not-resisting"
+  - "plaintiff-won"
   - "qualified-immunity"
   - "qi-defeated"
   - "school-case"
@@ -21,8 +22,13 @@ cites:
   - "graham-v-connor"
   - "scott-v-harris"
   - "tolan-v-cotton"
-  - "hope-v-pelzer"
-citedBy: []
+  - "heck-v-humphrey"
+  - "ashcroft-v-al-kidd"
+  - "brosseau-v-haugen"
+  - "freeman-v-gore"
+  - "poole-v-city-of-shreveport"
+citedBy:
+  - "hanks-v-rogers"
 ---
 
 ## What This Case Is About
@@ -47,11 +53,11 @@ Curran suffered bruising on the back of her head and on her arms and wrists. She
 
 The Fifth Circuit dismissed the appeal for lack of jurisdiction.
 
-The court explained that on interlocutory appeal from a denial of qualified immunity, it can review the _materiality_ of factual disputes but not their _genuineness_. Aleshire's arguments went to whether the fact disputes actually existed — not whether they mattered to the legal analysis.
+The court explained that on interlocutory appeal from a denial of qualified immunity, it can review the _materiality_ of factual disputes but not their _genuineness_. Aleshire argued that the disputed facts did not matter and that the video disproved Curran's account. The court rejected both arguments, and it had no power to review whether the disputes the district court identified were genuine.
 
-**First use of force:** The district court found a factual dispute about whether Curran was still resisting when Aleshire slammed her into the wall. If enough time passed between her battery and his force, the force could constitute an "obvious case" of excessive force under [_Graham v. Connor_](/cases/graham-v-connor). The right to be free from force after resistance ceases was clearly established.
+**First use of force:** The district court found a factual dispute about whether Curran was still resisting when Aleshire slammed her into the wall. If enough time passed between her battery and his force, the force could be an "obvious" case of excessive force under [_Graham v. Connor_](/cases/graham-v-connor). The court found "no legal error in the district court's conclusion that slamming a student's head into the wall after her resistance had ceased is a violation of clearly established law."
 
-**Second use of force:** Video and still photographs from surveillance cameras did not "blatantly contradict" Curran's testimony under the [_Scott v. Harris_](/cases/scott-v-harris) standard. The footage was "inconclusive." Under Curran's version — handcuffed, subdued, not resisting — being slammed into a wall was an obvious excessive force violation.
+**Second use of force:** Video and still photographs from surveillance cameras did not contradict Curran's testimony strongly enough under the [_Scott v. Harris_](/cases/scott-v-harris) standard. The footage was "inconclusive." Under Curran's version — handcuffed, subdued, not resisting — being slammed into a wall was an obvious excessive force violation.
 
 The court cited [_Tolan v. Cotton_](/cases/tolan-v-cotton) for the principle that courts must not define the case's context in a way that imports genuinely disputed facts.
 
@@ -59,13 +65,13 @@ The court cited [_Tolan v. Cotton_](/cases/tolan-v-cotton) for the principle tha
 
 Curran v. Aleshire addresses several important issues:
 
-- **Force after resistance ceases is clearly excessive.** Once a suspect stops resisting — especially a minor who has been handcuffed — continued force is a clear constitutional violation. Officers do not get a free pass to punish someone for earlier resistance.
+- **Force after resistance ceases is clearly excessive.** Once a suspect stops resisting, and especially once the person is handcuffed, slamming them into a wall is a clear constitutional violation. Officers do not get a free pass to punish someone for earlier resistance.
 
-- **The _Heck_ doctrine has limits.** Even though Curran was convicted of battery on an officer, this did not bar her excessive force claims. The conviction established the battery but did not establish that force used after the battery was reasonable.
+- **The _Heck_ doctrine has limits.** Curran was convicted of battery on an officer, and the district court still refused to bar her excessive force claims under [_Heck v. Humphrey_](/cases/heck-v-humphrey). Force used after the battery ended is a separate question from the battery itself. The Fifth Circuit left that ruling in place because Aleshire raised the issue only in a footnote.
 
-- **Video evidence must "blatantly contradict" testimony.** Under _Scott v. Harris_, a plaintiff's account is only rejected when video utterly discredits it. Inconclusive video does not override testimony.
+- **Video must clearly disprove your testimony.** Under _Scott v. Harris_, a plaintiff's account is rejected when it is "blatantly contradicted" and "utterly discredited" by video. Inconclusive video does not override testimony.
 
-- **Interlocutory appeals cannot relitigate facts.** Officers seeking qualified immunity on appeal cannot use the appeal to challenge whether a factual dispute is genuine — only whether it is material to the legal analysis.
+- **Interlocutory appeals cannot relitigate facts.** Officers seeking qualified immunity on appeal cannot use the appeal to challenge whether a factual dispute is genuine — only whether it is material to the legal analysis. Video that clearly disproves your account is the exception.
 
 ## Key Takeaway
 

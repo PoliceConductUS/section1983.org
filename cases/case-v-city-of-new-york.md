@@ -4,58 +4,88 @@ citation: "233 F. Supp. 3d 372 (S.D.N.Y. 2017)"
 court: "United States District Court for the Southern District of New York"
 dateDecided: 2017-02-10
 docketNumber: "14 Civ. 9148 (AT) (RLE)"
-holding: "Plaintiffs stated viable § 1983 claims against NYPD officers and the City of New York for unlawful arrests during Occupy Wall Street protests, and the court applied Pullman abstention to related First Amendment challenges to protest regulations."
+holding: "Occupy Wall Street protesters could pursue claims against NYPD officers and the City over their arrests and detention, but not excessive force. One protester's false arrest claim, three protesters' retaliation claims, and all four protesters' detention and fabricated-evidence claims survived a motion to dismiss, along with a failure-to-train claim against the City."
 officers:
-  - name: "Lieutenant Mark Kushneir"
+  - name: "Chief of Department Joseph Esposito"
+  - name: "Deputy Chief Brian McCarthy"
+  - name: "Lieutenant David Groht"
+  - name: "Sergeant Lawrence Papola"
+  - name: "Officer Benjamin Almonte"
+  - name: "Officer Daniel Conforti"
+  - name: "Officer Downes"
   - name: "Officer Dmitry Tverdokhleb"
   - name: "Officer Michael Maldonado"
-  - name: "Officer Benjamin Amonte"
-  - name: "Officer Daniel Conforti"
-  - name: "Sergeant Lawrence Papola"
 tags:
   - "arrested-for-speech"
-  - "case-dismissed"
+  - "beaten-by-police"
   - "first-amendment"
+  - "held-too-long"
+  - "lied-in-report"
   - "new-york"
+  - "plaintiff-won"
+  - "qi-defeated"
+  - "retaliation"
+  - "suing-the-city"
+  - "survived-mtd"
   - "wrongful-arrest"
-cites: []
+cites:
+  - "amnesty-america-v-town-of-west-hartford"
+  - "ashcroft-v-iqbal"
+  - "bell-atlantic-corp-v-twombly"
+  - "city-of-canton-v-harris"
+  - "connick-v-thompson"
+  - "graham-v-connor"
+  - "monell-v-dep-t-of-soc-servs"
 citedBy: []
 ---
 
 ## What This Case Is About
 
-Case v. City of New York arises from arrests made during the Occupy Wall Street protests in New York City. Several protesters brought § 1983 claims against NYPD officers and the City, alleging that their arrests violated the First and Fourth Amendments. The case also involves Pullman abstention — a doctrine courts use to avoid deciding federal constitutional questions when an unresolved state-law issue could make the constitutional question unnecessary.
+Four Occupy Wall Street protesters sued New York City and nine members of the NYPD over their arrests on November 17, 2011. The defendants moved to dismiss. Judge Analisa Torres granted the motion in part and denied it in part, so the court decided only whether the complaint said enough to go forward.
 
 ## The Facts
 
-Benjamin Case, Elizabeth Catlin, Jennifer Klein, and Mark Kushneir were participants in Occupy Wall Street protests in New York City. They were arrested by NYPD officers during protest activities. The plaintiffs were charged with various offenses, but those charges were subsequently resolved in their favor.
+These facts come from the complaint, which the court accepted as true at this stage.
 
-The plaintiffs sued the City of New York, the NYPD, and several individual officers under § 1983. They alleged that their arrests lacked probable cause and were motivated by their exercise of First Amendment rights to free speech and assembly. They also challenged certain regulations governing protest activity as unconstitutionally vague or overbroad.
+Benjamin Case, Elizabeth Catlin, Jennifer Klein, and Mark Kushneir were demonstrating in the Wall Street area when police arrested them. They alleged that police started making arrests without a clearly communicated dispersal order and without a meaningful chance to comply.
 
-The case named high-ranking NYPD officials, including Chief of Department Joseph Esposito and Deputy Chief Brian McCarthy, as well as individual officers who carried out the arrests.
+All four said they were held in tight plastic cuffs. Catlin said an officer stepped on her face with his boot, leaving a mark that lasted for weeks. Case, Klein, and Kushneir were held for about 15 to 20 hours. Catlin was held for about 38 hours.
+
+Each protester alleged that the officer assigned to process the arrest swore to seeing events that officer had not seen.
+
+All four were charged with disorderly conduct, and some faced more charges. Case pleaded guilty to disorderly conduct. The other three accepted an adjournment in contemplation of dismissal, known as an ACD. That is an agreed way to resolve charges without a decision on guilt.
 
 ## What the Court Decided
 
-The court reached several conclusions:
+**These claims went forward:**
 
-On the **Fourth Amendment false arrest claims**, the court found that the plaintiffs stated viable claims. The arrests appeared to lack probable cause, and the facts alleged were sufficient to survive a motion to dismiss.
+- **False arrest.** Only Kushneir still had this claim, because the other three had withdrawn theirs. The complaint did not establish [probable cause](/terms-and-concepts/probable-cause), since he alleged that the dispersal order was not properly communicated and that he had no chance to obey it. The claim went forward against Officer Maldonado and Chief Esposito.
+- **Excessive detention.** Holding someone for less than 48 hours is presumed reasonable. The protesters overcame that at the pleading stage by alleging that police delayed their release to keep them away from another protest that evening.
+- **Right to a fair trial.** The claims that four officers swore to false statements went forward against those officers.
+- **[First Amendment retaliation](/terms-and-concepts/first-amendment-retaliation).** Catlin, Klein, and Kushneir could proceed.
+- **Restrictions on the protest.** The court could not conclude from the complaint that the dispersal orders were lawful time, place, and manner restrictions. This claim went forward against supervisors and Officer Downes.
+- **The City's failure to train.** The protesters pointed to earlier lawsuits over NYPD mass arrests at protests. That was enough to plead that the City was [deliberately indifferent](/terms-and-concepts/deliberate-indifference) to the problem.
 
-On the **First Amendment claims** challenging protest regulations, the court applied Pullman abstention. This doctrine allows a federal court to pause its proceedings when an unclear state-law question could resolve or modify the federal constitutional issue. Because the meaning of the challenged regulations had not been authoritatively construed by New York state courts, the court stayed the case to allow state courts to interpret the regulations first.
+The court refused to grant [qualified immunity](/terms-and-concepts/qualified-immunity) at this stage on the individual claims that survived.
 
-The court retained jurisdiction — it did not dismiss the case. Instead, it stayed proceedings pending state court clarification. Both the plaintiffs' motion for injunctive relief and the defendants' cross-motion to dismiss were denied without prejudice to renewal after the state-law question was resolved.
+**These claims were dismissed:**
+
+- **Excessive force.** The tight-cuff claims failed because the protesters did not allege that they complained, that officers ignored them, and that the cuffs injured them. The court said stepping on Catlin's face was more than the force needed for an arrest, but she did not plead facts showing which defendant did it or was personally involved.
+- **Case's retaliation claim.** His guilty plea established probable cause.
+- **Equal protection, due process, and [failure to intervene](/terms-and-concepts/failure-to-intervene).**
 
 ## Why This Case Matters for Your § 1983 Case
 
-Case v. City of New York illustrates several important principles:
+- **Explain how the dispersal order was given.** State what police said, whether you could hear it, how much time you had, and what you did. The court looked at whether the order reached the crowd and whether people had an opportunity to comply.
+- **Know how your criminal charge ended.** Case's guilty plea ended his retaliation claim. Kushneir's ACD left his false arrest claim open.
+- **Connect each defendant to each violation.** Catlin alleged a serious use of force but lost the claim because she said only that she "cannot rule out" that Officer Conforti was the one who stepped on her.
+- **Plead the details that make cuffing excessive.** Say that you complained, who ignored you, and what injury the cuffs caused.
+- **Use earlier cases to show a pattern.** Past judgments, rulings, and lawsuits about the same police practice helped the claim against the City survive. The court warned that pending lawsuits and settlements alone would not be enough at summary judgment.
 
-- **Protest arrests can be challenged under § 1983.** When police arrest protesters without probable cause, those arrests can form the basis of Fourth Amendment claims. The First Amendment provides additional protection because arrests of protesters may also constitute retaliation for protected speech.
+## How It Can Be Used Against You
 
-- **Pullman abstention can delay but not destroy claims.** If your § 1983 claim depends on the interpretation of an unclear state law, the federal court may pause the case to let state courts weigh in. This delays resolution but preserves your claims.
-
-- **Supervisory liability requires personal involvement.** Naming high-ranking officials like chiefs and deputy chiefs as defendants requires alleging their personal involvement in the constitutional violation, not just their position in the chain of command.
-
-- **Favorable termination of criminal charges strengthens § 1983 claims.** When protest-related charges are dismissed or resolved favorably, it undercuts any argument that the arrest was supported by probable cause.
+The defense will point out that this is a pleading decision by one district judge. The protesters still had to prove their claims. Another judge in the same court, in _Marom v. City of New York_, dismissed a nearly identical failure-to-train claim.
 
 ## Key Takeaway
 
-Case v. City of New York demonstrates that protesters arrested during demonstrations can pursue § 1983 claims for false arrest and First Amendment retaliation. However, when the case involves an unsettled question of state law — such as the meaning of protest regulations — the federal court may temporarily stay proceedings under Pullman abstention to allow state courts to weigh in first.
+A protest arrest can support several separate claims: the arrest itself, the length of detention, false sworn statements, and retaliation. Each claim needs its own facts, and each officer needs to be tied to the violation.

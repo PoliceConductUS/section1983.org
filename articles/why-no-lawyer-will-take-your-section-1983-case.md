@@ -75,7 +75,7 @@ If any one of those factors is low, the case may stop making economic sense for 
 
 Before _Farrar_, the Supreme Court had already said in [_City of Riverside v. Rivera_](/cases/city-of-riverside-v-rivera) that civil-rights fee awards do not have to be proportional to the damages recovered. That mattered because fee shifting is what makes many civil-rights cases economically possible in the first place. Without fee recovery, many victims cannot find a lawyer even when the violation is real.
 
-Then _Farrar_ went the other direction. The victim proved a rights violation and recovered only $1 in [nominal damages](/terms-and-concepts/nominal-damages). A lower court said the government should have to pay about $280,000 in attorney's fees. The Supreme Court cut that fee award to zero.
+Then _Farrar_ went the other direction. The victim proved a rights violation and recovered only $1 in [nominal damages](/terms-and-concepts/nominal-damages). The trial court awarded $280,000 in attorney's fees. The court of appeals threw out the award, and the Supreme Court agreed that the fee should be zero.
 
 That has little to do with what it actually costs to bring the case. A civil-rights case can still require years of work, discovery fights, motions, experts, and trial preparation even when the final damages number is small.
 

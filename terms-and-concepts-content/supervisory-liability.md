@@ -32,7 +32,7 @@ After [Iqbal](/terms-and-concepts/plausibility-pleading), circuits generally req
 
 ## The Iqbal Problem
 
-[Ashcroft v. Iqbal, 556 U.S. 662 (2009)](https://www.courtlistener.com/opinion/145875/ashcroft-v-iqbal/) narrowed supervisory liability significantly. The Court held that each defendant must have personally participated in the violation through their own conduct — "purpose rather than knowledge is required." Circuits have interpreted this differently, but the trend is toward requiring more than just knowledge of a pattern.
+[Ashcroft v. Iqbal, 556 U.S. 662 (2009)](/cases/ashcroft-v-iqbal) narrowed supervisory liability significantly. The Court held that each defendant must have personally participated in the violation through their own conduct — "purpose rather than knowledge is required." Circuits have interpreted this differently, but the trend is toward requiring more than just knowledge of a pattern.
 
 ## How to Plead It
 
@@ -43,6 +43,6 @@ After [Iqbal](/terms-and-concepts/plausibility-pleading), circuits generally req
 
 ## Key Cases
 
-- [Ashcroft v. Iqbal, 556 U.S. 662 (2009)](https://www.courtlistener.com/opinion/145875/ashcroft-v-iqbal/) — Narrowed supervisory liability; personal involvement required
-- [Rizzo v. Goode, 423 U.S. 362 (1976)](https://www.courtlistener.com/opinion/109350/rizzo-v-goode/) — Supervisors need direct, personal responsibility
-- [Taylor v. List, 880 F.2d 1040 (9th Cir. 1989)](https://www.courtlistener.com/opinion/518932/henry-taylor-v-robert-list/) — Supervisor's knowledge of violations and failure to act can establish liability
+- [Ashcroft v. Iqbal, 556 U.S. 662 (2009)](/cases/ashcroft-v-iqbal) — Narrowed supervisory liability; personal involvement required
+- [Rizzo v. Goode, 423 U.S. 362 (1976)](https://www.courtlistener.com/c/U.S./423/362/) — Supervisors need direct, personal responsibility
+- [Taylor v. List, 880 F.2d 1040 (9th Cir. 1989)](https://www.courtlistener.com/c/F.2d/880/1040/) — Supervisor's knowledge of violations and failure to act can establish liability

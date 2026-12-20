@@ -6,8 +6,7 @@ dateDecided: 2007-02-21
 docketNumber: "05-1240"
 holding: "A Section 1983 false-arrest or false-imprisonment claim accrues when the plaintiff is detained pursuant to legal process, such as arraignment, not when the criminal charges are later dismissed, and Heck v. Humphrey does not delay accrual based on a conviction that has not yet occurred."
 officers:
-  - name: "Detective Kristen Kato"
-  - name: "Detective Eugene Roy"
+  - name: "Detective Kato"
 tags:
   - "national"
   - "landmark"
@@ -16,12 +15,15 @@ tags:
   - "case-dismissed"
 cites:
   - "heck-v-humphrey"
-citedBy: []
+citedBy:
+  - "mcdonough-v-smith"
+  - "nieves-v-bartlett"
+  - "winfrey-v-rogers"
 ---
 
 ## What Happened
 
-In January 1994, Chicago police detectives arrested Andre Wallace, then 15 years old, for a murder. He was taken to the station and, after hours of interrogation, signed a statement confessing. He was tried and convicted. On appeal, the Illinois courts held that the detectives had arrested Wallace without probable cause and that his statements were the product of that unlawful arrest. The conviction was reversed. On April 10, 2002, prosecutors dropped the charges.
+In January 1994, Chicago police detectives arrested Andre Wallace, then 15 years old, for a murder. He was taken to the station and, after hours of interrogation, signed a statement confessing. He was tried and convicted. On appeal, the Illinois courts held that the detectives had arrested Wallace without probable cause and that his statements were the product of that unlawful arrest. The conviction was set aside and the case was sent back for a new trial. On April 10, 2002, prosecutors dropped the charges.
 
 On April 2, 2003, Wallace sued the detectives under § 1983 for false arrest. Illinois has a two-year limitations period for personal-injury claims. The defendants argued the claim was time-barred because it had accrued in 1994, when Wallace was arrested and then brought before a judge. Wallace argued it accrued in 2002, when the charges were dropped.
 
@@ -33,17 +35,19 @@ The Supreme Court affirmed. Justice Scalia wrote for the Court.
 
 **Accrual is a question of federal law.** Although § 1983 borrows the state's personal-injury limitations period, when the claim accrues is decided by federal common law. Under the standard rule, a claim accrues when the plaintiff has a complete and present cause of action.
 
-**A false-arrest claim accrues when legal process begins.** The Court looked to the common-law tort of false imprisonment. That tort ends when the victim is held pursuant to legal process, for example when he is bound over by a magistrate or arraigned. In the Court's words, "[l]imitations begin to run against an action for false imprisonment when the alleged false imprisonment ends." After that point, any continued detention is a different claim, malicious prosecution, with different elements. So Wallace's false-arrest claim accrued in 1994, when he appeared before a judge, and the two-year period ran long before he sued.
+**A false-arrest claim accrues when legal process begins.** The Court looked to the common-law tort of false imprisonment. That tort ends when the victim is held pursuant to legal process, for example when he is bound over by a magistrate or arraigned. Quoting a treatise, the Court said that "[l]imitations begin to run against an action for false imprisonment when the alleged false imprisonment ends." After that point, any continued detention is a different claim, malicious prosecution, with different elements. So the clock on Wallace's false-arrest claim was triggered when he appeared before a magistrate and was bound over for trial. Illinois law paused it until he became an adult. Even with that pause, more than two years passed before he sued.
 
 **_Heck_ does not delay accrual for a future conviction.** Wallace argued that under [_Heck v. Humphrey_](/cases/heck-v-humphrey), his claim could not accrue while a conviction stood that his suit would impugn. The Court rejected that argument as applied to a conviction that did not yet exist at the time of accrual. _Heck_ bars claims that would impugn an existing conviction. It does not create a rule that a claim is deferred until some anticipated future conviction is set aside.
+
+**A later conviction does not pause the clock.** The Court also refused to create a federal rule that tolls the limitations period while a conviction blocks the claim under _Heck_. Tolling generally comes from state law, and the Court knew of no Illinois case allowing it in comparable circumstances.
 
 **The court may stay the civil case.** The Court acknowledged the practical problem. A plaintiff who must sue within two years of arraignment may have to file while the criminal case is still pending. The answer is that "it is within the power of the district court, and in accord with common practice, to stay the civil action until the criminal case or the likelihood of a criminal case is ended." If the plaintiff is then convicted and the civil claim would impugn the conviction, _Heck_ requires dismissal.
 
 ## What It Means in Practice
 
-_Wallace_ sets the trap that catches many pro se plaintiffs. People assume the clock on a false-arrest claim starts when the charges are dismissed. It does not. It starts at the first court appearance after arrest, which is usually within a day or two of the arrest itself.
+_Wallace_ sets the trap that catches many pro se plaintiffs. People assume the clock on a false-arrest claim starts when the charges are dismissed. It does not. After a warrantless arrest, it usually starts at the first court appearance, often within a day or two of the arrest itself.
 
-In a two-year state like Texas, that means a false-arrest suit must be filed within two years of arraignment, even if the criminal case is still pending. Waiting for the criminal case to end is the most common way this claim is lost.
+In a two-year state like Texas, that means a false-arrest suit must be filed within two years of arraignment, even if the criminal case is still pending. Waiting for the criminal case to end is a common way to lose this claim.
 
 ## How You Can Use It
 

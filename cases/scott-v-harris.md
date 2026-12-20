@@ -4,18 +4,16 @@ citation: "550 U.S. 372 (2007)"
 court: "U.S. Supreme Court"
 dateDecided: 2007-04-30
 docketNumber: "05-1631"
-courtlistener: "https://www.courtlistener.com/opinion/145720/scott-v-harris/"
-holding: "When video evidence blatantly contradicts the plaintiff's version of events, courts need not adopt the plaintiff's account at summary judgment — and a police officer who rams a fleeing motorist's car to end a dangerous high-speed chase does not violate the Fourth Amendment."
+courtlistener: "https://www.courtlistener.com/c/U.S./550/372/"
+holding: "A deputy who rammed a fleeing driver's car to end a dangerous high-speed chase did not violate the Fourth Amendment. At summary judgment, a court should not adopt a version of events that the record, here a video, blatantly contradicts."
 officers:
   - name: "Deputy Timothy Scott"
 tags:
   - "national"
   - "beaten-by-police"
-  - "body-camera"
   - "fourth-amendment"
   - "landmark"
   - "police-chase"
-  - "police-shooting"
   - "summary-judgment"
   - "qi-granted"
   - "video-evidence"
@@ -23,7 +21,25 @@ tags:
 cites:
   - "tennessee-v-garner"
   - "graham-v-connor"
-citedBy: []
+citedBy:
+  - "bailey-v-ramos"
+  - "barnes-v-felix"
+  - "carnaby-v-city-of-houston"
+  - "chacon-v-copeland"
+  - "curran-v-aleshire"
+  - "escalante-v-hammel"
+  - "hanks-v-rogers"
+  - "harmon-v-city-of-arlington"
+  - "hodge-v-engleman"
+  - "mullenix-v-luna"
+  - "pe-a-v-city-of-rio-grande"
+  - "pearson-v-callahan"
+  - "poole-v-city-of-shreveport"
+  - "ramirez-v-martinez"
+  - "rich-v-palko"
+  - "spiller-v-harris-county"
+  - "terrell-v-town-of-woodworth"
+  - "westfall-v-luna"
 ---
 
 ## What Happened
@@ -36,19 +52,19 @@ Scott applied his push bumper to the rear of Harris's car. Harris lost control, 
 
 Harris sued Scott under [§ 1983](/terms-and-concepts/section-1983), alleging excessive force in violation of the Fourth Amendment. Scott claimed qualified immunity. The District Court denied summary judgment, finding genuine disputes of material fact. The Eleventh Circuit affirmed, concluding that Scott's actions could constitute "deadly force" under [_Tennessee v. Garner_](/cases/tennessee-v-garner) and that a reasonable jury could find them unconstitutional.
 
-Critically, the entire chase was captured on the dashcam of Scott's police cruiser. The Supreme Court made the unusual move of posting the video online so anyone could watch it.
+Police dashcams in several cruisers recorded portions of the chase. The Supreme Court posted video online so anyone could watch it.
 
 ## What the Court Decided
 
 Justice Scalia, writing for an 8-1 majority, reversed. The Court's analysis hinged on the video evidence.
 
-At summary judgment, courts normally view the facts in the light most favorable to the nonmoving party — here, Harris. But the Court held that when video evidence "blatantly contradicts" the plaintiff's version of events "so that no reasonable jury could believe it, a court should not adopt that version of the facts." 550 U.S. at 380.
+At summary judgment, courts normally view the facts in the light most favorable to the nonmoving party — here, Harris. But the Court held that when one side's story is "blatantly contradicted by the record, so that no reasonable jury could believe it, a court should not adopt that version of the facts" at summary judgment. 550 U.S. at 380.
 
-Watching the video, the Court saw Harris "swerving around more than a dozen other cars, cross[ing] the double-yellow line, and forc[ing] cars traveling in both directions to their respective shoulders to avoid being hit." 550 U.S. at 379–380. Harris's version — that he was driving carefully and that the police cars behind him were the real danger — was, the Court said, simply unbelievable in light of the tape.
+Watching the video, the Court saw Harris's car "swerve around more than a dozen other cars, cross the double-yellow line, and force cars traveling in both directions to their respective shoulders to avoid being hit." 550 U.S. at 379–380. Harris's version was that he stayed in control and posed little threat to anyone on mostly empty roads. The Court said no reasonable jury could have believed him in light of the tape.
 
 On the Fourth Amendment question, the Court rejected the idea that [_Garner_](/cases/tennessee-v-garner) created a rigid "deadly force" on/off switch. _Garner_ simply applied the Fourth Amendment's reasonableness test to one set of facts. The proper analysis under [_Graham v. Connor_](/cases/graham-v-connor) is always a balancing of interests: the nature and quality of the intrusion against the governmental interests at stake.
 
-Balancing those interests, the Court found Scott's actions reasonable. Harris "intentionally placed himself and the public in danger by unlawfully engaging in reckless, high-speed flight." 550 U.S. at 384. The innocent bystanders endangered by the chase were "entirely innocent." The Court rejected Harris's argument that the police should simply have called off the chase — it was not constitutionally required.
+Balancing those interests, the Court found Scott's actions reasonable. Harris "intentionally placed himself and the public in danger by unlawfully engaging in the reckless, high-speed flight" that forced Scott's choice. 550 U.S. at 384. The innocent bystanders endangered by the chase were "entirely innocent." The Court rejected Harris's argument that the police should simply have called off the chase — it was not constitutionally required.
 
 Justice Stevens, the lone dissenter, argued that the video wasn't as clear-cut as the majority suggested and that a jury should have decided whether the force was reasonable.
 
@@ -56,7 +72,7 @@ Justice Stevens, the lone dissenter, argued that the video wasn't as clear-cut a
 
 _Scott v. Harris_ created two important rules that shape § 1983 litigation.
 
-**First**, it established the "video evidence exception" to the normal summary judgment standard. Ordinarily, disputed facts go to the jury. But when video "blatantly contradicts" the plaintiff's version, the court can reject that version and grant summary judgment. This has become enormously important in the age of body cameras and dashcams. Every excessive force case now involves a battle over what the video shows — and courts regularly use _Scott_ to resolve factual disputes that would otherwise go to trial.
+**First**, it limited the normal summary judgment standard when there is video. Ordinarily, disputed facts go to the jury. But when video blatantly contradicts the plaintiff's version, the court can reject that version and grant summary judgment. This has become enormously important in the age of body cameras and dashcams. Every excessive force case now involves a battle over what the video shows — and courts regularly use _Scott_ to resolve factual disputes that would otherwise go to trial.
 
 **Second**, _Scott_ expanded the framework for evaluating police use of force during high-speed pursuits. Officers who end dangerous chases — even using methods that risk killing the suspect — can be shielded from liability if the chase posed serious risks to the public. This is a significant extension beyond _Garner_'s "fleeing suspect" framework.
 
@@ -67,9 +83,9 @@ The combination of these two holdings gives defendants a powerful one-two punch:
 _Scott_ is primarily a defense case, but understanding it helps you litigate around it:
 
 - **The video doesn't always tell the whole story.** Challenge the assumption that video evidence is unambiguous. Camera angles are limited, body cameras turn on late, and dashcams don't capture what happened before the recording began. Argue that the video is incomplete or susceptible to multiple interpretations.
-- **"Blatantly contradicts" is a high bar.** _Scott_ applies only when the video "blatantly contradicts" the plaintiff's version "so that no reasonable jury could believe it." 550 U.S. at 380. If the video is ambiguous — if reasonable people could disagree about what it shows — the case should go to the jury.
+- **"Blatantly contradicted" is a high bar.** _Scott_ applies only when the plaintiff's version is "blatantly contradicted by the record, so that no reasonable jury could believe it." 550 U.S. at 380. If the video is ambiguous — if reasonable people could disagree about what it shows — the case should go to the jury.
 - **Distinguish your chase from _Scott_'s.** Not every pursuit is a ten-mile, 85-mph rampage through traffic. If the chase was short, at moderate speeds, or on empty roads, the risk to the public was lower and the force less justified.
-- **Template**: "Unlike the 'blatant[]' contradiction at issue in _Scott v. Harris_, 550 U.S. 372, 380 (2007), the video evidence here is ambiguous and susceptible to multiple reasonable interpretations. A reasonable jury viewing this footage could conclude that [describe plaintiff-favorable interpretation]. Summary judgment is therefore inappropriate."
+- **Template**: "Unlike the account 'blatantly contradicted by the record' in _Scott v. Harris_, 550 U.S. 372, 380 (2007), the video evidence here is ambiguous and susceptible to multiple reasonable interpretations. A reasonable jury viewing this footage could conclude that [describe plaintiff-favorable interpretation]. Summary judgment is therefore inappropriate."
 
 ## How It Can Be Used Against You
 

@@ -11,7 +11,8 @@ tags:
   - "landmark"
   - "prisoner-case"
 cites: []
-citedBy: []
+citedBy:
+  - "vega-v-tekoh"
 ---
 
 ## What This Case Is About
@@ -38,10 +39,10 @@ Justice White also dissented, warning that the ruling could lead to unequal trea
 
 **Fourth Amendment claims have limited federal review.** If your Fourth Amendment claims were litigated in state court and you had a full and fair opportunity to raise them, you generally cannot relitigate them in federal habeas proceedings. This makes it critical to fully develop your Fourth Amendment arguments in state court.
 
-**§ 1983 provides an alternative avenue.** While _Stone v. Powell_ limits habeas relief for search-and-seizure claims, it does not limit [§ 1983](/terms-and-concepts/section-1983) civil rights lawsuits. You can bring a § 1983 action for damages based on unconstitutional searches and seizures regardless of whether you had a full and fair opportunity to litigate in state court.
+**§ 1983 is a separate remedy with its own limits.** _Stone_ limits habeas relief, and it leaves [§ 1983](/terms-and-concepts/section-1983) damages suits over the search itself alone. Expect the defense to raise two other rules. If you litigated the search in state court and lost, [collateral estoppel](/terms-and-concepts/collateral-estoppel) can stop you from relitigating it in your § 1983 case. The [_Heck_](/cases/heck-v-humphrey) rule can also block a damages claim that would undermine a conviction that still stands.
 
 **State court proceedings matter.** This case underscores the importance of vigorously litigating Fourth Amendment issues at the state level. If you fail to raise or adequately develop these claims in state court, you may lose the ability to raise them later.
 
 ## Key Takeaway
 
-If you are a state prisoner whose conviction rested on evidence obtained through an allegedly unconstitutional search, federal habeas corpus is likely unavailable to challenge the admission of that evidence—as long as the state courts gave you a fair opportunity to litigate the issue. However, a § 1983 civil rights action for damages arising from the unconstitutional search itself remains available as a separate remedy. This case highlights the distinct roles of habeas corpus (challenging convictions) and § 1983 (seeking damages for constitutional violations).
+If you are a state prisoner whose conviction rested on evidence obtained through an allegedly unconstitutional search, federal habeas corpus is likely unavailable to challenge the admission of that evidence—as long as the state courts gave you a fair opportunity to litigate the issue. A § 1983 action for damages from the search itself is a separate remedy, subject to collateral estoppel and _Heck_. This case highlights the distinct roles of habeas corpus (challenging convictions) and § 1983 (seeking damages for constitutional violations).

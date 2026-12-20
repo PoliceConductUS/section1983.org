@@ -4,7 +4,7 @@ citation: "567 F.3d 156 (5th Cir. 2009)"
 court: "United States Court of Appeals for the Fifth Circuit"
 dateDecided: 2009-05-01
 docketNumber: "07-31049"
-holding: "The Fifth Circuit reversed summary judgment for officers on false arrest and excessive force claims arising from a traffic stop where evidence showed the officer may have lacked probable cause for speeding and used disproportionate force to extract a passively resisting woman from her car, but affirmed dismissal of municipal liability claims."
+holding: "Officers were not entitled to summary judgment for breaking a passively resisting driver's window and dragging her out over an alleged speeding stop. A jury also had to decide whether the first officer had probable cause for the arrest. The § 1983 claim against the village failed."
 officers:
   - name: "Officer Dewayne Tarver"
   - name: "Chief Louis Marcantel"
@@ -13,7 +13,7 @@ tags:
   - "mississippi"
   - "texas"
   - "beaten-by-police"
-  - "case-dismissed"
+  - "plaintiff-won"
   - "lied-in-report"
   - "malicious-prosecution"
   - "not-resisting"
@@ -31,12 +31,22 @@ cites:
   - "piotrowski-v-city-of-houston"
   - "city-of-canton-v-harris"
   - "hope-v-pelzer"
-citedBy: []
+  - "bd-of-comm-rs-of-bryan-cnty-v-brown-brown"
+citedBy:
+  - "batyukova-v-doege"
+  - "carroll-v-ellington"
+  - "hanks-v-rogers"
+  - "pe-a-v-city-of-rio-grande"
+  - "poole-v-city-of-shreveport"
+  - "sligh-v-city-of-conroe"
+  - "tolan-v-cotton"
+  - "traylor-v-yorka"
+  - "westfall-v-luna"
 ---
 
 ## What This Case Is About
 
-Deville v. Marcantel is a significant Fifth Circuit decision addressing false arrest, excessive force, and municipal liability claims arising from a small-town traffic stop that escalated dramatically. The court reversed summary judgment for the officers on false arrest and excessive force claims, finding genuine disputes of material fact, but affirmed dismissal of claims against the municipality.
+Deville v. Marcantel is a significant Fifth Circuit decision addressing false arrest, excessive force, and municipal liability claims arising from a small-town traffic stop that escalated dramatically. The court reversed summary judgment on the false arrest claim against one officer and the excessive force claims against both, finding genuine disputes of material fact. It affirmed summary judgment for the village on the § 1983 claim but revived the Louisiana-law claim that the village is responsible for its officers' conduct.
 
 ## The Facts
 
@@ -54,15 +64,17 @@ The district attorney dropped all charges from the first arrest. Nearly nine mon
 
 The Fifth Circuit reached a mixed result:
 
-**False arrest (Tarver) — Reversed.** Evidence permitted a jury to disbelieve Tarver's claim he clocked Deville speeding. Tarver had a history of problematic arrests: the sheriff asked him to resign for excessive force, and the DA asked him to resign for filing a false marijuana charge. He failed to "lock in" the radar reading. A reasonable jury could find he lacked probable cause.
+**False arrest (Tarver) — Reversed.** Evidence permitted a jury to disbelieve Tarver's claim he clocked Deville speeding. Tarver had a history of problematic arrests: the sheriff asked him to resign for excessive force, and the DA asked him to resign for filing a false marijuana charge. Both resignation requests came after Deville's arrest. He also failed to "lock in" the radar reading. A reasonable jury could find he lacked probable cause.
 
 **False arrest (Marcantel) — Affirmed.** Marcantel reasonably relied on Tarver's communication that Deville was speeding and refused to sign a ticket. Officers who rely on seemingly reliable information from fellow officers are entitled to qualified immunity.
 
-**Excessive force — Reversed.** Applying [_Graham v. Connor_](/cases/graham-v-connor), the court found the force was disproportionate: Deville was stopped for a minor traffic violation; her resistance was at most passive (refusing to exit with her granddaughter); the off-duty chief smelled of alcohol; Marcantel quickly resorted to breaking the window and dragging her out rather than negotiating; and the handcuffs caused severe nerve damage requiring four surgeries. A reasonable officer would have known this force was excessive.
+**Excessive force — Reversed.** Applying [_Graham v. Connor_](/cases/graham-v-connor), the court found the force was disproportionate: Deville was stopped for a minor traffic violation; her resistance was at most passive (refusing to exit with her granddaughter); witnesses said the off-duty chief smelled of alcohol; Marcantel quickly resorted to breaking the window and dragging her out rather than negotiating; and the handcuffs caused severe nerve damage requiring four surgeries. A reasonable officer would have known this force was excessive.
 
-**Second arrest — Affirmed.** The arrest warrant from a justice of the peace broke the chain of causation for the false arrest claim. The malicious prosecution claim failed because the charges were dismissed by nolle prosse — a procedural dismissal, not a "bona fide termination" on the merits as required under Louisiana law.
+**Second arrest — Affirmed.** The arrest warrant from a justice of the peace broke the chain of causation for the false arrest claim. The § 1983 malicious prosecution claim failed because the Fifth Circuit did not then recognize a freestanding constitutional claim for malicious prosecution. The Louisiana-law version failed because the district attorney dropped the charges by nolle prosse — a procedural dismissal, not the "bona fide termination" on the merits that state law requires.
 
-**Municipal liability — Affirmed.** No evidence of a pattern of similar incidents before the Deville arrest. The Village was not deliberately indifferent.
+**Municipal liability under § 1983 — Affirmed.** No formal complaints had been filed against the officers before Deville's arrest, and no evidence showed that village policymakers knew of the problems. That left no proof of deliberate indifference.
+
+**State-law claims — Reversed in part.** The court revived the Louisiana false arrest claim against Tarver, the excessive force and battery claims against both officers, and the claim that the village is vicariously liable for them. Unlike § 1983, Louisiana law holds a municipality responsible for its employees the way it does any other employer.
 
 ## Why This Case Matters for Your § 1983 Case
 
@@ -76,8 +88,10 @@ Deville v. Marcantel is highly instructive:
 
 - **Reliance on fellow officers provides qualified immunity.** Officers who act on information from seemingly reliable colleagues are generally protected, even if that information turns out to be false.
 
-- **Warrant breaks the causation chain.** A valid warrant from a neutral magistrate generally insulates officers from false arrest liability for subsequent arrests.
+- **A warrant can break the causation chain.** A warrant from a neutral magistrate generally insulates the officer who sought it from false arrest liability, unless you show that the officer tainted the magistrate's decision. Deville did not argue that.
+
+- **State law can reach the employer.** The village escaped the § 1983 claim and still faced vicarious liability under Louisiana law.
 
 ## Key Takeaway
 
-Deville v. Marcantel demonstrates that even in a small-town traffic stop, officers must use proportionate force and must have actual probable cause. When an officer's credibility is undermined by a history of false charges and forced resignations, courts will let a jury decide whether the officer fabricated the basis for the stop. Passive resistance to a minor traffic stop does not justify breaking windows, forcible extraction, and handcuffing that causes permanent injury.
+Deville v. Marcantel demonstrates that even in a small-town traffic stop, officers must use proportionate force and must have actual probable cause. When an officer's credibility is undermined by a history of false charges and forced resignations, courts will let a jury decide whether the officer fabricated the basis for the stop. Passive resistance to a minor traffic stop does not justify breaking windows, forcible extraction, and handcuffing tight enough to cause lasting nerve damage.

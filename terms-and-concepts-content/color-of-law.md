@@ -33,7 +33,7 @@ Color of law includes:
 
 The test isn't whether the official was _authorized_ to do what they did. It's whether they were using state power when they did it. An officer who beats someone during an arrest is acting under color of law even though beatings are illegal. That's the whole point of § 1983 — it covers abuses of power, not just exercises of it.
 
-[Monroe v. Pape, 365 U.S. 167 (1961)](https://www.courtlistener.com/opinion/106272/monroe-v-pape/) established this clearly: § 1983 reaches officials who act under color of law even when they violate state law.
+[Monroe v. Pape, 365 U.S. 167 (1961)](/cases/monroe-v-pape) established this clearly: § 1983 reaches officials who act under color of law even when they violate state law.
 
 ## The Historical Foundation
 
@@ -43,8 +43,8 @@ This matters because defendants sometimes argue that if their conduct violated s
 
 ## Key Cases
 
-- [Monroe v. Pape, 365 U.S. 167 (1961)](https://www.courtlistener.com/opinion/106272/monroe-v-pape/) — Color of law includes conduct that violates state law
-- [West v. Atkins, 487 U.S. 42 (1988)](https://www.courtlistener.com/opinion/112067/west-v-atkins/) — Private physician under contract with prison acted under color of law
+- [Monroe v. Pape, 365 U.S. 167 (1961)](/cases/monroe-v-pape) — Color of law includes conduct that violates state law
+- [West v. Atkins, 487 U.S. 42 (1988)](https://www.courtlistener.com/c/U.S./487/42/) — Private physician under contract with prison acted under color of law
 
 ## Further Reading
 

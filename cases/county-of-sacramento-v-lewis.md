@@ -6,7 +6,7 @@ dateDecided: 1998-05-26
 docketNumber: "96-1337"
 holding: "A police officer does not violate substantive due process by causing death through deliberate or reckless indifference to life in a high-speed automobile chase aimed at apprehending a suspected offender; only a purpose to cause harm unrelated to legitimate law enforcement objectives violates the Fourteenth Amendment in such circumstances."
 officers:
-  - name: "Deputy Everett Smith"
+  - name: "Deputy James Everett Smith"
 tags:
   - "national"
   - "beaten-by-police"
@@ -14,7 +14,7 @@ tags:
   - "fourteenth-amendment"
   - "landmark"
   - "police-chase"
-  - "prisoner-case"
+  - "killed-by-police"
 cites:
   - "graham-v-connor"
 citedBy: []
@@ -26,11 +26,11 @@ County of Sacramento v. Lewis is a landmark Supreme Court decision that establis
 
 ## The Facts
 
-Sheriff's Deputy James Smith responded to a call and encountered a motorcycle traveling at high speed, driven by Brian Willard with Philip Lewis as a passenger. Deputy Stapp, another officer, attempted to stop the motorcycle by activating his lights and yelling for it to stop. When Willard maneuvered between two patrol cars and sped off, Smith immediately activated his emergency lights and siren and began a high-speed pursuit.
+Sheriff's Deputy James Smith and another officer, Murray Stapp, had responded to a call about a fight. Stapp then saw a motorcycle approaching at high speed, driven by 18-year-old Brian Willard with 16-year-old Philip Lewis as a passenger. Neither boy had anything to do with the fight. Stapp turned on his lights and yelled for them to stop. When Willard maneuvered between two patrol cars and sped off, Smith immediately activated his emergency lights and siren and began a high-speed pursuit.
 
-The chase covered approximately 1.3 miles in roughly 75 seconds, reaching speeds up to 100 miles per hour. The pursuit ended when the motorcycle tipped over. Smith slammed on his brakes, but his patrol car skidded into Lewis, causing massive injuries and death.
+The chase covered approximately 1.3 miles in roughly 75 seconds, reaching speeds up to 100 miles per hour. The pursuit ended when the motorcycle tipped over on a sharp left turn. Smith slammed on his brakes, but his patrol car skidded into Lewis at 40 miles an hour. Lewis died at the scene.
 
-Lewis's family brought a § 1983 action alleging that Smith's conduct during the chase deprived Lewis of his Fourteenth Amendment right to substantive due process. The district court granted summary judgment for Smith, but the Ninth Circuit reversed, holding that deliberate indifference was the appropriate standard.
+Lewis's family brought a § 1983 action alleging that Smith's conduct during the chase deprived Lewis of his Fourteenth Amendment right to substantive due process. The district court granted Smith summary judgment based on qualified immunity, but the Ninth Circuit reversed, holding that deliberate indifference was the appropriate standard.
 
 ## What the Court Decided
 
@@ -38,14 +38,14 @@ The Supreme Court reversed the Ninth Circuit and held that Smith did not violate
 
 **The Fourth Amendment does not apply.** The Court first addressed whether the Fourth Amendment — which governs seizures — applied to the case. It held that the Fourth Amendment covers only intentional seizures, and Smith did not intentionally seize Lewis. The motorcycle crash was not an intentional application of force to terminate Lewis's movement. Therefore, the claim had to be analyzed under the Fourteenth Amendment's substantive due process clause.
 
-**The "shocks the conscience" test governs.** The Court held that the touchstone of substantive due process is protection against government conduct that "shocks the conscience." This standard requires more than negligence (which is never enough) and more than even deliberate indifference.
+**The "shocks the conscience" test governs.** The Court held that an officer's abuse of power violates substantive due process only when it "shocks the conscience." Negligence is never enough. Conduct meant to injure with no legitimate government purpose is the most likely to qualify. Recklessness and deliberate indifference fall in the middle, and whether they are enough depends on the setting.
 
 **Context matters for the conscience-shocking standard.** The Court distinguished between different contexts:
 
 - In **custodial settings** (like prisons), where officials have time to deliberate, "deliberate indifference" to known risks can shock the conscience.
 - In **high-speed pursuit situations**, where officers must make split-second decisions under extreme pressure, only a "purpose to cause harm unrelated to the legitimate object of arrest" rises to the conscience-shocking level.
 
-Because there was no evidence that Smith intended to harm Lewis — he was trying to apprehend a fleeing motorcyclist — his conduct did not violate substantive due process, even though it was reckless.
+Because there was no evidence that Smith intended to harm Lewis — he was trying to apprehend a fleeing motorcyclist — his conduct did not violate substantive due process, even if it was reckless. The Court decided the case on that ground and did not rest on qualified immunity.
 
 ## Why This Case Matters for Your § 1983 Case
 

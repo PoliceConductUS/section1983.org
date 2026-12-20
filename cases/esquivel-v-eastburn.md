@@ -4,50 +4,70 @@ citation: "No. SA-20-CV-00377-OLG (W.D. Tex. Apr. 28, 2021)"
 court: "United States District Court for the Western District of Texas"
 dateDecided: 2021-04-28
 docketNumber: "SA-20-CV-00377-OLG"
-holding: "A pro se plaintiff's § 1983 claims against state troopers for unlawful arrest, illegal search, and excessive force survived initial screening but were subject to dismissal where the plaintiff failed to state plausible claims against certain defendants."
+holding: "A pro se plaintiff's false arrest and malicious prosecution claims against state troopers failed, while his excessive force and search claims went forward. The magistrate judge also recommended dismissing the § 1983 claims against the Texas Department of Public Safety because a state agency is not a person under § 1983."
 officers:
+  - name: "Trooper Logan Eastburn"
+  - name: "Trooper Ryan Bibby"
+  - name: "Trooper Nicholas Wingate"
   - name: "Officer David Kendrick"
-  - name: "Trooper Fnu Eastburn"
-  - name: "Trooper Fnu Bibby"
 tags:
-  - "arrested-for-speech"
   - "beaten-by-police"
   - "case-dismissed"
   - "held-too-long"
   - "how-to-plead"
-  - "prisoner-case"
+  - "malicious-prosecution"
+  - "official-capacity"
   - "pro-se"
+  - "qi-granted"
+  - "qualified-immunity"
   - "searched-illegally"
-  - "sovereign-immunity"
   - "texas"
   - "wrongful-arrest"
 cites:
   - "ashcroft-v-iqbal"
+  - "bell-atlantic-corp-v-twombly"
+  - "will-v-michigan-department-of-state-police"
+  - "pierson-v-ray"
+  - "harlow-v-fitzgerald"
 citedBy: []
 ---
 
 ## What This Case Is About
 
-Robert Esquivel, a [pro se](/terms-and-concepts/pro-se) plaintiff, sued Texas Department of Public Safety troopers Eastburn, Bibby, and Windgate under [42 U.S.C. § 1983](/terms-and-concepts/section-1983) after a traffic stop on April 29, 2018 led to his arrest for evading arrest. He spent ten months in the Bexar County Jail before the charge was dismissed. Esquivel alleged violations of his rights to free speech, due process, equal protection, and freedom from [excessive force](/terms-and-concepts/excessive-force), [unlawful search and seizure](/terms-and-concepts/fourth-amendment), and cruel and unusual punishment. This case addresses the threshold requirements for stating [§ 1983](/terms-and-concepts/section-1983) claims against state officers, including [sovereign immunity](/terms-and-concepts/sovereign-immunity) barriers against suing state agencies.
+Robert Esquivel, a [pro se](/terms-and-concepts/pro-se) plaintiff, sued Texas Department of Public Safety (DPS) troopers Eastburn, Bibby, and Windgate (spelled Wingate in later orders) under [§ 1983](/terms-and-concepts/section-1983) after a 2018 traffic stop. He alleged that he was held for more than ten months on an evading-arrest charge that was later dismissed.
+
+On April 28, 2021, a [magistrate judge](/terms-and-concepts/magistrate-judge) recommended dismissing some of his claims and letting others continue. The district court later adopted that result.
 
 ## The Facts
 
-On April 29, 2018, DPS troopers conducted a traffic stop on Esquivel. What began as a purported traffic stop escalated into an arrest for evading arrest. Esquivel was booked into the Bexar County Detention Center, where he alleged he was subjected to strip searches without cause. He remained in jail for approximately ten months until the evading arrest charge was dismissed on March 18, 2019.
+These are the facts Esquivel alleged. DPS troopers stopped him on April 29, 2018. One trooper came to the driver's side with his weapon drawn, shone a blinding flashlight in his face, threw his cell phone to the ground, and forced him to the ground. Another broke the passenger window.
 
-Esquivel filed suit against the San Antonio Police Department, the Texas Highway Patrol DPS, and individual officers from both agencies, including Troopers Eastburn, Bibby, and Windgate. His complaint and subsequent more definite statement raised constitutional claims under § 1983 as well as state law claims for defamation, slander, and intentional infliction of emotional distress.
+Esquivel identified San Antonio Police Officer David Kendrick as the arresting officer. He was held for 10 months and 20 days, through a combination of jail and GPS monitoring, until the charge of evading arrest with a vehicle was dismissed in March 2019. He also alleged unjustified strip searches at the county jail.
+
+The court had already dismissed all claims against Kendrick and the San Antonio Police Department in October 2020.
 
 ## What the Court Decided
 
-The magistrate judge recommended granting the motions to dismiss filed by both DPS and the individual troopers, though for different reasons. DPS, as a state agency, was entitled to [Eleventh Amendment](/terms-and-concepts/eleventh-amendment) immunity from suit in federal court. The individual troopers argued that Esquivel's complaint failed to meet the [plausibility pleading](/terms-and-concepts/plausibility-pleading) standard established by [_Ashcroft v. Iqbal_](/cases/ashcroft-v-iqbal) — his allegations were too conclusory to survive a [motion to dismiss](/terms-and-concepts/motion-to-dismiss).
+**DPS:** The magistrate judge recommended dismissing the § 1983 claims against DPS. Under [_Will v. Michigan Department of State Police_](/cases/will-v-michigan-department-of-state-police), a state agency is not a "person" who can be sued under § 1983. The same rule ended the § 1983 claims against the troopers in their [official capacities](/terms-and-concepts/official-capacity).
 
-The court emphasized that even [pro se](/terms-and-concepts/pro-se) complaints must state sufficient facts to support each element of a § 1983 claim. Bare assertions of constitutional violations, without factual detail about what each defendant personally did, cannot survive dismissal. However, the court noted that not all of Esquivel's claims had been addressed by the defendants' motions, leaving certain claims potentially alive.
+**[False arrest](/terms-and-concepts/false-arrest):** This claim against the troopers individually failed, and they had raised [qualified immunity](/terms-and-concepts/qualified-immunity). Esquivel's filings said nothing about the reason for the stop, the details of the arrest, or why [probable cause](/terms-and-concepts/probable-cause) was missing. They named Kendrick, rather than a trooper, as the arresting officer. The later dismissal of the charge did not matter, because probable cause depends on what the officer could reasonably believe at the time of the arrest.
+
+**[Malicious prosecution](/terms-and-concepts/malicious-prosecution):** This claim failed because Fifth Circuit law at the time did not recognize a § 1983 claim based on malicious prosecution alone. The Supreme Court recognized a Fourth Amendment malicious prosecution claim the next year in [_Thompson v. Clark_](/cases/thompson-v-clark).
+
+**Claims that continued:** The defendants' brief motions ignored several claims the court had already identified. The magistrate judge declined to make their arguments for them. The [excessive force](/terms-and-concepts/excessive-force), unlawful search and seizure, due process, jail-treatment, and First Amendment claims against the individual troopers stayed alive, along with the state tort claims.
+
+## What Happened Next
+
+In June 2022, the magistrate judge recommended summary judgment for the defendants on everything left. Esquivel had filed no opposing evidence. The troopers' reports and body-camera video described a pursuit, ignored commands, and no visible injury. The magistrate judge found qualified immunity on the remaining § 1983 claims and governmental immunity on the tort claims. The district court adopted that recommendation, and Esquivel appealed.
 
 ## Why This Case Matters for Your § 1983 Case
 
-This case illustrates critical hurdles for § 1983 plaintiffs. First, you cannot sue state agencies like DPS directly under § 1983 — the [Eleventh Amendment](/terms-and-concepts/eleventh-amendment) bars such claims. You must sue the individual officers in their [individual capacity](/terms-and-concepts/individual-capacity). Second, your complaint must connect each defendant to specific unconstitutional conduct. Saying "the officers violated my rights" is not enough; you must explain what each officer did and how it violated a specific constitutional right.
-
-For anyone who spent extended time in pretrial detention on charges that were later dismissed, the case also highlights the potential for § 1983 claims based on [false arrest](/terms-and-concepts/false-arrest) and [malicious prosecution](/terms-and-concepts/malicious-prosecution). But those claims must be pleaded with factual specificity to survive a motion to dismiss.
+- **Sue the right defendant.** For damages under § 1983, name state officers in their [individual capacities](/terms-and-concepts/individual-capacity). A state agency is the wrong defendant.
+- **Explain why probable cause was missing.** State what the officer said the stop was for, what you were doing, and what facts show no crime. A dismissed charge alone is insufficient.
+- **Say who did what.** Tie each act to a named officer.
+- **Hold the defense to its motion.** If a [motion to dismiss](/terms-and-concepts/motion-to-dismiss) skips one of your claims, point that out in your response.
+- **Answer summary judgment with evidence.** Surviving a motion to dismiss is only the first step. Use discovery on time and file declarations, video, and medical records.
 
 ## Key Takeaway
 
-Even when you have a compelling story — months in jail on charges that were ultimately dropped — your § 1983 lawsuit will fail if you don't plead it properly. Name the right defendants (individual officers, not state agencies), describe what each officer did with factual specificity, and connect their conduct to specific constitutional rights. [Pro se](/terms-and-concepts/pro-se) plaintiffs receive some leniency, but they are not excused from the basic requirements of [plausibility pleading](/terms-and-concepts/plausibility-pleading).
+A long detention on a charge that is later dropped does not prove a false arrest. You need facts showing that the officer lacked probable cause at the time, and you need evidence when the defense moves for summary judgment.

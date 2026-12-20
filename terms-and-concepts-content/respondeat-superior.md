@@ -14,7 +14,7 @@ Respondeat superior ("let the master answer") is a tort doctrine that holds empl
 
 ## Why It Doesn't Apply to § 1983
 
-In [Monell v. Department of Social Services, 436 U.S. 658 (1978)](https://www.courtlistener.com/opinion/109881/monell-v-department-of-social-services/), the Supreme Court held that municipalities can be sued under § 1983 — but **not** on a respondeat superior theory. A city is not liable simply because it employs an officer who violated your rights.
+In [Monell v. Department of Social Services, 436 U.S. 658 (1978)](/cases/monell-v-dep-t-of-soc-servs), the Supreme Court held that municipalities can be sued under § 1983 — but **not** on a respondeat superior theory. A city is not liable simply because it employs an officer who violated your rights.
 
 Instead, you must show the violation resulted from a municipal [policy, custom, or decision by a final policymaker](/terms-and-concepts/monell-liability).
 
@@ -48,10 +48,10 @@ As a pro se plaintiff, you must work within _Monell_ as it stands — proving po
 
 ## Key Cases
 
-- [Monell v. Dep't of Social Services, 436 U.S. 658 (1978)](https://www.courtlistener.com/opinion/109881/monell-v-department-of-social-services/) — No respondeat superior in § 1983
-- [Board of County Commissioners v. Brown, 520 U.S. 397 (1997)](https://www.courtlistener.com/opinion/118184/board-of-county-commrs-of-bryan-cty-v-brown/) — Single hiring decision can create Monell liability only if the need to act was "plainly obvious"
-- [Owen v. City of Independence, 445 U.S. 622 (1980)](https://www.courtlistener.com/opinion/110275/owen-v-city-of-independence/) — Cities have no qualified immunity defense
-- [City of Canton v. Harris, 489 U.S. 378 (1989)](https://www.courtlistener.com/opinion/112212/city-of-canton-v-harris/) — Failure-to-train standard requires "deliberate indifference"
+- [Monell v. Dep't of Social Services, 436 U.S. 658 (1978)](/cases/monell-v-dep-t-of-soc-servs) — No respondeat superior in § 1983
+- [Board of County Commissioners v. Brown, 520 U.S. 397 (1997)](/cases/bd-of-comm-rs-of-bryan-cnty-v-brown-brown) — Single hiring decision can create Monell liability only if the need to act was "plainly obvious"
+- [Owen v. City of Independence, 445 U.S. 622 (1980)](/cases/owen-v-city-of-independence) — Cities have no qualified immunity defense
+- [City of Canton v. Harris, 489 U.S. 378 (1989)](/cases/city-of-canton-v-harris) — Failure-to-train standard requires "deliberate indifference"
 
 ## Further Reading
 

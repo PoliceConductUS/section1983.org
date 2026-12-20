@@ -1,52 +1,60 @@
 ---
 title: "United States v. Wadley"
-citation: "No. 94-10573 (5th Cir. 1995)"
+citation: "59 F.3d 510 (5th Cir. 1995)"
 court: "United States Court of Appeals for the Fifth Circuit"
 dateDecided: 1995-07-13
 docketNumber: "94-10573"
-holding: "Affirmed denial of motion to suppress, holding that officers had probable cause to arrest the defendant during a massive police undercover operation at a housing complex based on observed conduct consistent with narcotics activity."
+holding: "Police had probable cause to arrest a man who ran from them in a known drug area, dodged capture, and reached into his jacket as if to discard something. The court affirmed the denial of his motion to suppress."
 officers:
   - name: "Officer Craig Adams"
 tags:
   - "louisiana"
   - "mississippi"
   - "texas"
-  - "federal-agents"
   - "fourth-amendment"
   - "probable-cause"
   - "wrongful-arrest"
-cites: []
+cites:
+  - "terry-v-ohio"
 citedBy: []
 ---
 
 ## What This Case Is About
 
-United States v. Wadley is a federal criminal case addressing whether police had [probable cause](/terms-and-concepts/probable-cause) for a warrantless arrest during a large-scale undercover operation at a public housing complex in South Dallas. While not a [§ 1983](/terms-and-concepts/section-1983) case, Wadley is significant in civil rights litigation because it examines the circumstances under which officers can make warrantless arrests during police operations targeting high-crime areas—a scenario that frequently gives rise to § 1983 false arrest and [excessive force](/terms-and-concepts/excessive-force) claims.
+Dallas police arrested Marcus Wadley after he ran from an officer during a large operation at a public housing complex. He was charged with possessing crack cocaine with intent to distribute it and asked the court to suppress the drugs and his confession. The Fifth Circuit held that police had [probable cause](/terms-and-concepts/probable-cause) for the warrantless arrest and affirmed his conviction.
+
+This is a criminal case. It matters for [§ 1983](/terms-and-concepts/section-1983) because probable cause also defeats most [false arrest](/terms-and-concepts/false-arrest) claims, and the opinion explains when running from police helps create it.
 
 ## The Facts
 
-Marcus Wadley was arrested during a massive police undercover operation at the publicly-owned Prince Hall Chambre Apartments in the Dixon Circle area of South Dallas. On the night of November 19, 1993, approximately 60 Dallas police officers in 10 vehicles converged on the complex to investigate reports of narcotics trafficking and a prior incident in which a marked police cruiser was pelted with rocks and bottles while driving through the complex's parking lot.
+On the night of November 19, 1993, about 60 Dallas police officers in 10 vehicles converged on the Prince Hall Chambre Apartments in South Dallas. They were investigating reports of drug trafficking and an incident in which a marked police car was pelted with rocks and bottles.
 
-During the operation, Officer Craig Adams pulled into the complex and observed Wadley standing with his hands in his pockets. Based on what Adams observed—Wadley's conduct and demeanor consistent with narcotics activity in a known drug-trafficking location—Adams concluded he had probable cause to arrest Wadley.
+Officer Craig Adams saw Wadley standing with his hands in his pockets, talking to another person. Adams walked up and asked if he could ask a few questions. Wadley refused and began to walk away. When Wadley broke into a run, Adams shouted "Stop bolting, you're under arrest," and chased him.
 
-After his arrest, Wadley gave a confession to FBI agents. He moved to suppress both the evidence seized during his warrantless arrest and the confession, arguing that the officers lacked probable cause to arrest him.
+Adams testified that Wadley put his hand in his inner jacket pocket while running, as though he wanted to get rid of something. Other officers cut Wadley off. He turned, ran back toward Adams, and tried to dodge him. Officers grabbed him and pulled him to the ground. At about the same moment, he threw a paper bag that turned out to hold crack cocaine.
+
+Wadley later waived his _Miranda_ rights and confessed to FBI agents. He pleaded guilty but kept the right to appeal the suppression ruling.
 
 ## What the Court Decided
 
-The Fifth Circuit affirmed the district court's denial of Wadley's suppression motion. The court held that the arresting officers had probable cause to arrest Wadley based on the totality of the circumstances. The court considered the known drug activity at the complex, the prior violent incident directed at police, Wadley's observed behavior, and the context of the ongoing undercover operation.
+The court relied on three facts together:
 
-The court applied the familiar probable cause standard: whether the facts and circumstances within the knowledge of the arresting officer would be sufficient to cause an officer of reasonable caution to believe that an offense had been or was being committed. The court found this standard was met.
+1. **The location.** Adams knew the complex had a high incidence of drug transactions.
+2. **The flight.** Wadley ran, changed direction, and dodged officers in what Adams called a "cat and mouse" game.
+3. **The hand in the jacket.** Adams testified that, in his experience, drug dealers often try to discard drugs before they are caught.
+
+The court stated an important limit. Standing alone, trying to walk away or run from an officer is "generally not sufficient to create probable cause, even if the suspect flees in a high crime neighborhood."
+
+The court also refused to count the thrown bag. Probable cause must exist at the moment the arrest begins, and Wadley threw the bag as he was being arrested. Because the arrest was valid without it, the drugs and the confession were admissible.
 
 ## Why This Case Matters for Your § 1983 Case
 
-**Location alone doesn't create probable cause, but it matters.** The fact that an arrest occurs in a "high crime area" does not by itself establish probable cause. However, courts consider the location as one factor in the totality of circumstances analysis. Being present in a known drug area combined with specific behavioral observations can establish probable cause.
+**Refusing to talk is only the starting point.** Wadley's refusal to answer questions was not among the facts the court relied on. If you were arrested after declining to talk or walking away, _Wadley_ supports the argument that those facts alone fall short.
 
-**Large-scale police operations create unique dynamics.** When police conduct sweeps or operations targeting specific areas, the line between lawful arrests based on probable cause and unlawful arrests based on mere presence can blur. § 1983 plaintiffs arrested during such operations should scrutinize whether officers observed specific conduct justifying the arrest beyond mere presence in the area.
+**Expect the defense to combine facts.** The defense will add the neighborhood, how you moved, where your hands were, and the officer's experience. Compare each claimed fact with the video and witness accounts.
 
-**Warrantless arrests require probable cause.** Even during a planned operation, each individual arrest must be independently supported by probable cause. Officers cannot simply arrest everyone present in a targeted location.
-
-**Post-arrest confessions flow from the arrest's legality.** If the initial arrest is lawful, a subsequent confession—properly obtained with Miranda warnings—will not be suppressed. Conversely, if the arrest is unlawful, the confession may be tainted as fruit of the poisonous tree.
+**Fix the moment of arrest.** Anything officers found or saw after the arrest began cannot supply probable cause for it. Use video, dispatch logs, and reports to show what the officer knew at that moment.
 
 ## Key Takeaway
 
-Wadley confirms that warrantless arrests during large-scale police operations in high-crime areas are lawful when officers observe specific conduct creating probable cause. For § 1983 plaintiffs arrested during such operations, the key question is whether officers had a particularized basis for the arrest beyond the plaintiff's mere presence in the targeted area.
+Running from police in a high-crime area is generally insufficient for probable cause by itself. Determined evasion plus other suspicious conduct can be enough. Focus on what the officer knew when the arrest began.

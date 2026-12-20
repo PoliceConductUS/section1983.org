@@ -10,6 +10,7 @@ tags:
   - "mississippi"
   - "texas"
   - "fourth-amendment"
+  - "plaintiff-won"
   - "school-case"
   - "searched-illegally"
   - "suing-the-city"
@@ -19,6 +20,8 @@ cites:
   - "monell-v-dep-t-of-soc-servs"
   - "ashcroft-v-iqbal"
   - "leatherman-v-tarrant-cnty"
+  - "connick-v-thompson"
+  - "bd-of-comm-rs-of-bryan-cnty-v-brown-brown"
 citedBy: []
 ---
 
@@ -34,7 +37,7 @@ The complaint plausibly alleged the narrow single-incident route to [failure-to-
 
 The court emphasized the alleged complete absence of training on a clear constitutional duty in a recurring situation. School employees could not be expected to arrive with the necessary legal knowledge. If proved, these circumstances could permit a factfinder to infer that the district consciously disregarded an obvious need for training. See opinion pages 11–15.
 
-The complaint also plausibly connected the training failure to the search. The court explained how even modest Fourth Amendment training could have alerted the assistant principal to the problem. It reversed dismissal and remanded. See pages 15–16.
+The complaint also plausibly connected the training failure to the search. The court explained how even modest Fourth Amendment training could have alerted the assistant principal to the problem. See pages 18–19. It reversed dismissal of the federal claims and the related Texas constitutional claims and remanded.
 
 ## What the Judge and Defense Will Examine
 
@@ -46,4 +49,4 @@ The defense may point to written policies as evidence that the district addresse
 
 Separate a complete absence of relevant training from a claim that existing training could be better. Identify the recurring task, the constitutional limit employees needed to understand, and how the missing training caused the injury.
 
-This was a pleading decision. At later stages, you need evidence supporting those allegations. The written policies remained relevant evidence even though they failed to defeat the pleaded training claim.
+This was a pleading decision. At later stages, you need evidence supporting those allegations. The district relied on its written policies, and the court called them "at best incomplete guides to actual Fourth Amendment law." See pages 16–17.

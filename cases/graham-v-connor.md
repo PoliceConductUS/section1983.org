@@ -4,26 +4,76 @@ citation: "490 U.S. 386 (1989)"
 court: "U.S. Supreme Court"
 dateDecided: 1989-05-15
 docketNumber: "87-6571"
-courtlistener: "https://www.courtlistener.com/opinion/112257/graham-v-connor/"
+courtlistener: "https://www.courtlistener.com/c/U.S./490/386/"
 holding: "All claims that law enforcement officers used excessive force during an arrest, investigatory stop, or other seizure of a free citizen must be analyzed under the Fourth Amendment's 'objective reasonableness' standard — not substantive due process."
 officers:
   - name: "Officer Connor"
 tags:
   - "national"
-  - "arrested-for-speech"
   - "beaten-by-police"
-  - "body-camera"
   - "fourth-amendment"
   - "landmark"
   - "not-resisting"
-  - "prisoner-case"
+  - "plaintiff-won"
   - "stopped-for-no-reason"
 cites:
+  - "anderson-v-creighton"
+  - "baker-v-mccollan"
   - "terry-v-ohio"
   - "tennessee-v-garner"
 citedBy:
+  - "amnesty-america-v-town-of-west-hartford"
+  - "atwater-v-city-of-lago-vista"
+  - "bailey-v-ramos"
+  - "barnes-v-felix"
+  - "batyukova-v-doege"
+  - "brooks-v-city-of-west-point-miss"
+  - "brosseau-v-haugen"
+  - "buehler-v-dear"
+  - "carnaby-v-city-of-houston"
+  - "carroll-v-ellington"
+  - "case-v-city-of-new-york"
+  - "chacon-v-copeland"
+  - "cole-v-carson"
+  - "collins-v-bauer"
+  - "county-of-sacramento-v-lewis"
+  - "curran-v-aleshire"
+  - "deville-v-marcantel"
+  - "estate-of-davis-ex-rel-mccully-v-city-of-n-richland-hills"
+  - "fraire-v-city-of-arlington"
+  - "glenn-v-city-of-tyler"
+  - "goodman-v-harris-cnty"
+  - "hanks-v-rogers"
+  - "harmon-v-city-of-arlington"
+  - "hodge-v-engleman"
+  - "huong-v-city-of-port-arthur"
+  - "lago-planas-v-crocker"
+  - "mendenhall-v-riser"
+  - "mullenix-v-luna"
+  - "nieves-v-bartlett"
+  - "northington-v-jackson"
+  - "padilla-v-mason"
+  - "pe-a-v-city-of-rio-grande"
+  - "peterson-v-city-of-fort-worth"
+  - "poole-v-city-of-shreveport"
+  - "priester-v-city-of-riviera-beach"
+  - "ramirez-v-martinez"
+  - "ratliff-v-aransas-county"
+  - "roque-v-harvel"
   - "scott-v-harris"
+  - "sligh-v-city-of-conroe"
+  - "snyder-v-trepagnier"
+  - "spencer-v-rau"
+  - "spiller-v-harris-county"
+  - "stephenson-v-mcclelland"
+  - "tarver-v-city-of-edna"
+  - "terrell-v-town-of-woodworth"
+  - "thompson-v-city-of-galveston"
   - "tolan-v-cotton"
+  - "traylor-v-yorka"
+  - "westfall-v-luna"
+  - "winegarner-v-city-of-irving"
+  - "young-v-city-of-irving"
 ---
 
 ## What Happened
@@ -32,13 +82,15 @@ Dethorne Graham was a diabetic having an insulin reaction. He asked his friend W
 
 Officer M.S. Connor of the Charlotte, North Carolina police saw Graham rush in and out of the store and thought it looked suspicious. He pulled Berry's car over about half a mile away. Even though Berry explained that Graham was just having a "sugar reaction," Connor ordered both men to wait while he checked on what happened at the store.
 
-What followed was a nightmare. Graham, in the grip of his insulin reaction, got out of the car, ran around it twice, and passed out on the curb. When backup officers arrived, one rolled Graham over and handcuffed his hands tightly behind his back, ignoring Berry's pleas to get him sugar. Another officer said: "I've seen a lot of people with sugar diabetes that never acted like this. Ain't nothing wrong with the M.F. but drunk. Lock the S.B. up." Officers threw Graham headfirst into the police car, shoved his face into the hood, and refused to let a friend give him orange juice. By the time Connor confirmed nothing had happened at the store and released Graham, he had a broken foot, cuts on his wrists, a bruised forehead, an injured shoulder, and a ringing in his ear that never went away.
+What followed was a nightmare. Graham, in the grip of his insulin reaction, got out of the car, ran around it twice, and passed out on the curb. When backup officers arrived, one rolled Graham over and handcuffed his hands tightly behind his back, ignoring Berry's pleas to get him sugar. Another officer said: "I've seen a lot of people with sugar diabetes that never acted like this. Ain't nothing wrong with the M.F. but drunk. Lock the S.B. up." An officer shoved his face against the hood of the car. Four officers threw him headfirst into the police car, and officers refused to let him have orange juice a friend brought. Connor then learned that nothing had happened at the store, and officers drove Graham home. He had a broken foot, cuts on his wrists, a bruised forehead, and an injured shoulder. He also said he developed a ringing in his right ear that continued years later.
 
-Graham sued the officers under [§ 1983](/terms-and-concepts/section-1983). The lower courts applied the _Johnson v. Glick_ test, which asked whether force was applied "maliciously and sadistically for the very purpose of causing harm." Under that subjective standard, Graham lost.
+Graham sued the officers under [§ 1983](/terms-and-concepts/section-1983). The lower courts applied the four-factor _Johnson v. Glick_ test. One factor asked whether force was applied "maliciously and sadistically for the very purpose of causing harm." Under that test, the trial judge ruled against Graham without letting the jury decide, and the Fourth Circuit affirmed.
 
 ## What the Court Decided
 
-The Supreme Court unanimously vacated the lower court's decision in an opinion by Chief Justice Rehnquist. The Court held that all excessive force claims arising from arrests, investigatory stops, or other seizures of free citizens must be analyzed under the Fourth Amendment's "objective reasonableness" standard — not under substantive due process.
+All nine justices agreed to vacate the lower court's decision. Chief Justice Rehnquist wrote for the Court. The Court held that all excessive force claims arising from arrests, investigatory stops, or other seizures of free citizens must be analyzed under the Fourth Amendment's "objective reasonableness" standard — not under substantive due process. Justice Blackmun, joined by Justices Brennan and Marshall, agreed with the Fourth Amendment standard but would not have ruled out substantive due process claims.
+
+The Court sent the case back to be reconsidered under the correct standard. It did not decide whether the force used on Graham was excessive.
 
 The Court rejected the idea of a single "generic standard" for all excessive force claims. Instead, courts must first identify which constitutional right was infringed, then apply the standard that governs that specific right. For seizures of free citizens, that's the Fourth Amendment. For convicted prisoners, it's the Eighth Amendment.
 

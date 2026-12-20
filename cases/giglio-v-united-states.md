@@ -4,24 +4,25 @@ citation: "405 U.S. 150 (1972)"
 court: "U.S. Supreme Court"
 dateDecided: 1972-02-24
 docketNumber: "70-29"
-courtlistener: "https://www.courtlistener.com/opinion/108491/giglio-v-united-states/"
+courtlistener: "https://www.courtlistener.com/c/U.S./405/150/"
 holding: "The prosecution violates due process when it fails to disclose a material promise of leniency made to a key witness; impeachment evidence falls within Brady, and the government's disclosure duty is not avoided because one prosecutor did not know what another prosecutor promised."
 tags:
   - "national"
   - "brady-violation"
   - "due-process"
-  - "fourteenth-amendment"
   - "landmark"
   - "section-1983"
-cites: []
-citedBy: []
+cites:
+  - "brady-v-maryland"
+citedBy:
+  - "kyles-v-whitley"
 ---
 
 ## What Happened
 
 John Giglio was prosecuted for passing forged money orders. The government's case depended heavily on testimony from a coconspirator, Taliento, who linked Giglio to the scheme.
 
-After trial, it emerged that an assistant United States attorney had promised Taliento he would not be prosecuted if he testified before the grand jury and at trial. The prosecutor who actually tried the case told the jury that no such promise had been made. The trial prosecutor said he did not know about the earlier commitment.
+After trial, it emerged that an assistant United States attorney had promised Taliento he would not be prosecuted if he testified before the grand jury and at trial. The prosecutor who actually tried the case told the jury that no such promise had been made. The trial prosecutor later said the first prosecutor had assured him that no promise was made.
 
 That set up the key question: when the government fails to disclose a promise that could be used to impeach its main witness, does due process require a new trial?
 

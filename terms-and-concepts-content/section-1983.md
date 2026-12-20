@@ -41,6 +41,6 @@ But the statute as written and the statute as applied are two different things. 
 
 ## Key Cases
 
-- [Monroe v. Pape, 365 U.S. 167 (1961)](https://www.courtlistener.com/opinion/106272/monroe-v-pape/) — Established that § 1983 applies to state officials acting under color of law, even when violating state law
-- [Monell v. Department of Social Services, 436 U.S. 658 (1978)](https://www.courtlistener.com/opinion/109881/monell-v-department-of-social-services/) — Extended § 1983 liability to municipalities, but only for "policies or customs"
-- [Harlow v. Fitzgerald, 457 U.S. 800 (1982)](https://www.courtlistener.com/opinion/110837/harlow-v-fitzgerald/) — Created the modern qualified immunity standard
+- [Monroe v. Pape, 365 U.S. 167 (1961)](/cases/monroe-v-pape) — Established that § 1983 applies to state officials acting under color of law, even when violating state law
+- [Monell v. Department of Social Services, 436 U.S. 658 (1978)](/cases/monell-v-dep-t-of-soc-servs) — Extended § 1983 liability to municipalities, but only for "policies or customs"
+- [Harlow v. Fitzgerald, 457 U.S. 800 (1982)](/cases/harlow-v-fitzgerald) — Created the modern qualified immunity standard

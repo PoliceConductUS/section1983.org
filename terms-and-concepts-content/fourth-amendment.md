@@ -48,7 +48,7 @@ The Fourth Amendment generates more § 1983 claims than any other constitutional
 
 ## Key Cases
 
-- [Graham v. Connor, 490 U.S. 386 (1989)](https://www.courtlistener.com/opinion/112257/graham-v-connor/) — All excessive force claims against officers analyzed under Fourth Amendment
-- [Tennessee v. Garner, 471 U.S. 1 (1985)](https://www.courtlistener.com/opinion/111423/tennessee-v-garner/) — Deadly force limits
-- [Terry v. Ohio, 392 U.S. 1 (1968)](https://www.courtlistener.com/opinion/107729/terry-v-ohio/) — Stop and frisk: brief seizure requires reasonable suspicion
-- [Carpenter v. United States, 585 U.S. 296 (2018)](https://www.courtlistener.com/opinion/4500942/carpenter-v-united-states/) — Cell phone location data is a search requiring a warrant
+- [Graham v. Connor, 490 U.S. 386 (1989)](/cases/graham-v-connor) — All excessive force claims against officers analyzed under Fourth Amendment
+- [Tennessee v. Garner, 471 U.S. 1 (1985)](/cases/tennessee-v-garner) — Deadly force limits
+- [Terry v. Ohio, 392 U.S. 1 (1968)](/cases/terry-v-ohio) — Stop and frisk: brief seizure requires reasonable suspicion
+- [Carpenter v. United States, 585 U.S. 296 (2018)](https://www.courtlistener.com/c/U.S./585/296/) — Cell phone location data is a search requiring a warrant

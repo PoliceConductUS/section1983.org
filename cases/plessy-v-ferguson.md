@@ -11,7 +11,8 @@ tags:
   - "overruled-precedent"
   - "equal-protection"
 cites: []
-citedBy: []
+citedBy:
+  - "brown-v-board-of-education"
 ---
 
 ## What Happened

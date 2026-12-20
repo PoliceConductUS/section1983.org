@@ -35,6 +35,6 @@ If the person who violated your rights isn't a state actor, you can't bring a §
 
 ## Key Cases
 
-- [Lugar v. Edmondson Oil Co., 457 U.S. 922 (1982)](https://www.courtlistener.com/opinion/110841/lugar-v-edmondson-oil-co/) — Two-part test for state action under § 1983
-- [Brentwood Academy v. Tennessee Secondary School Athletic Ass'n, 531 U.S. 288 (2001)](https://www.courtlistener.com/opinion/118407/brentwood-academy-v-tennessee-secondary-school-athletic-assn/) — "Entwinement" theory of state action
-- [Manhattan Community Access Corp. v. Halleck, 587 U.S. 802 (2019)](https://www.courtlistener.com/opinion/4691508/manhattan-community-access-corp-v-halleck/) — Narrowed public function doctrine; operating public access channels isn't a traditional state function
+- [Lugar v. Edmondson Oil Co., 457 U.S. 922 (1982)](https://www.courtlistener.com/c/U.S./457/922/) — Two-part test for state action under § 1983
+- [Brentwood Academy v. Tennessee Secondary School Athletic Ass'n, 531 U.S. 288 (2001)](https://www.courtlistener.com/c/U.S./531/288/) — "Entwinement" theory of state action
+- [Manhattan Community Access Corp. v. Halleck, 587 U.S. 802 (2019)](https://www.courtlistener.com/c/U.S./587/802/) — Narrowed public function doctrine; operating public access channels isn't a traditional state function

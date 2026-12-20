@@ -38,7 +38,7 @@ Your claim must be filed within the applicable [statute of limitations](/terms-a
 
 ### Heck Doctrine
 
-Under [Heck v. Humphrey, 512 U.S. 477 (1994)](https://www.courtlistener.com/opinion/117817/heck-v-humphrey/), if winning your § 1983 case would imply that your criminal conviction was invalid, your claim is barred until the conviction is reversed. See [Heck doctrine](/terms-and-concepts/heck-doctrine).
+Under [Heck v. Humphrey, 512 U.S. 477 (1994)](/cases/heck-v-humphrey), if winning your § 1983 case would imply that your criminal conviction was invalid, your claim is barred until the conviction is reversed. See [Heck doctrine](/terms-and-concepts/heck-doctrine).
 
 ### Absolute Immunity
 
@@ -63,6 +63,6 @@ When the defendant raises affirmative defenses:
 
 ## Key Cases
 
-- [Heck v. Humphrey, 512 U.S. 477 (1994)](https://www.courtlistener.com/opinion/117817/heck-v-humphrey/) — Favorable-termination requirement when § 1983 claim challenges conviction
-- [Harlow v. Fitzgerald, 457 U.S. 800 (1982)](https://www.courtlistener.com/opinion/110863/harlow-v-fitzgerald/) — Established the modern qualified immunity standard
-- [Gomez v. Toledo, 446 U.S. 635 (1980)](https://www.courtlistener.com/opinion/110297/gomez-v-toledo/) — Qualified immunity is an affirmative defense; defendant bears the burden
+- [Heck v. Humphrey, 512 U.S. 477 (1994)](/cases/heck-v-humphrey) — Favorable-termination requirement when § 1983 claim challenges conviction
+- [Harlow v. Fitzgerald, 457 U.S. 800 (1982)](/cases/harlow-v-fitzgerald) — Established the modern qualified immunity standard
+- [Gomez v. Toledo, 446 U.S. 635 (1980)](https://www.courtlistener.com/c/U.S./446/635/) — Qualified immunity is an affirmative defense; defendant bears the burden

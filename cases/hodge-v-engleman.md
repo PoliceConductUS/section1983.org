@@ -25,12 +25,13 @@ cites:
   - "bell-atlantic-corp-v-twombly"
   - "pearson-v-callahan"
   - "ziglar-v-abbasi"
-citedBy: []
+citedBy:
+  - "graham-v-city-of-irving"
 ---
 
 ## What This Case Is About
 
-Officers Engleman and Litvin fatally shot Schaston Hodge after he refused to pull over, led them on a brief chase, and exited his car with a gun pointed at them. Hodge's mother sued under [§ 1983](/terms-and-concepts/section-1983). The district court dismissed based on [qualified immunity](/terms-and-concepts/qualified-immunity) after reviewing bodycam footage that the plaintiff had not attached to her complaint. The Fifth Circuit affirmed, treating the dismissal as an implicit conversion to [summary judgment](/terms-and-concepts/summary-judgment) and holding that the video "blatantly contradicted" the plaintiff's allegations.
+Officers Engleman and Litvin fatally shot Schaston Hodge after he refused to pull over, led them on a brief chase, and got out of his car with a gun that he pointed at Engleman. Hodge's mother sued under [§ 1983](/terms-and-concepts/section-1983). The district court dismissed based on [qualified immunity](/terms-and-concepts/qualified-immunity) after reviewing bodycam footage that the plaintiff had not attached to her complaint. The Fifth Circuit affirmed, treating the dismissal as an implicit conversion to [summary judgment](/terms-and-concepts/summary-judgment) and holding that the video "blatantly contradicted" the plaintiff's allegations.
 
 ## The Facts
 
@@ -44,7 +45,7 @@ The plaintiff's complaint alleged that Hodge "attempted to comply" with commands
 
 The Fifth Circuit affirmed. The court first addressed a procedural issue: the district court had considered bodycam footage attached to the defendants' motion to dismiss but not to the plaintiff's complaint. Under Rule 12(d), this should have triggered conversion to [summary judgment](/terms-and-concepts/summary-judgment). The court found an implicit conversion occurred and that the plaintiff had adequate notice (over eight months) and opportunity to submit contrary evidence.
 
-On the merits, applying [_Scott v. Harris_](/cases/scott-v-harris), the court held that when video evidence "blatantly contradicts" a plaintiff's version of events, the court should view the facts "in the light depicted by the videotape." The bodycam footage clearly showed Hodge pointing a gun at Engleman, demolishing the complaint's allegations that Hodge posed no threat and was trying to comply.
+On the merits, applying [_Scott v. Harris_](/cases/scott-v-harris), the court held that when video evidence "blatantly contradicts" a plaintiff's version of events, the court should view the facts "in the light depicted by the videotape." The bodycam footage clearly showed Hodge pointing a gun at Engleman, contradicting the complaint's allegations that Hodge posed no threat and was trying to comply.
 
 On [qualified immunity](/terms-and-concepts/qualified-immunity), the court found no constitutional violation. Under the [_Graham v. Connor_](/cases/graham-v-connor) factors, the officers' use of deadly force was reasonable: Hodge fled from police, refused to stop, and then pointed a gun at an officer. The officers made "split-second judgments" in response to a clear and immediate threat of serious harm.
 
@@ -53,9 +54,9 @@ On [qualified immunity](/terms-and-concepts/qualified-immunity), the court found
 _Hodge v. Engleman_ demonstrates the power of [body camera footage](/terms-and-concepts/body-camera-footage) in § 1983 litigation — it can be dispositive at the earliest stages. Key takeaways:
 
 1. **Video can override your complaint.** Under [_Scott v. Harris_](/cases/scott-v-harris), if video "blatantly contradicts" your version of events, the court adopts the video's version. Do not allege facts your own video evidence disproves.
-2. **Implicit conversion is allowed.** Courts can consider video evidence on a motion to dismiss by converting it to summary judgment, even without explicit notice, as long as you had adequate time and opportunity.
-3. **Pointing a gun at an officer is virtually dispositive.** When video shows a suspect pointing a weapon at an officer, the use of [deadly force](/terms-and-concepts/deadly-force) will almost always be found reasonable. The number of shots fired (here, 19 total) does not matter once the threat is established.
-4. **No predicate violation means no Monell claim.** With no constitutional violation by the officers, claims against the city and other entities necessarily fail.
+2. **Implicit conversion is allowed.** Courts can consider video evidence on a motion to dismiss by converting it to summary judgment, even without explicit notice, as long as you had at least ten days to submit your own evidence after you were first put on notice.
+3. **Pointing a gun at an officer was decisive.** An officer who reasonably believes that a suspect poses a threat of serious harm may use [deadly force](/terms-and-concepts/deadly-force). The court looks at the moment of the threat that led to the shooting. The reason for the stop, a minor traffic violation, did not change the result.
+4. **The claims against the agencies ended separately.** The district court had already dismissed the failure-to-train claims against the City of Dallas and the Texas Department of Public Safety. The City argued that the complaint had no factual basis for [municipal liability](/terms-and-concepts/municipal-liability), and the state agency claimed Eleventh Amendment immunity. The Fifth Circuit decided only the claim against the two officers.
 
 ## Key Takeaway
 

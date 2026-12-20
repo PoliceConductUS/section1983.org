@@ -17,7 +17,7 @@ tags:
 
 Personal participation is a fundamental requirement in [§ 1983](/terms-and-concepts/section-1983) cases: you must connect **each individual defendant** to the specific conduct that violated your constitutional rights. You can't name someone as a defendant simply because they supervised the person who hurt you, or because they hold a high-ranking position.
 
-This rule flows from the Supreme Court's holding in [Ashcroft v. Iqbal, 556 U.S. 662 (2009)](https://www.courtlistener.com/opinion/145875/ashcroft-v-iqbal/) — the government official must have personally participated in the constitutional violation through their **own individual actions**.
+This rule flows from the Supreme Court's holding in [Ashcroft v. Iqbal, 556 U.S. 662 (2009)](/cases/ashcroft-v-iqbal) — the government official must have personally participated in the constitutional violation through their **own individual actions**.
 
 ## What Counts as Personal Participation
 
@@ -59,6 +59,6 @@ Avoid grouping defendants together with phrases like "the defendants seized plai
 
 ## Key Cases
 
-- [Ashcroft v. Iqbal, 556 U.S. 662 (2009)](https://www.courtlistener.com/opinion/145875/ashcroft-v-iqbal/) — Each defendant must have personally participated; no vicarious § 1983 liability
-- [Rizzo v. Goode, 423 U.S. 362 (1976)](https://www.courtlistener.com/opinion/109394/rizzo-v-goode/) — Supervisory officials need a direct link to the alleged violation
-- [Polk County v. Dodson, 454 U.S. 312 (1981)](https://www.courtlistener.com/opinion/110592/polk-county-v-dodson/) — Personal involvement required for § 1983 liability
+- [Ashcroft v. Iqbal, 556 U.S. 662 (2009)](/cases/ashcroft-v-iqbal) — Each defendant must have personally participated; no vicarious § 1983 liability
+- [Rizzo v. Goode, 423 U.S. 362 (1976)](https://www.courtlistener.com/c/U.S./423/362/) — Supervisory officials need a direct link to the alleged violation
+- [Polk County v. Dodson, 454 U.S. 312 (1981)](https://www.courtlistener.com/c/U.S./454/312/) — Personal involvement required for § 1983 liability

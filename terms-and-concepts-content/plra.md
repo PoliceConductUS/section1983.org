@@ -35,10 +35,10 @@ The PLRA is one of the most effective barriers to civil rights litigation in the
 
 ## The Workaround
 
-After [Uzuegbunam v. Preczewski, 592 U.S. 279 (2021)](https://www.courtlistener.com/opinion/8057566/uzuegbunam-v-preczewski/), some courts have held that the physical injury requirement doesn't bar claims for [nominal damages](/terms-and-concepts/nominal-damages) — because nominal damages vindicate the right itself, not the emotional injury.
+After [Uzuegbunam v. Preczewski, 592 U.S. 279 (2021)](https://www.courtlistener.com/c/U.S./592/279/), some courts have held that the physical injury requirement doesn't bar claims for [nominal damages](/terms-and-concepts/nominal-damages) — because nominal damages vindicate the right itself, not the emotional injury.
 
 ## Key Cases
 
-- [Woodford v. Ngo, 548 U.S. 81 (2006)](https://www.courtlistener.com/opinion/145637/woodford-v-ngo/) — "Proper exhaustion" required
-- [Ross v. Blake, 578 U.S. 632 (2016)](https://www.courtlistener.com/opinion/3571860/ross-v-blake/) — Only "available" remedies must be exhausted
-- [Lomax v. Ortiz-Marquez, 590 U.S. 661 (2020)](https://www.courtlistener.com/opinion/4815574/lomax-v-ortiz-marquez/) — Dismissal without prejudice counts as a "strike"
+- [Woodford v. Ngo, 548 U.S. 81 (2006)](https://www.courtlistener.com/c/U.S./548/81/) — "Proper exhaustion" required
+- [Ross v. Blake, 578 U.S. 632 (2016)](https://www.courtlistener.com/c/U.S./578/632/) — Only "available" remedies must be exhausted
+- [Lomax v. Ortiz-Marquez, 590 U.S. 595 (2020)](https://www.courtlistener.com/c/U.S./590/595/) — Dismissal without prejudice counts as a "strike"

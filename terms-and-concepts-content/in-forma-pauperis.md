@@ -47,5 +47,5 @@ Write a strong complaint. The screening judge is your first audience.
 
 ## Key Cases
 
-- [Neitzke v. Williams, 490 U.S. 319 (1989)](https://www.courtlistener.com/opinion/112249/neitzke-v-williams/) — "Frivolous" under § 1915 means lacking an arguable basis in law or fact
-- [Denton v. Hernandez, 504 U.S. 25 (1992)](https://www.courtlistener.com/opinion/112788/denton-v-hernandez/) — Factual frivolousness standard for IFP screening
+- [Neitzke v. Williams, 490 U.S. 319 (1989)](https://www.courtlistener.com/c/U.S./490/319/) — "Frivolous" under § 1915 means lacking an arguable basis in law or fact
+- [Denton v. Hernandez, 504 U.S. 25 (1992)](https://www.courtlistener.com/c/U.S./504/25/) — Factual frivolousness standard for IFP screening

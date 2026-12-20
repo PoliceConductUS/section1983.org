@@ -11,20 +11,21 @@ tags:
   - "prisoner-case"
   - "court-made-rules"
 cites: []
-citedBy: []
+citedBy:
+  - "davenport-v-city-of-garland-tex"
 ---
 
 ## What Happened
 
 The petitioner, Thomas, was convicted by an Ohio court in 1978 of fatally shooting her common-law husband during an argument. After her state appeals failed, she filed a federal habeas corpus petition. The district court referred the petition to a magistrate judge, who issued a report recommending that the petition be denied. The report told Thomas that she had ten days to file objections, and that failing to object would waive her right to appeal.
 
-Thomas did not object. The district court adopted the report and denied the petition. Thomas then appealed to the Sixth Circuit.
+Thomas got an extension of time but never filed objections. The district judge reviewed the whole record de novo anyway and dismissed the petition on the merits. Thomas then appealed to the Sixth Circuit.
 
-The Sixth Circuit dismissed the appeal under its own rule: a party who does not file timely objections to a magistrate judge's report waives appellate review of the district court's adoption of that report.
+The Sixth Circuit affirmed without reaching the merits. It applied its own rule: a party who does not file timely objections to a magistrate judge's report waives the right to appeal.
 
 ## What the Court Decided
 
-The Supreme Court upheld the Sixth Circuit's rule.
+The Supreme Court upheld the Sixth Circuit's rule, 6-3.
 
 The Court held that a court of appeals may, in the exercise of its supervisory power, condition appellate review on the filing of timely objections in the district court. Nothing in 28 U.S.C. § 636 or in the Federal Rules forbids such a rule. The statute requires the district judge to make a de novo determination of the portions of the report to which objection is made. It says nothing about review of portions to which no one objected.
 
@@ -32,13 +33,15 @@ The Court also held that the rule does not violate the Constitution. Article III
 
 The Court noted that the rule serves real purposes. It focuses the district judge's attention on the disputed issues. It prevents a party from sitting silent in the district court and then raising every issue for the first time on appeal. And it lets the magistrate judge system do the work Congress designed it to do.
 
+The Court also left a safety valve. The rule does not limit the court of appeals' jurisdiction, so the court "may excuse the default in the interests of justice." The opinion points to a Sixth Circuit case that did so for a litigant without a lawyer who filed objections late.
+
 ## What It Means in Practice
 
-Every circuit has a version of this rule. Details vary. Some circuits treat a failure to object as a complete waiver. The Fifth Circuit, like most, limits review of unobjected findings to plain error, a standard that almost never results in reversal.
+The details vary by circuit, so check the rule where you filed. The Sixth Circuit's rule in _Thomas_ treated a failure to object as a waiver of the appeal. The Fifth Circuit limits review of unobjected findings to plain error, a standard that rarely results in reversal.
 
 The report and recommendation will contain a warning paragraph, usually at the end, stating the deadline and the consequence of silence. That warning is what makes the waiver enforceable. Read it. It is not boilerplate.
 
-For a Section 1983 plaintiff without a lawyer, this case explains why the [objection](/process/report-and-recommendation) to a [report and recommendation](/terms-and-concepts/report-and-recommendation) is the most important filing after the complaint. In districts that refer all pro se cases to magistrate judges, the R&R on the motion to dismiss is where the case is decided. If you do not object, the district judge will adopt it, and the court of appeals will not look at it.
+For a Section 1983 plaintiff without a lawyer, this case explains why the [objection](/process/report-and-recommendation) to a [report and recommendation](/terms-and-concepts/report-and-recommendation) is the most important filing after the complaint. In districts that refer all pro se cases to magistrate judges, the R&R on the motion to dismiss is where the case is decided. If you do not object, the district judge can adopt it without a fresh review, and you may lose your right to appeal it.
 
 ## How You Can Use It
 

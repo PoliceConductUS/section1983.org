@@ -4,22 +4,27 @@ citation: "532 U.S. 318 (2001)"
 court: "U.S. Supreme Court"
 dateDecided: 2001-04-24
 docketNumber: "99-1408"
-courtlistener: "https://www.courtlistener.com/opinion/118393/atwater-v-city-of-lago-vista/"
+courtlistener: "https://www.courtlistener.com/c/U.S./532/318/"
 holding: "The Fourth Amendment does not forbid a warrantless custodial arrest for a minor criminal offense — even a misdemeanor punishable only by a fine — as long as the officer has probable cause."
 officers:
   - name: "Officer Bart Turek"
 tags:
   - "national"
-  - "arrested-for-speech"
+  - "case-dismissed"
   - "fourth-amendment"
-  - "held-too-long"
   - "landmark"
-  - "police-shooting"
-  - "prisoner-case"
   - "probable-cause"
+  - "traffic-stop"
   - "wrongful-arrest"
-cites: []
-citedBy: []
+cites:
+  - "whren-v-united-states"
+  - "tennessee-v-garner"
+  - "graham-v-connor"
+citedBy:
+  - "allen-v-cisneros"
+  - "deville-v-marcantel"
+  - "nieves-v-bartlett"
+  - "spencer-v-rau"
 ---
 
 ## What Happened
@@ -40,27 +45,27 @@ The Court conducted an exhaustive historical analysis of English common law and 
 
 The Court then rejected Atwater's request for a _new_ constitutional rule forbidding custodial arrest when conviction could not carry jail time. While acknowledging that "Atwater's claim to live free of pointless indignity and confinement clearly outweighs anything the City can raise against it," the Court concluded that a case-by-case balancing test would create unworkable complications for officers and courts. Instead, the Court adopted a bright-line rule: probable cause is enough.
 
-Justice O'Connor's dissent argued the majority's rule was "irreconcilable with the Fourth Amendment's command that seizures be reasonable" and would authorize "pointless indignity" like Atwater's arrest.
+Justice O'Connor's dissent argued the majority's rule was "irreconcilable with the Fourth Amendment's command that seizures be reasonable" and allowed an arrest the Court itself recognized as a "pointless indignity." Justices Stevens, Ginsburg, and Breyer joined the dissent.
 
 ## What It Means in Practice
 
-_Atwater_ is devastating for § 1983 plaintiffs challenging arrests. It means an officer who has probable cause to believe you committed _any_ criminal offense — no matter how minor — can constitutionally handcuff you, take you to jail, book you, and lock you in a cell. There is no constitutional proportionality requirement between the severity of the offense and the intrusiveness of the arrest.
+_Atwater_ is devastating for § 1983 plaintiffs challenging arrests. It means an officer who has probable cause to believe you committed a criminal offense in the officer's presence — even a very minor one — can constitutionally handcuff you, take you to jail, book you, and lock you in a cell. There is no constitutional proportionality requirement between the severity of the offense and the intrusiveness of the arrest.
 
-This creates enormous power for officers to make pretextual arrests. Combined with _Whren v. United States_ (1996) — which held that officers' subjective motivations are irrelevant to Fourth Amendment analysis — an officer can arrest anyone for virtually any minor infraction as a pretext for another purpose.
+This creates enormous power for officers to make pretextual arrests. Under [_Whren v. United States_](/cases/whren-v-united-states) (1996), an officer's hidden motive does not undo a traffic stop supported by probable cause. Together, the two cases let an officer use a minor offense as a pretext for an arrest made for another purpose.
 
-The one safety valve: the Court noted that if an arrest is conducted in "an extraordinary manner, unusually harmful to [the person's] privacy or physical interests," it might still violate the Fourth Amendment. But Atwater's arrest — despite being humiliating — did not meet that bar.
+The one safety valve: the Court noted that if an arrest is "conducted in an extraordinary manner, unusually harmful to [the person's] privacy or even physical interests," courts give it individual review. The question turns on how the arrest was carried out. The Court's examples were deadly force, unannounced or warrantless entry into a home, and physical penetration of the body. But Atwater's arrest — despite being humiliating — did not meet that bar.
 
 ## How You Can Use It
 
-- **"Extraordinary manner" exception**: If your arrest involved unusual force, prolonged detention, public humiliation beyond standard booking, or physical harm, argue that _Atwater_ left open the possibility of relief for arrests conducted in an "extraordinary manner." 532 U.S. at 354.
-- **State law limitations**: Many states impose stricter limits than the Constitution. Texas and other states have statutes requiring citation in lieu of arrest for certain minor offenses. Even if the arrest is constitutional under _Atwater_, it may violate state law — which can support related claims.
-- **Retaliatory arrest claims**: If the arrest was motivated by retaliation for protected speech, _Atwater_ doesn't help the defense. A retaliatory-arrest claim under [_Gonzalez v. Trevino_](/cases/gonzalez-v-trevino) is a separate analysis.
+- **"Extraordinary manner" exception**: If the way officers carried out your arrest was far more harmful than a normal arrest, argue that _Atwater_ left room for relief when an arrest is made in an "extraordinary manner." 532 U.S. at 354. The Court also pointed out that [excessive force](/terms-and-concepts/excessive-force) is separately actionable under § 1983, citing [_Graham v. Connor_](/cases/graham-v-connor).
+- **State law limitations**: Many states impose stricter limits than the Constitution. The Court listed statutes limiting warrantless arrests for minor offenses in Alabama, California, Kentucky, Louisiana, Maryland, South Dakota, Tennessee, and Virginia. Texas law expressly authorized this arrest. Even if the arrest is constitutional under _Atwater_, it may violate state law — which can support related claims.
+- **Retaliatory arrest claims**: If the arrest was retaliation for protected speech, you may have a separate First Amendment claim. Probable cause usually defeats that claim too under [_Nieves v. Bartlett_](/cases/nieves-v-bartlett), unless you have objective evidence that police do not usually arrest others for the same conduct. See [_Gonzalez v. Trevino_](/cases/gonzalez-v-trevino).
 - **Distinguish pretextual arrests**: While _Atwater_ allows the arrest, combining it with evidence of discriminatory or retaliatory motive may support equal protection or First Amendment claims.
 
 ## How It Can Be Used Against You
 
 - **Blanket authority**: Defendants will cite _Atwater_ for the proposition that any arrest supported by probable cause is constitutional, full stop. No balancing of interests, no proportionality analysis.
-- **Kills many § 1983 false arrest claims**: If the officer had probable cause for _any_ offense — even jaywalking — the arrest is constitutional under _Atwater_, regardless of whether the officer had a different real motive.
+- **Kills many § 1983 false arrest claims**: If the officer had probable cause for _any_ offense — even jaywalking — the arrest is constitutional under _Atwater_ and [_Devenpeck v. Alford_](/cases/devenpeck-v-alford), regardless of whether the officer had a different real motive.
 - **Standard booking procedures**: The "extraordinary manner" exception is very narrow. Standard handcuffing, transport, booking, and brief cell time — all of which Atwater endured — were held _not_ extraordinary.
 
-**How to counter**: Focus on what makes your arrest _different_ from a routine booking. Excessive force during the arrest, unusually long detention, strip searches for minor offenses, or denial of medication can cross the "extraordinary manner" line. Also explore state-law claims — many jurisdictions limit arrest authority for minor offenses by statute.
+**How to counter**: Focus on what makes your arrest _different_ from a routine booking. Look for excessive force, a warrantless or unannounced entry into your home, or an intrusion into your body. Check whether probable cause existed at all: Atwater admitted the seatbelt violations, so probable cause was undisputed. Also explore state-law claims — many jurisdictions limit arrest authority for minor offenses by statute.

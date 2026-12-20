@@ -40,5 +40,5 @@ The most common scenario: Your § 1983 claims get dismissed on [qualified immuni
 
 ## Key Cases
 
-- [Carnegie-Mellon University v. Cohill, 484 U.S. 343 (1988)](https://www.courtlistener.com/opinion/112061/carnegie-mellon-univ-v-cohill/) — Courts have discretion to remand supplemental state claims
-- [City of Chicago v. International College of Surgeons, 522 U.S. 156 (1997)](https://www.courtlistener.com/opinion/118231/city-of-chicago-v-international-college-of-surgeons/) — Supplemental jurisdiction over state administrative review claims
+- [Carnegie-Mellon University v. Cohill, 484 U.S. 343 (1988)](https://www.courtlistener.com/c/U.S./484/343/) — Courts have discretion to remand supplemental state claims
+- [City of Chicago v. International College of Surgeons, 522 U.S. 156 (1997)](https://www.courtlistener.com/c/U.S./522/156/) — Supplemental jurisdiction over state administrative review claims

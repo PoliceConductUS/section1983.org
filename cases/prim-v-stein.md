@@ -1,10 +1,10 @@
 ---
 title: "Prim v. Stein"
-citation: "No. 20-20387 (5th Cir. 2021)"
+citation: "6 F.4th 584 (5th Cir. 2021)"
 court: "United States Court of Appeals for the Fifth Circuit"
 dateDecided: 2021-07-27
 docketNumber: "20-20387"
-holding: "A deputy had probable cause to arrest a concertgoer for public intoxication where the deputy observed swaying, slurred speech, bloodshot eyes, and the person admitted to drinking; but genuine fact issues remained on the wife's arrest where her symptoms could be attributable to multiple sclerosis."
+holding: "Officers had probable cause to arrest a couple for public intoxication, even if the wife's multiple sclerosis caused her to appear drunk."
 officers:
   - name: "Deputy Stein"
   - name: "Lieutenant Webb"
@@ -13,48 +13,51 @@ tags:
   - "louisiana"
   - "mississippi"
   - "texas"
-  - "arrested-for-speech"
   - "case-dismissed"
   - "fourth-amendment"
-  - "police-shooting"
   - "probable-cause"
+  - "qi-granted"
   - "qualified-immunity"
-cites: []
+cites:
+  - "harlow-v-fitzgerald"
+  - "illinois-v-gates"
 citedBy: []
 ---
 
 ## What This Case Is About
 
-_Prim v. Stein_ highlights the critical distinction between symptoms of intoxication and symptoms of disability — and how officers' failure to distinguish between the two can create liability under [§ 1983](/terms-and-concepts/section-1983). The Fifth Circuit affirmed summary judgment on the husband's arrest but reversed on the wife's arrest, finding genuine fact issues about whether the officer had [probable cause](/terms-and-concepts/probable-cause).
+Officers arrested Eric and Janet Prim for public intoxication after a concert. Janet has multiple sclerosis (MS), and the couple argued that her symptoms looked like drunkenness. The Fifth Circuit held that the officers had [probable cause](/terms-and-concepts/probable-cause) to arrest both of them and were protected by [qualified immunity](/terms-and-concepts/qualified-immunity). The only claim that survived was Eric's state-law assault claim against a venue employee and the venue.
 
 ## The Facts
 
-On June 17, 2018, Eric and Janet Prim attended a concert at the Cynthia Woods Mitchell Pavilion in The Woodlands, Texas. Before the concert, they had dinner and each consumed about three glasses of wine. At the concert, each had two additional glasses of wine. As they were leaving, Janet was "stumbling, unstable, and holding onto things."
+In June 2018, the Prims attended a concert at the Cynthia Woods Mitchell Pavilion in The Woodlands, Texas. Each drank about three glasses of wine at dinner and two more at the concert. As they left, Janet was "stumbling, unstable, [and] holding onto things." John Harshaw, a Pavilion employee, called for a wheelchair and took the couple to the security office. Eric says Harshaw grabbed his arm hard enough to hurt on the way. Harshaw says Eric had pushed him, which Eric denies.
 
-John Harshaw, a Pavilion employee, noticed Janet's stumbling and offered assistance, calling for a wheelchair. The Prims were escorted to the security office. Deputy Stein, who had been working traffic, was called to help. Stein observed Eric swaying, with difficulty standing, bloodshot eyes, and slurred speech. Eric admitted he had been drinking and failed a horizontal gaze nystagmus test twice.
+Deputy Stein saw Eric sway and have trouble standing. Eric had bloodshot eyes and slurred speech, said he had been drinking, and failed an eye-movement sobriety test twice.
 
-Janet suffers from multiple sclerosis (MS), and her symptoms include stumbling, inability to recall, and vision loss. At the security office, a medic evaluated Janet. Police became involved after Janet failed a sobriety test and exhibited signs consistent with either intoxication or her MS symptoms. Lieutenant Webb arrived and arrested both Prims for public intoxication.
+A medic evaluated Janet, suspected she was drunk, and called Lieutenant Webb. Webb saw that Janet had red eyes, had trouble answering questions, and could not stand on her own. Janet admitted drinking. Her MS symptoms include stumbling, trouble with recall, and vision loss.
 
-Both Prims were taken to the hospital; their blood alcohol levels were 0.113 (Eric) and 0.098 (Janet). The charges were ultimately dismissed. The Prims sued under § 1983.
+The Prims insisted on walking a mile or more home in the dark, across a busy parkway. The officers tried to find them a ride, but Eric had no phone and said he did not know anyone's number. The officers then arrested both for public intoxication. The charges were later dismissed.
+
+The Prims sued the officers and Montgomery County under [§ 1983](/terms-and-concepts/section-1983). They also brought disability-discrimination claims and state-law claims against the venue. The district court granted [summary judgment](/terms-and-concepts/summary-judgment) to every defendant.
 
 ## What the Court Decided
 
-The Fifth Circuit split its decision:
+**Eric's arrest — affirmed for the officers.** His appearance, his admission, and the failed tests let the officers reasonably infer that he was intoxicated. Texas law also requires that the person be a danger to themselves or others. The plan to walk home across busy roads met that requirement.
 
-**Eric's arrest — affirmed**: Summary judgment for the officers was proper. Deputy Stein personally observed Eric swaying, having difficulty standing, with bloodshot eyes and slurred speech, and Eric admitted to drinking. These observations, combined with the failed sobriety test, provided [probable cause](/terms-and-concepts/probable-cause) for public intoxication. The officers were entitled to [qualified immunity](/terms-and-concepts/qualified-immunity).
+**Janet's arrest — affirmed for the officers.** The court held that even if MS caused her to appear intoxicated, the officers were shielded by qualified immunity. Quoting the Supreme Court's decision in _District of Columbia v. Wesby_, it said that "probable cause does not require officers to rule out a suspect's innocent explanation for suspicious facts." Janet was stumbling, could not stand without help, and admitted drinking. The court concluded that the officers "had probable cause to arrest Janet."
 
-**Janet's arrest — reversed and remanded**: Genuine issues of material fact precluded summary judgment. Janet's symptoms — stumbling, instability, cognitive difficulty — could be attributable to her MS rather than intoxication. The officers were informed of her MS condition, yet they arrested her anyway. A reasonable jury could find that a reasonable officer, knowing about the MS diagnosis, would not have concluded that probable cause existed for public intoxication.
+**Disability claims — affirmed for the defendants.** Janet had no evidence that the county or the venue discriminated against her because of her disability or refused a reasonable modification she had requested.
 
-The court emphasized that probable cause requires more than observing symptoms that _could_ indicate intoxication — when officers know of an alternative medical explanation for those symptoms, they must account for it.
+**Eric's assault claim — reversed.** Harshaw admitted grabbing Eric, and a reasonable juror could find the contact offensive. That claim went back to the district court against Harshaw and the venue. Texas law did not require Eric to prove a physical injury. The other state-law claims failed.
 
 ## Why This Case Matters for Your § 1983 Case
 
-- **Disability symptoms ≠ intoxication**: When officers know you have a medical condition that explains your physical symptoms, arresting you for intoxication may lack [probable cause](/terms-and-concepts/probable-cause). Document your medical conditions and communicate them to officers.
-- **Officers must consider known alternative explanations**: Once officers are informed of a medical condition, they cannot simply ignore it and arrest based on symptoms that could be caused by either intoxication or the medical condition.
-- **Admitting to drinking doesn't automatically create probable cause**: Even if you consumed alcohol, if your observable symptoms are primarily caused by a medical condition, the arrest may still lack probable cause.
-- **The split outcome matters**: This case shows that courts can reach different results for different plaintiffs arising from the same incident. Each arrest is evaluated independently based on the specific facts known to the arresting officer.
-- **Blood alcohol results don't retroactively create probable cause**: Even though Janet's BAC was above the legal driving limit, [probable cause](/terms-and-concepts/probable-cause) is evaluated based on what the officer knew _at the time of arrest_, not based on later-obtained evidence.
+- **An innocent explanation may be too little.** The defense will cite _Prim_ to argue that a medical condition does not defeat probable cause when an officer saw signs of intoxication. The question is what a reasonable officer could conclude from everything the officer knew.
+- **Admitting to drinking hurts the claim.** The court relied on the Prims' own statements about alcohol for both arrests.
+- **Dismissed charges do not prove a false arrest.** The charges here were dropped, and the officers still won.
+- **Tell the court what the officers knew.** The test includes "the plausibility of the explanation itself." If you told officers about a medical condition, showed a medical ID, or had not been drinking, put those facts in your complaint. They help separate your case from this one.
+- **Check state-law claims against private people.** Eric lost against the police and kept an assault claim against a private employee.
 
 ## Key Takeaway
 
-When you have a medical condition with symptoms that mimic intoxication — such as multiple sclerosis, diabetes, or epilepsy — and officers are informed of your condition before arresting you, the arrest may lack [probable cause](/terms-and-concepts/probable-cause). Officers must consider known medical explanations for your symptoms, and their failure to do so can defeat [qualified immunity](/terms-and-concepts/qualified-immunity).
+_Prim_ is a defense case. The Fifth Circuit upheld the arrest of a woman with MS because she appeared intoxicated and admitted drinking, and officers did not have to rule out her medical explanation first. If you were arrested because of medical symptoms, build your [false arrest](/terms-and-concepts/false-arrest) claim on facts that made the innocent explanation obvious to the officer at the time.

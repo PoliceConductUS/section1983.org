@@ -31,7 +31,7 @@ Tolling pauses or delays the running of the [statute of limitations](/terms-and-
 
 ## § 1983 and Tolling
 
-Because § 1983 borrows the state's personal injury statute of limitations, it also borrows the state's **tolling rules** — with some federal overlay. [Board of Regents v. Tomanio, 446 U.S. 478 (1980)](https://www.courtlistener.com/opinion/110278/board-of-regents-of-univ-of-state-of-ny-v-tomanio/).
+Because § 1983 borrows the state's personal injury statute of limitations, it also borrows the state's **tolling rules** — with some federal overlay. [Board of Regents v. Tomanio, 446 U.S. 478 (1980)](https://www.courtlistener.com/c/U.S./446/478/).
 
 Federal courts apply the state's tolling rules unless they're inconsistent with federal policy.
 
@@ -43,5 +43,5 @@ If your incident is within the limitations period, **file now**. If you think it
 
 ## Key Cases
 
-- [Board of Regents v. Tomanio, 446 U.S. 478 (1980)](https://www.courtlistener.com/opinion/110278/board-of-regents-of-univ-of-state-of-ny-v-tomanio/) — State tolling rules apply to § 1983
-- [Holland v. Florida, 560 U.S. 631 (2010)](https://www.courtlistener.com/opinion/1813/) — Equitable tolling standard (habeas context, but framework applies broadly)
+- [Board of Regents v. Tomanio, 446 U.S. 478 (1980)](https://www.courtlistener.com/c/U.S./446/478/) — State tolling rules apply to § 1983
+- [Holland v. Florida, 560 U.S. 631 (2010)](https://www.courtlistener.com/c/U.S./560/631/) — Equitable tolling standard (habeas context, but framework applies broadly)

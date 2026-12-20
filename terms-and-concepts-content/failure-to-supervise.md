@@ -55,6 +55,6 @@ Failure to supervise can support two types of claims:
 
 ## Key Cases
 
-- [City of Canton v. Harris, 489 U.S. 378 (1989)](https://www.courtlistener.com/opinion/112217/city-of-canton-v-harris/) — Established the deliberate indifference standard for failure-to-train/supervise claims
-- [Connick v. Thompson, 563 U.S. 51 (2011)](https://www.courtlistener.com/opinion/217011/connick-v-thompson/) — Pattern of violations generally required; single incident usually insufficient
-- [Ashcroft v. Iqbal, 556 U.S. 662 (2009)](https://www.courtlistener.com/opinion/145875/ashcroft-v-iqbal/) — Supervisors need personal involvement; no vicarious liability in § 1983
+- [City of Canton v. Harris, 489 U.S. 378 (1989)](/cases/city-of-canton-v-harris) — Established the deliberate indifference standard for failure-to-train/supervise claims
+- [Connick v. Thompson, 563 U.S. 51 (2011)](/cases/connick-v-thompson) — Pattern of violations generally required; single incident usually insufficient
+- [Ashcroft v. Iqbal, 556 U.S. 662 (2009)](/cases/ashcroft-v-iqbal) — Supervisors need personal involvement; no vicarious liability in § 1983

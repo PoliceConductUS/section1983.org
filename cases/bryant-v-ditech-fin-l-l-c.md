@@ -8,7 +8,9 @@ holding: "The district court erred in dismissing a quiet-title action where the 
 tags: []
 cites:
   - "bell-atlantic-corp-v-twombly"
-citedBy: []
+  - "ashcroft-v-iqbal"
+citedBy:
+  - "escalante-v-hammel"
 ---
 
 ## What This Case Is About
@@ -17,9 +19,9 @@ citedBy: []
 
 ## The Facts
 
-Khaliq Bryant acquired a Dallas condominium after a series of transfers. A mortgage lender asserted a right to foreclose based on an earlier owner's loan. Bryant brought a quiet-title action, asking the court to resolve the lender's competing claim against the property.
+Khaliq Bryant acquired a Dallas condominium after a series of transfers. A mortgage loan servicer asserted a right to foreclose based on an earlier owner's loan. Bryant brought a quiet-title action, asking the court to resolve the servicer's competing claim against the property.
 
-Bryant alleged that the loan had been accelerated more than four years before suit. **Acceleration** means the lender declares the remaining debt due at once. That date mattered to the Texas time limit on foreclosure. The lender argued that the complaint inadequately specified the required acceleration notices.
+Bryant alleged that the loan had been accelerated more than four years before suit. **Acceleration** means the lender declares the remaining debt due at once. That date mattered to the Texas time limit on foreclosure. The complaint did not say exactly when the required acceleration notices were sent.
 
 ## What the Court Decided
 

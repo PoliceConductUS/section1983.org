@@ -16,17 +16,15 @@ tags:
   - "conspiracy"
   - "held-too-long"
   - "malicious-prosecution"
-  - "police-shooting"
-  - "prisoner-case"
   - "pro-se"
   - "qualified-immunity"
-  - "school-case"
   - "suing-the-city"
   - "tased"
   - "texas"
   - "traffic-stop"
   - "video-evidence"
   - "wrongful-arrest"
+  - "qi-defeated"
   - "qi-granted"
 cites:
   - "graham-v-connor"
@@ -41,7 +39,6 @@ cites:
   - "united-states-v-lopez-moreno"
   - "piotrowski-v-city-of-houston"
   - "in-re-katrina-canal-breaches-litig"
-  - "whren-v-united-states"
   - "peterson-v-city-of-fort-worth"
   - "bevill-v-fletcher"
   - "kentucky-v-graham"
@@ -50,12 +47,13 @@ cites:
   - "carroll-v-ellington"
   - "pearson-v-callahan"
   - "pineda-v-city-of-houston"
-citedBy: []
+citedBy:
+  - "winegarner-v-city-of-irving"
 ---
 
 ## What This Case Is About
 
-Deronnius Young, a JD/MBA student, was pulled over by Irving Police Sergeant Adam Landry for allegedly honking his car horn in a non-emergency situation as he exited a parking garage after a concert. When Young questioned the legality of the stop and called 911 for a supervisor, additional officers arrived and used tasers and physical force to arrest him. Young sued the City of Irving, its former Police Chief, and individual officers under [§ 1983](/terms-and-concepts/section-1983). The court granted all motions to dismiss but allowed Young to replead, finding that video evidence contradicted his allegations and that his municipal liability claims were insufficiently pled.
+Deronnius Young, a JD/MBA student, was pulled over by Irving Police Sergeant Adam Landry for allegedly honking his car horn in a non-emergency situation as he exited a parking garage at a concert venue. When Young questioned the legality of the stop and called 911 for a supervisor, additional officers arrived and used tasers and physical force to arrest him. Young sued the City of Irving, its former Police Chief, and individual officers under [§ 1983](/terms-and-concepts/section-1983). The court granted all motions to dismiss but allowed Young to replead, finding that video evidence contradicted his allegations and that his municipal liability claims were insufficiently pled. After Young amended, the court ruled on March 21, 2025 that his Fourth Amendment claims over allegedly false warrant and probable cause affidavits could go forward against Landry and Officer Hammett.
 
 ## The Facts
 
@@ -63,9 +61,9 @@ On June 25, 2021, Sergeant Landry engaged his patrol vehicle lights as Young dro
 
 Young, who had recently researched the Texas Transportation Code, told Landry his interpretation was wrong and asked him to identify the specific statute. Landry refused to explain further and requested Young's license and insurance. Young said he would comply after Landry communicated a valid violation. Young then called 911 requesting a supervisor.
 
-According to Young, a "mob" of officers arrived and "immediately attacked" him, shooting him repeatedly with tasers and beating him to the ground. Officers allegedly told him, "you'll find out why you're going to jail when we want you to know" and "it's gonna get real bad for ya."
+According to Young, a "mob" of officers arrived and "immediately attacked" him, shooting him repeatedly with stun guns and beating him to the ground. Officers allegedly told him, "you'll find out why you're going to jail when we want you to know" and "it's gonna get real bad for ya."
 
-However, the dashcam video told a different story. It showed Young refusing to provide identification, giving a false name ("John Doe") and false date of birth, refusing to put his hands behind his back when told he was under arrest, pulling away from officers as they tried to handcuff him, and breaking free after the first taser deployment. Officers warned Young before each taser use, and only deployed tasers while he was actively resisting.
+However, the dashcam video told a different story. It showed Young refusing to provide identification, giving a false name ("John Doe"), claiming to have no date of birth, refusing to put his hands behind his back when told he was under arrest, pulling away from officers as they tried to handcuff him, and breaking free after the first taser deployment. Officers warned Young before each taser use, and only deployed tasers while he was actively resisting.
 
 Young was detained for four days. On April 30, 2023, all charges were dismissed for "Failure to establish Prima Facie."
 
@@ -83,24 +81,32 @@ The court granted all three motions to dismiss:
 
 **Conspiracy claims dismissed.** Under [Bevill v. Fletcher](/cases/bevill-v-fletcher), conspiracy claims require both an agreement and an actual constitutional violation. Since the officers were entitled to qualified immunity on the underlying claims, the conspiracy claim failed.
 
-**Malicious prosecution dismissed.** Young failed to allege malice—that officers filed charges knowing them to be false or with reckless disregard for the truth.
+**Malicious prosecution dismissed.** Young failed to allege facts showing malice—that officers filed charges knowing them to be false or with reckless disregard for the truth.
 
 The court granted leave to replead within 28 days.
 
+## What Happened After Young Amended
+
+Young filed an amended complaint. On March 21, 2025, the same judge granted the City's motion and granted in part and denied in part the officers' motion.
+
+**The false-affidavit claims survived.** Young alleged that Landry and Hammett put false statements in the affidavits used to get a blood-draw warrant and to support a driving-while-intoxicated charge, including that he drove on the wrong side of the road, smelled of alcohol, and refused field sobriety tests. The court accepted those allegations as true at this stage and removed the challenged statements. What was left did not establish probable cause for intoxicated driving. The court denied the motion to dismiss these Fourth Amendment claims, which rest on [_Franks v. Delaware_](/cases/franks-v-delaware). It warned that Young would need actual proof of deliberate or reckless falsehood at summary judgment or trial.
+
+**The other claims ended.** The court dismissed the remaining claims, including those over the traffic stop, the arrest at the scene, First Amendment retaliation, conspiracy, and failure to intervene. It entered final judgment for the City and Sergeant Phillips.
+
 ## Why This Case Matters for Your § 1983 Case
 
-**Video evidence can be devastating.** When dashcam or body cam video "blatantly contradicts" a plaintiff's version of events, courts will credit the video over the plaintiff's allegations at the motion to dismiss stage. This is especially significant because normally courts accept the plaintiff's version as true.
+**Video evidence can be devastating.** When a plaintiff's version of events is "blatantly contradicted" by video, courts will credit the video over the plaintiff's allegations. Here that happened at the motion to dismiss stage, because the complaint repeatedly referred to the video. This is especially significant because normally courts accept the plaintiff's version as true.
 
-**Giving a false name creates probable cause.** Under Texas law, giving a false name during a lawful traffic stop is a criminal offense. This independently provides probable cause for arrest regardless of the original reason for the stop.
+**Giving a false name creates probable cause.** Under Texas law, giving a false name to an officer who has lawfully detained you is a criminal offense. That offense supplies probable cause for an arrest even if you are never charged with the traffic violation.
 
 **Resisting arrest provides independent probable cause.** Pulling away from officers attempting to handcuff you constitutes resisting arrest under Texas law, providing additional probable cause for the arrest itself.
 
 **Officers can make reasonable mistakes of law.** Even if an officer's interpretation of the law is incorrect, the stop is valid if the mistake was reasonable. This is a significant barrier for plaintiffs challenging traffic stops.
 
-**Municipal liability requires pattern evidence.** Conclusory allegations that a city permits unconstitutional conduct are insufficient. You must identify specific prior incidents similar to yours that demonstrate a pattern.
+**Municipal liability requires pattern evidence.** Conclusory allegations that a city permits unconstitutional conduct are insufficient. When your theory is that officers had a custom of misconduct, you must identify specific prior incidents similar to yours that demonstrate a pattern.
 
-**Pro se plaintiffs get leave to replead.** Courts generally grant at least one opportunity to cure pleading deficiencies before dismissing with prejudice.
+**Use leave to replead.** Courts often grant at least one opportunity to cure pleading deficiencies. Young used it to plead specific false statements in the affidavits, and those claims survived.
 
 ## Key Takeaway
 
-Young v. City of Irving demonstrates the power of video evidence to override a plaintiff's allegations and the multiple ways a traffic stop encounter can generate independent probable cause for arrest—even if the original stop is questionable. For § 1983 plaintiffs, the case is a reminder that your conduct during a police encounter matters enormously: refusing to identify yourself, giving false information, and physically resisting arrest all create legal justifications for the officers' actions that are extremely difficult to overcome.
+Young v. City of Irving demonstrates the power of video evidence to override a plaintiff's allegations and the multiple ways a traffic stop encounter can generate independent probable cause for arrest—even if the original stop is questionable. For § 1983 plaintiffs, the case is a reminder that your conduct during a police encounter matters enormously: giving a false name and physically resisting arrest create legal justifications for the officers' actions that are extremely difficult to overcome. His amended complaint shows a second lesson: probable cause for the arrest at the scene did not protect the officers from claims that they later lied in sworn affidavits.

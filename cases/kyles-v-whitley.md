@@ -12,21 +12,25 @@ tags:
   - "fourteenth-amendment"
   - "landmark"
   - "section-1983"
-cites: []
-citedBy: []
+cites:
+  - "brady-v-maryland"
+  - "giglio-v-united-states"
+citedBy:
+  - "connick-v-thompson"
+  - "strickler-v-greene"
 ---
 
 ## What Happened
 
-Curtis Kyles was convicted of murder and sentenced to death in Louisiana. The prosecution's case relied on eyewitness identifications, physical evidence, and information tied to an informant known as "Beanie."
+Curtis Kyles was convicted of murder and sentenced to death in Louisiana after his first trial ended in a hung jury. The prosecution's case relied on four eyewitnesses and on physical evidence that police found with the help of an informant known as "Beanie." Beanie never testified.
 
 After trial, it became clear that the State had failed to disclose a large body of favorable evidence. The suppressed material included inconsistent eyewitness descriptions, evidence that could have impeached Beanie, records that weakened the prosecution's theory about Kyles's car, and information suggesting the investigation had ignored leads that pointed away from Kyles.
 
-The hidden evidence did not all point in a single direction. Its importance was cumulative: piece by piece, it weakened eyewitness reliability, the integrity of the investigation, and confidence in the physical evidence.
+The importance of the hidden evidence was cumulative: piece by piece, it weakened eyewitness reliability, the integrity of the investigation, and confidence in the physical evidence.
 
 ## What the Court Decided
 
-The Supreme Court reversed. _Kyles_ is one of the most important Brady materiality cases because it clarified several rules at once.
+The Supreme Court reversed the denial of federal habeas relief and held that Kyles was entitled to a new trial. _Kyles_ is one of the most important Brady materiality cases because it clarified several rules at once.
 
 First, courts must evaluate suppressed evidence **collectively**, not item by item in isolation. The right question is whether the combined effect of the hidden material undermines confidence in the verdict.
 

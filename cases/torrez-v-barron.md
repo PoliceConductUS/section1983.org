@@ -8,6 +8,8 @@ holding: "Motion to dismiss granted in part; court ordered plaintiffs to properl
 officers:
   - name: "Officer Jacoby Barron"
 tags:
+  - "beaten-by-police"
+  - "excessive-force"
   - "fourth-amendment"
   - "section-1983"
   - "service-of-process"
@@ -18,7 +20,7 @@ citedBy: []
 
 ## What This Case Is About
 
-_Torrez v. Barron_ is a [§ 1983](/terms-and-concepts/section-1983) civil rights action arising from a traffic stop by the Irving Police Department. Plaintiffs Bobby Torrez and Dorothy Torrez (Bobby's sister) sued Officer Jacoby Barron for excessive force. The court's initial ruling addressed a threshold service-of-process issue before reaching the merits.
+_Torrez v. Barron_ is a [§ 1983](/terms-and-concepts/section-1983) civil rights action arising from a traffic stop by the Irving Police Department. Plaintiffs Bobby Torrez and Dorothy Torrez (Bobby's sister) sued Officer Jacoby Barron for excessive force. The court's October 2025 ruling addressed a threshold service-of-process issue before reaching the merits.
 
 ## The Facts
 
@@ -30,13 +32,15 @@ Upon arriving at the hospital, Bobby Torrez had several facial fractures, includ
 
 Officer Barron moved to dismiss for improper service and failure to state a claim under Rule 12(b)(6). The court (Judge Brantley Starr) granted the motion in part on the service issue.
 
-**Service of process was improper.** The plaintiffs served Officer Barron by delivering copies to the city secretary of Irving. However, under Rule 4(e)(2)(A), when the defendant is an _individual_, service must be completed by delivering the summons and complaint to the individual personally. Service on the city secretary is not proper service on an individual officer.
+**Service of process was improper.** The plaintiffs served Officer Barron by delivering copies to the city secretary of Irving. However, under Rule 4(e)(2)(A), when the defendant is an _individual_, service may be completed by delivering the summons and complaint to the individual personally. Service on the city secretary is not proper service on an individual officer.
 
 **Dismissal was not warranted.** Rather than dismissing the case, the court ordered plaintiffs to properly serve Officer Barron within 21 days. The court noted that dismissal without prejudice would effectively bar the plaintiffs from refiling due to the statute of limitations, citing _Millan v. USAA Gen. Indem. Co._, 546 F.3d 321, 325 (5th Cir. 2008) (a discretionary extension may be warranted if the limitations period would bar a refiled action).
 
 **Rule 12(b)(6) arguments deferred.** Because the court lacked personal jurisdiction over Officer Barron due to improper service, it declined to reach the merits of his Rule 12(b)(6) arguments.
 
 The court also noted that if Dorothy Torrez wished to proceed under Texas common law instead of § 1983, she must file a motion for leave to amend within 21 days.
+
+**What happened next.** On May 6, 2026, the court dismissed Dorothy Torrez's Texas common-law bystander claim with prejudice, finding Officer Barron immune from it under the Texas Tort Claims Act. Barron had not moved to dismiss Bobby Torrez's § 1983 excessive force claim, so that ruling left it in place.
 
 ## Why This Case Matters for Your § 1983 Case
 
@@ -50,4 +54,4 @@ The court also noted that if Dorothy Torrez wished to proceed under Texas common
 
 ## Key Takeaway
 
-When suing individual police officers under [§ 1983](/terms-and-concepts/section-1983), proper service of process on each individual defendant is essential. Service on a city office is not substitute for personal service on an individual. If you miss the service deadline, you may get an extension if the statute of limitations would bar refiling—but don't count on it.
+When suing individual police officers under [§ 1983](/terms-and-concepts/section-1983), proper service of process on each individual defendant is essential. Service on a city office is not a substitute for personal service on an individual. If you miss the service deadline, you may get an extension if the statute of limitations would bar refiling—but don't count on it.

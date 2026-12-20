@@ -4,7 +4,7 @@ citation: "43 F.3d 973 (5th Cir. 1995)"
 court: "United States Court of Appeals for the Fifth Circuit"
 dateDecided: 1995-01-19
 docketNumber: "93-8117"
-holding: "A plaintiff's § 1983 false arrest and malicious prosecution claims were properly dismissed where the detective had probable cause based on identification procedures, even though the plaintiff was ultimately innocent and was a victim of mistaken identity."
+holding: "A detective's negligent misidentification that led to the wrong woman's arrest on a valid warrant did not violate the Constitution."
 officers:
   - name: "Detective George R. Vidal"
 tags:
@@ -19,44 +19,44 @@ tags:
   - "suing-the-city"
   - "wrongful-arrest"
 cites:
-  - "monell-v-dep-t-of-soc-servs"
-citedBy: []
+  - "baker-v-mccollan"
+  - "city-of-canton-v-harris"
+  - "webster-v-city-of-houston"
+  - "malley-v-briggs"
+citedBy:
+  - "keane-v-fox-tv-stations-inc"
+  - "livingston-v-desoto-indep-sch-dist"
 ---
 
 ## What This Case Is About
 
-Campbell v. City of San Antonio is a case about mistaken identity and the limits of § 1983 liability when police arrest the wrong person. Gloria Campbell was arrested for selling crack cocaine — a crime actually committed by a woman named Gloria Smothers. Despite Campbell's innocence, the Fifth Circuit found that the detective had probable cause for the arrest based on the identification procedures he followed, and dismissed the case.
+Gloria Campbell was arrested for selling crack cocaine after a detective mistakenly concluded that she was the seller, Gloria Smothers. She sued the detective and the City of San Antonio. The Fifth Circuit affirmed dismissal of every claim. Campbell had conceded that she was arrested on a valid warrant based on a grand jury indictment, and she alleged only that the detective was negligent. Negligence does not violate the Due Process Clause.
 
 ## The Facts
 
-On April 13, 1990, Detective George Vidal of the San Antonio Police Department purchased a small amount of crack cocaine from a woman who identified herself as Gloria Smothers. In August 1990, using SAPD identification equipment and procedures, Vidal concluded that Gloria Smothers was actually plaintiff Gloria Jean Campbell, whose maiden name was Smotherman.
+On April 13, 1990, San Antonio Detective George Vidal bought a small amount of crack cocaine from a woman named Gloria Smothers. In August 1990, using the department's identification equipment and procedures, he concluded that Smothers was really Gloria Jean Campbell, whose maiden name was Smotherman. On September 4, 1990, he picked out Campbell's driver's license photograph as the woman who had sold him the drugs.
 
-On September 4, 1990, Vidal identified Campbell as Gloria Smothers in a photographic lineup using Campbell's Texas driver's license photograph. Based on this identification, Campbell was arrested and charged with delivery of a controlled substance.
+A grand jury indicted Campbell, and officers arrested her in February 1991. She was released on bond the same day. In July 1991, after several court appearances and a voluntary lie detector test, the charges were dismissed for insufficient evidence.
 
-Campbell was innocent — she was not the woman who sold Vidal the drugs. She filed suit under § 1983 against Vidal and the City of San Antonio, alleging false arrest, malicious prosecution, and related constitutional violations.
+Campbell sued under [§ 1983](/terms-and-concepts/section-1983) and Texas negligence law. The district court dismissed the case on a [motion to dismiss](/terms-and-concepts/motion-to-dismiss).
 
 ## What the Court Decided
 
-The Fifth Circuit affirmed the dismissal of all claims.
+**Claims against the detective.** Campbell agreed that the warrant named her, that it was valid, and that it rested on an indictment, which itself establishes [probable cause](/terms-and-concepts/probable-cause). She did not pursue a [Fourth Amendment](/terms-and-concepts/fourth-amendment) claim on appeal. That left only the mistaken identification, judged under the Due Process Clause. She did not claim that the identification procedure was suggestive or that Vidal misidentified her on purpose. The court held that she "had no constitutional right to be protected from Vidal's merely negligent conclusion that she was the suspect."
 
-On the false arrest claim, the court held that Detective Vidal had probable cause to arrest Campbell. Probable cause does not require certainty — it requires only a reasonable belief, based on the totality of circumstances, that the suspect committed a crime. Vidal used standard police identification procedures to match the drug seller to Campbell. While the identification turned out to be wrong, the procedures he followed were reasonable, and reasonable mistakes do not negate probable cause.
+In a footnote, the court added that [qualified immunity](/terms-and-concepts/qualified-immunity) would protect Vidal anyway, because no such right was clearly established.
 
-The court found Vidal was entitled to [qualified immunity](/terms-and-concepts/qualified-immunity) because his actions were objectively reasonable. An officer who makes an honest mistake in identification, using accepted procedures, does not violate clearly established law.
+**Claims against the city.** Campbell described one mistaken identification. She alleged no facts showing an official policy or [custom](/terms-and-concepts/custom) that caused it, or that city policymakers acted with [deliberate indifference](/terms-and-concepts/deliberate-indifference).
 
-On the municipal liability claim against the City, the court applied [_Monell_](/cases/monell-v-dep-t-of-soc-servs) and found that Campbell failed to identify any official policy or custom that caused her arrest. The identification procedures Vidal used were standard SAPD practices, and Campbell did not show they were constitutionally deficient.
+**State law claims.** The Texas Tort Claims Act did not allow the negligence claim against the city. The claim against Vidal also failed. The court refused to turn the Texas tort of [malicious prosecution](/terms-and-concepts/malicious-prosecution), which requires malice, into a claim for "negligent prosecution."
 
 ## Why This Case Matters for Your § 1983 Case
 
-Campbell v. City of San Antonio teaches several important lessons:
-
-- **Probable cause covers honest mistakes.** Officers do not need to be correct — they need to be reasonable. If an officer follows standard identification procedures and reaches a wrong conclusion, the arrest may still be supported by probable cause.
-
-- **Qualified immunity protects reasonable errors.** The qualified immunity doctrine is specifically designed to protect officers who make reasonable mistakes. Only when an officer's conduct is clearly unreasonable in light of established law will qualified immunity be denied.
-
-- **Innocence does not equal a constitutional violation.** The fact that a plaintiff is actually innocent does not mean the arrest violated the Constitution. The Fourth Amendment asks whether the officer's belief was reasonable at the time, not whether it was ultimately correct.
-
-- **Municipal liability requires a deficient policy.** To hold a city liable, you must show that the city's policies or customs were the "moving force" behind the violation. Standard identification procedures, even if imperfect, generally do not constitute an unconstitutional policy.
+- **Negligence is too little.** If your complaint says only that an officer was careless in identifying you, the defense will cite this case. Look for facts showing a suggestive lineup, ignored evidence, or a knowing or reckless false statement.
+- **A valid warrant changes the claim.** When you were arrested on a warrant based on an indictment, the defense will say probable cause is already settled. Find out what the officer told the prosecutor and the grand jury before you concede that the warrant was valid.
+- **Concessions count.** Campbell agreed in a pretrial order that the warrant was valid, and the court relied on that agreement to find no Fourth Amendment violation.
+- **One mistake does not prove a city policy.** You need facts showing a widespread practice or a policy decision behind what happened to you.
 
 ## Key Takeaway
 
-Being arrested for a crime you did not commit is a terrible experience, but it does not automatically give rise to a § 1983 claim. Campbell v. City of San Antonio holds that if officers followed reasonable procedures and had an objectively reasonable basis for the arrest, both the officers and the city will be shielded from liability — even when the plaintiff turns out to be completely innocent.
+Being the wrong person does not by itself prove a constitutional violation. Campbell lost because she conceded a valid warrant and alleged only negligence. If you were misidentified, your complaint needs facts showing how the identification was made, what the officer knew, and what the officer told others.

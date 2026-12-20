@@ -4,44 +4,47 @@ citation: "495 F.3d 191 (5th Cir. 2007)"
 court: "United States Court of Appeals for the Fifth Circuit"
 dateDecided: 2007-08-02
 docketNumber: "07-30119"
-holding: "Established the standard for evaluating pleadings under Rule 12(b)(6) in the Fifth Circuit, requiring courts to accept all well-pleaded facts as true and view them in the light most favorable to the plaintiff."
+holding: "Flood exclusions in property insurance policies unambiguously bar coverage for damage from the Katrina levee breaches, even if negligence caused them. The opinion is often cited for the Rule 12(b)(6) pleading standard it applied."
 tags: []
 cites:
   - "bell-atlantic-corp-v-twombly"
-citedBy:
-  - "young-v-city-of-irving"
+citedBy: []
 ---
 
 ## What This Case Is About
 
-In re Katrina Canal Breaches Litigation is a consolidated appeal arising from insurance disputes following Hurricane Katrina. While the substance of the case involves flood insurance coverage rather than civil rights, this decision is one of the most frequently cited Fifth Circuit cases in [§ 1983](/terms-and-concepts/section-1983) litigation because it articulates the standard courts apply when evaluating motions to dismiss under Federal Rule of Civil Procedure 12(b)(6). The key holding—that courts must "accept all well-pleaded facts as true, viewing them in the light most favorable to the plaintiff"—is cited in virtually every motion to dismiss ruling in the Fifth Circuit.
+The Fifth Circuit ruled that New Orleans property owners could not recover under their insurance policies for water damage from the levee breaches that followed Hurricane Katrina. The policies excluded damage caused by "flood," and the court held that the exclusion applied even if the levees failed because of negligence.
+
+This is an insurance case. It shows up in [§ 1983](/terms-and-concepts/section-1983) litigation because the opinion states the standard for a [motion to dismiss](/terms-and-concepts/motion-to-dismiss) under Rule 12(b)(6) shortly after the Supreme Court decided [_Bell Atlantic Corp. v. Twombly_](/cases/bell-atlantic-corp-v-twombly).
 
 ## The Facts
 
-Following Hurricane Katrina's devastation of the Gulf Coast in August 2005, thousands of homeowners filed insurance claims for damage to their properties. When insurers denied coverage or offered insufficient settlements, many homeowners sued. These cases were consolidated in the Eastern District of Louisiana under the umbrella of In re Katrina Canal Breaches Litigation.
+On August 29, 2005, levees along three major New Orleans canals ruptured. At one point, about eighty percent of the city was under water.
 
-The various plaintiffs—including Richard Vanderbrook, Mary Jane Silva, James Capella, and many others—sued their insurance companies alleging breach of contract, bad faith, and other claims. The insurance companies moved to dismiss the complaints under Rule 12(b)(6), arguing that the policies excluded flood damage or that the plaintiffs failed to adequately plead their claims.
+The appeal joined four lawsuits by policyholders with homeowners, renters, or commercial property insurance. The plaintiffs included Richard Vanderbrook, Xavier University, Gladys Chehardy, and Kelly Humphreys. They argued that the word "flood" was ambiguous because it did not clearly cover water released by negligently designed, built, or maintained levees.
 
-The cases were consolidated on appeal before the Fifth Circuit, which addressed the pleading standards applicable to the motions to dismiss.
+The district court agreed with the policyholders as to most of the insurers. It ruled for State Farm, whose policies had broader exclusion language.
 
 ## What the Court Decided
 
-The Fifth Circuit reviewed the district court's rulings on the motions to dismiss de novo. In doing so, the court articulated the standard that has become the touchstone for 12(b)(6) analysis in the Fifth Circuit:
+The Fifth Circuit ruled for the insurers. Applying Louisiana law, it held that the flood exclusions were unambiguous and that what happened in New Orleans was a flood. It affirmed the rulings for State Farm, vacated the rulings against the other insurers, and sent the cases back.
 
-> Under Rule 12(b)(6), the court evaluates the pleadings by "accepting all well-pleaded facts as true, viewing them in the light most favorable to the plaintiff."
+**The pleading standard.** The court reviewed the motions to dismiss from scratch, accepting "all well-pleaded facts as true, viewing them in the light most favorable to the plaintiff." It quoted that language from earlier Fifth Circuit cases. Quoting _Twombly_, it said a complaint must plead "enough facts to state a claim to relief that is plausible on its face" and that the facts must "raise a right to relief above the speculative level."
 
-The court applied this standard alongside the Supreme Court's then-recent decision in [Bell Atlantic Corp. v. Twombly](/cases/bell-atlantic-corp-v-twombly), which required plaintiffs to plead "enough facts to state a claim to relief that is plausible on its face." The court examined whether the homeowners' complaints contained sufficient factual allegations to survive the plausibility standard.
+The court accepted as true the claim that negligence caused the levees to fail. The plaintiffs still lost because the policy language barred recovery on those facts.
+
+**Documents outside the complaint.** The plaintiffs did not attach their policies to their complaints. The insurers attached the policies to their motions. The court considered them because the complaints referred to them and they were central to the claims.
 
 ## Why This Case Matters for Your § 1983 Case
 
-**This is the 12(b)(6) standard in the Fifth Circuit.** Every § 1983 case that faces a motion to dismiss will be evaluated under the standard articulated in this case. Your complaint must contain well-pleaded factual allegations—not just legal conclusions—that, accepted as true, state a plausible claim for relief.
+**The court must accept your facts as true.** At the motion to dismiss stage, the judge takes your well-pleaded facts as true and views them in the light most favorable to you, even if the officers tell a different story.
 
-**"Well-pleaded facts" means specific factual allegations.** Conclusory statements like "the officers violated my constitutional rights" are not "well-pleaded facts." You must allege what each officer did, when, where, and how it violated your rights.
+**Specific facts count. Labels do not.** "The officers violated my constitutional rights" is a legal conclusion. Say what each officer did, when, where, and how it hurt you.
 
-**The light-most-favorable standard helps plaintiffs.** At the motion to dismiss stage, the court must accept your version of events as true and draw all reasonable inferences in your favor. This means a well-pleaded complaint can survive even when the defendant's version of events is different.
+**True facts can still lose.** The policyholders' facts were accepted, and the law still barred recovery. Your facts have to add up to a violation the law recognizes by a defendant you can sue.
 
-**But plausibility is still required.** After Twombly and Iqbal, merely stating possible claims is not enough. Your facts must make the claim plausible, not just conceivable. For § 1983 claims, this means your complaint must plausibly allege each element of the claim—including personal involvement of each defendant and a constitutional violation.
+**The defense can bring in documents you rely on.** If your complaint refers to a document and it is central to your claim, the defense can attach it to a motion to dismiss and the judge can read it. See [incorporation by reference](/terms-and-concepts/incorporation-by-reference). Read every report, policy, or contract you mention before you file, and deal with the bad parts in your complaint.
 
 ## Key Takeaway
 
-In re Katrina Canal Breaches Litigation provides the foundational standard for evaluating motions to dismiss in the Fifth Circuit. For § 1983 plaintiffs, the case is a reminder that surviving a motion to dismiss requires specific, well-pleaded factual allegations that, taken as true and viewed in the light most favorable to the plaintiff, state a plausible claim for relief. General or conclusory allegations of misconduct will not suffice.
+_In re Katrina Canal Breaches Litigation_ decided that flood exclusions barred coverage for the levee breaches. For your § 1983 case, its value is the pleading standard: the judge accepts your well-pleaded facts as true, and those facts must state a claim that is plausible on its face.

@@ -17,7 +17,7 @@ In practice, this means you need to find a prior case — from the Supreme Court
 
 ## How Similar Is Similar Enough?
 
-The Supreme Court has said you don't need a case "directly on point," but "existing precedent must have placed the statutory or constitutional question beyond debate." [Ashcroft v. al-Kidd, 563 U.S. 731, 741 (2011)](https://www.courtlistener.com/opinion/209895/ashcroft-v-al-kidd/).
+The Supreme Court has said you don't need a case "directly on point," but "existing precedent must have placed the statutory or constitutional question beyond debate." [Ashcroft v. al-Kidd, 563 U.S. 731, 741 (2011)](/cases/ashcroft-v-al-kidd).
 
 In practice, courts demand high specificity. General principles aren't enough. "Excessive force is unconstitutional" won't defeat QI. You need something like: "Shooting a suspect who was walking away slowly while holding a pen — not a weapon — violates the Fourth Amendment."
 
@@ -25,7 +25,7 @@ The more novel or factually distinct your case, the more likely the court says "
 
 ## The "Obvious Clarity" Exception
 
-[Taylor v. Riojas, 592 U.S. 7 (2020)](https://www.courtlistener.com/opinion/4935058/taylor-v-riojas/) created a narrow exception: conduct so obviously unconstitutional that no prior case is needed. In Taylor, corrections officers confined an inmate in cells covered in feces for six days. The Court held that "no reasonable correctional officer could have concluded that" this was constitutional.
+[Taylor v. Riojas, 592 U.S. 7 (2020)](/cases/taylor-v-riojas) created a narrow exception: conduct so obviously unconstitutional that no prior case is needed. In Taylor, corrections officers confined an inmate in cells covered in feces for six days. The Court held that "no reasonable correctional officer could have concluded that" this was constitutional.
 
 But Taylor is the exception, not the rule. Most courts still demand a factually similar prior case.
 
@@ -46,11 +46,11 @@ Rights that courts never rule on can never become "clearly established." The doc
 - **Search your circuit** for factually similar cases. Use CourtListener, Google Scholar, or Casetext.
 - **Cite multiple cases** that, taken together, establish the principle even if no single case is identical.
 - **Invoke the "obvious clarity" standard** from Taylor v. Riojas if the conduct was egregious.
-- **Argue at a reasonable level of generality** — [Hope v. Pelzer, 536 U.S. 730 (2002)](https://www.courtlistener.com/opinion/121161/hope-v-pelzer/) held that officials can be on notice even without "fundamentally similar" cases.
+- **Argue at a reasonable level of generality** — [Hope v. Pelzer, 536 U.S. 730 (2002)](/cases/hope-v-pelzer) held that officials can be on notice even without "fundamentally similar" cases.
 
 ## Key Cases
 
-- [Ashcroft v. al-Kidd, 563 U.S. 731 (2011)](https://www.courtlistener.com/opinion/209895/ashcroft-v-al-kidd/) — "Beyond debate" standard
-- [Taylor v. Riojas, 592 U.S. 7 (2020)](https://www.courtlistener.com/opinion/4935058/taylor-v-riojas/) — Obvious clarity exception
-- [Hope v. Pelzer, 536 U.S. 730 (2002)](https://www.courtlistener.com/opinion/121161/hope-v-pelzer/) — No need for "fundamentally similar" facts
-- [White v. Pauly, 580 U.S. 73 (2017)](https://www.courtlistener.com/opinion/8403089/white-v-pauly/) — Specificity requirement for clearly established law
+- [Ashcroft v. al-Kidd, 563 U.S. 731 (2011)](/cases/ashcroft-v-al-kidd) — "Beyond debate" standard
+- [Taylor v. Riojas, 592 U.S. 7 (2020)](/cases/taylor-v-riojas) — Obvious clarity exception
+- [Hope v. Pelzer, 536 U.S. 730 (2002)](/cases/hope-v-pelzer) — No need for "fundamentally similar" facts
+- [White v. Pauly, 580 U.S. 73 (2017)](https://www.courtlistener.com/c/U.S./580/73/) — Specificity requirement for clearly established law

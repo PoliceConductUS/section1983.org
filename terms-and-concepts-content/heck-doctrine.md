@@ -11,7 +11,7 @@ related:
 
 ## What It Is
 
-Under [Heck v. Humphrey, 512 U.S. 477 (1994)](https://www.courtlistener.com/opinion/117913/heck-v-humphrey/), a § 1983 claim is barred if success on the claim would necessarily **imply the invalidity** of an existing criminal conviction or sentence.
+Under [Heck v. Humphrey, 512 U.S. 477 (1994)](/cases/heck-v-humphrey), a § 1983 claim is barred if success on the claim would necessarily **imply the invalidity** of an existing criminal conviction or sentence.
 
 In plain terms: if you were convicted, and winning your § 1983 case would mean the conviction was wrongful, you have to get the conviction overturned first (through appeal, habeas corpus, or executive clemency) before you can sue.
 
@@ -55,6 +55,6 @@ This is why the outcome of the criminal case matters so much for your civil righ
 
 ## Key Cases
 
-- [Heck v. Humphrey, 512 U.S. 477 (1994)](https://www.courtlistener.com/opinion/117913/heck-v-humphrey/) — Can't sue if success implies invalid conviction
-- [Wallace v. Kato, 549 U.S. 384 (2007)](https://www.courtlistener.com/opinion/145700/wallace-v-kato/) — SOL accrual for false arrest claims and Heck interaction
-- [McDonough v. Smith, 588 U.S. 109 (2019)](https://www.courtlistener.com/opinion/4746966/mcdonough-v-smith/) — Fabricated evidence claim accrues when criminal proceedings terminate favorably
+- [Heck v. Humphrey, 512 U.S. 477 (1994)](/cases/heck-v-humphrey) — Can't sue if success implies invalid conviction
+- [Wallace v. Kato, 549 U.S. 384 (2007)](/cases/wallace-v-kato) — SOL accrual for false arrest claims and Heck interaction
+- [McDonough v. Smith, 588 U.S. 109 (2019)](/cases/mcdonough-v-smith) — Fabricated evidence claim accrues when criminal proceedings terminate favorably

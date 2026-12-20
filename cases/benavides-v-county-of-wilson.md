@@ -1,51 +1,87 @@
 ---
 title: "Benavides v. County of Wilson"
-citation: "No. 13-21-00032-CR (Tex. App.—Corpus Christi 2022)"
-court: "Texas Court of Appeals, Thirteenth District (Corpus Christi–Edinburg)"
-dateDecided: 2022-03-17
-docketNumber: "13-21-00032-CR"
-holding: "The court affirmed the trial court's revocation of community supervision and adjudication of guilt for possession of a controlled substance after conducting an independent Anders review and finding no arguable grounds for appeal."
-tags: []
-cites: []
-citedBy: []
+citation: "955 F.2d 968 (5th Cir. 1992)"
+court: "United States Court of Appeals for the Fifth Circuit"
+dateDecided: 1992-03-05
+docketNumber: "91-5557"
+holding: "A county was not liable to a man paralyzed in its jail, because he had no evidence that its hiring and training policies were deliberately indifferent."
+officers:
+  - name: "Sheriff Marvin H. Baumann"
+  - name: "Deputy John Blocker"
+  - name: "Jail Administrator Schwertlech"
+  - name: "Deputy Urbanczyk"
+tags:
+  - "louisiana"
+  - "mississippi"
+  - "texas"
+  - "beaten-by-police"
+  - "case-dismissed"
+  - "eighth-amendment"
+  - "ignored-medical-needs"
+  - "prisoner-case"
+  - "section-1983"
+  - "suing-the-city"
+  - "summary-judgment"
+cites:
+  - "monell-v-dep-t-of-soc-servs"
+  - "city-of-canton-v-harris"
+citedBy:
+  - "baker-v-putnal"
 ---
 
 ## What This Case Is About
 
-Mellissa Marie Benavides was on community supervision (probation) for possession of a controlled substance—between four and 200 grams of a penalty group one substance, a second-degree felony in Texas. When the trial court revoked her community supervision and adjudicated her guilty, she was sentenced to six years' imprisonment. Her appellate counsel filed an _Anders_ brief, concluding there were no arguable grounds for appeal. The Thirteenth Court of Appeals conducted an independent review and affirmed the conviction.
+Apolinar Benavides left the Wilson County, Texas, jail permanently paralyzed. He said a jailer pushed or hit him, and that deputies then ignored his pleas for a hospital. The Fifth Circuit agreed that a jury could find that jail employees violated his rights. He still lost, because he sued only the County and Sheriff Marvin Baumann. He had to prove that their hiring and training policies were [deliberately indifferent](/terms-and-concepts/deliberate-indifference), and he did not have that evidence. The court affirmed [summary judgment](/terms-and-concepts/summary-judgment) for both.
 
 ## The Facts
 
-Benavides had previously been placed on community supervision after being charged with possession of a controlled substance in penalty group one in an amount greater than or equal to four grams but less than 200 grams, under Texas Health and Safety Code § 481.115. This is a second-degree felony under Texas law.
+On Saturday, April 29, 1989, a Floresville police officer arrested Benavides for public intoxication. He was placed in an isolation cell. Jailer John Blocker testified that Benavides shouted and banged his head and shoulder on the cell door. Benavides testified that Blocker pushed or hit him, and that he fell and hit his head. Everyone agreed that he fractured his spinal column while he was in jail and became a permanent quadriplegic.
 
-The State subsequently moved to revoke Benavides's community supervision, alleging she had violated the terms and conditions of her probation. The trial court held a hearing on the motion to revoke. After considering the evidence, the 377th District Court of Victoria County revoked Benavides's community supervision and proceeded to adjudicate her guilty of the underlying possession charge.
+Benavides told deputies that he could not move and wanted to go to the hospital. They put him back on his bunk. On Sunday morning, Jail Administrator Schwertlech looked at him and decided that he was "faking it." Benavides lay in his own urine. An ambulance was called around 8:00 p.m. Sunday, after he had been paralyzed for 18 hours.
 
-The trial court sentenced Benavides to a six-year term of imprisonment in the Institutional Division of the Texas Department of Criminal Justice.
+Benavides pointed to this evidence against the County and the sheriff:
 
-Benavides's court-appointed appellate counsel reviewed the record and determined there were no non-frivolous grounds for appeal. Counsel filed an _Anders_ brief and a motion to withdraw, complying with the procedural requirements of _Anders v. California_ and its Texas progeny.
+- **Mental health history.** Schwertlech and Deputy Urbanczyk had both been hospitalized for depression and alcoholism.
+- **Training.** The deputies had no medical training beyond what Texas required for certification.
+- **An expert.** A peace officer, John Sexton, testified that the County failed to meet state and national standards.
+- **An earlier death.** An inmate died in 1986 from head injuries suffered in the jail.
+
+Benavides died while the appeal was pending.
 
 ## What the Court Decided
 
-The Thirteenth Court of Appeals followed the established _Anders_ procedure:
+**The deputies' conduct – a jury question.** Resolving the facts in Benavides's favor, a jury could conclude that jail employees "either struck Benavides with force sufficient to break his back or later ignored his pleas for medical help." But he "sues Wilson County and Sheriff Baumann, not the three deputies." A county is not automatically liable for what its employees do. That theory is called [respondeat superior](/terms-and-concepts/respondeat-superior), and § 1983 does not allow it.
 
-**Counsel's compliance.** The court first verified that appellate counsel's brief met the requirements of _Anders_—it presented a professional evaluation of the record with references to the facts, procedural history, and pertinent legal authorities. Counsel also demonstrated compliance with _Kelly v. State_ by notifying Benavides of the filing, providing copies of the brief and motion to withdraw, informing her of her right to file a pro se response, and providing access to the appellate record.
+**The test for a hiring or training claim.** Applying [_City of Canton v. Harris_](/cases/city-of-canton-v-harris), the court required proof of three things:
 
-**Pro se response.** Adequate time passed, and Benavides did not file a pro se response.
+1. The hiring or training procedures were inadequate.
+2. The policymaker was deliberately indifferent in adopting them.
+3. The inadequate policy directly caused the injury.
 
-**Independent review.** The court conducted a full examination of the proceedings, as required by _Penson v. Ohio_, 488 U.S. 75 (1988). After reviewing the entire record, the court found no reversible error and affirmed the trial court's judgment.
+**[Training](/terms-and-concepts/failure-to-train) – no evidence of deliberate indifference.** The deputies had the basic medical training that Texas law required. Benavides never described the training they lacked. He had no evidence of what the standards required, or of earlier incidents that showed a need for more training. The court refused to adopt an automatic rule that a county is deliberately indifferent when it relies only on state certification.
+
+**The expert – inadmissible.** Sexton's qualifications were never given to the court. He said the training fell short of the standards but never said what the standards were or how the training missed them.
+
+**The earlier jail death – no help.** The autopsy report said the inmate had slipped and fallen. Nothing in it suggested that staff delayed getting him medical care.
+
+**Hiring – no evidence of deliberate indifference.** Baumann had letters from doctors saying that both men were fit to work. Nothing in their job performance suggested otherwise. Not researching their medical histories further was not deliberate indifference.
+
+**The sheriff personally – summary judgment affirmed.** Benavides offered no other basis for Baumann's [individual liability](/terms-and-concepts/individual-capacity).
+
+**His wife's state-law claims – summary judgment affirmed.** Stella Benavides's loss-of-consortium claim depended on her husband's claims. Her emotional-distress claim failed because she had learned of his paralysis from other people before she saw him.
 
 ## Why This Case Matters for Your § 1983 Case
 
-While _Benavides_ is a state criminal procedure case, it has relevance for § 1983 practitioners:
+**Sue the people who hurt you.** The court said a jury could find against the deputies. They were not defendants. If you know who used force or ignored your medical needs, name them individually and do it before the deadline.
 
-**Probation revocations and § 1983.** If you believe your probation was revoked based on unconstitutional conduct by law enforcement—such as an illegal search that uncovered the violation, or false testimony at a revocation hearing—the underlying criminal proceedings must first be challenged through direct appeal or habeas corpus before a § 1983 claim can proceed, under the [Heck doctrine](/terms-and-concepts/heck-doctrine).
+**Name the missing training.** "They were poorly trained" will lose. Say what the jailers should have been taught, such as how to spot a spinal injury, and tie that gap to what happened to you.
 
-**The _Anders_ process as a safeguard.** When appellate counsel finds no meritorious issues, the appellate court's independent review serves as a safety net. Understanding this process is important because a conviction affirmed through _Anders_ review is a final conviction for [Heck](/terms-and-concepts/heck-doctrine) purposes.
+**Expect the County to say it followed state law.** Meeting the state minimum helped the County win here. To answer that, look for earlier incidents, complaints, or warnings showing that the minimum was not enough in this jail.
 
-**Revocation hearings have lower burdens.** Community supervision revocations in Texas require only a preponderance of the evidence, not proof beyond a reasonable doubt. This lower standard can make it difficult to challenge revocations on sufficiency-of-the-evidence grounds.
+**Put your expert's work in the record.** File the expert's qualifications, the standard being applied, and the specific way the defendant fell short. A bare opinion gets excluded.
 
-**Document constitutional violations during criminal proceedings.** If officers violated your rights during the events leading to your arrest or probation revocation, preserving those claims in the criminal case record (through suppression motions, objections, or other filings) strengthens any subsequent § 1983 action.
+**Get sworn statements from your witnesses.** Benavides tried to add witnesses to an earlier violent incident involving Blocker. There was no affidavit or deposition from them, so the court could not consider it.
 
 ## Key Takeaway
 
-_Benavides v. County of Wilson_ illustrates the _Anders_ process for affirming criminal convictions when appellate counsel finds no meritorious issues. For § 1983 purposes, the key lesson is that a conviction affirmed through this process remains intact and may bar related civil rights claims under the Heck doctrine until it is reversed, expunged, or otherwise invalidated.
+Proving that jailers violated your rights does not prove a case against the county or the sheriff. Sue the individuals who did it. If you also sue the county, bring specific evidence that its policymaker knew, or that it was obvious, that its hiring or training would lead to violations like yours.

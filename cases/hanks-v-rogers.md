@@ -14,15 +14,22 @@ tags:
   - "beaten-by-police"
   - "fourth-amendment"
   - "not-resisting"
+  - "plaintiff-won"
   - "qi-defeated"
   - "qualified-immunity"
-  - "tased"
   - "traffic-stop"
 cites:
   - "graham-v-connor"
   - "scott-v-harris"
-  - "tolan-v-cotton"
-citedBy: []
+  - "deville-v-marcantel"
+  - "poole-v-city-of-shreveport"
+  - "curran-v-aleshire"
+  - "tarver-v-city-of-edna"
+  - "mullenix-v-luna"
+citedBy:
+  - "batyukova-v-doege"
+  - "winegarner-v-city-of-irving"
+  - "young-v-city-of-irving"
 ---
 
 ## What This Case Is About
@@ -35,30 +42,30 @@ On the evening of February 26, 2013, Hanks was driving on I-30 with his hazard l
 
 Rogers asked for Hanks's license and insurance. Hanks produced his license immediately but couldn't find insurance for the borrowed vehicle. After waiting silently for almost a minute, Rogers told Hanks to "step out of the vehicle and come to the back." Hanks questioned this but eventually complied.
 
-Outside the car, Rogers issued a rapid series of escalating commands: stand at a spot, take hands out of pockets, put hands on the car, put hands behind his head, get on his knees. Hanks largely complied — he placed his hands on the car, moved them behind his head, and then folded them behind his back. But when told to get on his knees, Hanks asked twice, "Am I under arrest?" Rogers never answered.
+Outside the car, Rogers issued a rapid series of escalating commands: stand at a spot, take hands out of pockets, put hands on the car, put hands behind his head, get on his knees. Hanks largely complied — he placed his hands on the car, moved them behind his head, and then folded them behind his back. But when told to get on his knees, Hanks asked twice whether he was under arrest. Rogers never answered.
 
-For approximately the last 30 seconds before the takedown, Hanks stood facing away from Rogers with his empty hands visible behind his back. Rogers had his taser trained on Hanks the entire time. When Hanks took a small lateral step — hands still behind his back, still facing away — Rogers rushed him and administered a "half spear" to his upper back, driving his body onto the trunk and then to the ground. Hanks offered no resistance while being handcuffed.
+For approximately the last 30 seconds before the takedown, Hanks stood facing away from Rogers with his empty hands visible, first on the trunk, then behind his head, and finally behind his back. Rogers had his taser trained on Hanks the entire time. When Hanks took a small lateral step — hands still behind his back, still facing away — Rogers rushed him and administered a "half spear" to his upper back, driving his body onto the trunk and then to the ground. Hanks offered no resistance while being handcuffed.
 
-Hanks received treatment for contusions, strains, and bruised ribs. The Grand Prairie Police Department's own investigation concluded the half spear "was not objectively reasonable" and that Rogers "fail[ed] to communicate" that Hanks was under arrest. The department suspended Rogers indefinitely.
+Hanks received treatment for contusions, strains, and bruised ribs. The Grand Prairie Police Department's own investigation concluded the half spear "was not objectively reasonable" and noted Rogers's "fail[ure] to communicate" that Hanks was under arrest. The department suspended Rogers indefinitely.
 
 ## What the Court Decided
 
 The Fifth Circuit reversed summary judgment and held Rogers was not entitled to [qualified immunity](/terms-and-concepts/qualified-immunity). The court conducted a thorough [_Graham v. Connor_](/cases/graham-v-connor) analysis:
 
-**Severity of the crime**: Hanks was stopped for a minor traffic violation — driving under the speed limit. This substantially lowered the need for force.
+**Severity of the crime**: Hanks was stopped for a minor traffic violation — driving 20 miles per hour under the speed limit — and could not find proof of insurance. This substantially lowered the need for force.
 
-**Immediate threat**: For the last 30 seconds, Hanks stood with his empty hands displayed behind his back, facing away from Rogers, with a taser trained on him. The court found little basis for Rogers to perceive an "immediate threat."
+**Immediate threat**: For the last 30 seconds, Hanks stood facing away from Rogers with his empty hands displayed and a taser trained on him. The court found little basis for Rogers to perceive an "immediate threat."
 
 **Resistance**: Hanks's resistance was "at most, passive" — he questioned commands and briefly delayed compliance, but never physically resisted and increasingly complied over time.
 
-The court held this was an "obvious case" under _Graham_ where the use of force was clearly excessive. Existing precedent, particularly _Deville v. Marcantel_, clearly established that an officer may not abruptly resort to overwhelming physical force against a non-threatening, passively resisting individual stopped for a minor traffic violation, rather than continuing verbal negotiation.
+The court held this was an "obvious case" under _Graham_ where the use of force was clearly excessive. Existing precedent, particularly [_Deville v. Marcantel_](/cases/deville-v-marcantel), clearly established that an officer may not abruptly resort to overwhelming physical force against a non-threatening, passively resisting individual stopped for a minor traffic violation, rather than continuing verbal negotiation.
 
 ## Why This Case Matters for Your § 1983 Case
 
 _Hanks_ is one of the strongest Fifth Circuit cases for plaintiffs in [excessive force](/terms-and-concepts/excessive-force) claims arising from traffic stops. It establishes that:
 
-1. **Passive resistance does not justify physical takedowns.** Questioning commands, brief delays in compliance, and asking "Am I under arrest?" are passive — not active — resistance.
-2. **Officers must continue verbal negotiation.** When someone is not threatening and not fleeing, the officer should keep talking rather than escalating to physical force.
+1. **Passive resistance does not justify physical takedowns.** Questioning commands, brief delays in compliance, and asking whether you are under arrest are passive — not active — resistance.
+2. **Officers must continue verbal negotiation.** When someone is not threatening and not fleeing, the officer should keep talking, which may include threatening force, rather than abruptly escalating to physical force. The court noted that police may still use some force against a passively resisting person in other circumstances.
 3. **The speed of escalation matters.** Rogers went from first command to kneel to physical takedown in just 20 seconds — without even telling Hanks he was under arrest. This rapid escalation weighs heavily against the officer.
 4. **Video evidence can support the plaintiff.** The dashcam recording, available in the court's opinion, documented the entire encounter and supported Hanks's account.
 

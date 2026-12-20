@@ -4,7 +4,7 @@ citation: "903 F.3d 534 (5th Cir. 2018)"
 court: "United States Court of Appeals for the Fifth Circuit"
 dateDecided: 2018-09-13
 docketNumber: "16-11234"
-holding: "Reversed summary judgment on false arrest claims where fact issues existed on probable cause; affirmed qualified immunity on excessive force (de minimis injury from assisting officer), First Amendment retaliation (force motivated by conduct not speech), denial of medical treatment (45-minute delay not deliberately indifferent), and failure to train claims against the City."
+holding: "Officers lost qualified immunity on false arrest, and one lost it for body-slamming a woman at her front door, because key facts were disputed. The court affirmed for the defendants on the assisting officer's force, First Amendment retaliation, medical care, and failure to train."
 officers:
   - name: "Officer Jose Luna"
   - name: "Officer Nathaniel Anderson"
@@ -17,7 +17,9 @@ tags:
   - "texas"
   - "arrested-for-speech"
   - "beaten-by-police"
+  - "fourth-amendment"
   - "ignored-medical-needs"
+  - "plaintiff-won"
   - "qualified-immunity"
   - "qi-defeated"
   - "qi-granted"
@@ -28,49 +30,59 @@ cites:
   - "graham-v-connor"
   - "zarnow-v-city-of-wichita-falls"
   - "keenan-v-tejeda"
-citedBy: []
+  - "ashcroft-v-iqbal"
+  - "bell-atlantic-corp-v-twombly"
+  - "burge-v-st-tammany-parish"
+  - "childers-v-iglesias"
+  - "deville-v-marcantel"
+  - "freeman-v-gore"
+  - "scott-v-harris"
+  - "tolan-v-cotton"
+  - "whitley-v-hanna"
+citedBy:
+  - "spiller-v-harris-county"
 ---
 
 ## What This Case Is About
 
-Constance Westfall called the Southlake Police Department when her grandson's father, Monte, came to her home to take the child. When officers arrived and attempted to enter the home to check on the child's welfare, Westfall reached for her front door. Officer Jose Luna then body-slammed her to the ground, and other officers helped hold her down. Westfall suffered a spinal injury and sued five officers and the City of Southlake under [§ 1983](/terms-and-concepts/section-1983), raising claims for false arrest, [excessive force](/terms-and-concepts/excessive-force), First Amendment retaliation, denial of medical treatment, and [failure to train](/terms-and-concepts/monell-liability). The Fifth Circuit issued a mixed ruling, reversing on false arrest but affirming qualified immunity on the remaining claims.
+Police came to Constance Westfall's home at 2:00 a.m. to ask about a report that her teenage son had entered a neighbor's house without permission. When she tried to follow an officer into her own home, Officer Jose Luna body-slammed her onto her brick porch. She was arrested for interfering with the officers' duties. Westfall sued five officers and the City of Southlake under [§ 1983](/terms-and-concepts/section-1983). The Fifth Circuit reversed on [false arrest](/terms-and-concepts/false-arrest) against three officers and on [excessive force](/terms-and-concepts/excessive-force) against Luna. It affirmed for the defendants on everything else.
 
 ## The Facts
 
-Westfall's daughter-in-law and grandson lived with Westfall. Monte, the grandson's father, came to the home to take the child. Westfall called the police. Officers Anderson, Luna, and Trevino responded. When they arrived, Westfall told the officers that Monte was inside the house with the child.
+In January 2014, a young woman reported that two teenage boys had come into her home without permission and then walked to the house next door. Officers Trevino and Anderson went to that house, where Westfall lived with her husband, Monte, and her son, A.A. Westfall answered the door, then closed it because it was cold and went to look for her glasses. Officers kept knocking, and a dispatcher called the house. The boys came outside, and the officers questioned them.
 
-The officers told Westfall to stay outside while they entered the home. As the officers were about to enter, Westfall reached for the doorknob of her front door. According to the officers, Westfall approached Officer Anderson in a threatening manner. According to Westfall, she simply reached for her own door. Before she could explain herself, Officer Luna grabbed her and body-slammed her to the ground. Officer Trevino then helped hold Westfall on the ground while she was handcuffed.
+Westfall went outside too. Luna twice told her to stop talking. The boys eventually admitted there was marijuana in the house. Anderson told Monte that, with his permission, officers would go upstairs and get it. Westfall told her son to "go get it." A.A., Monte, and Anderson went inside.
 
-Westfall sustained a spinal injury from the body slam, along with abrasions, bruises, bloody urine, and elevated blood pressure and heart rate. She complained of pain and asked for medical treatment. Officers called paramedics, who arrived less than 45 minutes after Luna brought Westfall to the ground.
+The two sides disagree about what happened next. Westfall said Luna told her, "You are not going anywhere," and body-slammed her when she reached for her front doorknob. The officers said she had been told to stay outside and went after Anderson aggressively. In their brief, the officers quoted Westfall as saying, "I don't want you people to go up there."
 
-Westfall also alleged that Luna's use of force was motivated by her speech—she had been vocal and argumentative with the officers. Luna had told her, "Ma'am, could you be quiet please? Or I am going to ask you to go back inside," and "Then I am going to ask you to stop talking."
+Westfall landed on her back on the corner of the porch. Luna and Trevino held her down for about five minutes and handcuffed her. Anderson found about 2.5 grams of marijuana. Officers called for medical help about thirty minutes after the body slam, and medics arrived about fifteen minutes later. Westfall had abrasions, bruises, bloody urine, and a herniated disc. The interference charge was dropped.
 
 ## What the Court Decided
 
-The Fifth Circuit issued a complex, mixed ruling:
+**False arrest – REVERSED for Luna, Anderson, and Trevino.** A reasonable officer could have seen Westfall's reach for the doorknob as interference, because she had been told to stay outside. But the crime also requires that the officers be performing a lawful duty. They had no warrant, and it was disputed whether they had valid consent to enter. The late-night "knock and talk" may have been an unreasonable search that spoiled any consent, and a jury could find that Westfall withdrew consent. Without authority to search the home, the officers lacked probable cause to arrest her for interfering. The claims against Officers Melton and Roberson, who arrived after the arrest, stayed dismissed.
 
-**False arrest – REVERSED.** The court found genuine fact issues about whether the officers had probable cause to arrest Westfall. Under Westfall's version of events, she merely reached for her own front door at her own home—conduct that may not constitute a criminal offense. Because fact issues existed, the officers were not entitled to qualified immunity on the false arrest claim, and the case was remanded for trial.
+**Excessive force against Luna – REVERSED.** Taking the facts in Westfall's favor, the offense was minor, she was not an immediate threat, and she was not fleeing. The audio recordings did not show how, or whether, she resisted. A jury could find that slamming her onto a brick porch did not match any need for force. Her spinal injury also supported the claim.
 
-**Excessive force against Luna – REVERSED.** The court found that Luna's body slam, which caused a spinal injury, raised a genuine fact issue about excessive force. A spinal injury is not a de minimis injury, and under Westfall's account, she was not physically threatening anyone when Luna slammed her to the ground.
+**Excessive force against Trevino – AFFIRMED.** Trevino only helped hold Westfall down after the body slam. The injuries that may have come from that, including abrasions, bruises, bloody urine, and high blood pressure, were _de minimis_, meaning too minor under Fifth Circuit case law.
 
-**Excessive force against Trevino – AFFIRMED.** The court affirmed qualified immunity for Trevino, who only assisted in holding Westfall on the ground after Luna's body slam. Westfall's injuries potentially caused by Trevino's actions—abrasions, bruises, bloody urine—were de minimis under Fifth Circuit precedent. Without an allegation of greater than de minimis injury caused by Trevino, qualified immunity applied.
+**First Amendment retaliation – AFFIRMED.** Under either side's account, Luna reacted to Westfall's attempt to enter the house. His comments telling her to be quiet came earlier, before anyone went inside. She did not show that her speech substantially motivated him.
 
-**First Amendment retaliation – AFFIRMED.** The court found that Luna's force was not substantially motivated by Westfall's speech. Under either party's account, Luna acted immediately after Westfall reached for the doorknob, not after her verbal comments. The identified speech-related comments were made before the physical altercation, and the force was prompted by Westfall's physical action (reaching for the door), not her words.
+**Denial of medical treatment – AFFIRMED.** A wait of less than 45 minutes for paramedics did not show [deliberate indifference](/terms-and-concepts/deliberate-indifference). Westfall did not claim that the delay made her spinal injury worse.
 
-**Denial of medical treatment – AFFIRMED.** The court applied the deliberate indifference standard and found that a delay of less than 45 minutes in calling paramedics did not constitute deliberate indifference, especially where the only lasting injury (the spinal injury) was not worsened by the delay.
-
-**Failure to train (City) – AFFIRMED.** The court affirmed dismissal of the failure-to-train claim against the City, applying [Zarnow v. City of Wichita Falls](/cases/zarnow-v-city-of-wichita-falls) and finding that Westfall failed to show a pattern of similar violations or that this case fit the narrow single-incident exception.
+**[Failure to train](/terms-and-concepts/failure-to-train) – AFFIRMED.** Westfall argued that this one incident was enough to hold the City liable. The court applied [_Zarnow v. City of Wichita Falls_](/cases/zarnow-v-city-of-wichita-falls) and held that the case did not fit the narrow single-incident exception.
 
 ## Why This Case Matters for Your § 1983 Case
 
-**De minimis injury bars excessive force claims against assisting officers.** In the Fifth Circuit, abrasions, back and neck pain, and bruises are typically considered de minimis injuries. If your injuries from a particular officer's actions are minor, your excessive force claim against that officer may fail even if another officer's actions caused more serious harm.
+**Check whether the officers had a lawful duty to interfere with.** If you were arrested for interference under Texas Penal Code § 38.15, ask whether the officers had legal authority for what they were doing. If they entered a home without a warrant, valid consent, or an emergency, the arrest may lack probable cause.
 
-**Reaching for your own door can create a fact issue on probable cause.** The court recognized that a homeowner's act of reaching for her own front door may not constitute criminal conduct. This fact issue was enough to defeat qualified immunity on false arrest.
+**Consent can be withdrawn.** Look for the exact words on any recording. The officers' own brief quoted Westfall's objection, and the court used that quote to find a factual dispute.
 
-**Retaliation requires speech as the substantial motivating factor.** For a First Amendment retaliation claim, you must show that your speech—not your physical conduct—was the substantial motivation for the officer's adverse action. If the officer can point to a non-speech-based reason for acting (like reaching for a door), the retaliation claim weakens significantly.
+**Audio has to be clear to defeat your account.** A court can reject your version at summary judgment only if the recording blatantly contradicts it. Unclear audio was not enough here.
 
-**Short medical delays generally don't show deliberate indifference.** A delay of 45 minutes or less in providing medical treatment is unlikely to establish deliberate indifference unless the delay caused additional serious injury.
+**Each officer is judged separately.** Tie each injury to the officer who caused it. A minor injury from one officer may not support a claim even if another officer hurt you badly.
+
+**Retaliation requires proof that your speech was the reason.** The defense will point to something you did, such as moving toward a door after being told to stay put. Look for evidence that links the force to your words.
 
 ## Key Takeaway
 
-Westfall v. Luna is a nuanced decision showing how multiple § 1983 claims arising from the same incident can have different outcomes. A body slam causing a spinal injury can survive qualified immunity on excessive force, but an assisting officer who only caused bruises may be protected. False arrest claims survive when fact issues exist about probable cause, but First Amendment retaliation claims fail when force is triggered by physical conduct rather than speech. Failure-to-train claims require patterns, and medical delay claims require deliberate indifference.
+Claims from one incident can come out differently. Westfall's false arrest claims survived because the officers' authority to enter her home was disputed, and her force claim against Luna survived because a jury could find the body slam unnecessary. Her other claims failed for lack of evidence on motive, harm from delay, serious injury from the second officer, or City policy.

@@ -19,7 +19,7 @@ Deadly force is force that is likely to cause death or serious bodily harm — m
 
 ## The Garner Rule
 
-In [Tennessee v. Garner, 471 U.S. 1 (1985)](https://www.courtlistener.com/opinion/111388/tennessee-v-garner/), the Supreme Court struck down a Tennessee law that allowed police to shoot any fleeing suspect. The Court held that deadly force is a seizure under the Fourth Amendment and may only be used when:
+In [Tennessee v. Garner, 471 U.S. 1 (1985)](/cases/tennessee-v-garner), the Supreme Court struck down a Tennessee law that allowed police to shoot any fleeing suspect. The Court held that deadly force is a seizure under the Fourth Amendment and may only be used when:
 
 1. The officer has **probable cause to believe** the suspect poses a **significant threat of death or serious physical injury** to the officer or others, AND
 2. The force is **reasonably necessary** to prevent escape (when applicable)
@@ -49,7 +49,7 @@ Deadly force cases often hinge on [qualified immunity](/terms-and-concepts/quali
 
 ## Key Cases
 
-- [Tennessee v. Garner, 471 U.S. 1 (1985)](https://www.courtlistener.com/opinion/111388/tennessee-v-garner/) — Deadly force limited to dangerous suspects; can't shoot any fleeing person
-- [Graham v. Connor, 490 U.S. 386 (1989)](https://www.courtlistener.com/opinion/112257/graham-v-connor/) — Objective reasonableness standard for all excessive force claims
-- [Scott v. Harris, 550 U.S. 372 (2007)](https://www.courtlistener.com/opinion/145726/scott-v-harris/) — Ramming a fleeing car was reasonable given the danger of the high-speed chase
-- [Plumhoff v. Rickard, 572 U.S. 765 (2014)](https://www.courtlistener.com/opinion/2684092/plumhoff-v-rickard/) — Shooting to end a dangerous car chase did not violate the Fourth Amendment
+- [Tennessee v. Garner, 471 U.S. 1 (1985)](/cases/tennessee-v-garner) — Deadly force limited to dangerous suspects; can't shoot any fleeing person
+- [Graham v. Connor, 490 U.S. 386 (1989)](/cases/graham-v-connor) — Objective reasonableness standard for all excessive force claims
+- [Scott v. Harris, 550 U.S. 372 (2007)](/cases/scott-v-harris) — Ramming a fleeing car was reasonable given the danger of the high-speed chase
+- [Plumhoff v. Rickard, 572 U.S. 765 (2014)](https://www.courtlistener.com/c/U.S./572/765/) — Shooting to end a dangerous car chase did not violate the Fourth Amendment

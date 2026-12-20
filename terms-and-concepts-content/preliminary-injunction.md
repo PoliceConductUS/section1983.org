@@ -14,7 +14,7 @@ A preliminary injunction (PI) and temporary restraining order (TRO) are emergenc
 
 ## The Four-Factor Test
 
-To get a PI under [Winter v. Natural Resources Defense Council, 555 U.S. 7 (2008)](https://www.courtlistener.com/opinion/145908/winter-v-natural-resources-defense-council-inc/):
+To get a PI under [Winter v. Natural Resources Defense Council, 555 U.S. 7 (2008)](https://www.courtlistener.com/c/U.S./555/7/):
 
 1. **Likelihood of success on the merits** — You're likely to win your § 1983 claim
 2. **Irreparable harm** — Without the injunction, you'll suffer harm that can't be fixed with money
@@ -32,8 +32,8 @@ Constitutional violations are often presumed to cause irreparable harm. And the 
 
 ## Key Cases
 
-- [Winter v. NRDC, 555 U.S. 7 (2008)](https://www.courtlistener.com/opinion/145908/winter-v-natural-resources-defense-council-inc/) — Four-factor PI test
-- [Elrod v. Burns, 427 U.S. 347 (1976)](https://www.courtlistener.com/opinion/109502/elrod-v-burns/) — Loss of First Amendment rights constitutes irreparable harm
+- [Winter v. NRDC, 555 U.S. 7 (2008)](https://www.courtlistener.com/c/U.S./555/7/) — Four-factor PI test
+- [Elrod v. Burns, 427 U.S. 347 (1976)](https://www.courtlistener.com/c/U.S./427/347/) — Loss of First Amendment rights constitutes irreparable harm
 
 ## Key Rules
 

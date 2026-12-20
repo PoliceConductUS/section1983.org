@@ -4,7 +4,7 @@ citation: "373 U.S. 83 (1963)"
 court: "U.S. Supreme Court"
 dateDecided: 1963-05-13
 docketNumber: "490"
-courtlistener: "https://www.courtlistener.com/opinion/106681/brady-v-maryland/"
+courtlistener: "https://www.courtlistener.com/c/U.S./373/83/"
 holding: "The prosecution violates due process when it suppresses evidence favorable to the accused that is material to guilt or punishment, regardless of the prosecutor's good faith or bad faith."
 tags:
   - "national"
@@ -14,7 +14,14 @@ tags:
   - "landmark"
   - "section-1983"
 cites: []
-citedBy: []
+citedBy:
+  - "burge-v-st-tammany-parish"
+  - "cole-v-carson"
+  - "connick-v-thompson"
+  - "giglio-v-united-states"
+  - "kyles-v-whitley"
+  - "strickler-v-greene"
+  - "thompson-v-city-of-galveston"
 ---
 
 ## What Happened
@@ -23,20 +30,20 @@ John Brady and a companion, Charles Boblit, were prosecuted separately for murde
 
 The prosecution turned over some of Boblit's statements but withheld one in which Boblit admitted committing the homicide himself. That statement did not erase Brady's own involvement in the robbery, but it mattered to punishment because Maryland law allowed the jury to choose between life imprisonment and death.
 
-After Brady was convicted and sentenced to death, the suppressed statement surfaced. Maryland's highest court held that the suppression violated due process, but it limited the remedy to a new trial on punishment rather than guilt. The Supreme Court took the case to decide the constitutional rule.
+After Brady was convicted and sentenced to death, the suppressed statement surfaced. Maryland's highest court held that the suppression violated due process, but it limited the remedy to a new trial on punishment rather than guilt. Brady asked the Supreme Court for a new trial on guilt as well.
 
 ## What the Court Decided
 
-The Supreme Court held that due process is violated when the prosecution suppresses evidence favorable to the accused and material to guilt or punishment. The Court made two points that still define Brady doctrine:
+The Supreme Court held that due process is violated when the prosecution, after a defense request, suppresses evidence favorable to the accused and material to guilt or punishment. The Court made two points that still define Brady doctrine:
 
 1. **Favorable evidence must be disclosed.** The State cannot keep back evidence that helps the defense on guilt or punishment.
 2. **Good faith does not save the suppression.** The constitutional problem turns on the effect of withholding favorable evidence, not on whether the prosecutor acted maliciously or innocently.
 
-The Court agreed that Brady was entitled to relief. But because the withheld statement went only to punishment under the Maryland court's view of the case, the Court allowed the remedy to be limited to a new sentencing proceeding rather than a full retrial on guilt.
+The Court agreed that withholding the confession violated due process. But because the withheld statement went only to punishment under the Maryland court's view of the case, the Court affirmed the order limiting the new trial to punishment.
 
 ## What It Means in Practice
 
-_Brady_ is the foundation of the modern disclosure rule in criminal cases. It established that the government has an affirmative constitutional duty to disclose favorable, material evidence.
+_Brady_ is the foundation of the modern disclosure rule in criminal cases. The opinion spoke of evidence the defense had requested. Later cases extended the duty to favorable, material evidence the defense never asked for.
 
 For a Section 1983 site, the practical point is larger than the original facts. _Brady_ became the starting point for later cases explaining:
 

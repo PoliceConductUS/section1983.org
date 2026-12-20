@@ -18,8 +18,17 @@ tags:
   - "qi-granted"
   - "qualified-immunity"
   - "suing-the-city"
-cites: []
-citedBy: []
+cites:
+  - "monell-v-dep-t-of-soc-servs"
+  - "piotrowski-v-city-of-houston"
+  - "zarnow-v-city-of-wichita-falls"
+  - "city-of-st-louis-v-praprotnik"
+  - "anderson-v-creighton"
+  - "ashcroft-v-al-kidd"
+  - "pearson-v-callahan"
+  - "bell-atlantic-corp-v-twombly"
+citedBy:
+  - "escalante-v-hammel"
 ---
 
 ## What This Case Is About
@@ -30,19 +39,19 @@ Brown v. Tarrant County asks whether a civilly committed sexually violent predat
 
 Clarence Brown was convicted in Texas state court of aggravated assault on a peace officer and three counts of sexual assault, receiving a fifteen-year prison sentence. Before his anticipated release, the State initiated civil commitment proceedings under the Texas Sexually Violent Predator Act (SVPA). A jury found Brown to be a sexually violent predator, and a trial court ordered him civilly committed.
 
-Under the version of the SVPA in effect at the time, civilly committed persons were required to reside in an approved residential facility and participate in treatment and supervision provided by the Texas Office of Violent Sex Offender Management (OVSOM). During a transition between facilities, Brown was held for approximately twenty days in Tarrant County Jail. During that twenty-day period, he did not receive sex offender treatment.
+Under the version of the SVPA in effect at the time, civilly committed persons were required to reside in an approved residential facility and participate in treatment and supervision provided by the Texas Office of Violent Sex Offender Management (OVSOM). In March 2012, Brown was transferred to a facility in Fort Worth, where he did not sign forms agreeing to the facility's rules. He was arrested, indicted for violating the terms of his commitment, and jailed. After he posted bond on September 13, 2012, he was moved to Tarrant County's Cold Springs Jail, where Sheriff Anderson had agreed to hold him under a memorandum of understanding (MOU) with the state. For the twenty days between his bond and his acquittal on October 3, 2012, he received no sex offender treatment.
 
-Brown filed a § 1983 lawsuit against Tarrant County and its former sheriff, Dee Anderson, claiming that the failure to provide treatment during his jail confinement violated his constitutional rights. This was Brown's third appeal in the case, having previously litigated various challenges to the conditions of his civil confinement.
+Brown filed a § 1983 lawsuit against Tarrant County and its former sheriff, Dee Anderson, claiming that the failure to provide treatment during his jail confinement violated his constitutional rights. This was Brown's third appeal in the case. In the second, the Fifth Circuit had held that he stated a due process claim and sent the case back. Anderson was then served for the first time and raised qualified immunity.
 
 ## What the Court Decided
 
 The Fifth Circuit affirmed the district court's dismissal on all counts.
 
-First, the court found that Sheriff Anderson was entitled to qualified immunity. Even assuming that Brown had a constitutional right to treatment during his civil commitment, the law was not clearly established that a county sheriff had an obligation to provide specialized sex offender treatment during a brief twenty-day stay in a county jail — particularly when treatment was the statutory responsibility of a state agency (OVSOM), not the county.
+First, the court found that Sheriff Anderson was entitled to qualified immunity. The court skipped the question whether Brown's rights were violated and held that the law was not clearly established that a county sheriff had an obligation to provide specialized sex offender treatment during a brief twenty-day stay in a county jail — particularly when treatment was the statutory responsibility of a state agency (OVSOM), not the sheriff. The federal appeals courts were also split on whether sexually violent offenders have a due process right to treatment at all.
 
-Second, the court held that Brown failed to state a claim against Tarrant County itself. Under [_Monell v. Department of Social Services_](/cases/monell-v-dep-t-of-soc-servs), a municipality cannot be held liable under § 1983 on a theory of respondeat superior. Brown needed to identify an official policy or custom that caused the alleged constitutional violation, and he failed to do so. The county was not the entity responsible for providing sex offender treatment under the SVPA — that obligation fell to OVSOM.
+Second, the court held that Brown failed to state a claim against Tarrant County itself. Under [_Monell v. Department of Social Services_](/cases/monell-v-dep-t-of-soc-servs), a municipality cannot be held liable under § 1983 on a theory of respondeat superior. Brown needed to identify an official policy or custom that caused the alleged constitutional violation, and he failed to do so. He pointed to the MOU, but he did not allege that it required the county to deny him treatment. He also identified only one instance of a person held without treatment, his own, which is not enough to show a custom.
 
-The court also upheld the district court's denial of Brown's motions to amend his complaint and to appoint counsel, finding no abuse of discretion.
+The court also upheld the district court's denial of Brown's motions to amend his complaint and to appoint counsel, finding no abuse of discretion. Brown represented himself.
 
 ## Why This Case Matters for Your § 1983 Case
 
@@ -52,8 +61,8 @@ Brown v. Tarrant County illustrates several important limitations on § 1983 cla
 
 - **Municipal liability requires more than respondeat superior.** You cannot sue a county simply because its employee allegedly violated your rights. You must identify an official policy or custom, and show that it was the "moving force" behind the constitutional violation.
 
-- **Statutory responsibility matters.** When the legal obligation to act belongs to a state agency rather than a local government, the local government may not be liable for failing to perform that function.
+- **Statutory responsibility matters.** Brown's cases did not clearly establish the law because none involved a jailer holding someone whose treatment was legally another agency's job.
 
 ## Key Takeaway
 
-If you are suing a county or its officials under § 1983, you must clearly identify which government entity bore the legal responsibility for the alleged constitutional violation. Where another agency — particularly a state agency — had the statutory duty to act, a county and its officials may escape liability, especially when qualified immunity shields individual defendants from claims based on unsettled law.
+If you are suing a county or its officials under § 1983, you must clearly identify which government entity bore the legal responsibility for the alleged constitutional violation. Where another agency — particularly a state agency — had the statutory duty to act, the local official will argue that no case clearly put the official on notice. Against the county, you must plead a policy that caused the violation or a pattern of similar incidents.

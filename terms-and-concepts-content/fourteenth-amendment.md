@@ -39,11 +39,11 @@ Equal protection claims in § 1983 allege that the government treated you differ
 
 **Selective enforcement**: Police arrested you for something they routinely ignore when others do it. If the selective enforcement is based on race or another protected characteristic, it's an equal protection violation.
 
-**Class-of-one**: Even without a protected class, you can claim equal protection if you were intentionally treated differently from others similarly situated, with no rational basis. [Village of Willowbrook v. Olech, 528 U.S. 562 (2000)](https://www.courtlistener.com/opinion/118374/village-of-willowbrook-v-olech/).
+**Class-of-one**: Even without a protected class, you can claim equal protection if you were intentionally treated differently from others similarly situated, with no rational basis. [Village of Willowbrook v. Olech, 528 U.S. 562 (2000)](https://www.courtlistener.com/c/U.S./528/562/).
 
 ## The "More Specific Provision" Rule
 
-Important: if a more specific constitutional provision covers your claim, use that instead of the Fourteenth Amendment. [Graham v. Connor, 490 U.S. 386 (1989)](https://www.courtlistener.com/opinion/112257/graham-v-connor/) held that excessive force during arrest is a Fourth Amendment claim, not Fourteenth Amendment substantive due process.
+Important: if a more specific constitutional provision covers your claim, use that instead of the Fourteenth Amendment. [Graham v. Connor, 490 U.S. 386 (1989)](/cases/graham-v-connor) held that excessive force during arrest is a Fourth Amendment claim, not Fourteenth Amendment substantive due process.
 
 Use the Fourteenth Amendment when:
 
@@ -53,7 +53,7 @@ Use the Fourteenth Amendment when:
 
 ## Key Cases
 
-- [Mathews v. Eldridge, 424 U.S. 319 (1976)](https://www.courtlistener.com/opinion/109395/mathews-v-eldridge/) — Three-factor test for procedural due process
-- [County of Sacramento v. Lewis, 523 U.S. 833 (1998)](https://www.courtlistener.com/opinion/118268/county-of-sacramento-v-lewis/) — "Shocks the conscience" standard for substantive due process
-- [Village of Willowbrook v. Olech, 528 U.S. 562 (2000)](https://www.courtlistener.com/opinion/118374/village-of-willowbrook-v-olech/) — Class-of-one equal protection
-- [Bell v. Wolfish, 441 U.S. 520 (1979)](https://www.courtlistener.com/opinion/110087/bell-v-wolfish/) — Pretrial detainee conditions analyzed under Fourteenth Amendment
+- [Mathews v. Eldridge, 424 U.S. 319 (1976)](https://www.courtlistener.com/c/U.S./424/319/) — Three-factor test for procedural due process
+- [County of Sacramento v. Lewis, 523 U.S. 833 (1998)](/cases/county-of-sacramento-v-lewis) — "Shocks the conscience" standard for substantive due process
+- [Village of Willowbrook v. Olech, 528 U.S. 562 (2000)](https://www.courtlistener.com/c/U.S./528/562/) — Class-of-one equal protection
+- [Bell v. Wolfish, 441 U.S. 520 (1979)](https://www.courtlistener.com/c/U.S./441/520/) — Pretrial detainee conditions analyzed under Fourteenth Amendment

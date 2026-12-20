@@ -17,7 +17,7 @@ Federal question jurisdiction (28 U.S.C. § 1331) gives federal district courts 
 You have a choice:
 
 - **Federal court**: § 1983 cases are federal questions, so federal courts have jurisdiction
-- **State court**: § 1983 claims can also be filed in state court. [Haywood v. Drown, 556 U.S. 729 (2009)](https://www.courtlistener.com/opinion/145876/haywood-v-drown/) — States can't close their courts to § 1983 claims.
+- **State court**: § 1983 claims can also be filed in state court. [Haywood v. Drown, 556 U.S. 729 (2009)](https://www.courtlistener.com/c/U.S./556/729/) — States can't close their courts to § 1983 claims.
 
 Most § 1983 plaintiffs choose federal court because:
 
@@ -36,5 +36,5 @@ But beware: if the court dismisses all your federal claims, it can (and often do
 
 ## Key Cases
 
-- [Haywood v. Drown, 556 U.S. 729 (2009)](https://www.courtlistener.com/opinion/145876/haywood-v-drown/) — States can't refuse to hear § 1983 claims
-- [Merrell Dow Pharmaceuticals v. Thompson, 478 U.S. 804 (1986)](https://www.courtlistener.com/opinion/111757/merrell-dow-pharmaceuticals-inc-v-thompson/) — Federal question jurisdiction analysis
+- [Haywood v. Drown, 556 U.S. 729 (2009)](https://www.courtlistener.com/c/U.S./556/729/) — States can't refuse to hear § 1983 claims
+- [Merrell Dow Pharmaceuticals v. Thompson, 478 U.S. 804 (1986)](https://www.courtlistener.com/c/U.S./478/804/) — Federal question jurisdiction analysis

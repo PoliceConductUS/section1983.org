@@ -53,5 +53,5 @@ For prisoners, the [PLRA](/terms-and-concepts/plra) requires a showing of physic
 
 ## Key Cases
 
-- [Memphis Community School District v. Stachura, 477 U.S. 299 (1986)](https://www.courtlistener.com/opinion/111724/memphis-community-school-dist-v-stachura/) — Compensatory damages based on actual injury, not the abstract "value" of the right violated
-- [Carey v. Piphus, 435 U.S. 247 (1978)](https://www.courtlistener.com/opinion/109811/carey-v-piphus/) — Must prove actual injury for compensatory damages; procedural due process violation without injury yields only nominal damages
+- [Memphis Community School District v. Stachura, 477 U.S. 299 (1986)](https://www.courtlistener.com/c/U.S./477/299/) — Compensatory damages based on actual injury, not the abstract "value" of the right violated
+- [Carey v. Piphus, 435 U.S. 247 (1978)](https://www.courtlistener.com/c/U.S./435/247/) — Must prove actual injury for compensatory damages; procedural due process violation without injury yields only nominal damages

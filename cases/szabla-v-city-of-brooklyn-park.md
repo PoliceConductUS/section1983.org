@@ -4,7 +4,7 @@ citation: "486 F.3d 385 (8th Cir. 2007)"
 court: "United States Court of Appeals for the Eighth Circuit"
 dateDecided: 2007-05-18
 docketNumber: "04-2538"
-courtlistener: "https://www.courtlistener.com/opinion/797743/henry-szabla-v-city-of-brooklyn-park/"
+courtlistener: "https://www.courtlistener.com/c/F.3d/486/385/"
 holding: "The full Eighth Circuit held that Brooklyn Park was not liable under § 1983 after a police dog bit a man sleeping in a park without warning. The city's dog policy was lawful on its face, and its silence about warnings did not show deliberate indifference because the right to a warning was not clearly established in August 2000."
 tags:
   - "arkansas"
@@ -25,6 +25,7 @@ officers:
   - name: "Officer Steven Baker"
   - name: "Officer Justin Tourville"
   - name: "Sergeant Stephen Holm"
+citedBy: []
 ---
 
 ## What Happened

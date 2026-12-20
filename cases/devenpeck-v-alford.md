@@ -7,13 +7,20 @@ docketNumber: "03-710"
 holding: "A warrantless arrest is reasonable under the Fourth Amendment if there is probable cause to believe that any crime has been or is being committed, regardless of whether that offense is 'closely related' to the offense the officer states at the time of arrest."
 tags:
   - "national"
-  - "case-dismissed"
   - "fourth-amendment"
   - "landmark"
   - "probable-cause"
   - "wrongful-arrest"
-cites: []
-citedBy: []
+cites:
+  - "whren-v-united-states"
+citedBy:
+  - "alexander-v-city-of-round-rock"
+  - "allen-v-cisneros"
+  - "club-retro-v-hilton"
+  - "freeman-v-gore"
+  - "nieves-v-bartlett"
+  - "spencer-v-rau"
+  - "united-states-v-lopez-moreno"
 ---
 
 ## What This Case Is About

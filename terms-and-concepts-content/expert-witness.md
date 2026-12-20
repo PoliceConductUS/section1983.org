@@ -29,7 +29,7 @@ Not always. § 1983 claims can succeed without expert testimony — especially w
 
 ## The Daubert Standard
 
-Under [Daubert v. Merrell Dow Pharmaceuticals, 509 U.S. 579 (1993)](https://www.courtlistener.com/opinion/112903/daubert-v-merrell-dow-pharmaceuticals-inc/) and Federal Rule of Evidence 702, expert testimony must be:
+Under [Daubert v. Merrell Dow Pharmaceuticals, 509 U.S. 579 (1993)](https://www.courtlistener.com/c/U.S./509/579/) and Federal Rule of Evidence 702, expert testimony must be:
 
 1. Based on sufficient facts or data
 2. The product of reliable principles and methods

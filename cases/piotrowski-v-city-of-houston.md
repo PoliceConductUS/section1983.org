@@ -2,10 +2,10 @@
 title: "Piotrowski v. City of Houston"
 citation: "237 F.3d 567 (5th Cir. 2001)"
 court: "United States Court of Appeals for the Fifth Circuit"
-dateDecided: 2001-01-08
-docketNumber: "99-20367"
-courtlistener: "https://www.courtlistener.com/opinion/770032/piotrowski-v-city-of-houston/"
-holding: "To establish Monell liability in the Fifth Circuit, a plaintiff must show: (1) an official policy or widespread practice constituting a 'custom'; (2) a policymaker who can be charged with actual or constructive knowledge of the custom; and (3) a constitutional violation whose 'moving force' was the policy or custom."
+dateDecided: 2001-01-17
+docketNumber: "98-21032"
+courtlistener: "https://www.courtlistener.com/c/F.3d/237/567/"
+holding: "The Fifth Circuit threw out a verdict of over $20 million because no Houston policy or custom was the moving force behind the plaintiff's shooting. Municipal liability requires a policymaker, an official policy or custom, and a constitutional violation whose moving force is that policy or custom."
 officers:
   - name: "Detective 'Spider' Fincher"
   - name: "Detective Charles Wells"
@@ -18,53 +18,94 @@ tags:
   - "mississippi"
   - "texas"
   - "landmark"
-  - "police-shooting"
+  - "case-dismissed"
   - "suing-the-city"
 cites:
-  - city-of-st-louis-v-praprotnik
-citedBy: []
+  - "city-of-st-louis-v-praprotnik"
+  - "monell-v-dep-t-of-soc-servs"
+  - "bd-of-comm-rs-of-bryan-cnty-v-brown-brown"
+  - "bennett-v-city-of-slidell"
+  - "webster-v-city-of-houston"
+  - "snyder-v-trepagnier"
+  - "city-of-canton-v-harris"
+  - "jett-v-dallas-independent-school-district"
+citedBy:
+  - "brown-v-tarrant-county"
+  - "burge-v-st-tammany-parish"
+  - "culbertson-v-lykos"
+  - "davenport-v-city-of-garland-tex"
+  - "deville-v-marcantel"
+  - "fuentes-v-nueces-county"
+  - "hicks-v-stahl"
+  - "livingston-v-desoto-indep-sch-dist"
+  - "maxwell-v-mesquite-isd"
+  - "peterson-v-city-of-fort-worth"
+  - "pineda-v-city-of-houston"
+  - "pinedo-v-city-of-dallas"
+  - "ratliff-v-aransas-county"
+  - "sanchez-v-young-county"
+  - "skyy-v-city-of-arlington"
+  - "swilley-v-city-of-houston"
+  - "valle-v-city-of-houston"
+  - "wafer-v-molina"
+  - "winegarner-v-city-of-irving"
+  - "young-v-city-of-irving"
+  - "zarnow-v-city-of-wichita-falls"
 ---
 
 ## What Happened
 
-Barbra Piotrowski was shot and rendered a paraplegic by a hit man procured by her ex-boyfriend, Richard Minns. The evidence connected members of the Houston police and fire departments to Minns and his hired investigator Dudley Bell in acts that harassed and threatened Piotrowski before the shooting. Piotrowski sued the City of Houston under [§ 1983](/terms-and-concepts/section-1983), alleging _Monell_ liability under multiple theories, and a jury awarded her a judgment of over $20 million. The City appealed.
+Barbra Piotrowski was shot and paralyzed in October 1980 by a hit man procured by her ex-boyfriend, Richard Minns. Before the shooting, members of the Houston police and fire departments helped Minns and his hired investigator, Dudley Bell, harass and threaten her. Two police detectives, Fincher and Wells, worked off duty for Bell. They threatened her with theft charges unless she signed an agreement with Minns, and they searched her apartment. Her internal affairs complaints led to no discipline.
+
+About five weeks before the shooting, an officer named John Liles received a tip that Bell was seeking a killer. No one officially warned Piotrowski.
+
+Piotrowski sued the City of Houston under [§ 1983](/terms-and-concepts/section-1983). A jury found for her on two claims: that the City helped create the danger to her, and that it denied her equal protection. She was awarded a judgment of over $20 million. The City appealed.
 
 ## What the Court Decided
 
-The Fifth Circuit, in an opinion by Judge Jolly, laid out the definitive three-part test for _Monell_ liability that governs all § 1983 municipal liability claims in the Fifth Circuit:
+The Fifth Circuit, in an opinion by Judge Edith Jones, reversed and rendered judgment for the City.
 
-**Element 1 — Policy or Custom**: The plaintiff must identify either (a) an officially adopted policy, or (b) a "persistent, widespread practice of city officials or employees, which, although not authorized by officially adopted and promulgated policy, is so common and well-settled as to constitute a custom that fairly represents municipal policy."
+**The three elements.** Municipal liability requires proof of "a policymaker; an official policy; and a violation of constitutional rights whose 'moving force' is the policy or custom." 237 F.3d at 578. The court said each one must be analyzed separately:
 
-**Element 2 — Policymaker**: The policy or custom must be "fairly attributable to the municipality" through its official policymakers. For official policies, this is straightforward. For customs, the plaintiff must show the policymaker had "actual or constructive knowledge" of the custom — which may be inferred from the "widespread nature" of the practice.
+- **Policymaker**: Someone with policymaking authority must have actual or constructive knowledge of the custom. For Houston's police, those people were presumptively the Mayor, the City Council, and the Chief of Police. The City did not contest this element.
+- **Policy or custom**: This is either a formal policy or "a persistent, widespread practice of City officials or employees, which, although not authorized by officially adopted and promulgated policy, is so common and well-settled as to constitute a custom that fairly represents municipal policy."
+- **Moving force**: There must be a direct causal link between the policy and the violation. If the policy is lawful on its face, you must also prove the city adopted it with [deliberate indifference](/terms-and-concepts/deliberate-indifference) to its "known or obvious consequences."
 
-**Element 3 — Moving Force**: The policy or custom must be the "moving force" behind the constitutional violation. This requires showing that the specific injury was a "closely related consequence" of the custom, not just that the city was generally negligent.
+**Each alleged policy failed:**
 
-Applying this framework, the Fifth Circuit reversed and rendered judgment in favor of the City, finding that despite the misconduct of several City employees, the evidence did not support municipal liability.
+- **Off-duty work for Bell.** A custom of letting officers moonlight for Bell appeared to be proven, but nothing showed that it caused the shooting.
+- **Failure to investigate and discipline.** The only complaints came from Piotrowski and her associates. There was no pattern of complaints by other citizens.
+- **Failure to charge Bell or Minns.** A city is not liable under § 1983 for deciding not to prosecute someone.
+- **Assisting the murder plot.** There was no evidence that any city employee, much less a city policy, helped carry it out.
+
+**State-created danger.** The court noted that it had never adopted this theory and held that Piotrowski's evidence would not meet it anyway. She was already in danger from Minns, and the City did not increase that danger.
+
+**Statute of limitations.** Her due process claim was timely because she first learned key facts from Liles's 1993 deposition. Her equal protection claim was too late because she knew the facts behind it in 1980. The limitations period for § 1983 claims in Texas is two years.
 
 ## What It Means in Practice
 
-_Piotrowski_ is the case every Fifth Circuit § 1983 plaintiff must know when bringing a [_Monell_](/terms-and-concepts/monell-liability) claim. The three-part test is cited in virtually every municipal liability case in Texas, Louisiana, and Mississippi. Understanding it is essential:
+_Piotrowski_ is a leading Fifth Circuit case on [_Monell_](/terms-and-concepts/monell-liability) claims. It teaches four lessons:
 
-1. **"Persistent and widespread"** is a demanding standard. A handful of incidents usually isn't enough. You need to show a pattern of similar violations that is so common that supervisors must have known about it.
+1. **Name each policy separately.** The court criticized Piotrowski for describing her policies vaguely. It wrote that "each and any policy which allegedly caused constitutional violations must be specifically identified by a plaintiff."
 
-2. **Constructive knowledge** helps. You don't need a smoking gun memo. If the pattern is widespread enough, courts will infer the policymaker knew.
+2. **Isolated incidents rarely work.** The court said that isolated unconstitutional actions by city employees "will almost never trigger liability."
 
-3. **"Moving force" causation** is distinct from ordinary tort causation. You must draw a line from the specific policy or custom to your specific injury. A general culture of indifference isn't enough — you need to show _how_ the custom led to _your_ harm.
+3. **Proving a bad custom is only part of the job.** Piotrowski appeared to prove the moonlighting custom and still lost, because it was not the moving force behind her shooting.
 
-The case also clarified the relationship between failure-to-train, failure-to-supervise, and failure-to-discipline theories — all are species of "custom" analysis and must satisfy the same three elements.
+4. **Bad discipline needs a pattern.** You need "a pattern of abuses that transcends the error made in a single case." 237 F.3d at 582.
 
 ## How You Can Use It
 
-- **Cite for the standard**: _Piotrowski_ is the go-to citation for the _Monell_ framework in the Fifth Circuit. Any _Monell_ brief should begin here.
-- **Pattern evidence**: Gather evidence of prior similar incidents — citizen complaints, internal affairs files, prior lawsuits, settlements, DOJ investigations. Each prior incident strengthens the "persistent and widespread" showing.
-- **Key quote**: "A customary municipal policy cannot ordinarily be inferred from single constitutional violations." 237 F.3d at 581. But "a pattern of conduct so common as to amount to a custom or usage" establishes municipal liability.
-- **Template**: "Under _Piotrowski v. City of Houston_, 237 F.3d 567, 578 (5th Cir. 2001), Plaintiff must show (1) an official policy or widespread practice, (2) a policymaker with actual or constructive knowledge, and (3) a constitutional violation whose moving force was the policy or custom. All three elements are satisfied here because [apply facts]."
-- **Failure to discipline**: If the municipality ignored repeated misconduct by the same officer or unit, argue this constitutes a "custom" of tolerating violations.
+- **Use its structure**: Plead the policymaker, the policy or custom, and the moving force as separate elements, with facts for each.
+- **Gather pattern evidence**: Look for prior similar incidents in citizen complaints, internal affairs files, lawsuits, and settlements. A pattern can prove both the policy and deliberate indifference.
+- **Attack a sham investigation**: The court said one sign of an unconstitutional discipline policy might be "a purely formalistic investigation in which little evidence was taken, the file was bare, and the conclusions of the investigator were perfunctory."
+- **Template**: "Under _Piotrowski v. City of Houston_, 237 F.3d 567, 578 (5th Cir. 2001), Plaintiff must show (1) a policymaker, (2) an official policy or custom, and (3) a constitutional violation whose moving force is the policy or custom. Plaintiff alleges each element: [specific facts]."
 
 ## How It Can Be Used Against You
 
-- **"Isolated incident"**: Defendants will argue that your case involves one bad actor, not a systemic problem. A single violation — even a horrific one — does not prove a custom.
-- **"Moving force" gap**: Even if you prove a pattern, defendants will argue the pattern wasn't the "moving force" behind your injury — that the officer would have acted the same way regardless of training or discipline.
-- **No official policy**: If the city has written policies prohibiting the conduct, defendants will argue there is no "official policy" supporting the violation and that the officer acted against policy.
+- **"Isolated incident"**: Defendants will quote the court's statement that "[a] customary municipal policy cannot ordinarily be inferred from single constitutional violations." 237 F.3d at 581.
+- **"Moving force" gap**: Even if you prove a pattern, defendants will argue that it did not cause your specific injury.
+- **Rogue officers**: The City blamed the misconduct on rogue officers, and the court found that the evidence pointed to Fincher and Wells, not to a general custom.
+- **Too late**: Defendants will argue that you knew enough to investigate years earlier.
 
-**How to counter**: Show that the written policy was contradicted by actual practice. A use-of-force policy on paper means nothing if officers routinely violate it without consequence. Use discovery to obtain the full disciplinary history of the involved officers, the complaint records, and any evidence that supervisors were aware of violations and failed to act. The gap between written policy and actual practice _is_ the custom.
+**How to counter**: Show other victims, not only your own complaints. Tie each policy to the specific harm you suffered. If the city has a good written policy, show that officers routinely broke it, that policymakers knew, and that nothing changed.

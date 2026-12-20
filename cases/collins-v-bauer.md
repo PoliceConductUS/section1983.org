@@ -4,10 +4,11 @@ citation: "No. 3:11-CV-00887-B (N.D. Tex. 2012)"
 court: "United States District Court for the Northern District of Texas"
 dateDecided: 2012-01-23
 docketNumber: "3:11-CV-00887-B"
-holding: "A motorcyclist's § 1983 excessive force and conspiracy claims against Dallas police officers survived motions to dismiss where the complaint alleged officers chased the plaintiff in violation of department policy, rammed his motorcycle, and beat him while he lay spread-eagled on the ground."
+holding: "A magistrate judge recommended letting a motorcyclist's § 1983 claims against Dallas officers proceed past qualified immunity and conspiracy defenses."
 officers:
   - name: "Officer Paul Bauer"
   - name: "Officer Kevin Randolph"
+  - name: "Officer Henry Duetsch"
 tags:
   - "beaten-by-police"
   - "conspiracy"
@@ -40,7 +41,7 @@ Collins filed suit under § 1983, asserting excessive force, conspiracy, assault
 
 ## What the Court Decided
 
-The magistrate judge recommended denying the motions to dismiss and for judgment on the pleadings in most respects.
+On January 23, 2012, the magistrate judge recommended denying Duetsch's motion to dismiss based on qualified immunity. The judge also recommended denying Randolph's and Bauer's motions for partial judgment, which relied on the [intracorporate conspiracy doctrine](/terms-and-concepts/intracorporate-conspiracy-doctrine). A recommendation takes effect when the district judge accepts it.
 
 **Excessive force claims survived.** Collins alleged that he was spread-eagled and compliant when officers beat him. Under [_Graham v. Connor_](/cases/graham-v-connor), force against a non-resisting, compliant suspect is clearly excessive. The dashboard camera recording of the officers' stated intent to "kick the [expletive] out of him" strengthened the claim.
 
@@ -48,7 +49,7 @@ The magistrate judge recommended denying the motions to dismiss and for judgment
 
 **Bystander liability claims survived.** Collins alleged that Officer Duetsch and the John Doe defendants observed the beating and had a reasonable opportunity to intervene but failed to do so. Under Fifth Circuit precedent, officers who witness excessive force and fail to intervene can be held liable under § 1983.
 
-**Qualified immunity was not resolved at this stage.** The court found that at the motion-to-dismiss stage, the factual allegations, taken as true, described conduct that violated clearly established law.
+**Qualified immunity did not end the case at this stage.** The magistrate judge found that at the motion-to-dismiss stage, the factual allegations, taken as true, described conduct that violated clearly established law.
 
 ## Why This Case Matters for Your § 1983 Case
 

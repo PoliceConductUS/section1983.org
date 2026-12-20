@@ -4,7 +4,7 @@ citation: "506 U.S. 103 (1992)"
 court: "U.S. Supreme Court"
 dateDecided: 1992-12-14
 docketNumber: "91-990"
-courtlistener: "https://www.courtlistener.com/opinion/112798/farrar-v-hobby/"
+courtlistener: "https://www.courtlistener.com/c/U.S./506/103/"
 holding: "A plaintiff who wins only nominal damages is a prevailing party under Section 1988, but the reasonable attorney-fee award in that situation may be little or nothing."
 tags:
   - "national"
@@ -12,25 +12,28 @@ tags:
   - "attorneys-fees"
   - "nominal-damages"
   - "section-1988"
-cites: []
-citedBy: []
+cites:
+  - "city-of-riverside-v-rivera"
+  - "kentucky-v-graham"
+citedBy:
+  - "kostic-v-texas-am"
 ---
 
 ## What Happened
 
-The plaintiffs sought millions in damages in a civil-rights case but won only $1 at trial.
+Joseph Farrar ran a Texas school for troubled teens that the state shut down after a student died. He sued Lieutenant Governor William Hobby and other officials and asked for $17 million.
 
-They then sought attorney fees under [Section 1988](/terms-and-concepts/section-1988), and the fee fight reached the Supreme Court.
+The jury found that Hobby had deprived Farrar of a civil right but that Hobby's conduct did not cause any damages. The trial court awarded nothing. On appeal, the Fifth Circuit ordered a judgment against Hobby for nominal damages, which came to $1.
 
-A lower court had awarded about $280,000 in attorney's fees.
+Farrar had died by then, and his estate sought attorney fees under [Section 1988](/terms-and-concepts/section-1988). The district court awarded $280,000 in fees. The Fifth Circuit reversed, ruling that a plaintiff who wins only nominal damages is not a prevailing party.
 
 ## What the Court Decided
 
-The Supreme Court said a plaintiff who wins nominal damages is still a prevailing party.
+The Supreme Court unanimously agreed that a plaintiff who wins nominal damages is still a prevailing party.
 
-But the Court also said that when the plaintiff wins only nominal damages because they failed to prove actual compensable injury, the reasonable attorney-fee award may be very small or even zero.
+But the Court also said that when the plaintiff wins only nominal damages because they failed to prove actual compensable injury, the reasonable attorney-fee award may be very small. In the Court's words, "the only reasonable fee is usually no fee at all." 506 U.S. at 115.
 
-In _Farrar_ itself, that meant wiping out the roughly $280,000 fee award.
+In _Farrar_ itself, that meant the estate got no fees. By a 5-4 vote, the Court affirmed the Fifth Circuit's reversal of the $280,000 award. The four dissenters would have sent the fee question back to the lower courts.
 
 That is the part of the decision that matters most to the economics of civil-rights litigation.
 

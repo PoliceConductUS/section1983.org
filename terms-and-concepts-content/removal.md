@@ -40,7 +40,7 @@ If you believe removal was improper, you can file a **motion to [remand](/terms-
 - Not all defendants consented
 - There is no federal jurisdiction (rare for § 1983 claims since they arise under federal law)
 
-The Supreme Court addressed removal jurisdiction in [Caterpillar Inc. v. Williams, 482 U.S. 386 (1987)](https://www.courtlistener.com/opinion/111914/caterpillar-inc-v-williams/).
+The Supreme Court addressed removal jurisdiction in [Caterpillar Inc. v. Williams, 482 U.S. 386 (1987)](https://www.courtlistener.com/c/U.S./482/386/).
 
 ## Filing in Federal Court to Avoid Removal
 

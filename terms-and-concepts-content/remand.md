@@ -35,11 +35,11 @@ Remand is **less common** in § 1983 cases because these claims clearly arise un
 
 1. **File a motion to remand** in the federal court where the case was removed.
 2. **Explain the defect** — lack of jurisdiction or procedural error.
-3. **Request attorney's fees.** Under § 1447(c), the court may award costs and fees if the removal lacked an objectively reasonable basis. [Martin v. Franklin Capital Corp., 546 U.S. 132 (2005)](https://www.courtlistener.com/opinion/145575/martin-v-franklin-capital-corp/).
+3. **Request attorney's fees.** Under § 1447(c), the court may award costs and fees if the removal lacked an objectively reasonable basis. [Martin v. Franklin Capital Corp., 546 U.S. 132 (2005)](https://www.courtlistener.com/c/U.S./546/132/).
 
 ## Can the Remand Order Be Appealed?
 
-Generally, **no**. An order remanding a case to state court is usually **not appealable**. [Thermtron Products, Inc. v. Hermansdorfer, 423 U.S. 336 (1976)](https://www.courtlistener.com/opinion/109340/thermtron-products-inc-v-hermansdorfer/) carved out narrow exceptions, but in most cases the remand order is final.
+Generally, **no**. An order remanding a case to state court is usually **not appealable**. [Thermtron Products, Inc. v. Hermansdorfer, 423 U.S. 336 (1976)](https://www.courtlistener.com/c/U.S./423/336/) carved out narrow exceptions, but in most cases the remand order is final.
 
 ## Practical Tips
 

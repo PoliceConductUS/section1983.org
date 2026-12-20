@@ -4,44 +4,57 @@ citation: "789 F.2d 307 (5th Cir. 1986)"
 court: "United States Court of Appeals for the Fifth Circuit"
 dateDecided: 1986-05-09
 docketNumber: "84-2239"
-holding: "A prisoner stated a First Amendment and due process claim where prison officials deliberately interfered with his legal mail, causing him to miss a court deadline, thus depriving him of his right to access the courts."
+holding: "A prisoner can sue under § 1983 for a deliberate delay of his legal mail that cost him a civil appeal. The court reversed dismissal of his access-to-courts claim."
 tags:
   - "louisiana"
   - "mississippi"
   - "texas"
   - "due-process"
+  - "first-amendment"
+  - "plaintiff-won"
   - "prisoner-case"
-  - "retaliation"
+  - "pro-se"
   - "survived-mtd"
-cites: []
+cites:
+  - "baker-v-mccollan"
+  - "monell-v-dep-t-of-soc-servs"
 citedBy: []
 ---
 
 ## What This Case Is About
 
-Andrew Lee Jackson, a Texas prison inmate, was a defendant in a civil lawsuit. When he tried to mail a time-sensitive court filing — an affidavit of inability to pay — prison officials interfered with his access to the mailroom, causing him to miss his appellate deadline. He sued the prison director and officials under [§ 1983](/terms-and-concepts/section-1983), alleging they intentionally deprived him of his right to access the courts. The Fifth Circuit reversed the district court's dismissal and held that Jackson stated a constitutional claim.
+Andrew Lee Jackson, a Texas prisoner, lost a civil lawsuit and wanted to appeal. He mailed a time-sensitive court paper, and the prison returned it four days later for 41 cents in postage. The delay cost him the appeal. He sued prison officials [pro se](/terms-and-concepts/pro-se) under [§ 1983](/terms-and-concepts/section-1983), alleging they deliberately delayed his mail and denied him access to the courts. The Fifth Circuit reversed the dismissal of his case.
 
 ## The Facts
 
-Jackson was incarcerated in a Texas prison while defending a civil suit in state court. On July 12, 1979, his attorney notified him that his motion for a new trial had been denied and that to pursue an appeal, he needed to either post an $8,000 bond by July 30 or file an affidavit of inability to pay by July 19. Jackson immediately prepared the affidavit and had it notarized the next day by the Assistant Warden, Jack Garner.
+On July 12, 1979, Jackson's lawyer notified him that his motion for a new trial had been denied. To appeal, he had to post an $8,000 bond before July 30 or file an affidavit that he could not afford it by July 19. Jackson prepared the affidavit right away and had it notarized the next day by Assistant Warden Jack Garner. Garner refused to let him enter the mailroom or ask a mail officer how much certified mail would cost, and suggested that he guess.
 
-However, Garner denied Jackson permission to enter the mailroom or speak with a prison mail officer to determine the correct postage for sending the affidavit by certified mail. Jackson's allegations — uncontradicted in the record — showed that the denial was deliberate rather than a mere oversight. As a result, the affidavit was not mailed in time, and Jackson lost his right to appeal the civil judgment against him.
+That night Jackson put the affidavit in the prison mailbox with two dollars in postage. He wrote "Attention, Urgent" on the envelope in large red letters. He attached a note saying the papers had to be in court by July 19 and asking the mail officers to send it first class if there was too little postage for certified mail.
+
+A mail officer collected the envelope on July 14. It came back to Jackson on the evening of July 18 with a note that certified mail required 41 cents more. He mailed it again that night. It reached his lawyer on July 23, four days after the deadline, and the Texas court dismissed his appeal.
+
+Jackson sued the assistant warden, four mailroom officers, and three supervisors. The magistrate treated the case as a negligence claim that could be handled in state court, and the district court dismissed it.
 
 ## What the Court Decided
 
-The Fifth Circuit reversed the dismissal, holding that Jackson's allegations stated a claim for the intentional deprivation of a constitutional right. The court recognized that prisoners have a constitutionally protected right of access to the courts, grounded in both the [First Amendment](/terms-and-concepts/first-amendment-retaliation) and [substantive due process](/terms-and-concepts/substantive-due-process).
+The Fifth Circuit reversed and sent the case back.
 
-The court held that deliberately interfering with a prisoner's ability to file time-sensitive legal documents is not mere negligence — it is an intentional act that can deprive the prisoner of a constitutionally protected interest. The court remanded for further proceedings, noting that some issues might need factual development at trial or summary judgment.
+**Deliberate delay of access to court can violate the Constitution.** The right of access to the courts is protected by the First Amendment and by [substantive due process](/terms-and-concepts/substantive-due-process). The court wrote: "Any deliberate impediment to access, even a delay of access, may constitute a constitutional deprivation." The right covered Jackson's ordinary civil appeal as well as constitutional and habeas claims.
+
+**A state-court remedy did not end the case.** The defendants relied on _Parratt v. Taylor_, which can defeat procedural due process claims when state law offers a remedy. The court held that _Parratt_ does not apply to a claim that officials violated a substantive constitutional right.
+
+**Intent is the dividing line.** A merely negligent delay would not have been enough. Jackson alleged that the mail officers deliberately held his mail when they should have known it would cost him his access to the courts.
+
+**He still had to prove it.** The court left room for the defendants to seek summary judgment with evidence that the delay was unintentional. It also left open whether the delay would violate the Constitution if Jackson's appeal was frivolous. Because the record showed that his discovery efforts had been largely fruitless, the court said he might need more court-supervised discovery first: "A plaintiff's inability to obtain evidence under control of the defendants does not justify summary judgment."
 
 ## Why This Case Matters for Your § 1983 Case
 
-_Jackson v. Procunier_ is important for several reasons:
-
-- **Access to courts**: Prisoners have a constitutional right to meaningful access to the courts. This includes the ability to send and receive legal mail in a timely manner. If prison officials deliberately interfere with that access, they violate the Constitution.
-- **Intentional vs. negligent conduct**: Deliberate interference with legal rights crosses the line from negligence to an actionable constitutional deprivation.
-- **Actual injury required**: To succeed on an access-to-courts claim, you must show that the interference caused an actual injury — here, the loss of the right to appeal.
-- **Relevance to [pro se](/terms-and-concepts/pro-se) litigants**: If you are filing your [§ 1983](/terms-and-concepts/section-1983) case from prison, this case supports your right to timely access to postal services and legal resources needed to pursue your claims.
+- **Plead intent with facts.** Jackson's markings, his note, the dates, and the prison's own 48-hour rule for legal mail all supported an inference that the delay was deliberate.
+- **Plead what you lost.** Jackson could point to a dismissed appeal. The Supreme Court later held in _Lewis v. Casey_, 518 U.S. 343 (1996), that a prisoner claiming denial of access to the courts must show actual injury.
+- **Expect the defense to cite _Lewis_ on the type of case.** _Lewis_ described the right in terms of challenges to sentences and conditions of confinement. The defense will use it to argue against claims like Jackson's that involve an ordinary civil lawsuit.
+- **Tie supervisors to the problem.** Jackson alleged that supervisors knew about and condoned a long history of mishandled legal mail. Supervisors are not liable just because they are in charge.
+- **Press for discovery.** If the defendants hold the evidence you need to oppose summary judgment, say so under [Rule 56(d)](/terms-and-concepts/rule-56d-declaration), and quote _Jackson_.
 
 ## Key Takeaway
 
-Prison officials who deliberately interfere with a prisoner's legal mail, causing the prisoner to miss a court deadline and lose the right to appeal, violate the prisoner's constitutional right of access to the courts — and that violation is actionable under [§ 1983](/terms-and-concepts/section-1983).
+Prison officials who deliberately delay a prisoner's legal mail and cause a missed court deadline can be sued under [§ 1983](/terms-and-concepts/section-1983). Keep the envelope, the postmarks, the notes, and the court's dismissal order, because the fight will be over intent and what the delay cost you.

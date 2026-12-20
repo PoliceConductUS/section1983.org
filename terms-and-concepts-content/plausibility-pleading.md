@@ -11,7 +11,7 @@ related:
 
 ## What It Is
 
-Plausibility pleading is the standard for surviving a [motion to dismiss](/terms-and-concepts/motion-to-dismiss). Under [Bell Atlantic Corp. v. Twombly, 550 U.S. 544 (2007)](https://www.courtlistener.com/opinion/145730/bell-atlantic-corp-v-twombly/) and [Ashcroft v. Iqbal, 556 U.S. 662 (2009)](https://www.courtlistener.com/opinion/145875/ashcroft-v-iqbal/), your complaint must contain "enough facts to state a claim to relief that is plausible on its face."
+Plausibility pleading is the standard for surviving a [motion to dismiss](/terms-and-concepts/motion-to-dismiss). Under [Bell Atlantic Corp. v. Twombly, 550 U.S. 544 (2007)](/cases/bell-atlantic-corp-v-twombly) and [Ashcroft v. Iqbal, 556 U.S. 662 (2009)](/cases/ashcroft-v-iqbal), your complaint must contain "enough facts to state a claim to relief that is plausible on its face."
 
 Before Twombly, the standard was much lower: under Conley v. Gibson (1957), a complaint survived dismissal unless there was "no set of facts" that could support the claim. That's gone.
 
@@ -47,5 +47,5 @@ Iqbal was itself a § 1983 case (technically a Bivens case, but same standard). 
 
 ## Key Cases
 
-- [Bell Atlantic Corp. v. Twombly, 550 U.S. 544 (2007)](https://www.courtlistener.com/opinion/145730/bell-atlantic-corp-v-twombly/) — Plausibility standard replaces "no set of facts"
-- [Ashcroft v. Iqbal, 556 U.S. 662 (2009)](https://www.courtlistener.com/opinion/145875/ashcroft-v-iqbal/) — Applied plausibility to § 1983/Bivens; legal conclusions get no presumption of truth
+- [Bell Atlantic Corp. v. Twombly, 550 U.S. 544 (2007)](/cases/bell-atlantic-corp-v-twombly) — Plausibility standard replaces "no set of facts"
+- [Ashcroft v. Iqbal, 556 U.S. 662 (2009)](/cases/ashcroft-v-iqbal) — Applied plausibility to § 1983/Bivens; legal conclusions get no presumption of truth

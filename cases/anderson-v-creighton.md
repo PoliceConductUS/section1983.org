@@ -4,26 +4,61 @@ citation: "483 U.S. 635 (1987)"
 court: "U.S. Supreme Court"
 dateDecided: 1987-06-25
 docketNumber: "85-1520"
-courtlistener: "https://www.courtlistener.com/opinion/111598/anderson-v-creighton/"
+courtlistener: "https://www.courtlistener.com/c/U.S./483/635/"
 holding: "Qualified immunity turns on whether a reasonable officer could have believed the conduct was lawful in light of clearly established law and the specific facts the officer faced."
 tags:
   - "national"
   - "landmark"
   - "qualified-immunity"
   - "search-and-seizure"
-cites: []
-citedBy: []
+  - "federal-agents"
+cites:
+  - "harlow-v-fitzgerald"
+  - "malley-v-briggs"
+citedBy:
+  - "babb-v-dorman"
+  - "baker-v-putnal"
+  - "bevill-v-wheeler"
+  - "brosseau-v-haugen"
+  - "brown-v-tarrant-county"
+  - "chacon-v-copeland"
+  - "club-retro-v-hilton"
+  - "fraire-v-city-of-arlington"
+  - "freeman-v-gore"
+  - "graham-v-connor"
+  - "hale-v-townley"
+  - "hope-v-pelzer"
+  - "kelson-v-clark"
+  - "kostic-v-texas-am"
+  - "mendenhall-v-riser"
+  - "mullenix-v-luna"
+  - "padilla-v-mason"
+  - "pearson-v-callahan"
+  - "poole-v-city-of-shreveport"
+  - "presley-v-city-of-benbrook"
+  - "priester-v-city-of-riviera-beach"
+  - "roberts-v-city-of-forest-acres"
+  - "salas-v-carpenter"
+  - "snyder-v-trepagnier"
+  - "spiller-v-city-of-tex-city-police-dep-t"
+  - "tarver-v-city-of-edna"
+  - "tolan-v-cotton"
+  - "turner-v-driver"
+  - "wyatt-v-cole"
+  - "ziglar-v-abbasi"
 ---
 
 ## What Happened
 
 An FBI agent took part in a warrantless search of the Creighton family home while looking for a bank-robbery suspect. The suspect was not there, and the family sued for damages.
 
-The dispute reached the Supreme Court as part of the developing law of qualified immunity.
+The trial court granted the agent summary judgment, holding that the search was lawful. The Eighth Circuit reversed. It also denied him qualified immunity because the general rule against warrantless home searches without probable cause and exigent circumstances was clearly established.
 
 ## What the Court Decided
 
-The Supreme Court said qualified immunity must be judged at a fairly specific level.
+The Supreme Court vacated the Eighth Circuit's ruling and sent the case back so the agent could argue that a reasonable officer could have believed this search was lawful. The Court left that question for the lower courts to answer.
+
+The Court said qualified immunity must be judged at a fairly specific level.
 
 The question is not just whether there is some broad constitutional rule against unreasonable searches. The question is whether, in light of clearly established law and the particular facts the officer faced, a reasonable officer could have believed the search was lawful.
 
@@ -44,6 +79,7 @@ That is one reason defendants now describe the facts at the level of detail that
 ## How You Can Use It
 
 - **Use it to understand why broad principles often are not enough.** Saying `warrantless searches are unreasonable` will usually not answer the qualified-immunity question by itself.
+- **Use it to answer a demand for an identical case.** The Court said an official can lose immunity even if "the very action in question" has never been held unlawful. The test is whether, "in the light of pre-existing law the unlawfulness must be apparent."
 - **Use it to guide your research.** You often need cases with close factual similarity, not just general constitutional language.
 
 ## How It Can Be Used Against You

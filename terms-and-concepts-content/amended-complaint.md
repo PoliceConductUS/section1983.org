@@ -50,5 +50,5 @@ Many pro se plaintiffs file against "John Doe" officers because they don't know 
 
 ## Key Cases
 
-- [Foman v. Davis, 371 U.S. 178 (1962)](https://www.courtlistener.com/opinion/106457/foman-v-davis/) — Courts should freely give leave to amend
-- [Krupski v. Costa Crociere S.p.A., 560 U.S. 538 (2010)](https://www.courtlistener.com/opinion/12/) — Relation back standard under Rule 15(c)
+- [Foman v. Davis, 371 U.S. 178 (1962)](/cases/foman-v-davis) — Courts should freely give leave to amend
+- [Krupski v. Costa Crociere S.p.A., 560 U.S. 538 (2010)](/cases/krupski-v-costa-crociere) — Relation back standard under Rule 15(c)

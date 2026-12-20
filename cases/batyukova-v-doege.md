@@ -12,21 +12,27 @@ tags:
   - "mississippi"
   - "texas"
   - "beaten-by-police"
+  - "case-dismissed"
   - "fourth-amendment"
-  - "not-resisting"
+  - "ignored-medical-needs"
   - "police-shooting"
   - "qi-granted"
   - "qualified-immunity"
+  - "retaliation"
 cites:
   - "graham-v-connor"
   - "tennessee-v-garner"
-  - "pearson-v-callahan"
+  - "nieves-v-bartlett"
+  - "mullenix-v-luna"
+  - "cole-v-carson"
+  - "hanks-v-rogers"
+  - "deville-v-marcantel"
 citedBy: []
 ---
 
 ## What This Case Is About
 
-Inessa Batyukova was stopped in the left lane of a highway late at night when off-duty Deputy Brandon Doege pulled up behind her and activated his red and blue lights. When Batyukova exited her vehicle and refused to comply with Doege's commands—instead giving him the middle finger, shouting profanities, and making movements that Doege perceived as reaching for a weapon—Doege shot her. Batyukova sued under [§ 1983](/terms-and-concepts/section-1983), alleging [excessive force](/terms-and-concepts/excessive-force) and failure to render medical aid. The Fifth Circuit affirmed [qualified immunity](/terms-and-concepts/qualified-immunity) for Doege.
+Inessa Batyukova was stopped in the left lane of a highway late at night when off-duty Deputy Brandon Doege pulled up behind her and activated his red and blue lights. When Batyukova exited her vehicle and refused to comply with Doege's commands—instead giving him the middle finger, shouting profanities, and reaching behind her back toward her waistband—Doege shot her. Batyukova sued under [§ 1983](/terms-and-concepts/section-1983), alleging [excessive force](/terms-and-concepts/excessive-force), First Amendment retaliation, and failure to render medical aid. The Fifth Circuit affirmed [qualified immunity](/terms-and-concepts/qualified-immunity) and summary judgment for Doege.
 
 ## The Facts
 
@@ -36,35 +42,39 @@ Doege activated his lights, parked behind her, and called 911 to inform the Medi
 
 Batyukova began to exit her car. Doege yelled commands from his vehicle: "Let me see your hands," "Get out of the vehicle," and "Put your hands on the hood." Instead of complying, Batyukova gave Doege the middle finger, shouted "f\*\*\* you," and said she hated America. Doege asked the dispatcher to send a police unit.
 
-The parties disputed critical facts: Doege testified that Batyukova also said "death to America" and "you're going to f\*\*\*ing die tonight," and that she made movements consistent with reaching for a weapon. Batyukova denied making death threats and denied reaching for anything. A nearby security camera captured poor-quality video that revealed little about the disputed events.
+Doege testified that Batyukova also said "death to America" and "you're going to f\*\*\*ing die tonight." She denied saying either.
 
-Doege fired, striking Batyukova. She alleged that after shooting her, Doege failed to provide timely medical assistance.
+Batyukova walked toward Doege's vehicle, and he backed up. He then got out, drew his gun, and yelled "get down now" and "let me see your hands." With a cigarette in one hand, she reached her other hand behind her back toward her waistband. Doege fired five shots, hitting her wrist, leg, and abdomen.
+
+Batyukova told reporters and investigators that she had been trying to "moon" Doege. She denied that in her deposition two years later. The denial came too late, because she had missed the deadline to answer Doege's requests for admission. The court treated it as conclusively established that she reached toward her waistband to lower her pants.
+
+Doege immediately told the dispatcher that shots had been fired and that he needed help. He did not treat her himself. Other officers arrived, a Medina County deputy stayed with her, and EMS arrived about 15 minutes after the shooting. She survived.
 
 ## What the Court Decided
 
-The Fifth Circuit affirmed the district court's grant of summary judgment and qualified immunity on both claims.
+The Fifth Circuit affirmed the district court's grant of qualified immunity and summary judgment on all three claims.
 
-**On excessive force**, the court applied [_Graham v. Connor_](/cases/graham-v-connor) and [_Tennessee v. Garner_](/cases/tennessee-v-garner). The critical question was whether Doege reasonably perceived Batyukova as a threat at the moment he fired. The court noted:
+**On excessive force**, the court applied [_Graham v. Connor_](/cases/graham-v-connor) and [_Tennessee v. Garner_](/cases/tennessee-v-garner). It decided the claim only on whether the law was [clearly established](/terms-and-concepts/clearly-established-law), leaving open whether the shooting violated the Fourth Amendment. Batyukova needed a case prohibiting deadly force against a person who:
 
-- Doege was alone on a dark highway late at night
-- Batyukova refused to comply with repeated commands
-- According to Doege (whose account was supported by the 911 recording), Batyukova made verbal death threats
-- Doege perceived her as reaching for a weapon
+- repeatedly ignored commands to show her hands, put them on the hood, or get down, and then
+- reached behind her back toward her waistband, which the officer took as a reach for a weapon.
 
-The court held that even viewing disputed facts in Batyukova's favor on some points, the undisputed circumstances—a noncompliant individual on a dark highway making aggressive statements—supported a finding that a reasonable officer could have perceived a threat. Qualified immunity applied because [clearly established](/terms-and-concepts/clearly-established-law) law did not forbid the use of force under these specific circumstances.
+She had none. The cases she cited involved people who were compliant, subdued, surrendering, passively resisting, or shot without warning. The court found two cases closer to hers, and in both it had upheld deadly force against a person who reached for what could have been a weapon.
 
-**On failure to provide medical aid**, the court found that Doege was also entitled to qualified immunity. He had called 911 before the encounter and emergency medical services responded. The law did not clearly establish that an off-duty officer in this situation was required to do more.
+**On First Amendment retaliation**, the court held that Batyukova had no evidence that her protected speech caused the shooting. Doege did not fire when she cursed at him or walked toward him. He fired when she reached behind her back.
+
+**On failure to provide medical aid**, the court held that the Fourteenth Amendment required reasonable medical care once Doege shot her, and that he knew she faced a serious medical risk. The claim failed because he called for help immediately, another deputy attended to her, and she had no evidence that the delay of up to 15 minutes caused substantial harm.
 
 ## Why This Case Matters for Your § 1983 Case
 
-**Off-duty officers can act under color of law.** Doege was off duty and driving his personal vehicle, but he was in uniform and had police lights. When an officer takes law enforcement action in these circumstances, they are acting under [color of law](/terms-and-concepts/color-of-law) and § 1983 applies—but so does qualified immunity.
+**Raise the officer's off-duty status and training early.** Doege was off duty, worked in a jail, and lacked patrol training. The court said nobody had asked whether those facts change the qualified immunity analysis, so it did not answer. If your facts are similar, brief the question in the trial court.
 
-**Noncompliance escalates the threat assessment.** Refusing to obey commands, making hostile statements, and making ambiguous physical movements can lead a reasonable officer to perceive a threat—even if the person is actually unarmed. Courts give significant weight to noncompliance in the [Graham](/cases/graham-v-connor) analysis.
+**Answer [requests for admission](/terms-and-concepts/requests-for-admission) on time.** You normally have 30 days. Miss the deadline and the facts are treated as admitted, and later testimony cannot contradict them at summary judgment. That is how the reach toward the waistband became settled.
 
-**Disputed facts don't always defeat summary judgment.** While disputed facts normally preclude summary judgment, the court here found that even taking some facts in Batyukova's favor, the undisputed circumstances supported Doege's threat perception. Some factual disputes are not material enough to change the outcome.
+**A reach toward the waistband is the fact the defense will build on.** The court distinguished the plaintiff's cases because none involved a noncompliant person reaching for what might have been a weapon. If the officer claims you reached, gather every piece of evidence about where your hands were.
 
-**[Deadly force](/terms-and-concepts/deadly-force) in ambiguous situations.** This case illustrates the difficulty of challenging deadly force when the encounter happens quickly, at night, with a noncompliant individual. Even if the plaintiff was unarmed, what the officer reasonably perceived matters more than what was actually true.
+**Prove what the delay in medical care did.** Use medical records or an expert to show that the wait made the injury worse or caused pain that earlier care would have relieved.
 
 ## Key Takeaway
 
-When an officer encounters a noncompliant individual in a dark, isolated setting who refuses commands and makes movements that could indicate reaching for a weapon, the officer may reasonably perceive a deadly threat—even if no weapon is ultimately found. Qualified immunity protects officers in these ambiguous, fast-evolving encounters where clearly established law does not dictate a single correct response.
+Doege won the [deadly force](/terms-and-concepts/deadly-force) claim because Batyukova could not point to a case prohibiting deadly force against a person who ignored commands and then reached toward her waistband. Find the closest case with a similar movement and similar commands, and protect your version of the facts by answering discovery on time.

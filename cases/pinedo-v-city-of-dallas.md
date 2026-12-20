@@ -1,48 +1,72 @@
 ---
 title: "Pinedo v. City of Dallas"
-citation: "No. 3:14-CV-0958-D (N.D. Tex. 2015)"
+citation: "No. 3:14-CV-0958-D, 2015 WL 5021393 (N.D. Tex. Aug. 25, 2015)"
 court: "United States District Court for the Northern District of Texas"
-dateDecided: 2015-01-15
+dateDecided: 2015-08-25
 docketNumber: "3:14-CV-0958-D"
-holding: "The City of Dallas was dismissed from a Section 1983 deadly force case because the plaintiff failed to plead facts establishing that a municipal policy or custom was the moving force behind officers' use of deadly force against a mentally impaired, unarmed person."
+holding: "Dallas won dismissal of a police shooting suit because the complaint did not plausibly show a custom of excessive force or deficient training."
 officers:
   - name: "Officer Jamal Robinson"
   - name: "Officer Mark Meltabarger"
-tags: []
-cites: []
+tags:
+  - "texas"
+  - "beaten-by-police"
+  - "case-dismissed"
+  - "mental-health-crisis"
+  - "police-shooting"
+cites:
+  - "ashcroft-v-iqbal"
+  - "bell-atlantic-corp-v-twombly"
+  - "carnaby-v-city-of-houston"
+  - "monell-v-dep-t-of-soc-servs"
+  - "piotrowski-v-city-of-houston"
+  - "tennessee-v-garner"
+  - "valle-v-city-of-houston"
+  - "webster-v-city-of-houston"
+  - "zarnow-v-city-of-wichita-falls"
 citedBy: []
 ---
 
 ## What This Case Is About
 
-_Pinedo v. City of Dallas_ demonstrates the stringent [pleading standards](/terms-and-concepts/plausibility-pleading) for [municipal liability](/terms-and-concepts/municipal-liability) claims, even in tragic circumstances involving the police shooting of an unarmed person experiencing a mental health crisis. The court dismissed the claims against the City of Dallas while allowing individual officer claims to proceed.
+Dallas police shot Gerardo Pinedo, Jr. in 2013, and he died the next day. His father sued the City and two officers under [§ 1983](/terms-and-concepts/section-1983). The court dismissed the claims against the City twice: first on January 15, 2015, with permission to amend the federal claims, and then with prejudice on August 25, 2015. This page covers the August ruling, which shows how much detail a [municipal liability](/terms-and-concepts/municipal-liability) claim needs to survive a [motion to dismiss](/terms-and-concepts/motion-to-dismiss).
 
 ## The Facts
 
-In 2013, Dallas Police Officers Jamal Robinson and Mark Meltabarger responded to a 911 call from someone who heard noises in an adjacent residence and believed there was an intruder. Officer Robinson was a trainee in his first phase of field training under the supervision of Officer Meltabarger. Both officers were armed with pepper spray, a taser, a baton, and a firearm.
+These facts come from the second amended complaint, which the court accepted as true at this stage.
 
-Gerardo Pinedo, Jr. ("Junior") was lawfully inside the residence. He was unarmed and had no weapon or device that could be perceived as a weapon. Before the shooting, the officers observed behavior indicating that Junior's thoughts, perceptions, and emotions were substantially impaired — suggesting he was suffering from mental illness or cognitive impairment and needed medical or psychological assistance.
+Officers Jamal Robinson and Mark Meltabarger responded to a 911 call from someone who heard noises in an adjacent residence and believed there was an intruder. Robinson was in his first phase of field training under Meltabarger's supervision. Each officer had pepper spray, a taser, a baton, and a firearm.
 
-Despite these observations, and despite having multiple less-lethal options available, the officers used [deadly force](/terms-and-concepts/deadly-force) against Junior, killing him. His father, Gerardo Pinedo, Sr., sued the officers individually and the City of Dallas under [§ 1983](/terms-and-concepts/section-1983).
+Gerardo Pinedo, Jr. ("Junior") was lawfully inside the residence and unarmed. He came outside, ran in a circle, curled into a ball, and pounded his fists on the ground. The complaint alleged that the officers saw behavior suggesting mental illness or cognitive impairment, and that Dallas police had once taken him to a psychiatric hospital.
+
+A neighbor heard a gunshot, looked out, and saw Junior lying on the ground. The neighbor saw an officer prod him with an object later identified as a taser. The neighbor saw no one give medical aid during the next 20 minutes. Junior died the next day at a hospital.
 
 ## What the Court Decided
 
-The court granted the City's [motion to dismiss](/terms-and-concepts/motion-to-dismiss) under Rule 12(b)(6) for failure to state a claim.
+The court dismissed the action against the City with prejudice. That judgment included the [official-capacity](/terms-and-concepts/official-capacity) claims against the two officers, because those claims are claims against the City.
 
-**Municipal liability requires specificity**: The court applied the [_Iqbal_](/terms-and-concepts/plausibility-pleading) plausibility standard and found that Pinedo's complaint, even after amendment, failed to identify a specific city policy or custom that caused the constitutional violation. General allegations about inadequate training or supervision were insufficient.
+**Custom of excessive force**: The amended complaint alleged 25 police shootings of unarmed people from 2008 to 2014 and gave details about ten incidents. The court found this insufficient. It gave no facts about 15 of the shootings, so the court could not tell whether the force was excessive or the events were similar. Even assuming all ten detailed incidents were similar, about one and a half per year in a city the size of Dallas was "numerically insufficient to support an inference of a persistent and widespread practice of the use of excessive force."
 
-**Failure to train**: Pinedo alleged that the city failed to adequately train officers in dealing with mentally impaired individuals. The court held that a [failure-to-train](/terms-and-concepts/failure-to-train) theory requires showing that the city had notice of a pattern of similar violations and was deliberately indifferent to the need for better training. A single incident — even a fatal one — is generally insufficient to establish deliberate indifference.
+**[Failure to train](/terms-and-concepts/failure-to-train)**: The complaint alleged that Dallas failed to train officers to deal with people who have mental illness. It cited a police presentation stating that 65% of officer shootings involved mentally ill people, along with statements that officers wanted more training. It described only two earlier incidents of force against mentally ill people. The court held that two incidents did not show a pattern. It also relied on a document, cited in the complaint itself, stating that Dallas police training exceeded state requirements. The complaint therefore did not show [deliberate indifference](/terms-and-concepts/deliberate-indifference) by the City Council.
 
-**Individual officer claims survived**: Importantly, the claims against Officers Robinson and Meltabarger were not dismissed. The allegations that they used deadly force against an unarmed, mentally impaired person when less-lethal alternatives were available stated plausible [excessive force](/terms-and-concepts/excessive-force) claims under the [Fourth Amendment](/terms-and-concepts/fourth-amendment).
+**Wrongful arrest and conspiracy**: The court dismissed the wrongful-arrest custom claim because it rested on conclusory allegations. It dismissed the [§ 1985(3)](/terms-and-concepts/section-1985) conspiracy claim because the complaint alleged no facts supporting any element.
+
+## What Happened to the Officers
+
+The City's motion left the individual-capacity claims against the officers pending. The court decided those claims on January 13, 2016, on [summary judgment](/terms-and-concepts/summary-judgment):
+
+- **Robinson, who fired the gun, won [qualified immunity](/terms-and-concepts/qualified-immunity).** He testified that Junior charged him and reached for his pistol. The court found no evidence that would let a jury reject his belief that he faced serious harm.
+- **The [excessive force](/terms-and-concepts/excessive-force) claim against Meltabarger went forward.** The neighbor's account would let a jury find that Meltabarger tased Junior in the back while he lay handcuffed on the ground. The court denied qualified immunity on that claim.
+- **The unlawful-seizure and failure-to-supervise claims ended.** Pinedo's response did not address them, and the court granted summary judgment.
 
 ## Why This Case Matters for Your § 1983 Case
 
-- **Plead municipal liability with specificity**: Generic allegations about "inadequate training" or "failure to supervise" will not survive a [motion to dismiss](/terms-and-concepts/motion-to-dismiss). Identify the specific policy, custom, or training deficiency and explain how it caused the violation.
-- **A single incident rarely establishes failure to train**: Unless your case presents the rare "single-incident liability" scenario where the need for training was _so obvious_ that failure to provide it was deliberately indifferent, you need evidence of prior similar incidents.
-- **Mental health encounters deserve specialized training**: While courts have not broadly imposed a duty to provide mental health crisis training, the increasing frequency of such encounters strengthens arguments for pattern-based [failure-to-train](/terms-and-concepts/failure-to-train) claims.
-- **Always maintain individual officer claims**: Even when your municipal claim fails, your claims against the individual officers may survive — as they did here. Officers who shoot unarmed, mentally impaired people when less-lethal options are available face strong excessive force claims.
-- **Field training matters**: When a trainee officer uses deadly force under the supervision of a training officer, both may be liable — the trainee for the force itself and the trainer for [failure to supervise](/terms-and-concepts/failure-to-supervise).
+- **Give facts for each prior incident.** A count of shootings is weak by itself. For each incident, state what the person was doing, what the officer did, why the force was excessive, and how it resembles your case.
+- **Address frequency and city size.** The judge will compare the number of similar incidents with the years covered and the size of the city.
+- **Read every document you cite.** The court relied on a training presentation cited in the complaint when it rejected the training claim.
+- **Separate each officer's use of force.** The shooting and the tasing led to opposite results because the evidence about each was different.
+- **Answer every claim in a summary judgment motion.** Claims left unaddressed in the response were lost.
 
 ## Key Takeaway
 
-Even when officers shoot an unarmed, mentally impaired person while having less-lethal alternatives available, the city escapes liability unless you can plead specific facts showing a municipal policy, custom, or [failure to train](/terms-and-concepts/failure-to-train) with [deliberate indifference](/terms-and-concepts/deliberate-indifference). Always pair your [municipal liability](/terms-and-concepts/municipal-liability) claim with individual-capacity claims against the officers, and research prior similar incidents to build your pattern evidence.
+To hold a city liable, plead prior incidents with enough detail to show that they involved excessive force, resembled yours, and happened often enough to be a custom. Sue the individual officers in their individual capacities as well, because those claims are decided on their own evidence.

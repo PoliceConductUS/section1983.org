@@ -20,7 +20,7 @@ A "seizure" under the [Fourth Amendment](/terms-and-concepts/fourth-amendment) h
 
 ## The Legal Test
 
-The Supreme Court established the standard in [United States v. Mendenhall, 446 U.S. 544 (1980)](https://www.courtlistener.com/opinion/110293/united-states-v-mendenhall/): a seizure occurs when, considering all the circumstances, **a reasonable person would not feel free to leave or to decline the officer's requests**.
+The Supreme Court established the standard in [United States v. Mendenhall, 446 U.S. 544 (1980)](https://www.courtlistener.com/c/U.S./446/544/): a seizure occurs when, considering all the circumstances, **a reasonable person would not feel free to leave or to decline the officer's requests**.
 
 Factors that indicate a seizure include:
 
@@ -35,7 +35,7 @@ A friendly conversation where you're free to walk away is **not** a seizure. But
 
 ## Physical Force as Seizure
 
-In [Torres v. Madrid, 592 U.S. 306 (2021)](https://www.courtlistener.com/opinion/4588526/torres-v-madrid/), the Supreme Court held that shooting someone is a seizure — even if the person escapes and isn't actually stopped. The application of **physical force with intent to restrain** is enough, regardless of whether it succeeds.
+In [Torres v. Madrid, 592 U.S. 306 (2021)](https://www.courtlistener.com/c/U.S./592/306/), the Supreme Court held that shooting someone is a seizure — even if the person escapes and isn't actually stopped. The application of **physical force with intent to restrain** is enough, regardless of whether it succeeds.
 
 This is important for [excessive force](/terms-and-concepts/excessive-force) claims: you don't need to prove the officer successfully detained you to argue the Fourth Amendment applies.
 
@@ -60,7 +60,7 @@ Key questions to ask:
 
 ## Key Cases
 
-- [Terry v. Ohio, 392 U.S. 1 (1968)](https://www.courtlistener.com/opinion/107729/terry-v-ohio/) — Established that brief investigatory stops are seizures requiring reasonable suspicion
-- [United States v. Mendenhall, 446 U.S. 544 (1980)](https://www.courtlistener.com/opinion/110293/united-states-v-mendenhall/) — "Free to leave" test for seizures
-- [Torres v. Madrid, 592 U.S. 306 (2021)](https://www.courtlistener.com/opinion/4588526/torres-v-madrid/) — Physical force with intent to restrain is a seizure even if unsuccessful
-- [California v. Hodari D., 499 U.S. 621 (1991)](https://www.courtlistener.com/opinion/112625/california-v-hodari-d/) — For show-of-authority seizures, submission is required
+- [Terry v. Ohio, 392 U.S. 1 (1968)](/cases/terry-v-ohio) — Established that brief investigatory stops are seizures requiring reasonable suspicion
+- [United States v. Mendenhall, 446 U.S. 544 (1980)](https://www.courtlistener.com/c/U.S./446/544/) — "Free to leave" test for seizures
+- [Torres v. Madrid, 592 U.S. 306 (2021)](https://www.courtlistener.com/c/U.S./592/306/) — Physical force with intent to restrain is a seizure even if unsuccessful
+- [California v. Hodari D., 499 U.S. 621 (1991)](https://www.courtlistener.com/c/U.S./499/621/) — For show-of-authority seizures, submission is required

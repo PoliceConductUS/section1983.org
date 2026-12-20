@@ -4,7 +4,7 @@ citation: "219 F.3d 450 (5th Cir. 2000)"
 court: "United States Court of Appeals for the Fifth Circuit"
 dateDecided: 2000-07-18
 docketNumber: "98-40877"
-holding: "On remand from the Supreme Court's decision in Board of the County Commissioners of Bryan County v. Brown, the Fifth Circuit addressed whether the jury's verdict against the county could be sustained under the Supreme Court's heightened deliberate-indifference standard for single-hiring-decision municipal liability."
+holding: "A county was liable for excessive force because its sheriff's decision not to train one inexperienced reserve deputy was deliberate indifference."
 tags:
   - "louisiana"
   - "mississippi"
@@ -17,41 +17,57 @@ cites:
   - "monell-v-dep-t-of-soc-servs"
   - "city-of-canton-v-harris"
   - "bd-of-comm-rs-of-bryan-cnty-v-brown-brown"
-citedBy: []
+  - "bennett-v-city-of-slidell"
+  - "fraire-v-city-of-arlington"
+  - "snyder-v-trepagnier"
+citedBy:
+  - "burge-v-st-tammany-parish"
+  - "estate-of-davis-ex-rel-mccully-v-city-of-n-richland-hills"
+  - "peterson-v-city-of-fort-worth"
+  - "pineda-v-city-of-houston"
 ---
 
 ## What This Case Is About
 
-This is the Fifth Circuit's decision on remand from the Supreme Court's ruling in [_Board of the County Commissioners of Bryan County v. Brown_](/cases/bd-of-comm-rs-of-bryan-cnty-v-brown-brown). After the Supreme Court reversed the Fifth Circuit and held that municipal liability for a single hiring decision requires proof that the "plainly obvious consequence" of the hire would be a constitutional violation, the case returned to the Fifth Circuit to apply that standard. The deeply divided court's handling of the case—and the near-even split on whether to rehear it en banc—illustrates how contentious municipal liability cases can be.
+Jill Brown won this appeal. The Supreme Court had already thrown out her verdict against Bryan County on the theory that the sheriff should not have _hired_ the deputy who hurt her, in [_Board of the County Commissioners of Bryan County v. Brown_](/cases/bd-of-comm-rs-of-bryan-cnty-v-brown-brown). The jury had also found the county liable for failing to _train_ him. In this decision, the Fifth Circuit upheld that second finding and held the county liable under [§ 1983](/terms-and-concepts/section-1983). One judge dissented.
 
 ## The Facts
 
-The underlying facts are the same as in the Supreme Court case: Sheriff B.J. Moore of Bryan County, Oklahoma, hired Deputy Stacy Burns without adequately reviewing his criminal background, which included convictions for assault and battery, resisting arrest, and other offenses. Burns subsequently used excessive force in arresting Jill Brown, a passenger in a vehicle involved in a pursuit, causing serious knee injuries requiring multiple surgeries.
+In May 1991, Todd Brown was driving toward a roadblock in Oklahoma and turned around. Deputies chased the truck and stopped it on an unlit road. Reserve Deputy Stacy Burns pulled Todd's wife, Jill Brown, out of the passenger side with an "arm bar" technique and spun her to the ground. She landed on the pavement knees first and suffered severe knee injuries. Burns admitted that she had not struggled, struck out, or said anything to him.
 
-Brown had won a jury verdict against Bryan County on the theory that Moore's failure to adequately screen Burns before hiring him constituted a "policy" that caused her constitutional deprivation. The Supreme Court reversed, holding that this theory required proof of "deliberate indifference"—specifically, that adequate screening would have led a reasonable policymaker to conclude that the "plainly obvious consequence" of hiring Burns was the deprivation of constitutional rights.
+Burns was 21 and had been on the job for a matter of weeks. He had no earlier law enforcement experience. Within the two years before he was hired, he had been arrested for assault and battery, resisting arrest, public drunkenness, and other offenses. He was related to Sheriff B.J. Moore, who made policy for the county.
+
+The evidence, viewed in favor of the verdict, showed that:
+
+- The county gave Burns no training. The jury could disbelieve his claim that he had attended the state training program.
+- Moore said the county had no money for training, though the experts described free options.
+- Moore gave deputies no instructions on supervising a reserve deputy.
+- Burns had taken part in twelve arrests and had forced three or four people to the ground.
 
 ## What the Court Decided
 
-On remand, the Fifth Circuit panel applied the Supreme Court's heightened standard and issued its decision. The case generated significant disagreement within the circuit:
+The court asked three questions about the sheriff's decision to put Burns on the street without training.
 
-When Bryan County petitioned for rehearing en banc, the vote was **seven to seven**—a tie that meant the petition was denied. Judge DeMoss filed a dissent from the denial of rehearing, publicly disclosing the vote count and urging Bryan County to seek certiorari from the Supreme Court.
+**Was it a county policy?** Yes. A single decision by a [final policymaker](/terms-and-concepts/final-policymaker) about one officer can be a policy. The jury could find that Moore made a conscious choice not to train Burns. A pattern of earlier violations was not required.
 
-DeMoss argued that the panel opinion on remand failed to faithfully apply the Supreme Court's deliberate-indifference standard. He noted that Burns' criminal record, while troubling, consisted primarily of misdemeanors—and that a record of misdemeanor assault and battery does not make it "plainly obvious" that the person will use excessive force in making an arrest.
+**Was it [deliberate indifference](/terms-and-concepts/deliberate-indifference)?** Yes. The need to train Burns was obvious given his youth, inexperience, reckless background, and record of forcing people to the ground during arrests. It was highly predictable that an untrained deputy making arrests would use excessive force.
 
-The dissent also revealed procedural drama: at one point, the vote for en banc rehearing was eight to four in favor, but the vote shifted as judges changed their positions, ultimately resulting in the seven-seven tie.
+**Did it cause the injury?** Yes. Experts testified that Burns broke basic standards taught in any police training. The jury could find that the lack of training, made worse by the lack of supervision, was the "moving force" behind the injury.
+
+The court explained why the training claim could succeed after the hiring claim had failed. The Supreme Court itself had said that the results of failing to train an officer in a specific skill are far easier to predict than the results of a single hiring decision.
+
+**Damages.** The court restored the jury's awards of $36,000 for lost income and $180,000 for lost earning capacity, which the trial court had struck without being asked. It left in place the cut of a separate $100,000 award to a nominal $1, because the abstract value of a constitutional right cannot support [compensatory damages](/terms-and-concepts/compensatory-damages).
+
+Judge DeMoss dissented. He argued that circuit precedent required a pattern of incidents and that the Supreme Court's hiring decision had not changed the rule for training claims.
 
 ## Why This Case Matters for Your § 1983 Case
 
-**Municipal liability for hiring is extremely difficult.** The _Bryan County_ litigation—spanning years from trial through the Supreme Court and back—demonstrates how hard it is to hold a municipality liable based on a single hiring decision. Even with a jury verdict and significant evidence of inadequate screening, the plaintiff's path was uncertain.
-
-**The "plainly obvious consequence" test is demanding.** It is not enough to show that a municipality was careless in hiring. You must demonstrate that adequate screening would have revealed that the specific type of constitutional violation that occurred was a "plainly obvious consequence" of the hire. A general criminal record is usually insufficient.
-
-**En banc splits signal unsettled law.** A seven-to-seven vote on rehearing indicates that even experienced judges disagree about how to apply the standard. This uncertainty can work both for and against plaintiffs—the law may develop in either direction.
-
-**Persistence through multiple appeals.** Brown's case went through trial, a Fifth Circuit appeal, Supreme Court review, remand, and an en banc petition. Complex § 1983 cases against municipalities often require this level of persistence.
-
-**Alternative theories may be stronger.** Rather than basing [municipal liability](/terms-and-concepts/municipal-liability) solely on a single hiring decision, consider pursuing additional theories: [failure to train](/terms-and-concepts/failure-to-train), [failure to supervise](/terms-and-concepts/failure-to-supervise), or a pattern and practice of similar violations. These theories may be easier to prove than the single-decision approach.
+- **Plead training separately from hiring.** Brown lost one theory in the Supreme Court and won on the other because the jury had made a separate finding on training. Give each theory its own facts.
+- **A single incident can be enough in a narrow case.** The county gave this officer _no_ training and knew of specific warning signs. The defense will say that your case is about imperfect training, which is much harder to win. It will also cite [_Connick v. Thompson_](/cases/connick-v-thompson), a later Supreme Court decision that treats single-incident liability as rare.
+- **Look for what the policymaker knew.** Useful records include training certificates and enrollment dates, hiring files, use-of-force counts, and testimony from the policymaker.
+- **Tie the missing training to your injury.** Expert testimony about what basic training would have taught connected the county's decision to the harm.
+- **Object to every cut in your damages.** Brown had failed to object, so she had to meet the much harder plain-error standard on appeal.
 
 ## Key Takeaway
 
-_Brown v. Bryan County_ on remand illustrates the extraordinary difficulty of holding a municipality liable for a single hiring decision under § 1983. Even when the hired officer had a troubling criminal background and subsequently violated someone's rights, proving that the constitutional deprivation was the "plainly obvious consequence" of the hire is an uphill battle. The near-even split within the Fifth Circuit underscores how contentious and fact-dependent these cases remain.
+A county can be liable for one policymaker's decision to send one officer out without training when the need for training was obvious and the lack of it caused the injury. If you are suing over an untrained officer, use _Brown_ to show what a successful single-incident [failure-to-train](/terms-and-concepts/failure-to-train) claim looks like.

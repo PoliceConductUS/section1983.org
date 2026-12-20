@@ -10,19 +10,20 @@ tags:
   - "landmark"
   - "equal-protection"
   - "overruled-precedent"
-cites: []
+cites:
+  - "plessy-v-ferguson"
 citedBy: []
 ---
 
 ## What Happened
 
-Several families challenged racial segregation in public schools. The states defended segregation under the old "separate but equal" rule associated with [_Plessy v. Ferguson_](/cases/plessy-v-ferguson).
+Black schoolchildren in Kansas, South Carolina, Virginia, and Delaware challenged racial segregation in their public schools. The states defended segregation under the old "separate but equal" rule associated with [_Plessy v. Ferguson_](/cases/plessy-v-ferguson).
 
 ## What the Court Decided
 
 The Supreme Court unanimously held that segregated public schools are inherently unequal and violate equal protection.
 
-The decision rejected the legal foundation that had long protected state-enforced segregation in education.
+The Court said that "in the field of public education the doctrine of 'separate but equal' has no place," and it rejected any language in _Plessy_ to the contrary. It asked for more argument on how to carry out the ruling.
 
 ## What It Means in Practice
 

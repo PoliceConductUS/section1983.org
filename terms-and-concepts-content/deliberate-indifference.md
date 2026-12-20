@@ -18,11 +18,11 @@ Deliberate indifference is the standard for several types of § 1983 claims. It 
 - **Conditions of confinement** (Eighth and Fourteenth Amendment) — Jail officials who know an inmate needs medical care and ignore it
 - **Failure to protect** — Officials who know of a specific threat to someone in custody and do nothing
 - **Failure to train/supervise** ([Monell](/terms-and-concepts/monell-liability)) — A municipality that knows its training is inadequate and doesn't fix it
-- **Pretrial detainee claims** (Fourteenth Amendment) — Similar to Eighth Amendment but the standard may be objective in some circuits after [Kingsley v. Hendrickson, 576 U.S. 389 (2015)](https://www.courtlistener.com/opinion/2807350/kingsley-v-hendrickson/)
+- **Pretrial detainee claims** (Fourteenth Amendment) — Similar to Eighth Amendment but the standard may be objective in some circuits after [Kingsley v. Hendrickson, 576 U.S. 389 (2015)](https://www.courtlistener.com/c/U.S./576/389/)
 
 ## The Two Components
 
-After [Farmer v. Brennan, 511 U.S. 825 (1994)](https://www.courtlistener.com/opinion/117874/farmer-v-brennan/):
+After [Farmer v. Brennan, 511 U.S. 825 (1994)](https://www.courtlistener.com/c/U.S./511/825/):
 
 1. **Objective**: The risk must be "sufficiently serious" — an objectively serious deprivation
 2. **Subjective**: The official must have _actually known_ about the risk — not just should have known
@@ -35,7 +35,7 @@ Defendants typically argue they didn't know. Your job is to show the risk was so
 
 ## Key Cases
 
-- [Farmer v. Brennan, 511 U.S. 825 (1994)](https://www.courtlistener.com/opinion/117874/farmer-v-brennan/) — Defined the subjective standard
-- [Estelle v. Gamble, 429 U.S. 97 (1976)](https://www.courtlistener.com/opinion/109561/estelle-v-gamble/) — Established deliberate indifference for medical care claims
-- [City of Canton v. Harris, 489 U.S. 378 (1989)](https://www.courtlistener.com/opinion/112212/city-of-canton-v-harris/) — Failure to train requires deliberate indifference
-- [Kingsley v. Hendrickson, 576 U.S. 389 (2015)](https://www.courtlistener.com/opinion/2807350/kingsley-v-hendrickson/) — Objective standard for pretrial detainee excessive force (circuit split on whether this extends to conditions claims)
+- [Farmer v. Brennan, 511 U.S. 825 (1994)](https://www.courtlistener.com/c/U.S./511/825/) — Defined the subjective standard
+- [Estelle v. Gamble, 429 U.S. 97 (1976)](https://www.courtlistener.com/c/U.S./429/97/) — Established deliberate indifference for medical care claims
+- [City of Canton v. Harris, 489 U.S. 378 (1989)](/cases/city-of-canton-v-harris) — Failure to train requires deliberate indifference
+- [Kingsley v. Hendrickson, 576 U.S. 389 (2015)](https://www.courtlistener.com/c/U.S./576/389/) — Objective standard for pretrial detainee excessive force (circuit split on whether this extends to conditions claims)

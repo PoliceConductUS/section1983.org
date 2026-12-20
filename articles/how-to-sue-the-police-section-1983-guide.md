@@ -81,7 +81,7 @@ Cities cannot claim qualified immunity, under [_Owen v. City of Independence_](/
 
 Section 1983 borrows the state's personal-injury limitations period. It is two years in Texas and most states, one year in a few, and up to six in others. Look yours up on the [statute of limitations by state](/statute-of-limitations/) table.
 
-The clock starts under federal law, and not where people expect. A false-arrest claim accrues at your first court appearance, not when the charges are dropped, under [_Wallace v. Kato_](/cases/wallace-v-kato). Waiting for the criminal case to end is the most common way this claim is lost. If your criminal case is still pending when the deadline approaches, file the civil case and ask the court to stay it.
+The clock starts under federal law, and not where people expect. A false-arrest claim accrues at your first court appearance, not when the charges are dropped, under [_Wallace v. Kato_](/cases/wallace-v-kato). Wait for the criminal case to end and you can lose the claim. If your criminal case is still pending when the deadline approaches, file the civil case and ask the court to stay it.
 
 If you were convicted and your civil claim would undermine the conviction, [_Heck v. Humphrey_](/cases/heck-v-humphrey) bars it until the conviction is set aside. Read [Heck: When a Section 1983 Claim Is Barred](/articles/heck-when-a-section-1983-claim-is-barred).
 
