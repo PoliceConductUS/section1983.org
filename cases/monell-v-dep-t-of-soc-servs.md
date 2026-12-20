@@ -52,7 +52,6 @@ citedBy:
   - "littell-v-hous-indep-sch-dist"
   - "livingston-v-desoto-indep-sch-dist"
   - "lynch-v-cannatella"
-  - "maccloskey-v-city-of-dallas"
   - "maxwell-v-mesquite-isd"
   - "mckinley-v-city-of-eloy"
   - "meade-v-grubbs"

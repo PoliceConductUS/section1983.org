@@ -1,44 +1,43 @@
 ---
 title: "MacCloskey v. City of Dallas"
-citation: "No. 3:19-CV-02063 (N.D. Tex.)"
+citation: "1998 WL 119535 (N.D. Tex. Mar. 9, 1998)"
 court: "United States District Court for the Northern District of Texas"
-dateDecided: 2020-09-30
-docketNumber: "3:19-CV-02063"
-holding: "A plaintiff's § 1983 claims against the City of Dallas were dismissed where she failed to identify a specific municipal policy or custom that was the moving force behind the alleged constitutional violations."
-tags: []
-cites:
-  - "monell-v-dep-t-of-soc-servs"
-  - "ashcroft-v-iqbal"
+dateDecided: 1998-03-09
+docketNumber: "97-cv-587"
+holding: "Officers' own observations gave them probable cause to believe the plaintiffs were committing the offense of public intoxication."
+tags:
+  - "fourth-amendment"
+  - "probable-cause"
+  - "texas"
+  - "wrongful-arrest"
+cites: []
 citedBy: []
 ---
 
 ## What This Case Is About
 
-A plaintiff sued the City of Dallas and individual officers under [§ 1983](/terms-and-concepts/section-1983), alleging constitutional violations during an encounter with police. The court dismissed the claims against the city because the plaintiff failed to identify a specific [municipal policy or custom](/terms-and-concepts/monell-liability) that caused the alleged violations, instead relying on conclusory allegations of inadequate training and supervision.
-
-## The Facts
-
-The plaintiff alleged that Dallas police officers violated her constitutional rights during an encounter. She sued both the individual officers and the City of Dallas, seeking to hold the city liable under [_Monell v. Department of Social Services_](/cases/monell-v-dep-t-of-soc-servs). Her complaint alleged generally that the city failed to adequately train and supervise its officers and that this failure constituted a policy or custom of tolerating constitutional violations.
+_MacCloskey v. City of Dallas_ is a 1998 Dallas federal ruling about arrests for public intoxication. Defense lawyers cite it to argue that what an officer personally saw is enough for [probable cause](/terms-and-concepts/probable-cause).
 
 ## What the Court Decided
 
-The court granted the City of Dallas's [motion to dismiss](/terms-and-concepts/motion-to-dismiss) under Rule 12(b)(6). The court reiterated that a municipality cannot be held liable under [§ 1983](/terms-and-concepts/section-1983) on a [respondeat superior](/terms-and-concepts/respondeat-superior) theory. Under _Monell_, the plaintiff must identify (1) an official policy or widespread custom (2) that was the [moving force](/terms-and-concepts/moving-force-causation) behind the constitutional violation.
+The officers' personal observations gave them probable cause to believe the plaintiffs were committing the offense of public intoxication. (1998 WL 119535, at \*2.)
 
-The court found the plaintiff's allegations too conclusory under [_Iqbal_](/cases/ashcroft-v-iqbal). Simply alleging that the city "failed to train" or "failed to supervise" without specific facts about the training deficiency, how it was connected to the specific constitutional violation, or evidence of [deliberate indifference](/terms-and-concepts/deliberate-indifference) was insufficient. The complaint did not identify what training was missing, how the city was on notice of the deficiency, or how different training would have prevented the violation.
+A later Dallas case shows how courts use that point. In _Vasquez v. Chacon_, the magistrate judge cited _MacCloskey_ where an officer described bloodshot eyes, slurred speech, and an agitated demeanor, and the plaintiff admitted drinking. Those facts together gave probable cause for the arrest.
 
 ## Why This Case Matters for Your § 1983 Case
 
-_MacCloskey_ is a cautionary tale about pleading [Monell liability](/terms-and-concepts/monell-liability):
+**Know what the crime requires.** Texas Penal Code § 49.02 covers a person who appears in a public place while intoxicated to the degree that the person may endanger themselves or someone else. Drinking alone falls short of that. The officer needs facts suggesting both intoxication and danger.
 
-- **Specificity required**: You cannot simply allege that a city "failed to train" or "failed to supervise" its officers. You must identify the specific training deficiency and explain how it caused the constitutional violation.
-- **Moving force**: You must connect the policy or custom to the specific violation. Vague allegations about general inadequacies are not enough.
-- **Pattern or single-incident theory**: If you're relying on a [failure-to-train](/terms-and-concepts/failure-to-train) theory, you need either (a) a pattern of similar violations putting the city on notice, or (b) a complete failure to train in a clearly recurring situation (the _Canton_ single-incident exception).
-- **Practical tips for pleading Monell**:
-  - Identify the specific policy, custom, or training deficiency
-  - Explain how the city knew or should have known about it
-  - Show how it was the "moving force" behind the specific violation you suffered
-  - If possible, cite prior incidents showing a pattern
+**Plead facts that answer each observation.** Officers often list the smell of alcohol, slurred speech, red eyes, or unsteady balance. State what you drank, how you were walking and speaking, and any medical reason for a symptom.
+
+**Plead facts about danger.** Say where you were, who was with you, and how you planned to get home. Standing safely on a sidewalk with a ride on the way differs from walking in traffic.
+
+**Get the video.** Body camera and dashboard recordings can confirm or contradict an officer's description of your speech and balance.
 
 ## Key Takeaway
 
-To hold a city liable under [_Monell_](/cases/monell-v-dep-t-of-soc-servs), your complaint must go beyond conclusory allegations of "failure to train" or "failure to supervise" — you must identify the specific policy or training deficiency, demonstrate [deliberate indifference](/terms-and-concepts/deliberate-indifference), and show how that deficiency was the [moving force](/terms-and-concepts/moving-force-causation) behind the constitutional violation you suffered.
+An officer's own observations can supply probable cause for public intoxication. A [false arrest](/terms-and-concepts/false-arrest) claim needs specific facts that answer those observations and show you were no danger to anyone.
+
+## Source
+
+The holding is from _MacCloskey v. City of Dallas_, 1998 WL 119535, at \*2, as described in [_Vasquez v. Chacon_](https://www.govinfo.gov/content/pkg/USCOURTS-txnd-3_08-cv-02046/pdf/USCOURTS-txnd-3_08-cv-02046-0.pdf), No. 3:08-CV-2046-M, at 13 (N.D. Tex. June 26, 2009).

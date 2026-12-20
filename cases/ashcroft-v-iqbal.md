@@ -45,7 +45,6 @@ citedBy:
   - "kelson-v-clark"
   - "littell-v-hous-indep-sch-dist"
   - "lone-star-fund-v-u-s-l-p-v-barclays-bank-plc"
-  - "maccloskey-v-city-of-dallas"
   - "maxwell-v-mesquite-isd"
   - "morgan-v-swanson"
   - "pe-a-v-city-of-rio-grande"

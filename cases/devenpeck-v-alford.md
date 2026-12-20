@@ -19,6 +19,7 @@ citedBy:
   - "club-retro-v-hilton"
   - "freeman-v-gore"
   - "nieves-v-bartlett"
+  - "rose-v-herrera"
   - "spencer-v-rau"
   - "united-states-v-lopez-moreno"
 ---
