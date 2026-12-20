@@ -20,7 +20,7 @@ citedBy: []
 
 Cedar Park, Texas banned "head shops" by ordinance. Michael Kleinman and two companies opened a Planet K store there. The city filed criminal complaints against Kleinman and AusPro Enterprises, which owned the building. The municipal court entered judgment against both and imposed fines.
 
-Kleinman and AusPro appealed to the county court and asked for a new trial, which Texas law allows from a municipal court that keeps no official record. That case was still open.
+Kleinman and AusPro appealed to the county court and asked for a new trial. Texas law allows a new trial on appeal from a municipal court that keeps no official record. That case was still open.
 
 They had also sued the city in federal court, along with the company that ran the store. They argued that the ordinance was unconstitutional. The district court ruled that the municipal convictions barred every claim under [_Heck v. Humphrey_](/cases/heck-v-humphrey).
 
@@ -44,7 +44,7 @@ The time is short. The appeal bond is due by the [10th day after the judgment](h
 
 - **Act within 10 days.** If you were just convicted of a fine-only offense, ask a criminal defense lawyer about an appeal right away.
 - **Find out what kind of court convicted you.** The new trial is available from a justice court or a municipal court that is not a court of record. An appeal from a municipal court of record is limited to errors in the record.
-- **Ask for a stay.** If the defense raises _Heck_ while your new trial is pending, cite this case and ask the judge to pause the claims the criminal case affects.
+- **Ask for a stay.** The defense may raise _Heck_ while your new trial is pending. Cite this case, and ask the judge to pause the claims that the criminal case affects.
 
 ## How It Can Be Used Against You
 

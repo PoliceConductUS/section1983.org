@@ -7,7 +7,7 @@ tags: ["heck", "economics", "criminal-case", "getting-started"]
 draft: false
 ---
 
-A bad arrest on a minor charge can end in a deal or in a dismissal. Either ending can protect the city from a lawsuit over the arrest.
+A bad arrest on a minor charge can end in a deal or in a dismissal. A deal here means a plea, a deferral, or a diversion program. Either ending can protect the city from a lawsuit over the arrest.
 
 The deal blocks a false arrest claim by law. The dismissal blocks it by cost. Either way, the city usually pays nothing and has little reason to change the next arrest.
 
@@ -21,9 +21,9 @@ After reading this article, you should be able to:
 
 Public intoxication is a good example, because the charge can rest almost entirely on what the officer says they saw.
 
-In Texas, the state has to prove that you were in a public place and intoxicated "to the degree that the person may endanger the person or another." [Tex. Penal Code § 49.02](https://texas.public.law/statutes/tex._penal_code_section_49.02). The statute requires no breath test, blood test, or field sobriety test.
+In Texas, the state has to prove two things. You were in a public place, and you were intoxicated "to the degree that the person may endanger the person or another." [Tex. Penal Code § 49.02](https://texas.public.law/statutes/tex._penal_code_section_49.02). The statute requires no breath test, blood test, or field sobriety test.
 
-For an adult 21 or older, the usual maximum is a [$500 fine](https://texas.public.law/statutes/tex._penal_code_section_12.23) plus court costs. You can still be handcuffed and jailed. In [_Atwater v. City of Lago Vista_](/cases/atwater-v-city-of-lago-vista), the Supreme Court held that an officer with [probable cause](/terms-and-concepts/probable-cause) can make a full arrest for an offense punishable only by a fine.
+For an adult 21 or older, the usual maximum is a [$500 fine](https://texas.public.law/statutes/tex._penal_code_section_12.23) plus court costs. You can still be handcuffed and jailed. The Supreme Court allowed this in [_Atwater v. City of Lago Vista_](/cases/atwater-v-city-of-lago-vista). An officer with [probable cause](/terms-and-concepts/probable-cause) can make a full arrest for an offense punishable only by a fine.
 
 So a small charge can mean a night in jail on little more than the officer's word. Disorderly conduct and failure to identify can rest mostly on the officer's word too. So can resisting arrest, which carries jail time.
 
@@ -47,7 +47,7 @@ The Fifth Circuit is the federal appeals court for Texas, Louisiana, and Mississ
 
 ### Who benefits from the deal
 
-The [Institute for Justice](https://ij.org/issues/project-on-immunity-and-accountability/the-heck-bar/) warns that officials can stop a civil rights lawsuit before anyone files it, when the victim is pressured into pleading guilty. It also reports that courts have used the rule against people who were never convicted.
+The [Institute for Justice](https://ij.org/issues/project-on-immunity-and-accountability/the-heck-bar/) warns that officials can stop a civil rights lawsuit before anyone files it. They do this when they pressure the victim to plead guilty. It also reports that courts used the rule against people who were never convicted.
 
 A [2025 report to a United Nations expert panel](https://kennedyhumanrights.org/report/submission-to-the-international-independent-expert-mechanism-to-advance-racial-justice-and-equality-in-law-enforcement-emler-on-barriers-to-accountability-for-police-brutality/) goes further. It comes from Robert F. Kennedy Human Rights, the ACLU, the ACLU of Louisiana, and the Juror Project. It says the rule "incentivizes police officers to charge people with crimes" to avoid accountability for misconduct.
 
@@ -61,9 +61,9 @@ Now suppose you fight. The judge throws out the evidence, or the prosecutor drop
 
 You have won the right to file a lawsuit that few lawyers can afford to take. You spent a night in jail. You have bruises that healed, or no injury at all. The harm is real, and the likely damages are small.
 
-Joanna Schwartz, a law professor at UCLA, explains the problem in ["Civil Rights Without Representation"](https://scholarship.law.wm.edu/wmlr/vol64/iss3/3) (2023). Limits on [attorney's fees](/terms-and-concepts/attorneys-fees) give lawyers a financial reason to turn down strong cases when the case is expensive to litigate or the expected award is low. People who file without a lawyer are far less likely to succeed.
+Joanna Schwartz, a law professor at UCLA, explains the problem in ["Civil Rights Without Representation"](https://scholarship.law.wm.edu/wmlr/vol64/iss3/3) (2023). Limits on [attorney's fees](/terms-and-concepts/attorneys-fees) give lawyers a financial reason to turn down strong cases. This happens when a case is expensive to litigate or the expected award is low. People who file without a lawyer are far less likely to succeed.
 
-One of those limits is [_Farrar v. Hobby_](/cases/farrar-v-hobby). If you prove the violation and win only [nominal damages](/terms-and-concepts/nominal-damages), such as $1, because you did not prove a real injury, the reasonable fee is usually zero.
+One of those limits is [_Farrar v. Hobby_](/cases/farrar-v-hobby). Suppose you prove the violation but not a real injury, and you win only [nominal damages](/terms-and-concepts/nominal-damages), such as $1. The reasonable fee is then usually zero.
 
 ### What the defense will say
 
@@ -90,7 +90,7 @@ When the city fights the expunction, the arrest keeps hurting you after the char
 
 ## Why the loop repeats
 
-A lawsuit can force a city to look at an arrest it would rather ignore. In ["What Police Learn from Lawsuits"](https://larc.cardozo.yu.edu/clr/vol33/iss3/2) (2012), Schwartz found that lawsuits have alerted departments to misconduct. The evidence exchanged in a lawsuit can be more complete than what a department's own channels produce. She also found that a small but growing number of agencies paid careful attention to that information.
+A lawsuit can force a city to look at an arrest it would rather ignore. In ["What Police Learn from Lawsuits"](https://larc.cardozo.yu.edu/clr/vol33/iss3/2) (2012), Schwartz found that lawsuits alerted departments to misconduct. The evidence exchanged in a lawsuit can be more complete than what a department's own channels produce. She also found that a small but growing number of agencies paid careful attention to that information.
 
 When no one files, even a careful agency loses that warning.
 
@@ -177,7 +177,7 @@ Know which path you are on before you sign anything, and count your deadline fro
 1. A Texas prosecutor offers to drop your public intoxication charge if you complete a diversion program. You believe the arrest was unlawful. What should you ask before you accept?
    <details>
      <summary>Show answer</summary>
-     Ask whether the program will block a false arrest lawsuit, what facts you would be admitting, and whether the prosecutor will dismiss with no conditions. In Morris v. Mekdessie, the Fifth Circuit used Heck to throw out a false arrest claim after the charges were dismissed through diversion.
+     Ask three things. Will the program block a false arrest lawsuit? What facts would you admit? Will the prosecutor dismiss with no conditions? In Morris v. Mekdessie, the Fifth Circuit used Heck to throw out a false arrest claim after the charges were dismissed through diversion.
    </details>
 
 2. Your charge was dismissed with no conditions, and you spent one night in jail with no injury. What is likely to stop the lawsuit?

@@ -30,7 +30,7 @@ DeLeon argued with his wife, and she called the police. By the time Corpus Chris
 
 DeLeon eventually held Collins in a bear hug, let him go, and backed away with his hands up. His small child was beside him, and his wife stood between him and Collins. Collins fired over her shoulder at least four times, then fired again after DeLeon fell. DeLeon was hit twice below the heart, in his side, and in his left arm.
 
-DeLeon was charged with aggravated assault of a police officer. He pleaded guilty and received deferred adjudication: the judge found that the evidence supported guilt, put off a finding of guilt, and placed him under supervision. He then sued for false arrest, false imprisonment, [malicious prosecution](/terms-and-concepts/malicious-prosecution), an illegal search and seizure, and [excessive force](/terms-and-concepts/excessive-force), along with state-law claims.
+DeLeon was charged with aggravated assault of a police officer. He pleaded guilty and received deferred adjudication. The judge found that the evidence supported guilt. The judge then put off a finding of guilt and placed him under supervision. He then sued for false arrest, false imprisonment, [malicious prosecution](/terms-and-concepts/malicious-prosecution), an illegal search and seizure, and [excessive force](/terms-and-concepts/excessive-force), along with state-law claims.
 
 The district court dismissed everything under [_Heck v. Humphrey_](/cases/heck-v-humphrey).
 
