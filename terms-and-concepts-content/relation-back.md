@@ -35,7 +35,7 @@ That leaves two other routes:
 - **Rule 15(c)(1)(A)**: relation back is allowed if the state law that supplies the limitations period would allow it. Some states are more generous than the federal rule. Check yours.
 - **Tolling**: some states pause the limitations period while a defendant's identity is concealed or while the plaintiff diligently pursues it. See [tolling](/terms-and-concepts/tolling).
 
-The practical lesson is to identify officers before you file. Use [records requests](/process/foia-and-records-requests) and the [naming defendants](/articles/how-to-name-defendants-in-a-section-1983-lawsuit) guide.
+The practical lesson is to identify officers before you file. Use [records requests](/process/foia-and-records-requests) and the [naming defendants](/articles/how-to-name-defendants-in-a-section-1983-lawsuit) guide, which lists [ways to find the names](/articles/how-to-name-defendants-in-a-section-1983-lawsuit#avoid-john-doe-defendants).
 
 ## What to Document If You Must Add a Defendant Late
 

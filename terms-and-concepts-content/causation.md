@@ -88,7 +88,7 @@ If you've obtained [body camera footage](/terms-and-concepts/body-camera-footage
 
 ### 4. Name officers by name, not badge number
 
-Courts want names. "Officer Badge #4521" is okay as a placeholder if you genuinely don't know the name yet (you can amend later after discovery), but get the real names through [FOIA requests](/process/foia-and-records-requests) before filing if possible.
+Courts want names. Use a badge number to find the name through [records requests](/process/foia-and-records-requests) before you file. In most circuits, replacing a placeholder after the [deadline to sue](/terms-and-concepts/statute-of-limitations) usually fails. Read [how to find the names](/articles/how-to-name-defendants-in-a-section-1983-lawsuit#avoid-john-doe-defendants).
 
 ## Causation at Different Stages
 
@@ -102,8 +102,11 @@ Courts want names. "Officer Badge #4521" is okay as a placeholder if you genuine
 
 Sometimes you genuinely can't identify which officer did what — you were face-down, it was dark, multiple officers were on top of you. This is common and courts recognize it:
 
-- **File against Doe defendants** and amend after discovery reveals identities.
+- **Find out who was there** before you file. Dispatch logs, reports, and camera assignment logs list the officers. Read [how to find the names](/articles/how-to-name-defendants-in-a-section-1983-lawsuit#avoid-john-doe-defendants).
+- **Name every officer you can place at the scene**, and say what you saw, heard, or felt each one do.
 - **Allege joint action** — if officers acted together as a unit, you can argue they're all liable for the collective use of force.
 - **Use discovery** — [interrogatories](/terms-and-concepts/interrogatories) and [requests for production](/terms-and-concepts/requests-for-production) can force the department to identify who was present and what each person did.
 
-But don't use "I don't know" as an excuse for lazy pleading. Investigate before filing. Get the police report, FOIA the incident records, obtain body camera footage. The more you know before you file, the stronger your causation allegations will be.
+Avoid suing a "John Doe." In most circuits, including the Fifth, you usually cannot add the real name once the deadline has passed.
+
+Investigate before filing. Get the police report, FOIA the incident records, obtain body camera footage. The more you know before you file, the stronger your causation allegations will be.

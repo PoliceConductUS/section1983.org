@@ -37,52 +37,9 @@ The system is rigged. You are suing the government. The government writes the ru
 
 ## Fix Now
 
-These published pages need a correction that does not wait for a story. Check each one at its source. Before closing an entry, search all pages and downloads for the same statement. Start with "Deadlines and service." Ship each fix when it is ready and delete its entry in the same pull request.
+List published pages here when they need a correction that does not wait for a story. Name the page, the error and the rule. Check each one at its source. Before closing an entry, search all pages and downloads for the same statement. Fix deadline errors first. Delete the entry in the pull request that ships the fix.
 
-**Deadlines and service**
-
-- **`process/post-trial-and-appeal.md`:** a Rule 60(b) motion delays the appeal deadline only when it is filed within 28 days after judgment. Correct the cost list too. The US-097 note has the cost rule.
-- **`process/service.md`:** the Rule 4(d) duty to waive service does not cover a city. State law decides whether the city attorney or secretary can accept for the city. Waiver requests go to the individual officer, not through the city attorney.
-- **`terms-and-concepts-content/service-of-process.md`:** Rule 4(j)(2) names the chief executive officer or the state-law method. A clerk counts only where state law says so. The federal rule for service at a home has no mailing step, though some state methods do.
-- **The false arrest deadline:** the clock usually starts when the person is released or is first held under legal process, such as a first court appearance, whichever comes first. `terms-and-concepts-content/false-arrest.md` has the rule. On every page, tell readers to file within the time counted from the arrest, because that is the earliest date the defense can argue.
-  - These pages leave out release, so a person let go before a court date would count from too late a day: `src/pages/statute-of-limitations/[state].astro` (the rule, the example and the steps), `src/pages/statute-of-limitations/index.astro`, `cases/wallace-v-kato.md`, `cases/heck-v-humphrey.md`, `cases/mcdonough-v-smith.md`, `articles/how-to-sue-the-police-section-1983-guide.md`, `articles/how-to-write-a-section-1983-complaint.md`, `articles/how-to-plead-a-false-police-report-or-warrant-affidavit.md` and `articles/false-arrest-claim-elements-and-defenses-in-a-section-1983-case.md`.
-  - These pages start the clock at the arrest or the incident: `articles/statute-of-limitations-and-tolling-in-a-section-1983-case.md`, `terms-and-concepts-content/accrual.md`, `terms-and-concepts-content/statute-of-limitations.md`, `process/filing.md`, `process/preparing-your-case.md` and `cases/winfrey-v-rogers.md`. Correct the rule and keep the advice to file by that date. Check the _Winfrey_ sentence against the opinion.
-  - These pages have the rule but not the advice to count from the arrest: `terms-and-concepts-content/false-arrest.md` and `terms-and-concepts-content/false-imprisonment.md`.
-- **`process/discovery.md`:** initial disclosures run from the Rule 26(f) conference. Document requests delivered before that conference are due 30 days after it. Add both rules to `articles/what-do-i-file-and-when-section-1983-deadline-map.md`. Initial disclosures are due within 14 days after the conference unless the court or an agreement sets another time.
-- **"John Doe" officers:** in most circuits, including the Fifth, replacing a "John Doe" after the deadline usually fails, so the reader learns the name and amends before it. `terms-and-concepts-content/relation-back.md` has the rule.
-  - These pages suggest a "John Doe" or amending later with no such warning: `terms-and-concepts-content/causation.md`, `articles/how-to-write-a-section-1983-complaint.md`, `terms-and-concepts-content/personal-participation.md`, `process/preparing-your-case.md` and `terms-and-concepts-content/statute-of-limitations.md`.
-  - These pages mention relation back or a split between circuits but leave out the majority and Fifth Circuit rule: `terms-and-concepts-content/amended-complaint.md`, `articles/how-to-name-defendants-in-a-section-1983-lawsuit.md` and `articles/sample-motion-for-leave-to-amend.md` with its downloads.
-
-**Claims and remedies**
-
-- **`terms-and-concepts-content/declaratory-judgment.md`, `articles/how-to-write-a-section-1983-complaint.md`, `articles/sample-section-1983-complaint-for-a-false-arrest-case.md` with its downloads, and `articles/monell-claims-the-complete-guide-to-suing-a-city.md`:** a declaration about a past arrest alone usually fails for lack of a continuing or likely future harm. An order to stop needs a real and immediate threat. Ask for either one only when the facts support it.
-- **`articles/sample-section-1983-complaint-for-a-false-arrest-case.md` with its downloads:** rebuild the sample so it follows the complaint guide, then run `scripts/build-downloads.py`.
-  - Add a jurisdiction paragraph and a venue paragraph. The article says the sample shows both.
-  - Add a parties section: the plaintiff, each officer with role and capacity, and the city. Say that each officer acted under color of state law.
-  - Name the First Amendment in the opening paragraph, because one count relies on it.
-  - Add a jury demand and a dated signature block with address, email and phone.
-  - Make the title match the relief the sample asks for.
-  - Say which earlier paragraphs each count relies on.
-  - Plead each theory against the city separately, with its own facts.
-  - Mark where a Fifth Circuit reader states the clearly established law for each officer.
-- **`articles/how-to-write-a-section-1983-complaint.md`:** a pro se plaintiff cannot recover attorney's fees for their own time.
-- **`terms-and-concepts-content/supplemental-jurisdiction.md`, `terms-and-concepts-content/federal-jurisdiction.md`, `cases/raley-v-fraser.md`, `cases/baker-v-mccollan.md`, `cases/atwater-v-city-of-lago-vista.md` and `cases/city-of-houston-v-nicolai.md`:** the advice to add state claims needs the notice deadline and the Texas rule in § 101.106. The US-127 note has it. `cases/mattos-v-agarano.md` needs the notice deadline only.
-- **`terms-and-concepts-content/collateral-estoppel.md`:** a suppression ruling often does not bind the officers or the city, because they usually were not parties to the criminal case. The US-130 note has the rule.
-- **`terms-and-concepts-content/ratification.md`:** failing to discipline one incident is usually not enough by itself. The policymaker must know the basis for the act and approve it.
-- **`process/filing.md`, `terms-and-concepts-content/in-forma-pauperis.md`, `articles/in-forma-pauperis-the-ifp-trap-in-a-section-1983-case.md` and `articles/you-will-probably-lose-you-might-sue-anyway-heres-why-that-still-matters.md`:** say that a losing plaintiff can be ordered to pay the defendants' court costs, even with a fee waiver.
-- **`terms-and-concepts-content/plra.md`, `terms-and-concepts-content/compensatory-damages.md` and `articles/damages-and-how-to-document-them-in-a-section-1983-case.md`:** add the sexual act exception. Add it to `cases/siglar-v-hightower.md` and `cases/northington-v-jackson.md` too, outside the holding, and check whether Congress added it after each decision.
-- **`articles/how-to-stress-test-your-case-before-filing.md`:** it suggests saving a city claim for an amended complaint after discovery. Add the limits in the US-043 note.
-- **`terms-and-concepts-content/proving-damages.md`:** an expert can agree to be paid later, but the fee is owed whatever the result.
-- **`terms-and-concepts-content/eighth-amendment.md`:** the standard for convicted prisoners is harder for the plaintiff to meet than the Fourth Amendment standard, not more protective.
-- **`terms-and-concepts-content/right-to-record-police.md`:** check the claim that the Ninth Circuit decisions are unpublished against _Fordyce v. City of Seattle_ and _Askins v. DHS_.
-
-**Dealing with the court and the defense**
-
-- **`terms-and-concepts-content/rule-11.md`:** the rule requires serving a motion, not a "safe-harbor letter." The US-084 note has the Seventh Circuit exception.
-- **`terms-and-concepts-content/pacer.md`:** a pro se filer often has to ask for e-filing access.
-- **`terms-and-concepts-content/settlement.md` and `process/pretrial.md`:** a spoken settlement can bind, so the reader agrees to nothing before reading the written terms.
-- **`process/organizing-your-war-room.md`:** a no-admission clause is standard, so refusing one can end the talks. Check the _Colten v. Kentucky_ citation, because that case upheld a disorderly conduct conviction.
-- **`articles/sample-response-to-a-motion-to-dismiss-in-a-section-1983-case.md` with its downloads:** the downloads page says the sample cites the complaint by paragraph and asks for leave to amend. It does neither. Add the paragraph cites, the request in the alternative with what the amendment would add, a signature block and a certificate of service. Do this after the sample complaint is rebuilt, so the paragraph numbers match. Then run `scripts/build-downloads.py`.
+No entries are open.
 
 ## Deciding Whether to Sue
 

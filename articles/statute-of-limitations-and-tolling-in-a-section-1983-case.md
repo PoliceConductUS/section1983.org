@@ -61,7 +61,7 @@ For many police-misconduct claims, that means the day of the event because you w
 
 Examples:
 
-- a [false arrest](/terms-and-concepts/false-arrest) claim usually points to the arrest date
+- a [false arrest](/terms-and-concepts/false-arrest) claim starts when you are released or first held under legal process, such as a first court appearance, whichever comes first. Count from the arrest date to be safe
 - an [excessive force](/terms-and-concepts/excessive-force) claim usually points to the force date
 - an unlawful search claim usually points to the search date
 

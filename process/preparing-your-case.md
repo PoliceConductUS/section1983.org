@@ -27,6 +27,7 @@ This stage has two parts:
 
 By the time you finish this preparation stage, you should have:
 
+- [ ] The full name of every officer who took part
 - [ ] Body camera footage (or a documented refusal to provide it)
 - [ ] Incident reports, arrest reports, use-of-force reports
 - [ ] Dispatch audio and CAD records
@@ -60,11 +61,13 @@ Use this time. Every fact you nail down now is a fact the defense can't muddy la
 
 ## The [statute of limitations](/terms-and-concepts/statute-of-limitations) clock
 
-While you prepare, the clock is running. § 1983 borrows the state's personal injury statute of limitations — typically 2–3 years from the date of the incident. In Texas, it's 2 years. In New York, it's 3.
+While you prepare, the clock is running. § 1983 borrows the state's personal injury statute of limitations — typically 2–3 years. In Texas, it's 2 years. In New York, it's 3. Most claims count from the incident. A false arrest claim starts at your release or first court appearance, whichever comes first, but count from the arrest to be safe.
 
 Don't let preparation become procrastination. If you're within 8 months of the deadline, consider filing first and preparing in parallel. A thin complaint that preserves your claims is better than a perfect complaint filed one day late.
 
-If you're within 90 days, stop preparing and [file now](/process/filing). You can [amend your complaint](/terms-and-concepts/amended-complaint) later with the additional facts.
+**Put the officers' names first on your list.** In most circuits, including the Fifth, a "John Doe" usually cannot be replaced with a real name after the deadline. Send the requests that identify the officers in your first week. Read [how to find the names](/articles/how-to-name-defendants-in-a-section-1983-lawsuit#avoid-john-doe-defendants).
+
+If you're within 90 days, stop preparing and [file now](/process/filing). You can [amend your complaint](/terms-and-concepts/amended-complaint) later with more facts about the defendants you named. Adding an officer's name after the deadline usually fails, so name everyone you can identify now.
 
 ## Cost
 

@@ -15,7 +15,7 @@ tags:
 
 ## What It Is
 
-Ratification is one path to [municipal liability](/terms-and-concepts/municipal-liability) under [Monell](/terms-and-concepts/monell-liability). It applies when a city's [final policymaker](/terms-and-concepts/final-policymaker) reviews an employee's unconstitutional conduct and **approves it** — either explicitly or by choosing not to act when action was clearly required.
+Ratification is one path to [municipal liability](/terms-and-concepts/municipal-liability) under [Monell](/terms-and-concepts/monell-liability). It applies when a city's [final policymaker](/terms-and-concepts/final-policymaker) reviews an employee's unconstitutional conduct and **approves it** — and approves the reason for it. Courts read this path narrowly.
 
 The key case is [City of St. Louis v. Praprotnik, 485 U.S. 112 (1988)](/cases/city-of-st-louis-v-praprotnik).
 
@@ -25,7 +25,7 @@ To prove ratification, you must show:
 
 1. **An employee committed a constitutional violation** — for example, an officer used excessive force.
 2. **A final policymaker learned about the specific conduct** — the policymaker must have known what actually happened, not just a sanitized version.
-3. **The policymaker approved or endorsed the conduct** — through an explicit decision, a failure to discipline, or a public statement defending the action.
+3. **The policymaker approved the conduct and the basis for it** — through a decision or statement that adopts what the officer did and why. Failing to discipline an officer for one incident is usually not enough by itself.
 
 ## What Counts as Ratification?
 
@@ -36,7 +36,8 @@ To prove ratification, you must show:
 ## What Does NOT Count
 
 - A low-level supervisor approving the conduct — the person must be a **final policymaker** as defined by state or local law
-- Mere failure to discipline without actual knowledge of the constitutional violation
+- A failure to discipline one officer for one incident, standing alone
+- A statement defending an officer by someone who did not know what really happened
 - A policymaker disagreeing with the conduct but lacking authority to change it
 
 ## Key Cases

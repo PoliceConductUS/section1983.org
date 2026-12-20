@@ -37,7 +37,7 @@ The "who has it" and "what form" columns are expectations, not facts. Do not tel
 
 ### Initial disclosures (Rule 26(a))
 
-Within 14 days of the scheduling conference (unless the court orders otherwise), both sides must automatically disclose:
+Within 14 days after the [Rule 26(f) conference](/terms-and-concepts/rule-26-conference), unless the court orders or the parties agree to another time, both sides must automatically disclose:
 
 - Names and contact information for people likely to have relevant information
 - Copies or descriptions of relevant documents in their possession
@@ -160,9 +160,9 @@ Stay organized. Track every request, every response, every deadline. Use a sprea
 
 ## Timeline
 
-- **Initial disclosures**: 14 days after scheduling conference
+- **Initial disclosures**: 14 days after the Rule 26(f) conference
 - **Discovery period**: set by scheduling order (typically 6-12 months)
-- **Interrogatory/RFP responses**: 30 days after service
+- **Interrogatory/RFP responses**: 30 days after service. Document requests you deliver before the Rule 26(f) conference are due 30 days after that conference.
 - **Deposition notice**: reasonable notice required (typically 14+ days)
 - **Discovery motions**: must be filed before discovery cutoff
 

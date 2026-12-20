@@ -31,7 +31,9 @@ The full list, with the statute for each state and notes on recent changes, is o
 
 The limitations period begins to run when you have a **"complete and present cause of action,"** meaning you can file suit and obtain relief. [Wallace v. Kato, 549 U.S. 384 (2007)](/cases/wallace-v-kato). Courts often put it this way: the clock starts when you know, or have reason to know, of the injury.
 
-For most police misconduct cases, this is the date of the incident — the arrest, the use of force, the search. You knew about it because it happened to you.
+For most police misconduct cases, this is the date of the incident, such as the use of force or the search. You knew about it because it happened to you.
+
+A [false arrest](/terms-and-concepts/false-arrest) claim starts its clock when you are released or first held under legal process, such as an arraignment, whichever comes first. File within the time counted from the arrest itself, because that is the earliest date the defense can argue.
 
 But some claims have delayed accrual:
 
@@ -50,7 +52,9 @@ Some circumstances pause the clock:
 
 Most pro se litigants don't know about the statute of limitations until it's too late. By the time you finish the criminal case, recover from the incident, and figure out you can sue, the deadline may have passed.
 
-If your incident was recent: **file sooner, not later**. You can always amend the complaint. You can't un-miss a deadline.
+If your incident was recent: **file sooner, not later**. You may be able to add facts later by [amending the complaint](/terms-and-concepts/amended-complaint). You can't un-miss a deadline.
+
+Name every officer in that first filing. In most circuits, including the Fifth, replacing a "John Doe" with a real name after the deadline usually fails. Read [how to find the names first](/articles/how-to-name-defendants-in-a-section-1983-lawsuit#avoid-john-doe-defendants).
 
 ## Key Cases
 

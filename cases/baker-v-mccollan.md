@@ -63,7 +63,7 @@ Justice Stevens, joined by Justices Brennan and Marshall, dissented. He counted 
 
 **The length of the detention and what officers knew matter.** The holding covers three days over a holiday weekend. If you were held longer, or officers refused to check photos or fingerprints they had on hand, gather the dates, your complaints, and the records showing what they knew. The Court declined to decide whether simple negligence can support a § 1983 claim.
 
-**State tort remedies may be your path.** If your injury is based on a mistake rather than a constitutional violation—such as being detained under the wrong person's warrant—state tort law (false imprisonment, negligence) may be a more appropriate avenue than federal civil rights litigation.
+**State tort remedies may be your path.** If your injury is based on a mistake rather than a constitutional violation—such as being detained under the wrong person's warrant—state tort law (false imprisonment, negligence) may be a more appropriate avenue than federal civil rights litigation. Check the limits first. Many states require written notice to the government within months, long before the deadline to sue, and missing it can end the state claim. In Texas, § 101.106 of the Tort Claims Act usually forces a choice between the city and the officer, and the state claim can fail against both. See [supplemental jurisdiction](/terms-and-concepts/supplemental-jurisdiction#before-you-add-a-state-claim).
 
 ## Key Takeaway
 

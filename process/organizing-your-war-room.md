@@ -255,7 +255,7 @@ This timeline becomes the backbone of your complaint, your summary judgment brie
 ### 1. Plaintiff raised his voice during the encounter
 - **BWC timestamp**: 02:45-03:00
 - **How defense will use it**: Argue Plaintiff was "disorderly" and provided probable cause
-- **Our response**: Raising one's voice is protected speech. Colten v. Kentucky, 407 U.S. 104 (1972). Volume alone does not constitute disorderly conduct. Officer had no objective basis to believe a crime was occurring.
+- **Our response**: Verbal criticism of an officer is protected speech. [Binding case from your circuit, decided before the arrest.] Raising his voice, without more, does not meet the elements of [state disorderly conduct statute]. Officer had no objective basis to believe a crime was occurring.
 - **Residual risk**: Medium — jury may sympathize with officer regardless of law
 
 ### 2. Plaintiff has a prior arrest (2019, dismissed)
@@ -284,7 +284,8 @@ Before any [settlement](/terms-and-concepts/settlement) discussion, write down:
 - Your minimum acceptable amount
 - What non-monetary terms matter to you (policy changes, admissions, apology)
 - What you're willing to give up (confidentiality, future claims)
-- What you refuse to accept (gag orders, no-admission clauses)
+- What you refuse to accept (such as a gag order)
+- What you expect to see in every offer (a no-admission clause is standard, and refusing one can end the talks)
 - Your realistic assessment of trial value vs. settlement value
 
 You don't have to decide everything now. But when a settlement offer comes — and it often comes suddenly, under time pressure — having thought through your parameters in advance prevents panic decisions.

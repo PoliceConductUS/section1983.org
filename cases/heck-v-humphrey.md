@@ -57,7 +57,7 @@ For civil rights plaintiffs, _Heck_ means you can't use a § 1983 damages suit a
 
 This has practical consequences that can be devastating:
 
-- **Statute of limitations.** A claim that _Heck_ bars doesn't accrue until the conviction is invalidated, so years can pass before you can file. Other claims keep their own deadlines. Under [_Wallace v. Kato_](/cases/wallace-v-kato), the clock on a false arrest claim starts once you are held under legal process, such as an arraignment, even if the charges are still pending.
+- **Statute of limitations.** A claim that _Heck_ bars doesn't accrue until the conviction is invalidated, so years can pass before you can file. Other claims keep their own deadlines. Under [_Wallace v. Kato_](/cases/wallace-v-kato), the clock on a false arrest claim starts when you are released or first held under legal process, such as an arraignment, whichever comes first. It runs even if the charges are still pending. Count from the arrest to be safe.
 - **Claims that die with the conviction.** If the conviction is never overturned — because you plead guilty, serve your time, and never appeal — some § 1983 claims may be permanently barred.
 - **Excessive force claims usually survive.** Lower courts applying _Heck_ usually let these claims go forward because most excessive force claims during arrest don't imply the conviction is invalid. A conviction for resisting arrest or assaulting the officer is the common trouble spot. You can sue the officer for breaking your arm during the arrest even if you were validly convicted of the underlying offense.
 

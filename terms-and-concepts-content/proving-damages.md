@@ -115,7 +115,7 @@ For larger damages claims, consider whether you need an [expert witness](/terms-
 - **Vocational expert** — to calculate lost future earnings if your ability to work was affected
 - **Mental health expert** — to diagnose PTSD or other conditions and connect them to the incident
 
-Experts cost money, which is a real barrier for pro se plaintiffs. But if your damages are significant, the investment can dramatically increase your recovery. Some experts will work on a deferred-fee basis if they believe in the case.
+Experts cost money, which is a real barrier for pro se plaintiffs. But if your damages are significant, the investment can dramatically increase your recovery. Some experts will agree to be paid later, but you owe the fee whatever the result. An expert's pay cannot depend on whether you win.
 
 ## The Bottom Line
 

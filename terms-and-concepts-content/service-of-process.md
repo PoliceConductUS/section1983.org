@@ -17,13 +17,14 @@ Service of process is the formal delivery of the complaint and summons to the de
 
 ### Individual Officers
 
-- **Personal service** — Hand-deliver to the officer (or leave with someone of suitable age at their residence plus mail)
+- **Personal service** — Hand-deliver to the officer, or leave copies at the officer's home with someone of suitable age who lives there. The federal rule has no mailing step. If you use a state method instead, follow every step it requires, including any mailing.
 - **Waiver of service (Rule 4(d))** — Mail the complaint with a request to waive formal service. If the defendant waives, they get 60 days to respond instead of 21. If they refuse to waive without good cause, they pay the service costs.
 
 ### Municipalities
 
-- **Serve the city clerk, mayor, or chief executive** — Or as otherwise required by state law (Rule 4(j)(2))
-- **Follow state law** — Check your state's rules for serving municipal entities
+- **Serve the chief executive officer** — Usually the mayor or city manager, depending on how the city is organized (Rule 4(j)(2)(A))
+- **Or use your state's method** — A clerk, secretary, or city attorney counts only if state law says so (Rule 4(j)(2)(B))
+- **Plan on formal service** — The Rule 4(d) duty to waive service does not cover a city
 
 ### If You're IFP
 

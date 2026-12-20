@@ -67,7 +67,7 @@ The omitted blood and hair results did not count. The August opinion held that t
 
 The court also rejected Johnson's reliance on the **independent intermediary doctrine**. Under that doctrine, if all facts are placed before an independent intermediary like a grand jury, the intermediary's decision breaks the causal chain. But here, the record did not show that the material omitted information was ever presented to either the grand jury or the state trial judge. The doctrine did not apply.
 
-On statute of limitations, the court found that Junior's claim accrued when he was acquitted (like malicious prosecution), not when he was arrested (like false imprisonment), so his suit was timely filed.
+On statute of limitations, the court found that Junior's claim was like malicious prosecution, so it accrued when he was acquitted and his suit was timely. A false imprisonment claim starts its clock earlier, when the person is released or first held under legal process. See [_Wallace v. Kato_](/cases/wallace-v-kato).
 
 ## Why This Case Matters for Your § 1983 Case
 

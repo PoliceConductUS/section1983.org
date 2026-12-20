@@ -38,7 +38,7 @@ Sanctions can include a warning, an order to pay the other side's fees, or dismi
 
 Defendants sometimes threaten Rule 11 to intimidate a pro se plaintiff. A complaint that pleads facts you personally observed, attributes record facts to their source, labels inferences as inferences, and identifies information-and-belief allegations properly is not a Rule 11 problem. Read the [complaint-writing guide](/articles/how-to-write-a-section-1983-complaint) for how to keep those four kinds of sentences separate.
 
-The rule also cuts the other way. If the defense files a motion built on a mischaracterization of the record, the safe-harbor letter is available to you.
+The rule also cuts the other way. If the defense files a motion built on a false account of the record, you can serve your own Rule 11 motion. Serving the motion itself starts the 21 days. A warning letter usually does not, although the Seventh Circuit has sometimes accepted one. Use this rarely. Pointing out the error in your response is usually the stronger move.
 
 ## Key Authority
 

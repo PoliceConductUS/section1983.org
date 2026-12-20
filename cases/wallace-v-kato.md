@@ -4,7 +4,7 @@ citation: "549 U.S. 384 (2007)"
 court: "U.S. Supreme Court"
 dateDecided: 2007-02-21
 docketNumber: "05-1240"
-holding: "A Section 1983 false-arrest or false-imprisonment claim accrues when the plaintiff is detained pursuant to legal process, such as arraignment, not when the criminal charges are later dismissed, and Heck v. Humphrey does not delay accrual based on a conviction that has not yet occurred."
+holding: "A Section 1983 false-arrest or false-imprisonment claim accrues when the detention without legal process ends, because the plaintiff is released or is held under legal process such as arraignment. A later dismissal of the charges does not delay accrual, and Heck v. Humphrey does not delay accrual based on a conviction that has not yet occurred."
 officers:
   - name: "Detective Kato"
 tags:
@@ -35,7 +35,7 @@ The Supreme Court affirmed. Justice Scalia wrote for the Court.
 
 **Accrual is a question of federal law.** Although § 1983 borrows the state's personal-injury limitations period, when the claim accrues is decided by federal common law. Under the standard rule, a claim accrues when the plaintiff has a complete and present cause of action.
 
-**A false-arrest claim accrues when legal process begins.** The Court looked to the common-law tort of false imprisonment. That tort ends when the victim is held pursuant to legal process, for example when he is bound over by a magistrate or arraigned. Quoting a treatise, the Court said that "[l]imitations begin to run against an action for false imprisonment when the alleged false imprisonment ends." After that point, any continued detention is a different claim, malicious prosecution, with different elements. So the clock on Wallace's false-arrest claim was triggered when he appeared before a magistrate and was bound over for trial. Illinois law paused it until he became an adult. Even with that pause, more than two years passed before he sued.
+**A false-arrest claim accrues when the detention without legal process ends.** The Court looked to the common-law tort of false imprisonment. That tort ends when the victim is released, or when he is held pursuant to legal process, for example when he is bound over by a magistrate or arraigned. Quoting a treatise, the Court said that "[l]imitations begin to run against an action for false imprisonment when the alleged false imprisonment ends." After that point, any continued detention is a different claim, malicious prosecution, with different elements. So the clock on Wallace's false-arrest claim was triggered when he appeared before a magistrate and was bound over for trial. Illinois law paused it until he became an adult. Even with that pause, more than two years passed before he sued.
 
 **_Heck_ does not delay accrual for a future conviction.** Wallace argued that under [_Heck v. Humphrey_](/cases/heck-v-humphrey), his claim could not accrue while a conviction stood that his suit would impugn. The Court rejected that argument as applied to a conviction that did not yet exist at the time of accrual. _Heck_ bars claims that would impugn an existing conviction. It does not create a rule that a claim is deferred until some anticipated future conviction is set aside.
 
@@ -45,9 +45,9 @@ The Supreme Court affirmed. Justice Scalia wrote for the Court.
 
 ## What It Means in Practice
 
-_Wallace_ sets the trap that catches many pro se plaintiffs. People assume the clock on a false-arrest claim starts when the charges are dismissed. It does not. After a warrantless arrest, it usually starts at the first court appearance, often within a day or two of the arrest itself.
+_Wallace_ sets the trap that catches many pro se plaintiffs. People assume the clock on a false-arrest claim starts when the charges are dismissed. It starts much earlier. After a warrantless arrest, it usually starts at your release or your first court appearance, whichever comes first. That is often within a day or two of the arrest itself.
 
-In a two-year state like Texas, that means a false-arrest suit must be filed within two years of arraignment, even if the criminal case is still pending. Waiting for the criminal case to end is a common way to lose this claim.
+In a two-year state like Texas, file a false-arrest suit within two years of the arrest, even if the criminal case is still pending. The arrest is the earliest date the defense can argue, so counting from it keeps you safe. Waiting for the criminal case to end is a common way to lose this claim.
 
 ## How You Can Use It
 
@@ -57,7 +57,7 @@ In a two-year state like Texas, that means a false-arrest suit must be filed wit
 
 ## How It Can Be Used Against You
 
-- **The two-year trap.** If your first court appearance was more than two years before you filed, expect a limitations defense on the false-arrest count and expect it to succeed unless tolling applies.
+- **The two-year trap.** If your release or first court appearance, whichever came first, was more than two years before you filed, expect a limitations defense on the false-arrest count and expect it to succeed unless tolling applies.
 - **Recharacterization.** Defendants may argue that your "malicious prosecution" claim is really a false-arrest claim in disguise, and therefore time-barred. Plead the post-arraignment detention and prosecution facts separately so the distinction holds.
 
-**How to counter**: Calculate the deadline from the arraignment date, not the dismissal date. Read [Statute of Limitations and Tolling in a Section 1983 Case](/articles/statute-of-limitations-and-tolling-in-a-section-1983-case). If you are already past two years, look hard at state tolling rules before you give up, and make sure any malicious-prosecution or fabricated-evidence theory is pleaded as its own count with its own, later accrual date.
+**How to counter**: Calculate the deadline from the arrest date. Read [Statute of Limitations and Tolling in a Section 1983 Case](/articles/statute-of-limitations-and-tolling-in-a-section-1983-case). If you are already past two years, look hard at state tolling rules before you give up, and make sure any malicious-prosecution or fabricated-evidence theory is pleaded as its own count with its own, later accrual date.

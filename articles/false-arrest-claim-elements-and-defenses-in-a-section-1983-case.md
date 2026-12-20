@@ -155,7 +155,7 @@ Most bad pleadings fail in predictable ways:
 Two more habits that are not on the list but sink cases anyway:
 
 - ignoring the possibility of [Heck](/terms-and-concepts/heck-doctrine)
-- assuming the clock started when the charges were dropped. A false-arrest claim accrues at your first court appearance under [_Wallace v. Kato_](/cases/wallace-v-kato), not at dismissal.
+- assuming the clock started when the charges were dropped. A false-arrest claim accrues at your release or your first court appearance, whichever comes first, under [_Wallace v. Kato_](/cases/wallace-v-kato). Count from the arrest to be safe.
 
 ## What dismissal of the charges does not prove
 

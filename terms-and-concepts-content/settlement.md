@@ -56,7 +56,7 @@ Check whether the settlement is paid by the officer or the city. In almost all c
 - **Don't settle too early** — Before discovery, you don't know the full extent of the evidence. The defendant does.
 - **Know your bottom line** — What's the minimum you'll accept? Factor in the emotional cost of continued litigation.
 - **Consider non-monetary terms** — Policy changes, training requirements, officer discipline, public acknowledgment of wrongdoing
-- **Get it in writing** — Every term, every detail. Oral agreements are worthless.
+- **Say yes only to written terms** — A spoken settlement can bind you. Until you have read every term in writing, say: "I will not agree to anything until I have read the full written agreement."
 - **Have someone review it** — Even if you're pro se, consider having an attorney review the settlement agreement before you sign.
 
 ## Key Cases

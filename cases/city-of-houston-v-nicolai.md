@@ -45,7 +45,7 @@ Although this is a state tort case, it has relevance for civil rights plaintiffs
 
 - **Each element of official immunity must be established.** The City must prove the officer was performing a discretionary duty, acted within the scope of authority, and acted in good faith. Here, the City failed at the first element — the court held the officer's ordinary driving was ministerial, not discretionary.
 
-- **Alternative theories of liability exist.** When § 1983 claims face obstacles, state tort claims under statutes like the TTCA may provide an alternative path to relief, particularly for negligence claims that may not rise to the level of a constitutional violation.
+- **Alternative theories of liability exist.** When § 1983 claims face obstacles, state tort claims under statutes like the TTCA may provide an alternative path to relief, particularly for negligent driving. A Texas state claim has its own limits. You must give the government written notice within months, and § 101.106 of the Tort Claims Act usually forces a choice between the city and the officer. A claim for an intentional act, such as assault or false arrest, often fails against both. See [supplemental jurisdiction](/terms-and-concepts/supplemental-jurisdiction#before-you-add-a-state-claim).
 
 - **The seat belt and the driving were the focus.** The court looked at the conduct that allegedly caused the death, rather than the earlier decision about where to take Caroline. It decided immunity only. Whether Gonzales was negligent remained to be proved.
 

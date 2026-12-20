@@ -36,6 +36,8 @@ PACER charges **$0.10 per page** to view or download documents. That adds up fas
 3. Follow the steps — you'll need basic identification information
 4. Once registered, you can search any federal court in the country
 
+A PACER account lets you read documents. Filing electronically is a separate step. Many courts require a pro se party to ask the judge for permission first, and some require paper filing. Check your court's local rules or call the clerk.
+
 ## Free Alternatives
 
 You don't always need to pay PACER prices:
@@ -68,7 +70,7 @@ Other cases' filings can show you what kind of expert testimony courts accepted,
 
 ## PACER vs. CM/ECF
 
-You'll see both terms. **PACER** is for _reading_ — it's the public access portal. **CM/ECF** (Case Management/Electronic Case Filing) is for _filing_ — it's how attorneys and pro se litigants submit documents to the court electronically. When you file your case, you'll likely get a CM/ECF account for your specific court. PACER lets you search across all federal courts nationwide.
+You'll see both terms. **PACER** is for _reading_ — it's the public access portal. **CM/ECF** (Case Management/Electronic Case Filing) is for _filing_ — it's how documents reach the court electronically. Lawyers use it routinely. As a pro se filer, you often need the court's permission before you can. PACER lets you search across all federal courts nationwide.
 
 ## Pro Tip: RECAP Everything
 

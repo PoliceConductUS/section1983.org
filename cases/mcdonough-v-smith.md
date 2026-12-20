@@ -34,13 +34,13 @@ The Court looked to the common-law tort most closely analogous to the claim. For
 
 The Court gave two further reasons. First, the rule of [_Heck v. Humphrey_](/cases/heck-v-humphrey) counsels against allowing a civil claim that would impugn a pending criminal prosecution to proceed while the prosecution is ongoing. Requiring McDonough to sue before acquittal would have forced him to attack the validity of his own prosecution in a civil court while defending it in a criminal court. Second, forcing criminal defendants to file civil suits mid-prosecution would risk parallel litigation, conflicting judgments, and pressure on defendants to forgo civil claims to avoid harming their criminal defense.
 
-The Court distinguished [_Wallace v. Kato_](/cases/wallace-v-kato). A false-arrest claim accrues when legal process begins because the tort of false imprisonment ends there and does not depend on how the prosecution turns out. A fabricated-evidence claim, by contrast, is about the prosecution itself.
+The Court distinguished [_Wallace v. Kato_](/cases/wallace-v-kato). A false-arrest claim accrues when the person is released or legal process begins, because the tort of false imprisonment ends there and does not depend on how the prosecution turns out. A fabricated-evidence claim, by contrast, is about the prosecution itself.
 
 ## What It Means in Practice
 
 _McDonough_ gives you a later clock for one specific claim: that officers or prosecutors fabricated evidence and used it against you in a criminal case. That clock does not start until the case ends in your favor.
 
-It does not change the clock for false arrest. If an officer arrested you without probable cause and also wrote a false report, you may have two claims with two different accrual dates. The false-arrest claim accrues at arraignment under _Wallace_. The fabricated-evidence claim accrues at favorable termination under _McDonough_.
+It does not change the clock for false arrest. If an officer arrested you without probable cause and also wrote a false report, you may have two claims with two different accrual dates. The false-arrest claim accrues at your release or arraignment, whichever comes first, under _Wallace_. Count from the arrest to be safe. The fabricated-evidence claim accrues at favorable termination under _McDonough_.
 
 ## How You Can Use It
 

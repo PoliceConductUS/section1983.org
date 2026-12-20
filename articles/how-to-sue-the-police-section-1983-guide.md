@@ -81,7 +81,7 @@ Cities cannot claim qualified immunity, under [_Owen v. City of Independence_](/
 
 Section 1983 borrows the state's personal-injury limitations period. It is two years in Texas and most states, one year in a few, and up to six in others. Look yours up on the [statute of limitations by state](/statute-of-limitations/) table.
 
-The clock starts under federal law, and not where people expect. A false-arrest claim accrues at your first court appearance, not when the charges are dropped, under [_Wallace v. Kato_](/cases/wallace-v-kato). Wait for the criminal case to end and you can lose the claim. If your criminal case is still pending when the deadline approaches, file the civil case and ask the court to stay it.
+The clock starts under federal law, and not where people expect. A false-arrest claim accrues when you are released or first held under legal process, such as a first court appearance, whichever comes first. [_Wallace v. Kato_](/cases/wallace-v-kato). Count from the arrest itself, the earliest date the defense can argue. Wait for the criminal case to end and you can lose the claim. If your criminal case is still pending when the deadline approaches, file the civil case and ask the court to stay it.
 
 If you were convicted and your civil claim would undermine the conviction, [_Heck v. Humphrey_](/cases/heck-v-humphrey) bars it until the conviction is set aside. Read [Heck: When a Section 1983 Claim Is Barred](/articles/heck-when-a-section-1983-claim-is-barred).
 
@@ -153,7 +153,7 @@ If you can find a lawyer, do. The National Police Accountability Project keeps a
 
 ## Where to start
 
-1. Write down the date of the incident and the date of your first court appearance. Look up your state on the [statute of limitations table](/statute-of-limitations/).
+1. Write down the date of the incident, the date you were released, and the date of your first court appearance. Count from the earliest. Look up your state on the [statute of limitations table](/statute-of-limitations/).
 2. Send preservation letters and records requests this week. [Preparing Your Case](/process/preparing-your-case).
 3. Set up your [war room](/process/organizing-your-war-room).
 4. Read the article for your main claim, then the [complaint guide](/articles/how-to-write-a-section-1983-complaint).
@@ -171,7 +171,7 @@ If you can find a lawyer, do. The National Police Accountability Project keeps a
 2. You were arrested 20 months ago, held for two days, and the charges were dropped last month. You live in Texas. How long do you have to sue for false arrest?
    <details>
      <summary>Show answer</summary>
-     About four months. The false-arrest claim accrued at your first court appearance roughly 20 months ago, and Texas gives two years. The dismissal date starts the clock only for a malicious-prosecution or fabricated-evidence claim, which you should plead separately.
+     Under four months. The false-arrest claim accrued about 20 months ago, when you were released or first appeared in court, whichever came first. Texas gives two years. Count from the arrest and file well before that date. The dismissal date starts the clock only for a malicious-prosecution or fabricated-evidence claim, which you should plead separately.
    </details>
 
 3. The officer who hit you has a history of complaints. Does that make the city liable?

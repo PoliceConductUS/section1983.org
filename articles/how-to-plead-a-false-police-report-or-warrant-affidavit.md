@@ -79,7 +79,7 @@ The corrected-affidavit test is the materiality step. State what the affidavit s
 
 A false report or affidavit usually supports two different claims with two different accrual dates.
 
-**False arrest** covers the seizure without probable cause. It accrues when you are first held under legal process, usually at your first court appearance, under [_Wallace v. Kato_](/cases/wallace-v-kato). In a two-year state, that clock runs out fast.
+**False arrest** covers the seizure without probable cause. It accrues when you are released or first held under legal process, such as a first court appearance, whichever comes first. [_Wallace v. Kato_](/cases/wallace-v-kato). Count from the arrest to be safe. In a two-year state, that clock runs out fast.
 
 **Fabricated evidence** is a due-process claim that the false statement was used against you in the criminal proceeding. Under [_McDonough v. Smith_](/cases/mcdonough-v-smith), it does not accrue until the criminal case ends in your favor. A related Fourth Amendment malicious-prosecution claim also requires favorable termination, and under [_Thompson v. Clark_](/cases/thompson-v-clark), any termination without a conviction counts.
 
@@ -109,5 +109,5 @@ Plead them as separate counts. If the false-arrest count is time-barred, the fab
 3. You were arrested on a false report 26 months ago, and the charges were dismissed 4 months ago. Which claim is timely?
    <details>
      <summary>Show answer</summary>
-     In a two-year state, the false-arrest claim accrued at your first court appearance about 26 months ago and is likely time-barred absent tolling. The fabricated-evidence due-process claim and the Fourth Amendment malicious-prosecution claim accrued at the dismissal 4 months ago and are timely. Plead those as separate counts.
+     In a two-year state, the false-arrest claim accrued about 26 months ago, at your release or first court appearance, and is likely time-barred absent tolling. The fabricated-evidence due-process claim and the Fourth Amendment malicious-prosecution claim accrued at the dismissal 4 months ago and are timely. Plead those as separate counts.
    </details>

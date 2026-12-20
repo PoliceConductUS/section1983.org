@@ -45,7 +45,8 @@ I. WHAT THE AMENDMENT DOES
    arrest, drawn from the body-camera recordings produced on [date]. Ex. A
    ¶¶ [__]–[__]. Second, it identifies Officer [Name], previously sued as
    "Officer John Doe," based on the incident report produced on [date]. Ex. A
-   ¶ [__]. Third, it removes Count [__], which Plaintiff no longer pursues.
+   ¶ [__]. [If the deadline to sue has passed, add a section on relation
+   back. In most circuits this change usually fails.] Third, it removes Count [__], which Plaintiff no longer pursues.
 
 2. A redline comparing the proposed pleading to the original Complaint is
    attached as Exhibit B. [Omit if not required by local rule.]
@@ -142,7 +143,7 @@ Dated: ________________               ______________________________
 
 ## How to adapt it
 
-**If you are adding an officer after the limitations period.** Add a section on relation back under Rule 15(c). State the facts showing the officer had notice of the suit within the Rule 4(m) period and knew or should have known the suit was meant for them, citing [_Krupski v. Costa Crociere_](/cases/krupski-v-costa-crociere). If the officer was a Doe placeholder, also address Rule 15(c)(1)(A) and any state tolling rule. See [relation back](/terms-and-concepts/relation-back).
+**If you are adding an officer after the limitations period.** Expect a fight. In most circuits, including the Fifth, replacing a "John Doe" after the deadline usually fails, because not knowing a name is not a "mistake" under Rule 15(c). Add a section on relation back under Rule 15(c). State the facts showing the officer had notice of the suit within the Rule 4(m) period and knew or should have known the suit was meant for them, citing [_Krupski v. Costa Crociere_](/cases/krupski-v-costa-crociere). If the officer was a Doe placeholder, also address Rule 15(c)(1)(A) and any state tolling rule. See [relation back](/terms-and-concepts/relation-back).
 
 **If the court or the R&R identified a defect.** Quote the defect the court identified and point to the exact paragraphs in Exhibit A that cure it. This is the single most persuasive paragraph you can write in a motion for leave.
 

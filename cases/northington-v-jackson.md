@@ -66,7 +66,7 @@ The Tenth Circuit reversed in part and affirmed in part.
 
 - **Hold the court to your allegations.** If a judge rejects your complaint because the officers tell a different story, cite _Northington_. Credibility fights belong at summary judgment or trial.
 - **Ask for notice and time.** If the judge looks at evidence outside your complaint, the motion should be treated as one for [summary judgment](/terms-and-concepts/summary-judgment). You are entitled to notice and a chance to submit your own evidence. See [Rule 12(d) conversion](/terms-and-concepts/rule-12d-conversion).
-- **Serious physical injury is not required.** A credible death threat with a weapon can support an Eighth Amendment claim by a prisoner. The court separated that from idle verbal threats and harassment, which are not enough. A later statute, the [PLRA](/terms-and-concepts/plra), limits damages for mental or emotional injury when a prisoner has no physical injury.
+- **Serious physical injury is not required.** A credible death threat with a weapon can support an Eighth Amendment claim by a prisoner. The court separated that from idle verbal threats and harassment, which are not enough. A later statute, the [PLRA](/terms-and-concepts/plra), limits claims for mental or emotional injury when a prisoner shows neither a physical injury nor a sexual act.
 - **Pro se complaints get a generous reading, with limits.** The court read Northington's complaint liberally and still dismissed the claims that had no specific facts.
 
 ## How It Can Be Used Against You

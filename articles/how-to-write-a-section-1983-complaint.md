@@ -77,7 +77,7 @@ Tell the court why it can hear the case and why this district is the right place
 
 List each plaintiff and each defendant. For each defendant, include:
 
-- **Full name**: not "the officers." If you do not know the name yet, use "John Doe #1" and describe the person well enough to identify them later.
+- **Full name**: "Officer Jane Martinez," in place of "the officers." Learn every name before you file. A "John Doe" placeholder usually cannot be replaced after the filing deadline passes. Read [how to find the names](/articles/how-to-name-defendants-in-a-section-1983-lawsuit#avoid-john-doe-defendants).
 - **Role**: badge number, rank, department, or assigned unit if you know it.
 - **Capacity**: [individual capacity](/terms-and-concepts/individual-capacity), [official capacity](/terms-and-concepts/official-capacity), or both.
 
@@ -176,13 +176,17 @@ Tell the court what you want:
 
 - Compensatory damages (for injuries, medical bills, lost wages, emotional distress)
 - Punitive damages (available against individual-capacity defendants only; a city cannot be made to pay punitive damages under Section 1983, see [_City of Newport v. Fact Concerts_](/cases/city-of-newport-v-fact-concerts-inc))
-- Declaratory relief (a court declaration that your rights were violated)
-- Injunctive relief (an order requiring the department to change a policy or practice)
-- Attorney's fees and costs (under 42 U.S.C. § 1988 — available even to pro se litigants for costs, though fee awards for pro se work are limited)
+- Declaratory relief (a court declaration about your rights), if your facts show a continuing harm or a real threat that it will happen again
+- Injunctive relief (an order requiring the department to change a policy or practice), if your facts show a real and immediate threat that it will happen to you again
+- Court costs, if you win
+
+Most complaints about one past arrest support money damages only. Leave out the declaration and the order unless you can plead the future harm.
+
+A pro se plaintiff cannot recover attorney's fees for their own time. If a lawyer joins the case later, the lawyer can seek fees under 42 U.S.C. § 1988.
 
 ### Know the accrual date for every count
 
-Different claims from the same arrest start their limitations clocks on different days. A false-arrest claim accrues when you are first held under legal process, usually your first court appearance, not when the charges are dropped. [_Wallace v. Kato_](/cases/wallace-v-kato). A fabricated-evidence due-process claim accrues when the criminal case ends in your favor. [_McDonough v. Smith_](/cases/mcdonough-v-smith). A Fourth Amendment malicious-prosecution claim also requires favorable termination, and any ending without a conviction counts. [_Thompson v. Clark_](/cases/thompson-v-clark). An excessive-force claim accrues on the day of the force.
+Different claims from the same arrest start their limitations clocks on different days. A false-arrest claim accrues when you are released or first held under legal process, such as a first court appearance, whichever comes first. [_Wallace v. Kato_](/cases/wallace-v-kato). File within the period counted from the arrest itself, because that is the earliest date the defense can argue. A fabricated-evidence due-process claim accrues when the criminal case ends in your favor. [_McDonough v. Smith_](/cases/mcdonough-v-smith). A Fourth Amendment malicious-prosecution claim also requires favorable termination, and any ending without a conviction counts. [_Thompson v. Clark_](/cases/thompson-v-clark). An excessive-force claim accrues on the day of the force.
 
 Before you finish the counts, write down the status of every criminal charge that came out of the incident (no charge, pending, dismissed, acquitted, convicted, plea) and the date. Then, for each count, name the accrual event. If a conviction stands and winning the count would necessarily imply it was invalid, [Heck](/terms-and-concepts/heck-doctrine) bars the count until the conviction is set aside. Do the analysis in your notes, and keep any admission of weakness out of the filed complaint.
 

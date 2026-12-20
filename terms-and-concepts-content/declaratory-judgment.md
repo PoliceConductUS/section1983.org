@@ -16,18 +16,20 @@ A declaratory judgment is a court ruling that declares the legal rights and obli
 ## When to Use It
 
 - **Challenge an ongoing policy** — "The city's strip-search policy violates the Fourth Amendment"
-- **Establish your rights** — "The arrest on December 4 violated plaintiff's First Amendment rights"
+- **Settle a live dispute** — "Recording officers from this sidewalk is protected, and the city says it will keep arresting people for it"
 - **Prevent future violations** — Combined with [injunctive relief](/terms-and-concepts/injunctive-relief), a declaratory judgment establishes the legal framework for enforcement
 
 ## Advantages
 
-- **Lower standing threshold than injunctions** — You may not need to show the violation will recur (required for injunctive relief under [Lyons](https://www.courtlistener.com/c/U.S./461/95/))
-- **Establishes the record** — Even if you get no money, a declaratory judgment establishes that the violation occurred — which can support future litigation
+- **Clarity without an order** — The court states what the law requires, and officials are expected to follow it
+- **Establishes the record** — The ruling can support future litigation
 - **Prevailing party status** — A favorable declaratory judgment may make you a prevailing party for [attorney fees](/terms-and-concepts/attorneys-fees) under § 1988
 
 ## Limitations
 
-- Must have an active "case or controversy" — purely past violations with no ongoing effect may be moot
+- **You need a continuing harm or a real threat of future harm.** A declaration that one past arrest was illegal usually fails for lack of standing. The same problem blocks an injunction under [Lyons](https://www.courtlistener.com/c/U.S./461/95/)
+- **Ask for money for a past arrest.** Damages are the remedy for harm that is over, including [nominal damages](/terms-and-concepts/nominal-damages)
+- **Plead the future harm if you have it.** Say what you plan to do again, why the same officers or policy will stop you, and how often it has happened
 - Defendants may argue the issue is academic if the policy has changed
 
 ## Key Cases

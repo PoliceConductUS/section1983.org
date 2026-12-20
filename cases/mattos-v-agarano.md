@@ -64,4 +64,4 @@ _Mattos v. Agarano_ helps you explain why a tasing was excessive in Alaska, Ariz
 
 The date of your tasing matters. The officers here received immunity because the law was unsettled in 2004 and 2006. For a later tasing, you can cite this 2011 decision as notice to officers, but the defense will argue that your facts are different. The court set no flat ban on tasers; it looked at all the circumstances of each case.
 
-Brooks's result also shows why state-law claims matter. Her federal excessive force claim against the officers ended, while her state assault and battery claims survived.
+Brooks's result also shows why state-law claims matter. Her federal excessive force claim against the officers ended, while her state assault and battery claims survived. Many states require written notice to the government within months, long before the deadline to sue, and missing it can end the state claim. See [supplemental jurisdiction](/terms-and-concepts/supplemental-jurisdiction#before-you-add-a-state-claim).

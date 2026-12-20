@@ -139,7 +139,7 @@ A structure that works:
 3. Give each path its own subsection or paragraph group, labeled.
 4. Under each, plead the six steps in order: facts, inference, attribution and notice, injury, moving force.
 5. Close with a causation paragraph tying each path to your injury.
-6. Request compensatory, declaratory, and injunctive relief. Not punitive damages.
+6. Request compensatory damages. Punitive damages are unavailable against a city. Add a declaration or an injunction only if your facts show a real threat that the policy will harm you again.
 
 An example of the register that survives:
 

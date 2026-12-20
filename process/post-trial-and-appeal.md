@@ -74,9 +74,12 @@ The law here is less favorable. Under _Kay v. Ehrler_ (1991), pro se plaintiffs 
 
 However, you may be able to recover:
 
-- **Litigation costs** — filing fees, [deposition](/terms-and-concepts/deposition) costs, copying, postage, travel
-- **Expert witness fees** — if you retained experts
-- **Other expenses** — as allowed by 28 U.S.C. § 1920
+- **Court fees** — the filing fee and other fees of the clerk
+- **Transcripts** — [deposition](/terms-and-concepts/deposition) and hearing transcripts you needed for the case
+- **Copies** — copies of materials you needed for the case
+- **Witness fees** — the attendance fee, mileage, and subsistence that 28 U.S.C. § 1821 sets
+
+28 U.S.C. § 1920 lists the costs a court can award. Postage, your own travel, and the professional fee of an expert you hired are outside that list. Keep every receipt, and use the bill of costs form from your court. Local rules usually set the deadline.
 
 If you hired an attorney for limited-scope work (e.g., trial only), fees for that work may be recoverable.
 
@@ -96,7 +99,9 @@ If you want to appeal the judgment (or any final order), you must file a notice 
 
 The notice of appeal is a simple document — typically one page — filed in the district court. It states that you are appealing [specific orders/judgment] to the [circuit] court of appeals.
 
-**Post-trial motions toll the appeal deadline.** If you file a timely Rule 50(b), Rule 59, or Rule 60(b)(1)-(3) motion, the 30-day appeal clock restarts when the court rules on that motion.
+**Some post-trial motions move the appeal deadline.** If you file a timely Rule 50(b) or Rule 59 motion, the 30-day appeal clock starts when the court rules on the last such motion. A Rule 60 motion has the same effect only if you file it within 28 days after judgment. Fed. R. App. P. 4(a)(4)(A).
+
+A Rule 60(b) motion filed on day 29 can still be a valid motion, but the appeal clock keeps running while it is pending. File the notice of appeal within 30 days of the judgment.
 
 ### The appellate process
 

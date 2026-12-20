@@ -87,6 +87,8 @@ Most people who get their civil rights violated aren't wealthy. That's not a coi
 
 Filing a federal lawsuit costs $405 (or you can apply to proceed [in forma pauperis](/terms-and-concepts/in-forma-pauperis)). PACER charges 10 cents per page to access your own case documents. Printing, copying, and mailing costs add up. If you need an expert witness — and you might — that's thousands of dollars. If you need to travel for depositions or hearings in a distant court, that's on you.
 
+If you lose, the court can order you to pay the defendants' court costs, such as deposition transcripts and copies. That is true even if you were granted a fee waiver. Fed. R. Civ. P. 54(d)(1); 28 U.S.C. § 1915(f).
+
 And you can't find a lawyer because [the math doesn't work for them](/articles/why-no-lawyer-will-take-your-section-1983-case). Your [damages](/terms-and-concepts/compensatory-damages) are too small, the odds are too long, and they can't afford to work for free for three years. So you're doing this pro se, which means you're also the researcher, the writer, the strategist, and the paralegal — while holding down a job and living your life.
 
 The government, meanwhile, has a fully staffed legal department on salary. They don't pay by the hour. They don't run out of money. They don't have to choose between filing a motion and paying rent.

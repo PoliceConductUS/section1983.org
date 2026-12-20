@@ -26,7 +26,7 @@ For example, if an officer uses excessive force during an arrest, your claim typ
 
 Different types of § 1983 claims can have different accrual dates:
 
-- **False arrest**: Accrues when you are detained — or at the latest, when you are bound over by a magistrate or arraigned. [Wallace v. Kato, 549 U.S. 384 (2007)](/cases/wallace-v-kato).
+- **False arrest**: Accrues when you are released or first held under legal process, such as an arraignment, whichever comes first. [Wallace v. Kato, 549 U.S. 384 (2007)](/cases/wallace-v-kato). Count from the arrest date to be safe.
 - **Malicious prosecution**: Accrues when the criminal proceedings end in your favor. [McDonough v. Smith, 588 U.S. 109 (2019)](/cases/mcdonough-v-smith).
 - **Due process (fabricated evidence)**: Also accrues when the criminal case terminates favorably. [McDonough v. Smith](/cases/mcdonough-v-smith).
 - **Continuing violations**: If the unconstitutional conduct is ongoing (like a pattern of harassment), each new act may restart the clock for that particular act.

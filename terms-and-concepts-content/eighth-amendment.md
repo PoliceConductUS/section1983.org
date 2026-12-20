@@ -38,7 +38,7 @@ To establish an Eighth Amendment conditions claim:
 
 ## Excessive Force (Post-Conviction)
 
-For convicted prisoners, the force standard is whether the officer applied force "maliciously and sadistically for the very purpose of causing harm." [Hudson v. McMillian, 503 U.S. 1 (1992)](https://www.courtlistener.com/c/U.S./503/1/). This is more protective than the Fourth Amendment's "objective reasonableness" standard.
+For convicted prisoners, the force standard is whether the officer applied force "maliciously and sadistically for the very purpose of causing harm." [Hudson v. McMillian, 503 U.S. 1 (1992)](https://www.courtlistener.com/c/U.S./503/1/). This is harder for you to meet than the Fourth Amendment's "objective reasonableness" standard, because you must prove what the officer intended.
 
 ## Key Cases
 

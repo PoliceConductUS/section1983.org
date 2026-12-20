@@ -150,7 +150,7 @@ _These stories start with someone who got hurt by the government and doesn't kno
 - **US-126** As someone whose officers covered for each other, I want to know what a conspiracy claim requires, so I can decide whether to plead one.\
   **Complete**: `terms-and-concepts-content/section-1983-conspiracy.md`, `terms-and-concepts-content/section-1985.md`, `terms-and-concepts-content/intracorporate-conspiracy-doctrine.md`.
 - **US-127** As someone who also has claims under state law, I want to know whether I can bring them in the same case, so I don't lose them.\
-  **In progress**: `terms-and-concepts-content/supplemental-jurisdiction.md`, `src/pages/statute-of-limitations/[state].astro`. Gap: one line says a notice-of-claim letter does not stop the § 1983 clock; nothing explains the written notice many states require before you sue the government on a state claim.
+  **In progress**: `terms-and-concepts-content/supplemental-jurisdiction.md`, `src/pages/statute-of-limitations/[state].astro`. Gap: says that many states require written notice within months and explains the Texas rule on whom to sue; does not give the Texas notice statute, deadline or recipient, or show how to find another state's rule.
 
 ## Filing — "How Does This Actually Work?"
 
@@ -278,7 +278,7 @@ _These stories start with someone who got hurt by the government and doesn't kno
 ## After It's Over — "Now What?"
 
 - **US-097** As someone who won my case, I want to understand attorney's fees, cost recovery, and how to file a fee petition, so I recoup what I can.\
-  **In progress**: `process/post-trial-and-appeal.md`, `terms-and-concepts-content/attorneys-fees.md`. Gap: gives the deadline and who can recover; no steps for filing a fee petition or claiming costs.
+  **In progress**: `process/post-trial-and-appeal.md`, `terms-and-concepts-content/attorneys-fees.md`. Gap: gives the deadlines, who can recover and which costs count; no steps for filing a fee petition or claiming costs.
 - **US-098** As someone who lost, I want to understand my appeal options, deadlines (30 days!), and what "preserving issues" means, so I don't lose my right to challenge the ruling.\
   **Complete**: `process/post-trial-and-appeal.md`.
 - **US-099** As someone whose case revealed a pattern of misconduct, I want to know how to share my evidence with the DOJ, advocacy organizations, and journalists, so my case contributes to broader reform.\

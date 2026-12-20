@@ -110,7 +110,7 @@ If you must go this route, the court will want facts. Document, with dates and s
 - every records request, response, and denial
 - whether the new defendant had notice of the suit within 90 days
 
-The better answer is prevention. Use [records requests](/process/foia-and-records-requests) to identify every officer before you file. Read [How to Name Defendants](/articles/how-to-name-defendants-in-a-section-1983-lawsuit).
+The better answer is prevention. Use [records requests](/process/foia-and-records-requests) to identify every officer before you file. Read [how to find the names](/articles/how-to-name-defendants-in-a-section-1983-lawsuit#avoid-john-doe-defendants).
 
 ## After judgment
 

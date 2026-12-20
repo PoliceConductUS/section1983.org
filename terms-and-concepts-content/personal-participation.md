@@ -55,7 +55,8 @@ Avoid grouping defendants together with phrases like "the defendants seized plai
 - **Get badge numbers and names** at the scene if possible
 - **Body camera footage** can identify who did what
 - **Discovery** (especially [depositions](/terms-and-concepts/deposition)) can establish which officers were involved
-- If you don't know which officer committed a specific act, say so and explain why — courts may permit limited discovery to identify the right defendants (Doe defendants)
+- **Find every name before you file.** In most circuits, replacing a "John Doe" after the deadline to sue usually fails. Read [how to find the names](/articles/how-to-name-defendants-in-a-section-1983-lawsuit#avoid-john-doe-defendants).
+- If you know who was there but not which officer did a specific act, name the officers, say what you could and could not see, and explain why. If a name is still missing, ask the court right away for limited discovery to identify the officer
 
 ## Key Cases
 

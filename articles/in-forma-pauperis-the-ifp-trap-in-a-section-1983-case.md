@@ -88,6 +88,12 @@ If your complaint is weak, the court may do the early narrowing or dismissal wor
 
 That is one reason `IFP` fits the broader theme of this site: the system has filters that can kill a case before it becomes a real fight.
 
+## You can still owe costs if you lose
+
+`IFP` waives paying the filing fee up front. If you lose, the court can order you to pay the defendants' court costs, such as deposition transcripts and copies, and `IFP` status does not protect you from that order. Fed. R. Civ. P. 54(d)(1); 28 U.S.C. § 1915(f).
+
+A deposition transcript alone can cost hundreds of dollars or more. Count that risk before you file.
+
 ## The three-strikes problem
 
 If you are a prisoner, there is another serious risk.

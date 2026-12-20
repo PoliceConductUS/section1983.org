@@ -49,7 +49,7 @@ You can recover for emotional distress without physical injury in most circuits 
 - Testimony from family or friends about changes in your behavior
 - Documentation of nightmares, anxiety, avoidance behavior
 
-For prisoners, the [PLRA](/terms-and-concepts/plra) requires a showing of physical injury before recovering for emotional distress, which effectively bars many legitimate claims.
+For prisoners, the [PLRA](/terms-and-concepts/plra) requires a showing of physical injury or a sexual act before recovering for emotional distress, which effectively bars many legitimate claims.
 
 ## Key Cases
 

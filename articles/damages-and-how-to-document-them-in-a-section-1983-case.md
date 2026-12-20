@@ -156,7 +156,7 @@ A stronger statement is:
 
 - `Since the arrest, I wake up three or four nights a week, avoid driving near that intersection, and started counseling on March 2, 2026.`
 
-If you were in custody, remember the [PLRA](/terms-and-concepts/plra) can limit some emotional-distress recovery for prisoner claims without physical injury. If that may apply to you, check it early.
+If you were in custody, remember the [PLRA](/terms-and-concepts/plra) can limit some emotional-distress recovery for prisoner claims without a physical injury or a sexual act. If that may apply to you, check it early.
 
 ## Property damage
 

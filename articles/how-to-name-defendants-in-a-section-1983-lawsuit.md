@@ -87,21 +87,50 @@ The most famous example: the case that became [_Taylor v. Riojas_](/cases/taylor
 
 **The district court name is the one that sticks in PACER** — that's the most searchable database. Appellate captions may change, but the original filing name persists in the district court record. Get it right at filing.
 
-## How to handle John Doe defendants
+## Avoid John Doe defendants
 
-Sometimes you don't know the officer's name. Maybe the officers at the scene didn't identify themselves. Maybe you were arrested at night and couldn't read badge numbers. Maybe the incident report lists badge numbers but not names.
+Learn every officer's name before you file. A "John Doe" placeholder looks like a way to buy time. In most circuits it buys nothing, and it can cost you the claim against the officer who hurt you.
 
-You can use "John Doe" placeholders — "John Doe #1 (badge number approximately 4472)" — but this is a temporary fix, not a solution.
+### What goes wrong with a John Doe
 
-**Problems with Doe defendants:**
+- **The deadline keeps running.** The [statute of limitations](/terms-and-concepts/statute-of-limitations) runs until you name the real officer. Suing "John Doe" on time does not protect you.
+- **The real name usually comes too late.** After the deadline, a new defendant must [relate back](/terms-and-concepts/relation-back) to your first complaint. Most circuits, including the Fifth, say that not knowing a name is different from making a mistake about it, so the swap fails.
+- **You cannot serve a placeholder.** The court has no power over an officer until you [serve](/process/service) a real person, and you have 90 days from filing to do it.
+- **The facts get thinner.** A judge wants to know what each officer did. Claims against "John Doe #1" and "John Doe #2" often read like [group pleading](/terms-and-concepts/personal-participation).
+- **You spend your case on the search.** Time and court filings that should build your claims go to finding a name.
+- **The public record stays blank.** Nobody searching the officer's name will find your case.
 
-- **[Statute of limitations](/terms-and-concepts/statute-of-limitations)**: Some circuits toll (pause) the limitations period for Doe defendants until you learn the real name. Others don't. If your circuit doesn't toll, the SOL can expire before you identify the officer — and your claim against them dies.
-- **Service**: You can't [serve process](/process/service) on "John Doe." Until you identify and serve the real person, the case isn't really pending against them.
-- **No accountability value**: "Doe" in the case caption helps no one. It doesn't create a searchable public record. It doesn't follow anyone to their next job.
+This happened in [_Graham v. City of Irving_](/cases/graham-v-city-of-irving). April Graham sued two years to the day after an officer's taser use and a death, and named the officer only as "John Doe." By the time she named him, the deadline had passed. The court dismissed her claims and the estate's claims against him with prejudice, so they cannot be refiled.
 
-**Get the real names fast.** [FOIA requests](/process/foia-and-records-requests) for incident reports, dispatch logs, and body camera footage should identify every officer present. If the agency won't tell you who was at the scene, that obstruction itself becomes relevant evidence.
+### How to find the names before you file
 
-Once you identify the officer, you file a motion to substitute — replacing "John Doe #1" with the real name. In some circuits, this substitution relates back to the original filing date for SOL purposes. In others, it doesn't. Research your circuit's rule before relying on Doe placeholders.
+Start the week of the incident. Work down this list, and write down what you asked for, the date, and the answer.
+
+1. **Read every paper you were given.** Citations, property receipts, bond papers, tow slips, and trespass warnings often show an officer's name, signature, or badge number.
+2. **Get the court file if you were charged.** Look at the complaint, the probable-cause affidavit, the witness list, subpoenas, and hearing transcripts. Ask your criminal defense lawyer which officers appear in the records the prosecutor turned over, and what you are allowed to use.
+3. **Request the incident and arrest reports.** Ask for supplements and use-of-force reports from every officer who was there. Reports often name the officers who helped.
+4. **Request the dispatch records.** The CAD log lists the units sent to the call and when they arrived. Ask for the unit assignments or shift roster for that date, which connect a unit number to a person.
+5. **Request body-camera and dash-camera video.** Ask for the video and the log showing which officer each camera was assigned to. Listen for names, and look for badges, name tags, and car numbers.
+6. **Request the jail records.** Booking sheets usually name the arresting and transporting officers.
+7. **Check your own evidence.** Look through your phone video, photos, and messages. Ask witnesses, nearby businesses, and anyone who posted video.
+8. **Match a badge or unit number to a name.** Request the department roster with names, badge numbers, and assignments. Local news stories, city payroll data, and the state's police licensing agency can help confirm a name.
+9. **File a complaint with the department.** The notice you get back may name the officer. Anything you say in it can be used against you, so talk to your lawyer first if charges are pending.
+10. **Search earlier lawsuits.** Filings against the same department on [CourtListener](https://www.courtlistener.com/) can connect badge numbers, units, and partners to names.
+11. **Check for a court petition before suit.** Some states let you ask a court to order testimony that identifies a possible defendant. Texas uses Rule 202 of the Texas Rules of Civil Procedure. The city may fight it by claiming immunity.
+
+**In Texas:** a police department can withhold many records about an open case, but it must release "basic information" about an arrest. [Tex. Gov't Code § 552.108(c)](https://statutes.capitol.texas.gov/Docs/GV/htm/GV.552.htm). Attorney general rulings treat the names of the arresting and investigating officers as basic information, citing Open Records Decision No. 127 (1976). Ask for basic information by that name, and ask for the officers' names. A request for body-camera video must give the date and approximate time, the specific location, and the name of at least one person in the recording. Tex. Occ. Code § 1701.661(a). Your own name works if you are in it.
+
+The [records request guide](/process/foia-and-records-requests) covers the wording, the fees, and what to do about a denial.
+
+### If the deadline is close and a name is still missing
+
+1. **File on time and name everyone you know.** Claims against the officers you can identify are safe only if you file before the deadline.
+2. **Describe the unknown officer in detail.** Give the place, time, unit or car number, appearance, and exactly what that officer did. This helps identify the person. It leaves the deadline running.
+3. **Ask for early discovery the same day.** File a motion under Rule 26(d)(1) for limited discovery to identify the officer. Ask for something narrow, such as a subpoena to the department for the names of the officers sent to your call. List the requests you already made and the answers you got.
+4. **Amend before the deadline.** Add the real name as soon as you have it, then serve that officer.
+5. **If the deadline passes first, check your state's rules.** Some states allow relation back or pause the clock when a defendant's identity was hidden. Plead the facts: what you asked for, when, who answered, and what they said. Read [Adding a defendant after the limitations period](/articles/how-to-amend-a-section-1983-complaint#adding-a-defendant-after-the-limitations-period).
+
+File early enough to leave months for these steps. A complaint filed on the last day leaves none.
 
 ## Practical tips for naming Section 1983 defendants
 
@@ -133,10 +162,10 @@ _Ready to write the actual pleading? Read [how to write a § 1983 complaint](/ar
      Naming the officer directly. The article's point is that the officer's name in the caption is what makes the case more searchable and personally tied to the allegation.
    </details>
 
-2. If you only use a John Doe placeholder, what are the two biggest practical risks?
+2. Your deadline is four months away, and you know one of the two officers by name. What should you do about the other one?
    <details>
      <summary>Show answer</summary>
-     A strong answer would mention service problems and statute-of-limitations risk. The placeholder may buy time, but it does not solve the problem of identifying and serving the real officer.
+     Find the name now and file before the deadline with both officers named. Request the arrest report, the CAD log, and the body-camera assignment log this week. A "John Doe" leaves the deadline running, and in most circuits you usually cannot swap in the real name after it passes.
    </details>
 
 3. Which defendant name in your draft needs the most verification right now, and what record will you use to verify it?

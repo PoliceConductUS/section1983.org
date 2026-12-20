@@ -21,7 +21,7 @@ As of 2024, the following circuits have explicitly recognized the right to recor
 - **Third Circuit** — [Fields v. City of Philadelphia, 862 F.3d 353 (3d Cir. 2017)](https://www.courtlistener.com/c/F.3d/862/353/)
 - **Fifth Circuit** — [Turner v. Lieutenant Driver, 848 F.3d 678 (5th Cir. 2017)](/cases/turner-v-driver)
 - **Seventh Circuit** — [ACLU of Illinois v. Alvarez, 679 F.3d 583 (7th Cir. 2012)](https://www.courtlistener.com/c/F.3d/679/583/)
-- **Ninth Circuit** — Recognized in multiple unpublished decisions
+- **Ninth Circuit** — [Fordyce v. City of Seattle, 55 F.3d 436 (9th Cir. 1995)](https://www.courtlistener.com/c/F.3d/55/436/); [Askins v. U.S. Department of Homeland Security, 899 F.3d 1035 (9th Cir. 2018)](https://www.courtlistener.com/c/F.3d/899/1035/)
 - **Tenth Circuit** — [Irizarry v. Yehia, 38 F.4th 1282 (10th Cir. 2022)](https://www.courtlistener.com/c/F.4th/38/1282/)
 - **Eleventh Circuit** — [Smith v. City of Cumming, 212 F.3d 1332 (11th Cir. 2000)](https://www.courtlistener.com/c/F.3d/212/1332/)
 

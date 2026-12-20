@@ -32,6 +32,8 @@ If you file in state court, the defendant can **remove** the case to federal cou
 
 If you have state law claims related to the same incident (state tort claims, state constitutional violations), you can bring them in federal court under [supplemental jurisdiction](/terms-and-concepts/supplemental-jurisdiction) (28 U.S.C. § 1367). The federal and state claims must arise from the same "case or controversy."
 
+First check your state's notice deadline and its rules on whom you can sue. Read [what to check before you add a state claim](/terms-and-concepts/supplemental-jurisdiction#before-you-add-a-state-claim).
+
 But beware: if the court dismisses all your federal claims, it can (and often does) decline supplemental jurisdiction over the remaining state claims, sending them back to state court.
 
 ## Key Cases

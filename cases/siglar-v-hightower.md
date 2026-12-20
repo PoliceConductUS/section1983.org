@@ -43,7 +43,7 @@ Turning to the PLRA's physical injury requirement—which bars federal civil act
 
 **Later Supreme Court law undercuts the excessive force ruling.** In _Wilkins v. Gaddy_, 559 U.S. 34 (2010), the Supreme Court held that a prisoner's excessive force claim cannot be thrown out just because the injury was minor. The question is whether the force itself was more than trivial and was used maliciously and sadistically to cause harm. If the defense cites _Siglar_ to say your injury was too small, answer with _Wilkins_ and describe the force in detail.
 
-**The PLRA's physical injury requirement.** If you are incarcerated, the PLRA requires you to show a physical injury before you can sue for mental or emotional injury suffered in custody. This case establishes that the injury must be more than de minimis—but this is a lower bar than "significant" injury.
+**The PLRA's physical injury requirement.** If you are incarcerated, the PLRA requires you to show a physical injury before you can sue for mental or emotional injury suffered in custody. This case establishes that the injury must be more than de minimis—but this is a lower bar than "significant" injury. In 2013, after this decision, Congress added a second route: a prisoner who shows "the commission of a sexual act" does not need a separate physical injury. 42 U.S.C. § 1997e(e).
 
 **Verbal abuse is not enough by itself.** The court said verbal abuse by a prison guard does not give rise to a § 1983 claim.
 

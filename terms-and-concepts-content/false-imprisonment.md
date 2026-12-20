@@ -40,6 +40,8 @@ Under [Wallace v. Kato, 549 U.S. 384 (2007)](/cases/wallace-v-kato), the [statut
 - **Arraigned** before a judge
 - **Bound over** by a magistrate
 
+Whichever comes first starts the clock. File within the time counted from the arrest itself, because that is the earliest date the defense can argue.
+
 Once a judge makes an independent probable cause determination (like at arraignment), the false imprisonment claim based on the initial arrest typically ends. Any continued detention after that point may require a different legal theory, such as [malicious prosecution](/terms-and-concepts/malicious-prosecution).
 
 ## Common Scenarios
