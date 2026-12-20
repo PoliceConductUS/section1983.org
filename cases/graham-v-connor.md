@@ -47,6 +47,7 @@ citedBy:
   - "harmon-v-city-of-arlington"
   - "hodge-v-engleman"
   - "huong-v-city-of-port-arthur"
+  - "kuha-v-city-of-minnetonka"
   - "lago-planas-v-crocker"
   - "mendenhall-v-riser"
   - "mullenix-v-luna"
@@ -124,4 +125,4 @@ _Graham_'s deference to officers is a powerful defense tool:
 - **"Not every push or shove."** The Court quoted _Johnson v. Glick_ approvingly for the proposition that "[n]ot every push or shove, even if it may later seem unnecessary in the peace of a judge's chambers," violates the Fourth Amendment. 490 U.S. at 396. Officers will use this to minimize the severity of the force.
 - **Reframing the threat level.** Officers will characterize your behavior as threatening or resistant, even if you were compliant. Every flinch, every step backward, every verbal protest can be recast as "resistance."
 
-**How to counter**: Use objective evidence to tell the real story. Body camera and dashcam footage, witness testimony, medical records, and the timeline of events can all rebut the officer's version. Emphasize the disparity between the severity of the alleged crime and the level of force used. If you were stopped for a minor infraction, posed no threat, and weren't resisting, say so clearly and repeatedly. And remember: _Graham_'s factors include what the officer _knew_ at the time. If the officer had no reason to believe you were dangerous, the force was unreasonable no matter how "tense" the situation felt.
+**How to counter**: Use objective evidence to tell the real story. Body camera and dashcam footage, witness testimony, medical records, and the timeline of events can all rebut the officer's version. Emphasize the disparity between the severity of the alleged crime and the level of force used. If you were stopped for a minor infraction, posed no threat, and weren't resisting, say so clearly and repeatedly. And remember: _Graham_ judges the force by what a reasonable officer on the scene knew at the time. Its factors are how serious the crime was, whether you posed an immediate threat, and whether you were actively resisting or trying to flee. Tie every fact to those factors. The officer's claim that the scene was "tense" has to rest on facts that fit them.

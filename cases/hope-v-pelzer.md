@@ -32,6 +32,7 @@ citedBy:
   - "cole-v-carson"
   - "degenhardt-v-bintliff"
   - "deville-v-marcantel"
+  - "kinney-v-weaver"
   - "kostic-v-texas-am"
   - "mullenix-v-luna"
   - "pearson-v-callahan"

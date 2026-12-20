@@ -29,6 +29,8 @@ citedBy:
   - "hale-v-townley"
   - "hope-v-pelzer"
   - "kelson-v-clark"
+  - "kennedy-v-city-of-cincinnati"
+  - "kinney-v-weaver"
   - "kostic-v-texas-am"
   - "mendenhall-v-riser"
   - "mullenix-v-luna"

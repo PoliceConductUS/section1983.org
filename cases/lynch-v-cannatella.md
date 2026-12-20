@@ -63,13 +63,13 @@ The court then sorted the alleged harms:
 - **Not constitutional violations**: verbal threats, being made to wash cars to earn food, and a few hours of fear while locked in the shipping container.
 - **Too vague to judge**: the other claims of being drugged, punched, beaten, and maced, because the severity of the injuries was unclear.
 
-The court remanded the case. It gave the plaintiffs "one final opportunity" to identify the officers. They had to allege what each officer did to each plaintiff and how badly each plaintiff was hurt. Any officer without a sufficient claim against them had to be dismissed.
+The court [remanded](/terms-and-concepts/remand) the case, which means it sent the case back to the trial court. It gave the plaintiffs "one final opportunity" to identify the officers. They had to allege what each officer did to each plaintiff and how badly each plaintiff was hurt. Any officer without a sufficient claim against them had to be dismissed.
 
 ## Why This Case Matters for Your § 1983 Case
 
 _Lynch v. Cannatella_ establishes critical principles:
 
-- **Universal due process protection**: The [Fourteenth Amendment](/terms-and-concepts/fourteenth-amendment) protects all persons physically present in the United States from gross physical abuse by government officials. This includes undocumented immigrants and even excludable aliens.
+- **Universal due process protection**: The due process clauses of the Fifth and [Fourteenth](/terms-and-concepts/fourteenth-amendment) Amendments protect all persons physically present in the United States from gross physical abuse by government officials. This includes undocumented immigrants and even excludable aliens.
 - **[Qualified immunity](/terms-and-concepts/qualified-immunity) and "clearly established" rights**: The right to be free from torture, beatings, and deliberate physical abuse by state officials is fundamental. Because of that, it is clearly established even when courts have not previously addressed the specific class of plaintiff (here, excludable aliens).
 - **[Conspiracy](/terms-and-concepts/section-1983-conspiracy) pleading**: Bald allegations of conspiracy are insufficient. You must plead specific operative facts supporting the agreement.
 - **[Personal participation](/terms-and-concepts/personal-participation)**: Individual officers must be connected to specific acts. A complaint must specify which officer did what to whom.
@@ -77,4 +77,4 @@ _Lynch v. Cannatella_ establishes critical principles:
 
 ## Key Takeaway
 
-The [due process](/terms-and-concepts/fourteenth-amendment) clause protects every person physically present in the United States from gross physical abuse by government officials, regardless of immigration status. That right is clearly established for purposes of [qualified immunity](/terms-and-concepts/qualified-immunity). To use it, your complaint must say what each officer did to you and how serious your injuries were.
+The [due process](/terms-and-concepts/fourteenth-amendment) clauses of the Fifth and Fourteenth Amendments protect every person physically present in the United States from gross physical abuse by government officials, regardless of immigration status. That right is clearly established for purposes of [qualified immunity](/terms-and-concepts/qualified-immunity). To use it, your complaint must say what each officer did to you and how serious your injuries were.

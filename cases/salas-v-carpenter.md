@@ -41,7 +41,7 @@ Around 9:40 p.m., Cabano shot and killed Hermosillo, then himself.
 
 ## What the Court Decided
 
-The Fifth Circuit reversed the district court's denial of Carpenter's motions to dismiss and for summary judgment. The court found that no claim for deprivation of constitutional rights had been stated. The [Fourteenth Amendment's](/terms-and-concepts/fourteenth-amendment) Due Process Clause does not generally impose an affirmative duty on the government to protect individuals from harm inflicted by private actors. There are narrow exceptions. One applies when the state has a special relationship with the victim (like a prisoner). Another applies when the state has created the danger. The court found that neither exception applied here.
+The Fifth Circuit reversed the district court's denial of Carpenter's motions to dismiss and for summary judgment. The court found that no claim for deprivation of constitutional rights had been stated. The [Fourteenth Amendment's](/terms-and-concepts/fourteenth-amendment) Due Process Clause does not generally impose an affirmative duty on the government to protect individuals from harm inflicted by private actors. One exception applies when the state has a special relationship with the victim, such as a prisoner in custody. Hermosillo was not in custody, so that exception did not apply. Some other circuits also allowed claims when the state created the danger. The court held that no reasonable jury could find Carpenter created the danger, and it did not adopt that theory.
 
 **Cutting off rescue.** The court accepted that officials can violate due process if they arbitrarily block the rescue of someone in known danger. They must act with the required mental state. Carpenter's deputies were present and negotiating when he sent the city police away. The court said he "exercised his authority to replace one rescue effort with another."
 
@@ -59,13 +59,8 @@ The court added: "We do not say that this crisis was properly handled or that Sh
 
 **Expert opinions about state of mind do not count.** The plaintiffs' expert could explain what good hostage negotiation looks like. The court refused to consider his statements that Carpenter acted with deliberate indifference. You need facts showing what the official knew and did.
 
-**State-created danger is narrow.** To establish a constitutional claim when the government fails to protect you, you typically must show one of two things:
-
-- a special custodial relationship
-- that the state affirmatively created or increased the danger you faced
-
-This is a high bar that failed rescue efforts generally do not meet.
+**Custody is the only settled path in the Fifth Circuit.** To bring a claim when the government fails to protect you from a private person, you must show a special custodial relationship. Many other circuits also accept a state-created danger claim. The Fifth Circuit has never adopted that theory. Because it has never been recognized there, it is not clearly established law, and qualified immunity defeats it in Texas, Louisiana, and Mississippi.
 
 ## Key Takeaway
 
-Police rescue operations can fail without violating the Constitution. Law enforcement officers make tactical decisions during a crisis. Qualified immunity generally protects those judgments, even decisions that prove tragically wrong. The exception is conduct that shocks the conscience or violates a clearly established constitutional right. The Due Process Clause limits government power. It does not require the government to protect every citizen from every private act of violence.
+Police rescue operations can fail without violating the Constitution. Law enforcement officers make tactical decisions during a crisis. Two separate tests stand in your way. To state a due process claim, you must show conduct that shocks the conscience. To defeat qualified immunity, you must also show the official broke clearly established law. The Due Process Clause limits government power. It does not require the government to protect every citizen from every private act of violence.

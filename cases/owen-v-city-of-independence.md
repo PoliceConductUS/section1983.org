@@ -21,6 +21,7 @@ cites:
   - "imbler-v-pachtman"
 citedBy:
   - "babb-v-dorman"
+  - "carlson-v-green"
   - "city-of-newport-v-fact-concerts-inc"
   - "city-of-st-louis-v-praprotnik"
   - "johnson-v-city-of-shelby"
@@ -67,7 +68,7 @@ Combined with [_Monell_](/terms-and-concepts/monell-liability), the framework wo
 - The municipality cannot raise good faith, reasonableness, or "we didn't know it was unconstitutional" as defenses
 - Expect the city to argue instead that: (1) no constitutional violation occurred, (2) the _Monell_ requirements aren't met, or (3) the plaintiff's evidence is insufficient
 
-This is why savvy § 1983 plaintiffs always pursue _Monell_ claims alongside individual-capacity claims. _Monell_ is harder to prove, but the payoff is no QI defense and a deep-pocketed defendant.
+Add a _Monell_ claim alongside your individual-capacity claims when you have facts showing that a city policy, custom, or final policymaker caused the violation. Rule 11 requires that factual support. _Monell_ is harder to prove, but the payoff is no QI defense and a deep-pocketed defendant.
 
 ## How You Can Use It
 

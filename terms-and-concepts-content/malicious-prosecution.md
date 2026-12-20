@@ -20,7 +20,7 @@ After [Thompson v. Clark, 596 U.S. 36 (2022)](/cases/thompson-v-clark), maliciou
 
 Malicious prosecution is grounded in the **Fourth Amendment** after _Thompson v. Clark_, so the probable cause analysis uses an **objective reasonableness** standard. The question is: would a reasonable officer have believed probable cause existed to initiate or continue the prosecution?
 
-However, some circuits also require **malice**. Malice means the officer brought or continued the charges with an improper purpose (to harass, retaliate, or punish) rather than a legitimate law enforcement motive. Check your [circuit's case law](/terms-and-concepts/federal-circuit-courts), because some circuits do not require malice as a separate element.
+_Thompson_ left one question open: whether you must also prove **malice**. Circuits answer it differently. The Fifth Circuit requires malice. Malice means the officer brought or continued the charges with an improper purpose (to harass, retaliate, or punish) rather than a legitimate law enforcement motive. Check your [circuit's case law](/terms-and-concepts/federal-circuit-courts) to see whether malice is a separate element there.
 
 See [State of Mind Requirements](/terms-and-concepts/state-of-mind) for how this compares to other § 1983 claims.
 
@@ -31,8 +31,9 @@ After Thompson v. Clark and circuit precedent:
 1. **The defendant initiated or continued a criminal proceeding against you**
 2. **The proceeding terminated in your favor** — a dismissal is enough. You don't need an affirmative indication of innocence (Thompson v. Clark)
 3. **There was no probable cause**
-4. **The proceeding was brought with malice** (some circuits don't require this separately)
+4. **The proceeding was brought with malice** (required in the Fifth Circuit; some circuits don't require this separately)
 5. **You suffered a Fourth Amendment seizure** as a result
+6. **You suffered damages** (the Fifth Circuit lists this as its own element)
 
 ## The Thompson v. Clark Fix
 

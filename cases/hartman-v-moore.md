@@ -14,6 +14,7 @@ tags:
   - "federal-agents"
 cites:
   - "baker-v-mccollan"
+  - "bivens-v-six-unknown-named-agents"
   - "heck-v-humphrey"
   - "imbler-v-pachtman"
   - "keenan-v-tejeda"
@@ -32,7 +33,7 @@ William Moore was the chief executive of Recognition Equipment Inc., a company t
 
 Postal inspectors then investigated Moore and his company. One investigation looked at whether a public-relations firm Moore's company had hired paid kickbacks to a Postal Service governor who recommended it. The other looked at the company's role in the search for a new Postmaster General. A federal prosecutor brought charges, and a grand jury indicted Moore in 1988. After six weeks of trial, the district court granted Moore's motion for a judgment of acquittal. It found a "complete lack of direct evidence" connecting the defendants to the crimes charged.
 
-Moore sued the inspectors under _Bivens_, the federal-officer counterpart to § 1983. He alleged that they had pressured the prosecutor's office to indict him in retaliation for his First Amendment activity. The prosecutor himself had absolute immunity and was dismissed. The lower courts refused to grant the inspectors qualified immunity. The question was whether Moore had to show that the charges lacked probable cause in order to proceed against the inspectors.
+Moore sued the inspectors under [_Bivens_](/cases/bivens-v-six-unknown-named-agents), the federal-officer counterpart to § 1983. He alleged that they had pressured the prosecutor's office to indict him in retaliation for his First Amendment activity. The prosecutor himself had absolute immunity and was dismissed. The lower courts refused to grant the inspectors qualified immunity. The question was whether Moore had to show that the charges lacked probable cause in order to proceed against the inspectors.
 
 ## What the Court Decided
 

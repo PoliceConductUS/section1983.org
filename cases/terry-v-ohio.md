@@ -25,6 +25,7 @@ citedBy:
   - "escalante-v-hammel"
   - "graham-v-connor"
   - "kelson-v-clark"
+  - "kuha-v-city-of-minnetonka"
   - "padilla-v-mason"
   - "sibron-v-new-york"
   - "tarver-v-city-of-edna"

@@ -49,7 +49,7 @@ Your only recourse: bar complaints, judicial referral for sanctions, or hoping t
 
 [Connick v. Thompson, 563 U.S. 51 (2011)](/cases/connick-v-thompson) closed another door. Thompson spent 18 years in prison (14 on death row) because prosecutors hid blood evidence. He won a $14 million verdict against the DA's office under [Monell](/terms-and-concepts/monell-liability) — failure to train. The Supreme Court reversed 5-4, holding a single Brady violation can't establish failure to train.
 
-So: the individual prosecutor is absolutely immune. The office can only be liable under Monell if there's a _pattern_ of violations. But individual violations are immune from suit, so it's nearly impossible to build the pattern.
+So: the individual prosecutor is absolutely immune. The office can be liable under Monell for failure to train, but you usually need a _pattern_ of similar violations. Immunity protects the prosecutor, not the office. Past violations still count as pattern evidence, even when no one could sue the prosecutor for them. The hard part is similarity. In _Connick_, four earlier reversals for different kinds of Brady violations could not put the office on notice.
 
 ## Key Cases
 

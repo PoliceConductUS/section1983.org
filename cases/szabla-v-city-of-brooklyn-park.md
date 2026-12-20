@@ -26,13 +26,15 @@ officers:
   - name: "Officer Justin Tourville"
   - name: "Sergeant Stephen Holm"
 citedBy: []
+cites:
+  - "kuha-v-city-of-minnetonka"
 ---
 
 ## What Happened
 
-At about 1:20 a.m. on August 17, 2000, police in Crystal, Minnesota found an abandoned car that had hit a tree near a park. They asked neighboring Brooklyn Park for a police dog to help find the driver. Officer Steven Baker arrived with his dog, Rafeo, and gave the command to "track," which meant the dog would bite the person it found. Baker gave no warning that a police dog was in the area.
+At about 1:20 a.m. on August 17, 2000, police in Crystal, Minnesota found an abandoned car that had hit a tree near a park. They asked neighboring Brooklyn Park for a police dog to help find the driver. Officer Steven Baker arrived with his dog, Rafco, and gave the command to "track," which meant the dog would bite the person it found. Baker gave no warning that a police dog was in the area.
 
-Rafeo led Baker, on a leash, to a park shelter where Henry Szabla had been asleep. The dog bit Szabla twice. Officers briefly arrested him, then released him within two minutes after verifying that he was not involved in the crash. Szabla reported 23 punctures on his legs and hip.
+Rafco led Baker, on a leash, to a park shelter where Henry Szabla had been asleep. The dog bit Szabla twice. Officers briefly arrested him, then released him within two minutes after verifying that he was not involved in the crash. Szabla reported 23 punctures on his legs and hip.
 
 Szabla sued the officers and both cities under § 1983 and Minnesota law. The district court found that Baker used excessive force by giving the bite command without a warning. But it gave him [qualified immunity](/terms-and-concepts/qualified-immunity) because the right to a warning was not clearly established. It granted summary judgment to all defendants. A three-judge panel affirmed on every claim except the one against Brooklyn Park. The full court then reheard that single issue.
 
@@ -40,9 +42,9 @@ Szabla sued the officers and both cities under § 1983 and Minnesota law. The di
 
 The full Eighth Circuit ruled for Brooklyn Park. A city is liable under [_Monell_](/cases/monell-v-dep-t-of-soc-servs) for its own policy, not just because the officer works for it. The city's written policy allowed dogs to be used in apprehending suspects, required compliance with use-of-force law, and said nothing about warnings. The court held that this policy was lawful on its face.
 
-When a policy is lawful on its face, you must show that the city acted with [deliberate indifference](/terms-and-concepts/deliberate-indifference). Under [_City of Canton v. Harris_](/cases/city-of-canton-v-harris), that means the need for better training or safeguards was obvious and the city chose to ignore it. Szabla had no evidence of earlier similar incidents, and the right to a warning was not clearly established in August 2000. The court also found no causation. Szabla argued for a required warning whenever a dog is released from its leash or the officer's control. But Rafeo stayed on the leash throughout.
+When a policy is lawful on its face, you must show that the city acted with [deliberate indifference](/terms-and-concepts/deliberate-indifference). Under [_City of Canton v. Harris_](/cases/city-of-canton-v-harris), that means the need for better training or safeguards was obvious and the city chose to ignore it. Szabla had no evidence of earlier similar incidents, and the right to a warning was not clearly established in August 2000. The court also found no causation. Szabla argued for a required warning whenever a dog is released from its leash or the officer's control. But Rafco stayed on the leash throughout.
 
-The court assumed, without deciding, that Baker had to give a warning. It also abandoned the municipal liability section (Part II.C) of its 2004 decision in _Kuha v. City of Minnetonka_. Four judges dissented. They said a city that authorizes bites without requiring a warning authorizes the violations that follow.
+The court assumed, without deciding, that Baker had to give a warning. It also abandoned the municipal liability section (Part II.C) of its 2004 decision in [_Kuha v. City of Minnetonka_](/cases/kuha-v-city-of-minnetonka). Four judges dissented. They said a city that authorizes bites without requiring a warning authorizes the violations that follow.
 
 ## Why This Case Matters
 

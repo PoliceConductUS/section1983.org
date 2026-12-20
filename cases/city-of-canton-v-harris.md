@@ -76,7 +76,7 @@ The Court offered an example: "city policymakers know to a moral certainty that 
 
 ## What It Means in Practice
 
-_City of Canton_ opened a crucial pathway for holding cities accountable for systemic failures. Under [_Monell_](/cases/monell-v-dep-t-of-soc-servs), a city isn't liable just because it employs a bad officer. But after _Canton_, a city can be held liable for the resulting violations when it fails to train its officers. This applies when the city knows they'll encounter situations where constitutional rights are at stake.
+_City of Canton_ opened a crucial pathway for holding cities accountable for systemic failures. Under [_Monell_](/cases/monell-v-dep-t-of-soc-servs), a city isn't liable just because it employs a bad officer. But after _Canton_, a city can be held liable for the resulting violations when its failure to train its officers amounts to deliberate indifference to your rights. That means the city knew or should have known its officers would face the situation, and the need for training was obvious.
 
 The "deliberate indifference" standard is demanding but not impossible. You typically prove it in one of two ways:
 

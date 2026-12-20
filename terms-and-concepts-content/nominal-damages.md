@@ -22,7 +22,7 @@ Nominal damages let you win on the merits without proving a dollar amount of har
 
 Under [Farrar v. Hobby, 506 U.S. 103 (1992)](/cases/farrar-v-hobby), if you win only nominal damages, you are technically a "prevailing party." But you may recover **zero attorney fees** under 42 U.S.C. § 1988.
 
-The Court held that when a plaintiff wins only nominal damages, attorney fees are generally not appropriate. The exception is a victory with significant legal or public value.
+The Court held that when a plaintiff recovers only nominal damages because the plaintiff failed to prove an essential element of the damages claim, "the only reasonable fee is usually no fee at all." In a concurrence, Justice O'Connor said courts should also weigh "the significance of the legal issue on which the plaintiff prevailed, and the public purpose served."
 
 This is why most attorneys won't take a § 1983 case with uncertain damages. If you "win" but only receive $1, the attorney gets nothing. The economics don't work. This dynamic is explored in depth in our article [Why No Lawyer Will Take Your § 1983 Case](/articles/why-no-lawyer-will-take-your-section-1983-case).
 

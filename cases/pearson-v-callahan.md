@@ -28,6 +28,7 @@ citedBy:
   - "collins-v-bauer"
   - "harmon-v-city-of-arlington"
   - "hodge-v-engleman"
+  - "kennedy-v-city-of-cincinnati"
   - "kostic-v-texas-am"
   - "lago-planas-v-crocker"
   - "miranda-v-county-of-lake"

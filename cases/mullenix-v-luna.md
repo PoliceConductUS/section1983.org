@@ -97,7 +97,7 @@ Despite being a defense case, _Mullenix_ contains language useful to plaintiffs:
 Defense counsel can use _Mullenix_ to seek qualified immunity in excessive force cases:
 
 - **Specificity requirement**: Defense will argue that no prior case involved facts sufficiently similar to yours. So, the defense will say, the law was not "clearly established" for _your_ officer's particular conduct.
-- **"Hazy border"**: Defense will invoke _Mullenix_'s holding that QI protects actions in the "hazy border between excessive and acceptable force." Any ambiguity in your facts works in the officer's favor.
+- **"Hazy border"**: Defense will quote _Mullenix_, which repeated the line from [_Brosseau v. Haugen_](/cases/brosseau-v-haugen) that QI protects actions in the "hazy border between excessive and acceptable force." Any ambiguity in your facts works in the officer's favor.
 - **Alternative tactics**: The Court found no clearly established rule requiring Mullenix to wait for the spike strips. It wrote: "[t]he dissent can cite no case from this Court denying qualified immunity because officers entitled to terminate a high-speed chase selected one dangerous alternative over another."
 
 **How to counter**: Find factually analogous precedent. It can come from the Supreme Court, your own circuit, or a robust "consensus of cases of persuasive authority" from other courts. [_Ashcroft v. al-Kidd_](/cases/ashcroft-v-al-kidd), 563 U.S. at 742. If the conduct is truly egregious, argue the "obvious case" exception recognized in [_Hope v. Pelzer_](/cases/hope-v-pelzer) and applied by the Fifth Circuit in [_Cole v. Carson_](/cases/cole-v-carson). The en banc _Cole_ decision shows that _Mullenix_ does not foreclose QI denials in obvious cases.

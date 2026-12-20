@@ -12,7 +12,7 @@ related:
 
 The Constitution restricts **government** action, not private conduct. The state action doctrine determines when conduct by a private entity or individual is sufficiently connected to the government to trigger constitutional protections.
 
-For [§ 1983](/terms-and-concepts/section-1983), this overlaps with the [color of law](/terms-and-concepts/color-of-law) requirement. A private security guard who beats you isn't acting under color of law. The exception is a guard who was deputized, working under government contract, or acting jointly with police.
+For [§ 1983](/terms-and-concepts/section-1983), this overlaps with the [color of law](/terms-and-concepts/color-of-law) requirement. A private security guard who beats you isn't acting under color of law. The exception is a guard who was deputized, acted jointly with police, or meets one of the tests below. A government contract alone is not enough. A contractor's acts do not become the government's acts just because it does the government's work.
 
 ## When Private Actors Become State Actors
 

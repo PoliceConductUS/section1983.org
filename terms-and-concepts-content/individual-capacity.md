@@ -23,7 +23,7 @@ But there's a tradeoff: individual capacity defendants can raise [qualified immu
 
 ## How to Plead It
 
-**State it explicitly.** If your complaint doesn't specify individual or official capacity, courts may presume official capacity. For state officials, that means your damages claim gets blocked by the [Eleventh Amendment](/terms-and-concepts/eleventh-amendment).
+**State it explicitly.** If your complaint doesn't specify individual or official capacity, the court decides from the complaint and "the course of proceedings." That leaves the question open for the defense to argue. If the court reads your claim against a state official as official capacity, the [Eleventh Amendment](/terms-and-concepts/eleventh-amendment) blocks your damages claim.
 
 Best practice: "Defendant Officer Smith is sued in both his individual and official capacities." But understand what each means:
 

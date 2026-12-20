@@ -2,6 +2,7 @@
 import Base from "../../layouts/Base.astro";
 import Breadcrumbs from "../../components/Breadcrumbs.astro";
 import { STATE_LIMITATIONS, SOL_LAST_REVIEWED } from "../../lib/sol-data";
+import { plural } from "../../lib/plural";
 
 const canonicalUrl = "https://www.section1983.org/statute-of-limitations/";
 const title = "Section 1983 Statute of Limitations by State";
@@ -32,7 +33,7 @@ const structuredData = {
     itemListElement: STATE_LIMITATIONS.map((s, i) => ({
       "@type": "ListItem",
       position: i + 1,
-      name: `${s.name}: ${s.years} ${s.years === 1 ? "year" : "years"}`,
+      name: `${s.name}: ${plural(s.years, { one: "# year", other: "# years" })}`,
       url: `https://www.section1983.org/statute-of-limitations/${s.slug}/`,
     })),
   },
@@ -102,7 +103,7 @@ const structuredData = {
               </a>
             </td>
             <td class="px-3 py-2 whitespace-nowrap">
-              {s.years} {s.years === 1 ? "year" : "years"}
+              {plural(s.years, { one: "# year", other: "# years" })}
             </td>
             <td class="px-3 py-2 font-mono text-xs">
               {s.source ? (
@@ -136,7 +137,7 @@ const structuredData = {
     {yearGroups.map(([years, states]) => (
       <div class="border border-slate-200 rounded-lg bg-white p-4">
         <p class="font-semibold text-navy mb-2">
-          {years} {years === 1 ? "year" : "years"}
+          {plural(years, { one: "# year", other: "# years" })}
         </p>
         <p class="text-sm text-slate-700">
           {states.map((s, i) => (

@@ -3,6 +3,7 @@ import { getCollection } from "astro:content";
 import Base from "../../layouts/Base.astro";
 import Breadcrumbs from "../../components/Breadcrumbs.astro";
 import { CIRCUITS, STATE_LABELS, TOPICS } from "../../lib/case-hubs";
+import { plural } from "../../lib/plural";
 import { buildHubIndex } from "../../lib/case-hub-index";
 
 const cases = await getCollection("cases");
@@ -465,7 +466,9 @@ const structuredData = {
       <details class="border border-slate-200 rounded-lg">
         <summary class={filterGroupSummaryClass}>
           📍 State{" "}
-          <span class={filterGroupCountClass}>· {stateTags.length} tags</span>
+          <span class={filterGroupCountClass}>
+            · {plural(stateTags.length, { one: "# tag", other: "# tags" })}
+          </span>
         </summary>
         <div class="flex flex-wrap gap-1.5 px-4 pb-4">
           {stateTags.map((tag) => (
@@ -488,7 +491,7 @@ const structuredData = {
         <summary class={filterGroupSummaryClass}>
           🚨 What the police did{" "}
           <span class={filterGroupCountClass}>
-            · {behaviorTags.length} tags
+            · {plural(behaviorTags.length, { one: "# tag", other: "# tags" })}
           </span>
         </summary>
         <div class="flex flex-wrap gap-1.5 px-4 pb-4">
@@ -510,7 +513,9 @@ const structuredData = {
       <details class="border border-slate-200 rounded-lg">
         <summary class={filterGroupSummaryClass}>
           ⚖️ What happened in court{" "}
-          <span class={filterGroupCountClass}>· {outcomeTags.length} tags</span>
+          <span class={filterGroupCountClass}>
+            · {plural(outcomeTags.length, { one: "# tag", other: "# tags" })}
+          </span>
         </summary>
         <div class="flex flex-wrap gap-1.5 px-4 pb-4">
           {outcomeTags.map((tag) => (
@@ -531,7 +536,9 @@ const structuredData = {
       <details class="border border-slate-200 rounded-lg">
         <summary class={filterGroupSummaryClass}>
           📂 What kind of case{" "}
-          <span class={filterGroupCountClass}>· {typeTags.length} tags</span>
+          <span class={filterGroupCountClass}>
+            · {plural(typeTags.length, { one: "# tag", other: "# tags" })}
+          </span>
         </summary>
         <div class="flex flex-wrap gap-1.5 px-4 pb-4">
           {typeTags.map((tag) => (
@@ -552,7 +559,9 @@ const structuredData = {
       <details class="border border-slate-200 rounded-lg">
         <summary class={filterGroupSummaryClass}>
           📜 Legal basis{" "}
-          <span class={filterGroupCountClass}>· {legalTags.length} tags</span>
+          <span class={filterGroupCountClass}>
+            · {plural(legalTags.length, { one: "# tag", other: "# tags" })}
+          </span>
         </summary>
         <div class="flex flex-wrap gap-1.5 px-4 pb-4">
           {legalTags.map((tag) => (
@@ -622,6 +631,8 @@ const structuredData = {
   </div>
 
   <script>
+    import { plural } from "../../lib/plural";
+
     document.addEventListener("DOMContentLoaded", () => {
       const buttons = document.querySelectorAll<HTMLElement>(".tag-btn");
       const cards = document.querySelectorAll(".case-card");
@@ -743,7 +754,12 @@ const structuredData = {
         const countText =
           activeTags.size === 0
             ? ""
-            : `Showing ${visibleCount} case${visibleCount !== 1 ? "s" : ""}`;
+            : visibleCount === 0
+              ? "No cases have every selected tag. Remove a tag, or select Clear all filters."
+              : plural(visibleCount, {
+                  one: "Showing # case",
+                  other: "Showing # cases",
+                });
         if (countEl) countEl.textContent = countText;
         if (statusEl) statusEl.textContent = countText;
       }

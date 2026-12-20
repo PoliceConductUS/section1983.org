@@ -13,9 +13,10 @@ tags:
   - "qi-granted"
   - "qualified-immunity"
 cites:
-  - "terry-v-ohio"
   - "ashcroft-v-iqbal"
+  - "bivens-v-six-unknown-named-agents"
   - "pearson-v-callahan"
+  - "terry-v-ohio"
 citedBy:
   - "allen-v-cisneros"
   - "baxter-v-bracey"
@@ -49,7 +50,7 @@ Al-Kidd, a native-born U.S. citizen, was arrested in March 2003 pursuant to a ma
 
 Al-Kidd was held for 16 days. Justice Ginsburg's concurrence described high-security cells lit 24 hours a day, strip searches, and shackling. He then remained on supervised release until al-Hussayen's trial concluded 14 months later. Prosecutors never called him as a witness.
 
-Al-Kidd filed suit under _Bivens v. Six Unknown Federal Narcotics Agents_, challenging the constitutionality of Ashcroft's alleged policy. The Ninth Circuit held that the [Fourth Amendment](/terms-and-concepts/fourth-amendment) prohibits pretextual arrests absent probable cause of criminal wrongdoing. It also held that Ashcroft was not entitled to qualified or absolute immunity.
+Al-Kidd filed suit under [_Bivens v. Six Unknown Federal Narcotics Agents_](/cases/bivens-v-six-unknown-named-agents), challenging the constitutionality of Ashcroft's alleged policy. The Ninth Circuit held that the [Fourth Amendment](/terms-and-concepts/fourth-amendment) prohibits pretextual arrests absent probable cause of criminal wrongdoing. It also held that Ashcroft was not entitled to qualified or absolute immunity.
 
 ## What the Court Decided
 

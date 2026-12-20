@@ -17,6 +17,7 @@ tags:
   - "qualified-immunity"
   - "sexual-assault"
 cites:
+  - "aguillard-v-mcgowen"
   - "bd-of-comm-rs-of-bryan-cnty-v-brown-brown"
   - "snyder-v-trepagnier"
 citedBy:
@@ -47,7 +48,7 @@ The Fifth Circuit reversed the denial of summary judgment and held that Chief Cr
 
 The court found that Rogers's pre-employment file, while containing scattered negative comments about aggressiveness, also contained numerous positive evaluations and recommendations. Every officer who noted problems also ultimately recommended Rogers as a good hire. Rogers had never sexually assaulted anyone, never committed a serious crime, and the most damaging complaint (improper weapon draw) was not sustained.
 
-The court compared this case to _Aguillard v. McGowen_. In that case, a deputy had a far worse record, including an alleged pistol-whipping, and the court still found no deliberate indifference in hiring him. Here, the court concluded that the evidence in Rogers's file was "at worst, mixed." That evidence was insufficient to demonstrate that the "plainly obvious consequence" of hiring him would be sexual assault and excessive force.
+The court compared this case to [_Aguillard v. McGowen_](/cases/aguillard-v-mcgowen). In that case, a deputy had a far worse record, including an alleged pistol-whipping, and the court still found no deliberate indifference in hiring him. Here, the court concluded that the evidence in Rogers's file was "at worst, mixed." That evidence was insufficient to demonstrate that the "plainly obvious consequence" of hiring him would be sexual assault and excessive force.
 
 The plaintiffs also tried to appeal the rulings for Crum on their training, supervision, and hiring-policy claims. The court dismissed those cross-appeals for lack of jurisdiction without deciding them, and sent the case back to the district court.
 

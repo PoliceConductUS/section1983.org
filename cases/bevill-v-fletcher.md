@@ -28,6 +28,7 @@ cites:
   - "culbertson-v-lykos"
   - "hale-v-townley"
   - "jabary-v-city-of-allen"
+  - "kinney-v-weaver"
   - "mckinley-v-city-of-eloy"
   - "morgan-v-swanson"
   - "mullenix-v-luna"
@@ -62,7 +63,7 @@ The Fifth Circuit affirmed the district court's denial of the defendants' motion
 - **What he knew came from police work.** Learning information on the job does not turn speech about it into employee speech.
 - **City policy barred the affidavit.** That supported Bevill, because speech that broke his employer's rules was hardly speech on his employer's behalf.
 
-**On [qualified immunity](/terms-and-concepts/qualified-immunity)**, the court held that the right was [clearly established](/terms-and-concepts/clearly-established-law) by _Kinney v. Weaver_, 367 F.3d 337 (5th Cir. 2004) (en banc). _Kinney_ established the right to be free from government officials using their power over a third-party employer to get someone fired for protected speech. The defendants argued that the law was unsettled until _Sims v. City of Madisonville_, decided in 2018 after Bevill was fired. The court answered that _Sims_ was about supervisors and coworkers, a different question.
+**On [qualified immunity](/terms-and-concepts/qualified-immunity)**, the court held that the right was [clearly established](/terms-and-concepts/clearly-established-law) by [_Kinney v. Weaver_](/cases/kinney-v-weaver), 367 F.3d 337 (5th Cir. 2004) (en banc). _Kinney_ established the right to be free from government officials using their power over a third-party employer to get someone fired for protected speech. The defendants argued that the law was unsettled until _Sims v. City of Madisonville_, decided in 2018 after Bevill was fired. The court answered that _Sims_ was about supervisors and coworkers, a different question.
 
 **On the conspiracy claim**, the court found that Bevill plausibly alleged an agreement among the three defendants. He pointed to Fletcher's statements in the news article and to his own knowledge of how closely the three worked. He also pointed to their joint meeting with the mayor and the threats they made there. This was enough to satisfy [_Bell Atlantic Corp. v. Twombly_](/cases/bell-atlantic-corp-v-twombly)'s [plausibility pleading](/terms-and-concepts/plausibility-pleading) standard. The court contrasted [_Jabary v. City of Allen_](/cases/jabary-v-city-of-allen), where the plaintiff alleged only "private meetings" and "secret conversations." Bevill alleged what was said.
 

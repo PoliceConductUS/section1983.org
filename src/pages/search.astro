@@ -137,8 +137,8 @@ const structuredData = {
       status.textContent =
         matches.length > maxResults
           ? `Showing ${maxResults} of ${matches.length} results. Add a word to narrow the list.`
-          : matches.length === 1
-            ? "1 result"
+          : new Intl.PluralRules("en-US").select(matches.length) === "one"
+            ? `${matches.length} result`
             : `${matches.length} results`;
       results.innerHTML = items
         .map(

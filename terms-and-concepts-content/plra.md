@@ -22,7 +22,7 @@ A "sexual act" meets the requirement without a separate physical injury, but 18 
 
 **Filing fees**: Prisoners must pay the full filing fee, even if in installments. No waiver of fees for indigent prisoners — just a payment plan deducted from their prison account.
 
-**Three strikes rule** (28 U.S.C. § 1915(g)): Each prior case dismissed as frivolous, malicious, or for failure to state a claim counts as a strike. After three strikes, you can't proceed in forma pauperis unless you're in "imminent danger of serious physical injury."
+**Three strikes rule** (28 U.S.C. § 1915(g)): This rule applies to prisoners. A strike is a prior federal action or appeal you brought while incarcerated or detained that was dismissed as frivolous, malicious, or for failure to state a claim. After three strikes, you can't proceed in forma pauperis while you are a prisoner unless you're "under imminent danger of serious physical injury."
 
 **Screening**: Courts must screen prisoner complaints and dismiss those that are frivolous, malicious, fail to state a claim, or seek monetary relief from immune defendants.
 

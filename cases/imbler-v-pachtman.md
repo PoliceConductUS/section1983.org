@@ -16,6 +16,7 @@ cites: []
 citedBy:
   - "baxter-v-bracey"
   - "bevill-v-wheeler"
+  - "carlson-v-green"
   - "city-of-newport-v-fact-concerts-inc"
   - "culbertson-v-lykos"
   - "harlow-v-fitzgerald"

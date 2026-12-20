@@ -60,7 +60,7 @@ The Fifth Circuit affirmed summary judgment for the City on both theories. It st
 
 > "(1) an official policy (or custom), of which (2) a policymaker can be charged with actual or constructive knowledge, and (3) a constitutional violation whose 'moving force' is that policy or custom."
 
-**The captain's order.** The Valles argued that Captain Williams's single decision to order the entry was City policy. One decision can count as policy only if a final policymaker made it. Police department rules gave Williams authority to decide how to respond to the situation. But other officials wrote those rules, and he had to follow them. He had decisionmaking authority without policymaking authority. The court said his decision violated Esparza's rights and was arguably the moving force behind his death. The City still was not liable.
+**The captain's order.** The Valles argued that Captain Williams's single decision to order the entry was City policy. One decision can count as policy only if a final policymaker made it. Police department rules gave Williams authority to decide how to respond to the situation. But other officials wrote those rules, and he had to follow them. He had decisionmaking authority without policymaking authority. The court described his decision as a violation of Esparza's rights without analyzing that question. It said the decision was arguably the moving force behind his death. The City still was not liable.
 
 **Failure to train.** In 2004 police officials had proposed CIT training for all patrol officers and sergeants. The proposal warned of liability if a non-CIT officer shot a person in a mental health crisis. The chief declined to adopt it. The court went through the elements one at a time:
 

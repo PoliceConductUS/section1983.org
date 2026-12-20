@@ -50,4 +50,4 @@ This antitrust case matters for civil rights plaintiffs because courts have appl
 
 ## Key Takeaway
 
-The intracorporate conspiracy doctrine originated in this antitrust case. It holds that a corporation cannot conspire with its own officers and agents acting in their normal capacities. Later courts extended the idea to government agencies. For [§ 1983](/terms-and-concepts/section-1983) plaintiffs, this means conspiracy claims are strongest in two situations. The participants come from different government agencies, or the officers acted outside the scope of their employment.
+This antitrust case is a leading early statement of the intracorporate conspiracy doctrine. The court treated the rule as "basic in the law of conspiracy." The doctrine holds that a corporation cannot conspire with its own officers and agents acting in their normal capacities. Later courts extended the idea to government agencies. For [§ 1983](/terms-and-concepts/section-1983) plaintiffs, this means conspiracy claims are strongest in two situations. The participants come from different government agencies, or the officers acted outside the scope of their employment.

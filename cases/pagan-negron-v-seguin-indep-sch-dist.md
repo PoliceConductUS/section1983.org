@@ -26,7 +26,7 @@ _Pagan-Negron v. Seguin Independent School District_ involves a parent's claims 
 
 C.M.P. was a student at Seguin Independent School District (SISD) who received special education services from 2006 until he withdrew in January 2012. He was initially identified as having a speech impairment. A disciplinary incident on January 14, 2010 is the underlying cause of this lawsuit. Plaintiffs contend that Principal Yomeida Guerra publicly humiliated C.M.P. They say she brought him before his class and asked for a show of hands of students who were tired of C.M.P. and his behavior. The principal and the teacher both denied this occurred.
 
-C.M.P. was diagnosed with Asperger's Disorder in August 2010, almost eight months after the incident. Pagan-Negron filed claims under Section 504 of the Rehabilitation Act, the ADA, and [§ 1983](/terms-and-concepts/section-1983). The claims alleged disability-based discrimination and a violation of C.M.P.'s substantive due process rights. Pagan-Negron also brought an individual ADA accessibility claim regarding SISD's facilities.
+C.M.P. was diagnosed with Asperger's Disorder on August 3, 2010, nearly seven months after the incident. Pagan-Negron filed claims under Section 504 of the Rehabilitation Act, the ADA, and [§ 1983](/terms-and-concepts/section-1983). The claims alleged disability-based discrimination and a violation of C.M.P.'s substantive due process rights. Pagan-Negron also brought an individual ADA accessibility claim regarding SISD's facilities.
 
 ## What the Court Decided
 

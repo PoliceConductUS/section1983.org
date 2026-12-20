@@ -20,7 +20,7 @@ In practice, this means defendants get two bites at the QI apple: one at Rule 12
 
 1. Defendant's QI motion is denied by the district court
 2. Defendant files a notice of appeal in the circuit court (typically within 30 days)
-3. The district court case is **automatically stayed** in most circuits — everything stops
+3. The district court case is **automatically stayed** for the appealing defendants in the circuits that have decided the question
 4. Briefing in the circuit court: defendant's brief → your brief → defendant's reply
 5. The circuit court decides (sometimes with oral argument, often on the briefs)
 6. If QI is granted: case dismissed (or claim dismissed). If affirmed: case resumes in district court.
@@ -77,7 +77,7 @@ File a motion in the circuit court requesting an expedited briefing schedule. Ar
 
 ### 3. Check whether the stay is automatic
 
-In most circuits, an interlocutory QI appeal automatically stays the district court proceedings. But not all circuits treat this the same way, and the stay may be limited to the claims and defendants covered by the appeal. If you have claims that aren't affected, you may be able to continue discovery and proceedings on those claims. An example is [Monell](/terms-and-concepts/monell-liability) claims against the city, because QI doesn't apply to municipalities.
+In the circuits that have decided the question, an interlocutory QI appeal automatically stays the district court proceedings. Those include the Sixth, Seventh, Ninth, and Tenth Circuits. The stay may be limited to the claims and defendants covered by the appeal. If you have claims that aren't affected, you may be able to continue discovery and proceedings on those claims. An example is [Monell](/terms-and-concepts/monell-liability) claims against the city, because QI doesn't apply to municipalities.
 
 ### 4. Continue preparation
 

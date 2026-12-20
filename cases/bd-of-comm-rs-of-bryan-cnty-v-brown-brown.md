@@ -19,6 +19,7 @@ cites:
   - "monell-v-dep-t-of-soc-servs"
   - "city-of-canton-v-harris"
 citedBy:
+  - "aguillard-v-mcgowen"
   - "amnesty-america-v-town-of-west-hartford"
   - "brown-v-bryan-county-bryan-county"
   - "connick-v-thompson"
@@ -29,6 +30,7 @@ citedBy:
   - "gros-v-city-of-grand-prairie"
   - "hicks-v-stahl"
   - "keenan-v-tejeda"
+  - "kuha-v-city-of-minnetonka"
   - "littell-v-hous-indep-sch-dist"
   - "pagan-negron-v-seguin-indep-sch-dist"
   - "pineda-v-city-of-houston"

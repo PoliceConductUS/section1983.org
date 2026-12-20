@@ -20,13 +20,14 @@ tags:
   - "retaliation"
   - "section-1983"
 cites:
-  - "bevill-v-fletcher"
   - "anderson-v-creighton"
   - "ashcroft-v-al-kidd"
   - "ashcroft-v-iqbal"
+  - "bevill-v-fletcher"
   - "harlow-v-fitzgerald"
   - "hope-v-pelzer"
   - "imbler-v-pachtman"
+  - "kinney-v-weaver"
   - "ziglar-v-abbasi"
 citedBy: []
 ---
@@ -51,7 +52,7 @@ The Fifth Circuit affirmed the denial of summary judgment for all four officials
 
 **On the conspiracy claim**, the district court found a genuine factual dispute over whether the officials agreed to have Bevill fired. The Fifth Circuit held that it lacked jurisdiction at this stage to review that finding.
 
-**On qualified immunity**, the court considered whether the right to be free from retaliatory termination for speech on matters of public concern was clearly established. The court held that it was. Its earlier decision in _Kinney v. Weaver_ gave officials fair warning of this rule: officials could not fire a public employee, or pressure an employer to fire one, for testimony alleging official misconduct in a court case.
+**On qualified immunity**, the court considered whether the right to be free from retaliatory termination for speech on matters of public concern was clearly established. The court held that it was. Its earlier decision in [_Kinney v. Weaver_](/cases/kinney-v-weaver) gave officials fair warning of this rule: officials could not fire a public employee, or pressure an employer to fire one, for testimony alleging official misconduct in a court case.
 
 **On absolute immunity**, the court held that District Attorney Wheeler was not entitled to prosecutorial immunity. The prosecutor has the burden of showing that the challenged conduct is the kind that immunity protects. Threatening to use prosecutorial power to influence a city's employment decision fell outside that protection.
 

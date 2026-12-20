@@ -35,9 +35,10 @@ Police exceed the bounds of a Terry stop if they do any of these things:
 - Detaining you too long
 - Moving you to a new location
 - Using excessive force
-- Searching beyond a pat-down
 
 If they do, the stop becomes a de facto arrest requiring probable cause. If they don't have probable cause at that point, the arrest is unlawful.
+
+Searching beyond a pat-down is its own violation. It is an unlawful search. If the frisk "goes beyond what is necessary to determine if the suspect is armed, it is no longer valid under Terry and its fruits will be suppressed." [Minnesota v. Dickerson, 508 U.S. 366 (1993)](https://www.courtlistener.com/c/U.S./508/366/) (citing [_Sibron v. New York_](/cases/sibron-v-new-york)).
 
 [Florida v. Royer, 460 U.S. 491 (1983)](https://www.courtlistener.com/c/U.S./460/491/) — Moving a suspect from a public concourse to a small room exceeded the bounds of a Terry stop.
 

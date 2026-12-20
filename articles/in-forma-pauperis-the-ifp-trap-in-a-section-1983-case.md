@@ -98,7 +98,7 @@ A deposition transcript alone can cost hundreds of dollars or more. Count that r
 
 If you are a prisoner, there is another serious risk.
 
-Under `28 U.S.C. § 1915(g)`, if you have had three prior `IFP` cases dismissed as frivolous, malicious, or for failure to state a claim, you usually cannot proceed `IFP` anymore. The exception is if you are in imminent danger of serious physical injury.
+Under `28 U.S.C. § 1915(g)`, if you have three prior federal actions or appeals, brought while you were incarcerated or detained, that were dismissed as frivolous, malicious, or for failure to state a claim, you cannot proceed `IFP` while you are a prisoner. The exception is if you are in imminent danger of serious physical injury.
 
 That makes bad filings expensive in a different way. You may not pay money up front, but repeated weak filings can cost you future access to `IFP`.
 

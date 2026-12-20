@@ -17,10 +17,13 @@ tags:
   - "qi-granted"
   - "qualified-immunity"
 cites:
-  - "ashcroft-v-iqbal"
   - "anderson-v-creighton"
   - "ashcroft-v-al-kidd"
+  - "ashcroft-v-iqbal"
   - "bell-atlantic-corp-v-twombly"
+  - "bivens-v-six-unknown-named-agents"
+  - "carlson-v-green"
+  - "davis-v-passman"
   - "harlow-v-fitzgerald"
   - "malley-v-briggs"
   - "mullenix-v-luna"
@@ -39,7 +42,7 @@ The detainees alleged harsh conditions. They said they were held in "tiny cells 
 
 The six men filed a proposed class action seeking damages from two groups of federal officials. The first group, the "Executive Officials," included former Attorney General John Ashcroft, former FBI Director Robert Mueller, and former INS Commissioner James Ziglar. The second group, the "Wardens," was the facility's warden, Dennis Hasty, and associate warden, James Sherman. The plaintiffs challenged the detention policy itself and also alleged that the Wardens knowingly allowed guards to abuse them.
 
-Because these were federal officials (not state or local), the detainees couldn't sue under [§ 1983](/terms-and-concepts/section-1983). Instead, they relied on _Bivens v. Six Unknown Named Agents_ (1971), which had implied a constitutional damages remedy against federal officers. They also brought a conspiracy claim under 42 U.S.C. § 1985(3).
+Because these were federal officials (not state or local), the detainees couldn't sue under [§ 1983](/terms-and-concepts/section-1983). Instead, they relied on [_Bivens v. Six Unknown Named Agents_](/cases/bivens-v-six-unknown-named-agents) (1971), which had implied a constitutional damages remedy against federal officers. They also brought a conspiracy claim under 42 U.S.C. § 1985(3).
 
 ## What the Court Decided
 
@@ -87,7 +90,7 @@ _Abbasi_ gives defendants multiple tools:
 **How to counter**: If you're suing state or local officials, emphasize that § 1983 provides an express cause of action. _Abbasi_'s hostility to implied remedies is irrelevant. If you're suing federal officials, compare your facts closely to the three claims the Court has approved:
 
 - a warrantless home search and arrest (_Bivens_)
-- sex discrimination by a Congressman against an employee (_Davis v. Passman_)
-- failure to treat a prisoner's medical condition (_Carlson v. Green_)
+- sex discrimination by a Congressman against an employee ([_Davis v. Passman_](/cases/davis-v-passman))
+- failure to treat a prisoner's medical condition ([_Carlson v. Green_](/cases/carlson-v-green))
 
 _Abbasi_ said it was not casting doubt on _Bivens_ "in the search-and-seizure context in which it arose."

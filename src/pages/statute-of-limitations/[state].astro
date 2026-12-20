@@ -5,6 +5,7 @@ import Breadcrumbs from "../../components/Breadcrumbs.astro";
 import { STATE_LIMITATIONS, SOL_LAST_REVIEWED } from "../../lib/sol-data";
 import { CIRCUITS, STATE_CIRCUIT } from "../../lib/case-hubs";
 import { buildHubIndex } from "../../lib/case-hub-index";
+import { plural } from "../../lib/plural";
 
 export async function getStaticPaths() {
   const cases = await getCollection("cases");
@@ -33,7 +34,7 @@ const circuitSlug =
   s.slug === "district-of-columbia" ? "dc" : STATE_CIRCUIT[s.slug];
 const circuit = circuitSlug ? CIRCUITS[circuitSlug] : undefined;
 const canonicalUrl = `https://www.section1983.org/statute-of-limitations/${s.slug}/`;
-const period = `${s.years} ${s.years === 1 ? "year" : "years"}`;
+const period = plural(s.years, { one: "# year", other: "# years" });
 const inState =
   s.slug === "district-of-columbia"
     ? "in the District of Columbia"
@@ -278,8 +279,12 @@ const structuredData = {
       <>
         <h2>{s.name} cases in the library</h2>
         <p>
-          The library has {caseCount} Section 1983 decisions from or binding in{" "}
-          {s.name}. See{" "}
+          The library has{" "}
+          {plural(caseCount, {
+            one: "# Section 1983 decision",
+            other: "# Section 1983 decisions",
+          })}{" "}
+          from or binding in {s.name}. See{" "}
           <a href={`/cases/state/${s.slug}/`}>{s.name} Section 1983 cases</a>.
         </p>
       </>

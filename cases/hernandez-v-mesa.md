@@ -13,10 +13,11 @@ tags:
   - "killed-by-police"
   - "police-shooting"
 cites:
-  - "ziglar-v-abbasi"
   - "ashcroft-v-iqbal"
-  - "tennessee-v-garner"
+  - "bivens-v-six-unknown-named-agents"
   - "hartman-v-moore"
+  - "tennessee-v-garner"
+  - "ziglar-v-abbasi"
 citedBy: []
 ---
 

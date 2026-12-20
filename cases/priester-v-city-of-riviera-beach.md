@@ -27,7 +27,8 @@ cites:
   - "harlow-v-fitzgerald"
   - "malley-v-briggs"
   - "anderson-v-creighton"
-citedBy: []
+citedBy:
+  - "kuha-v-city-of-minnetonka"
 ---
 
 On February 22, 1994, Riviera Beach, Florida police officers responded to a burglar alarm at a store. About $20 worth of snacks had been stolen. Officer Wheeler and his 94-pound German Shepherd tracked a scent to a canal where Willie Priester was hiding. The officers disputed much of what happened next, but the jury believed Priester, so the court accepted his account. Priester voluntarily stood up, said nothing, and put his hands in the air. Wheeler ordered Priester to lie down or he would release the dog. Priester asked why, then complied. Wheeler then ordered the dog to attack Priester anyway. When Priester kicked the dog to defend himself, Wheeler drew his gun, pointed it at Priester's head, and threatened to kill him. Both officers stood and watched as the dog mauled Priester. Sergeant Cushing admitted the attack could have lasted as long as two minutes. The dog inflicted fourteen puncture wounds on both legs.

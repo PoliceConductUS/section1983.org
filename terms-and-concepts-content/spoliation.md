@@ -25,7 +25,7 @@ A party has a duty to preserve evidence when litigation is **reasonably anticipa
 
 For electronically stored information (ESI), Rule 37(e) provides two levels of sanctions:
 
-**If the loss causes prejudice (37(e)(1))**: The court can order measures "no greater than necessary to cure the prejudice." Examples are additional discovery, testimony about the lost evidence, and jury instructions.
+**If the loss causes prejudice (37(e)(1))**: The court can order measures "no greater than necessary to cure the prejudice." Examples are additional discovery, evidence at trial about the loss, and an instruction that the jury may consider that evidence with everything else. An instruction that the jury may or must presume the lost information was unfavorable requires intent under 37(e)(2).
 
 **If the loss was intentional (37(e)(2))**: The court can:
 

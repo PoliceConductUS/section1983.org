@@ -95,9 +95,9 @@ This is the hardest amendment in a Section 1983 case. You sued "Officer John Doe
 
 The answer turns on [relation back](/terms-and-concepts/relation-back) under Rule 15(c). An amendment that relates back is treated as filed on the original filing date.
 
-For a new defendant, Rule 15(c)(1)(C) requires both of these. Within the 90-day service period of [Rule 4(m)](/terms-and-concepts/rule-4m-service-deadline), the new defendant must have:
+For a new defendant, Rule 15(c)(1)(C) requires that the claim arise from the same conduct set out in the original complaint. It also requires both of these. Within the 90-day service period of [Rule 4(m)](/terms-and-concepts/rule-4m-service-deadline), the new defendant must have:
 
-- received notice of the suit
+- received enough notice of the suit that they will not be prejudiced in defending on the merits
 - known or should have known that the suit would have been brought against them but for a mistake about identity
 
 [_Krupski v. Costa Crociere_](/cases/krupski-v-costa-crociere) makes this test about the defendant's knowledge, not yours. If you misnamed an officer who knew the suit was meant for them, you are in good shape.

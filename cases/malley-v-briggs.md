@@ -36,6 +36,7 @@ citedBy:
   - "harmon-v-city-of-arlington"
   - "hughes-v-garcia"
   - "kostic-v-texas-am"
+  - "kuha-v-city-of-minnetonka"
   - "mendenhall-v-riser"
   - "michalik-v-hermann"
   - "mullenix-v-luna"

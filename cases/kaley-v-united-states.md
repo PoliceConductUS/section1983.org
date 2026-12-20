@@ -12,6 +12,7 @@ tags:
   - "probable-cause"
 cites:
   - "illinois-v-gates"
+  - "mathews-v-eldridge"
 citedBy: []
 ---
 
@@ -31,13 +32,13 @@ The Supreme Court affirmed 6-3, holding that a grand jury's probable cause findi
 
 The Court reasoned that allowing a judge to second-guess the grand jury could leave "[t]wo inconsistent findings" that "govern different aspects of one criminal proceeding." A judge might find probable cause lacking while the defendant still faces trial premised on the grand jury's finding that probable cause exists. This "legal dissonance" would undermine the criminal justice system's integrity and the grand jury's constitutional role.
 
-The Court declined to decide whether the _Mathews v. Eldridge_ balancing test applied. It held that the Kaleys would lose even under that test. The government's interest was substantial. And a hearing was unlikely to uncover a mistaken grand jury finding of probable cause.
+The Court declined to decide whether the [_Mathews v. Eldridge_](/cases/mathews-v-eldridge) balancing test applied. It held that the Kaleys would lose even under that test. The government's interest was substantial. And a hearing was unlikely to uncover a mistaken grand jury finding of probable cause.
 
 ## Why This Case Matters for Your § 1983 Case
 
 Although _Kaley_ is a criminal forfeiture case, it has implications for [§ 1983](/terms-and-concepts/section-1983) litigation:
 
-- **[Probable cause](/terms-and-concepts/probable-cause) and grand jury indictments**: Suppose your [§ 1983](/terms-and-concepts/section-1983) case involves a [malicious prosecution](/terms-and-concepts/malicious-prosecution) or [false arrest](/terms-and-concepts/false-arrest) claim, and the defendant was indicted. _Kaley_ reinforces that a grand jury indictment creates a strong presumption of probable cause. This can be difficult (though not impossible) to overcome.
+- **[Probable cause](/terms-and-concepts/probable-cause) and grand jury indictments**: Suppose your [§ 1983](/terms-and-concepts/section-1983) case involves a [malicious prosecution](/terms-and-concepts/malicious-prosecution) or [false arrest](/terms-and-concepts/false-arrest) claim, and a grand jury indicted you. _Kaley_ reinforces that a grand jury indictment creates a strong presumption of probable cause. This can be difficult (though not impossible) to overcome.
 - **Due process in asset restraints**: Suppose the government freezes your assets before trial. _Kaley_ limits your ability to challenge the underlying charges at a hearing on the freeze. Some indicted defendants need the money for a lawyer. Lower courts have generally allowed those defendants to challenge whether specific assets are traceable to the alleged crime. The Supreme Court expressed no view on whether the Constitution requires that hearing.
 - **Right to counsel**: The dissent (Chief Justice Roberts) argued forcefully about freezing a defendant's assets, including funds needed to hire counsel. It said such a freeze implicates the Sixth Amendment right to counsel of choice. This concern may be relevant if government action in your case effectively deprived you of legal representation.
 
