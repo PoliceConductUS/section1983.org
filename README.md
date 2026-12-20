@@ -166,3 +166,11 @@ The production deploy first makes live infrastructure match the code on `main`, 
 ## Analytics configuration sync
 
 Use `npm run analytics:pull`, `npm run analytics:compare`, and `npm run analytics:push` to sync this site’s versioned GA settings. See [configuration and authentication](docs/analytics-config.md).
+
+## License
+
+© 2026 Institute for Police Conduct, Inc.
+
+- **Content**: [Creative Commons Attribution 4.0 International (CC BY 4.0)](LICENSE-CONTENT). Copy it, change it and share it, with credit to section1983.org. Content is the articles, case pages, process guides, terms, page text, diagrams, sample documents and downloads.
+- **Code**: [MIT](LICENSE). Code is everything that builds, tests and deploys the site, including `src/`, `scripts/`, `tests/`, `infrastructure/` and the configuration files.
+- **Other people's work**: the bundled tools in `.agents/` keep their own licenses. Court opinions, statutes and quoted material belong to their sources or to the public domain.

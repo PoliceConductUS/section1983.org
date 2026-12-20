@@ -2,6 +2,7 @@
   "name": "section1983.org",
   "type": "module",
   "version": "0.0.1",
+  "license": "MIT",
   "scripts": {
     "dev": "astro dev",
     "diagrams": "printf 'Generating Mermaid chart: process-flowchart.svg\\n' && mmdc -p diagrams/puppeteer.json -i diagrams/process-flowchart.mmd -o public/diagrams/process-flowchart.svg -t neutral -b transparent",
