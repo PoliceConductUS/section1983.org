@@ -60,14 +60,14 @@ EXAMPLEVILLE,                      )  JURY TRIAL DEMANDED
 
 COMPLAINT FOR DAMAGES
 
-1. Plaintiff brings this action under 42 U.S.C. § 1983 for violations
-   of the First, Fourth, and Fourteenth Amendments to the United
-   States Constitution.
+1. Plaintiff brings this action under 42 U.S.C. § 1983 for
+   violations of the First, Fourth, and Fourteenth Amendments to
+   the United States Constitution.
 
 JURISDICTION AND VENUE
 
-2. This Court has subject matter jurisdiction under 28 U.S.C. §§ 1331
-   and 1343(a)(3).
+2. This Court has subject matter jurisdiction under 28 U.S.C. §§
+   1331 and 1343(a)(3).
 
 3. Venue is proper in this district under 28 U.S.C. § 1391(b)(2)
    because the events described below took place in Exampleville,
@@ -77,13 +77,13 @@ PARTIES
 
 4. Plaintiff [Your Name] lives in [City, State].
 
-5. Defendant Jane Martinez was an Exampleville police officer, badge
-   number [____], on March 3, 2025. She acted under color of state
-   law. She is sued in her individual capacity.
+5. Defendant Jane Martinez was an Exampleville police officer,
+   badge number [____], on March 3, 2025. She acted under color of
+   state law. She is sued in her individual capacity.
 
 6. Defendant David Lewis was an Exampleville police officer, badge
-   number [____], on March 3, 2025. He acted under color of state law.
-   He is sued in his individual capacity.
+   number [____], on March 3, 2025. He acted under color of state
+   law. He is sued in his individual capacity.
 
 7. Defendant City of Exampleville is a municipality in [State]. It
    operates the Exampleville Police Department.
@@ -92,17 +92,17 @@ FACTS
 
 A. The arrest
 
-8. On March 3, 2025, at about 2:30 p.m., Plaintiff stood on the public
-   sidewalk outside 400 Main Street in Exampleville and recorded a
-   traffic stop with a cell phone.
+8. On March 3, 2025, at about 2:30 p.m., Plaintiff stood on the
+   public sidewalk outside 400 Main Street in Exampleville and
+   recorded a traffic stop with a cell phone.
 
-9. Plaintiff stood about [number] feet from the stop. Plaintiff stayed
-   on the sidewalk, did not cross a police line, did not block anyone,
-   and did not touch or threaten anyone.
+9. Plaintiff stood about [number] feet from the stop. Plaintiff
+   stayed on the sidewalk, did not cross a police line, did not
+   block anyone, and did not touch or threaten anyone.
 
 10. Officer Martinez walked up to Plaintiff and said, "Stop
-    recording." Plaintiff answered, "I am on a public sidewalk. I have
-    a right to record."
+    recording." Plaintiff answered, "I am on a public sidewalk. I
+    have a right to record."
 
 11. Officer Martinez grabbed Plaintiff's arms, twisted them behind
     Plaintiff's back, and said Plaintiff was under arrest for
@@ -112,57 +112,61 @@ A. The arrest
     said, "You were told to stop recording."
 
 13. Officer Lewis stood next to Officer Martinez and heard this
-    exchange. He told Plaintiff, "You should have put the phone away."
-    He then held Plaintiff's wrists while Officer Martinez applied the
-    handcuffs, and he drove Plaintiff to the Exampleville jail.
+    exchange. He told Plaintiff, "You should have put the phone
+    away." He then held Plaintiff's wrists while Officer Martinez
+    applied the handcuffs, and he drove Plaintiff to the
+    Exampleville jail.
 
-14. When they arrested Plaintiff, each officer had seen Plaintiff do
-    only three things: stand on the sidewalk, record, and speak the
-    words quoted above.
+14. When they arrested Plaintiff, each officer had seen Plaintiff
+    do only three things: stand on the sidewalk, record, and speak
+    the words quoted above.
 
-15. The officers had no warrant. [State the elements of the disorderly
-    conduct law you were arrested under, and the fact that defeats
-    each one.]
+15. The officers had no warrant. [State the elements of the
+    disorderly conduct law you were arrested under, and the fact
+    that defeats each one.]
 
-16. Plaintiff was held for about six hours and released that night. No
-    charge was filed.
+16. Plaintiff was held for about six hours and released that night.
+    No charge was filed.
 
 17. Plaintiff suffered [wrist pain that lasted __ days], [$____ in
-    lost wages], and [trouble sleeping and fear of police, with dates
-    and any treatment].
+    lost wages], and [trouble sleeping and fear of police, with
+    dates and any treatment].
 
 B. The City
 
-18. Under [state law or city charter provision], the [City Council /
-    Chief of Police] makes final policy for the Exampleville Police
-    Department.
+18. Under [state law or city charter provision], the [City Council
+    / Chief of Police] makes final policy for the Exampleville
+    Police Department.
 
-19. Before March 3, 2025, Exampleville officers arrested or threatened
-    at least [number] other people for recording police in public:
+19. Before March 3, 2025, Exampleville officers arrested or
+    threatened at least [number] other people for recording police
+    in public:
 
-    a. On [date], Officer [name] arrested [person] for [charge] while
-       that person recorded [event] at [place]. [Outcome and source.]
+    a. On [date], Officer [name] arrested [person] for [charge]
+       while that person recorded [event] at [place]. [Outcome and
+       source.]
 
-    b. On [date], Officer [name] arrested [person] for [charge] while
-       that person recorded [event] at [place]. [Outcome and source.]
+    b. On [date], Officer [name] arrested [person] for [charge]
+       while that person recorded [event] at [place]. [Outcome and
+       source.]
 
     c. [Continue with each incident you can support.]
 
 20. The [City Council / Chief of Police] knew about those incidents
-    before March 3, 2025, because [complaint received on date, lawsuit
-    served on date, or report presented on date].
+    before March 3, 2025, because [complaint received on date,
+    lawsuit served on date, or report presented on date].
 
-21. After learning of them, the [City Council / Chief of Police] [took
-    no disciplinary action / issued no instruction / left the practice
-    in place]. [Source.]
+21. After learning of them, the [City Council / Chief of Police]
+    [took no disciplinary action / issued no instruction / left the
+    practice in place]. [Source.]
 
 22. As of March 3, 2025, the City trained patrol officers on
-    disorderly conduct through [course or policy]. That training did
-    not tell officers that people may record police in public, or that
-    recording alone is not disorderly conduct. [Source.]
+    disorderly conduct through [course or policy]. That training
+    did not tell officers that people may record police in public,
+    or that recording alone is not disorderly conduct. [Source.]
 
-23. The [City Council / Chief of Police] kept that training unchanged
-    after learning of the incidents in paragraph 19.
+23. The [City Council / Chief of Police] kept that training
+    unchanged after learning of the incidents in paragraph 19.
 
 COUNT I
 Fourth Amendment: False Arrest
@@ -170,20 +174,21 @@ Fourth Amendment: False Arrest
 
 24. Plaintiff incorporates paragraphs 5, 6, and 8 through 17.
 
-25. Officer Martinez and Officer Lewis each seized Plaintiff and took
-    part in arresting Plaintiff without a warrant and without probable
-    cause.
+25. Officer Martinez and Officer Lewis each seized Plaintiff and
+    took part in arresting Plaintiff without a warrant and without
+    probable cause.
 
 26. No reasonable officer who saw what they saw could have believed
     there was probable cause to arrest Plaintiff for disorderly
     conduct or any other offense.
 
-27. The law was clearly established on March 3, 2025. [Fifth Circuit:
-    name a binding case decided before March 3, 2025, and compare its
-    facts to what this officer did. Do this for each officer.]
+27. The law was clearly established on March 3, 2025. [Fifth
+    Circuit: name a binding case decided before March 3, 2025, and
+    compare its facts to what this officer did. Do this for each
+    officer.]
 
-28. The arrest caused Plaintiff's loss of liberty and the injuries in
-    paragraph 17.
+28. The arrest caused Plaintiff's loss of liberty and the injuries
+    in paragraph 17.
 
 COUNT II
 First Amendment: Retaliatory Arrest
@@ -191,27 +196,27 @@ First Amendment: Retaliatory Arrest
 
 29. Plaintiff incorporates paragraphs 5, 6, and 8 through 17.
 
-30. The First Amendment protected Plaintiff's recording of police in
-    public and Plaintiff's statement about the right to record.
+30. The First Amendment protected Plaintiff's recording of police
+    in public and Plaintiff's statement about the right to record.
 
-31. Each officer arrested Plaintiff because of that recording and that
-    statement. Officer Martinez gave the recording as the reason for
-    the arrest. Officer Lewis told Plaintiff, "You should have put the
-    phone away."
+31. Each officer arrested Plaintiff because of that recording and
+    that statement. Officer Martinez gave the recording as the
+    reason for the arrest. Officer Lewis told Plaintiff, "You
+    should have put the phone away."
 
 32. The officers had no probable cause to arrest Plaintiff for any
     offense.
 
-33. An arrest would stop a person of ordinary firmness from continuing
-    to record police. After the arrest, Plaintiff [state what you
-    stopped doing, when, and why].
+33. An arrest would stop a person of ordinary firmness from
+    continuing to record police. After the arrest, Plaintiff [state
+    what you stopped doing, when, and why].
 
 34. The right to record police in public was clearly established on
-    March 3, 2025. [Fifth Circuit: Turner v. Driver, 848 F.3d 678 (5th
-    Cir. 2017). Compare its facts to what each officer did.]
+    March 3, 2025. [Fifth Circuit: Turner v. Driver, 848 F.3d 678
+    (5th Cir. 2017). Compare its facts to what each officer did.]
 
-35. The arrest caused Plaintiff's loss of liberty and the injuries in
-    paragraph 17.
+35. The arrest caused Plaintiff's loss of liberty and the injuries
+    in paragraph 17.
 
 COUNT III
 Municipal Liability: Widespread Custom
@@ -219,16 +224,16 @@ Municipal Liability: Widespread Custom
 
 36. Plaintiff incorporates paragraphs 7 through 21.
 
-37. Before March 3, 2025, Exampleville officers had a widespread and
-    persistent custom of arresting or threatening people for recording
-    police in public.
+37. Before March 3, 2025, Exampleville officers had a widespread
+    and persistent custom of arresting or threatening people for
+    recording police in public.
 
 38. The [City Council / Chief of Police] knew of that custom and
     accepted it.
 
-39. That custom was the moving force behind the violations in Counts I
-    and II. The officers arrested Plaintiff for the same conduct, in
-    the same way, as in the incidents in paragraph 19.
+39. That custom was the moving force behind the violations in
+    Counts I and II. The officers arrested Plaintiff for the same
+    conduct, in the same way, as in the incidents in paragraph 19.
 
 COUNT IV
 Municipal Liability: Failure to Train
@@ -240,12 +245,12 @@ Municipal Liability: Failure to Train
     inadequate for the situations patrol officers regularly face.
 
 42. The incidents in paragraph 19 told the [City Council / Chief of
-    Police] that the training was causing constitutional violations.
-    Keeping it unchanged was deliberate indifference.
+    Police] that the training was causing constitutional
+    violations. Keeping it unchanged was deliberate indifference.
 
 43. Officers trained that recording alone is not disorderly conduct
-    would not have arrested Plaintiff. The lack of that training was
-    the moving force behind the violations in Counts I and II.
+    would not have arrested Plaintiff. The lack of that training
+    was the moving force behind the violations in Counts I and II.
 
 PRAYER FOR RELIEF
 
@@ -258,8 +263,8 @@ D. any other relief the Court finds proper.
 
 JURY DEMAND
 
-Plaintiff demands a trial by jury on all issues that can be tried to a
-jury. Fed. R. Civ. P. 38(b).
+Plaintiff demands a trial by jury on all issues that can be tried
+to a jury. Fed. R. Civ. P. 38(b).
 
 Dated: [date]                   Respectfully submitted,
 
