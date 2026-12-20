@@ -47,7 +47,7 @@ The current Supreme Court majority follows textualism. That is the principle tha
 
 Apply that principle to § 1983. The written word says "shall be liable." There is no immunity exception. Under an honest textualist reading, qualified immunity cannot survive.
 
-Justice Thomas has said as much. In his concurrence in [_Ziglar v. Abbasi_](/cases/ziglar-v-abbasi) (2017), he wrote that the Court's analysis is "no longer grounded in the common-law backdrop against which Congress enacted the 1871 Act." In 2020, dissenting from the denial of certiorari in [_Baxter v. Bracey_](https://www.law.cornell.edu/supremecourt/text/18-1287), he wrote that the "qualified immunity doctrine appears to stray from the statutory text." That's a sitting Supreme Court Justice saying, in a published opinion, that the doctrine contradicts the statute.
+Justice Thomas has said as much. In his concurrence in [_Ziglar v. Abbasi_](/cases/ziglar-v-abbasi) (2017), he wrote that the Court's analysis is "no longer grounded in the common-law backdrop against which Congress enacted the 1871 Act." In 2020, dissenting from the denial of certiorari in [_Baxter v. Bracey_](/cases/baxter-v-bracey), he wrote that the "qualified immunity doctrine appears to stray from the statutory text." That's a sitting Supreme Court Justice saying, in a published opinion, that the doctrine contradicts the statute.
 
 If a lower court invented a rule that contradicted the plain text of a federal statute, the Supreme Court would reverse it at once. Qualified immunity survives for one reason. Reversing it means the Court must overrule _itself_ and admit it has been wrong for more than fifty years.
 

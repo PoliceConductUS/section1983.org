@@ -25,6 +25,7 @@ cites:
   - "malley-v-briggs"
   - "mullenix-v-luna"
 citedBy:
+  - "baxter-v-bracey"
   - "bevill-v-wheeler"
   - "hernandez-v-mesa"
   - "hodge-v-engleman"

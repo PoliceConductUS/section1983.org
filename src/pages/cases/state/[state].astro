@@ -30,11 +30,12 @@ export async function getStaticPaths() {
       circuit: index.circuits.has(STATE_CIRCUIT[state])
         ? STATE_CIRCUIT[state]
         : undefined,
+      circuitCount: index.circuits.get(STATE_CIRCUIT[state])?.length ?? 0,
     },
   }));
 }
 
-const { state, cases, allStates, circuit } = Astro.props;
+const { state, cases, allStates, circuit, circuitCount } = Astro.props;
 const label = STATE_LABELS[state];
 const sol = limitationsFor(state);
 const circuitMeta = CIRCUITS[STATE_CIRCUIT[state]];
@@ -94,7 +95,7 @@ const siblings = {
             {
               href: `/cases/circuit/${circuit}/`,
               label: `All ${CIRCUITS[circuit].label} cases`,
-              count: cases.length,
+              count: circuitCount,
             },
           ]
         : [],

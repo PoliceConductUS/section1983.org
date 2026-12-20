@@ -39,7 +39,7 @@ The Court also left a safety valve. The rule does not limit the court of appeals
 
 The details vary by circuit, so check the rule where you filed. The Sixth Circuit's rule in _Thomas_ treated a failure to object as a waiver of the appeal. The Fifth Circuit limits review of unobjected findings to plain error, a standard that rarely results in reversal.
 
-The report and recommendation will contain a warning paragraph, usually at the end, stating the deadline and the consequence of silence. That warning is what makes the waiver enforceable. Read it. It is not boilerplate.
+The report and recommendation will contain a warning paragraph, usually at the end, stating the deadline and the consequence of silence. That warning is what makes the waiver enforceable. Read it and write down the deadline.
 
 For a Section 1983 plaintiff without a lawyer, this case explains why the [objection](/process/report-and-recommendation) to a [report and recommendation](/terms-and-concepts/report-and-recommendation) is the most important filing after the complaint. In districts that refer all pro se cases to magistrate judges, the R&R on the motion to dismiss is where the case is decided. If you do not object, the district judge can adopt it without a fresh review, and you may lose your right to appeal it.
 

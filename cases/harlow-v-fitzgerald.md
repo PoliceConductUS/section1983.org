@@ -19,6 +19,7 @@ citedBy:
   - "anderson-v-creighton"
   - "ashcroft-v-iqbal"
   - "babb-v-dorman"
+  - "baxter-v-bracey"
   - "bevill-v-wheeler"
   - "burns-toole-v-byrne"
   - "collins-v-bauer"
@@ -60,7 +61,7 @@ A. Ernest Fitzgerald sued Bryce Harlow and Alexander Butterfield, two senior Whi
 
 The aides asked for summary judgment based on immunity. The district court refused, and the court of appeals dismissed their appeal.
 
-The case was not a police-misconduct case, but it became one of the most important cases in the development of [qualified immunity](/terms-and-concepts/qualified-immunity).
+The case began as a dispute over a lost federal job and became one of the most important cases in the development of [qualified immunity](/terms-and-concepts/qualified-immunity).
 
 ## What the Court Decided
 

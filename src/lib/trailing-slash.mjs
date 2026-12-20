@@ -7,7 +7,7 @@
  */
 export function withTrailingSlash(href) {
   const match = href.match(
-    /^((?:https:\/\/(?:www\.)?section1983\.org)?)(\/[^?#]*)(.*)$/,
+    /^((?:https?:\/\/(?:www\.)?section1983\.org)?)(\/[^?#]*)(.*)$/,
   );
   if (!match || href.startsWith("//")) return href;
   const [, origin, pathname, rest] = match;

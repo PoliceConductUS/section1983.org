@@ -1,5 +1,5 @@
 import assert from "node:assert/strict";
-import { readFileSync } from "node:fs";
+import { existsSync, readFileSync } from "node:fs";
 import vm from "node:vm";
 import test from "node:test";
 
@@ -40,6 +40,27 @@ test("each CloudFront function is valid JavaScript", () => {
     );
     assert.match(code, /function handler\(event\)/);
   }
+});
+
+test("a removed case page redirects to the page that replaced it", () => {
+  const context = vm.createContext({});
+  vm.runInContext(cloudFrontFunctions(mainTf).index_rewrite, context);
+  const request = (uri) =>
+    context.handler({
+      request: { uri, headers: { host: { value: "placeholder" } } },
+    });
+  const moved = Object.entries(context.MOVED_PAGES);
+  assert.ok(moved.length > 0);
+  for (const [from, to] of moved) {
+    assert.ok(!existsSync(`${from.slice(1, -1)}.md`), `${from} still exists`);
+    assert.ok(existsSync(`${to.slice(1, -1)}.md`), `${to} does not exist`);
+    for (const uri of [from, from.slice(0, -1)]) {
+      const response = request(uri);
+      assert.equal(response.statusCode, 301);
+      assert.equal(response.headers.location.value, `https://placeholder${to}`);
+    }
+  }
+  assert.equal(request("/cases/").uri, "/cases/index.html");
 });
 
 test("the production deploy applies infrastructure first", () => {

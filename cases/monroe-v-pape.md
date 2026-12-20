@@ -16,6 +16,7 @@ tags:
   - "plaintiff-won"
 cites: []
 citedBy:
+  - "baxter-v-bracey"
   - "city-of-newport-v-fact-concerts-inc"
   - "malley-v-briggs"
   - "monell-v-dep-t-of-soc-servs"

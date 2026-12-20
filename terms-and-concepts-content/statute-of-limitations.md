@@ -29,7 +29,7 @@ The full list, with the statute for each state and notes on recent changes, is o
 
 ## When the Clock Starts
 
-The limitations period begins to run when you **know or should know** of the injury and its cause. [Wallace v. Kato, 549 U.S. 384 (2007)](/cases/wallace-v-kato).
+The limitations period begins to run when you have a **"complete and present cause of action,"** meaning you can file suit and obtain relief. [Wallace v. Kato, 549 U.S. 384 (2007)](/cases/wallace-v-kato). Courts often put it this way: the clock starts when you know, or have reason to know, of the injury.
 
 For most police misconduct cases, this is the date of the incident — the arrest, the use of force, the search. You knew about it because it happened to you.
 

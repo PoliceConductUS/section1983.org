@@ -46,7 +46,7 @@ The Court held that the absence of probable cause is the bridge across that gap.
 
 _Hartman_ governs retaliatory prosecution. Thirteen years later, [_Nieves v. Bartlett_](/cases/nieves-v-bartlett) extended a similar no-probable-cause requirement to retaliatory arrest, with a narrow exception. Together they mean that in almost every First Amendment retaliation claim arising from an arrest or prosecution, probable cause is the first and usually the decisive fight.
 
-The two cases are not identical. _Hartman_ has no exception. The Court considered one for cases where a prosecutor admits the retaliation and declined to adopt it. If probable cause existed for the charge, the retaliatory-prosecution claim fails, full stop. _Nieves_ allows a retaliatory-arrest claim to proceed despite probable cause when the plaintiff has objective evidence that similarly situated people who were not engaged in the same speech were not arrested.
+The two cases differ on exceptions. _Hartman_ has none. The Court considered one for cases where a prosecutor admits the retaliation and declined to adopt it. If probable cause existed for the charge, the retaliatory-prosecution claim fails, full stop. _Nieves_ allows a retaliatory-arrest claim to proceed despite probable cause when the plaintiff has objective evidence that similarly situated people who were not engaged in the same speech were not arrested.
 
 ## How You Can Use It
 

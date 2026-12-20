@@ -36,7 +36,7 @@ The Court also held that a plaintiff's delay in amending is not a factor under R
 
 _Krupski_ makes relation back easier when you sued the wrong one of two related entities, or misnamed a defendant who knew all along that you meant them. The question is whether the right defendant knew or should have known, within the Rule 4(m) period, that it was the intended target. That period was 120 days when _Krupski_ was decided and is now 90 days from filing.
 
-The case does not solve the John Doe problem. Most circuits, including the Fifth Circuit, hold that not knowing an officer's name at all is a lack of knowledge, not a "mistake concerning the proper party's identity." Substituting a real name for "John Doe" after the limitations period usually does not relate back under Rule 15(c)(1)(C). Other routes may still work. See [relation back](/terms-and-concepts/relation-back).
+John Doe defendants remain a problem. Most circuits, including the Fifth Circuit, hold that not knowing an officer's name at all is a lack of knowledge, not a "mistake concerning the proper party's identity." Substituting a real name for "John Doe" after the limitations period usually does not relate back under Rule 15(c)(1)(C). Other routes may still work. See [relation back](/terms-and-concepts/relation-back).
 
 ## How You Can Use It
 

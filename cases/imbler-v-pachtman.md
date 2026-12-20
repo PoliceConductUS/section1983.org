@@ -14,6 +14,7 @@ tags:
   - "section-1983"
 cites: []
 citedBy:
+  - "baxter-v-bracey"
   - "bevill-v-wheeler"
   - "city-of-newport-v-fact-concerts-inc"
   - "culbertson-v-lykos"
@@ -50,7 +51,7 @@ It is why prosecutors are so hard to sue for damages when the complaint is reall
 - making arguments in court
 - handling the prosecution as the government's lawyer
 
-That immunity is not about whether the prosecutor did something harmful. It is about whether the act falls inside the protected prosecutorial role.
+That immunity depends on whether the act falls inside the protected prosecutorial role, even when the act caused harm.
 
 ## How You Can Use It
 

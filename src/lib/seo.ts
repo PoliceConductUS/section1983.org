@@ -104,8 +104,9 @@ const CASE_OUTCOME_LABELS: [string, string][] = [
 ];
 
 function courtLabel(citation: string, court: string): string | undefined {
-  const match = citation.match(/\(([^)]*)\)\s*$/);
-  const parenthetical = match?.[1]?.trim();
+  // The court's parenthetical ends in a year, unlike "(en banc)".
+  const match = [...citation.matchAll(/\(([^()]*\d{4})\)/g)].at(-1);
+  const parenthetical = match?.[1].trim();
   if (!parenthetical) return undefined;
   if (/^\d{4}$/.test(parenthetical) && /supreme/i.test(court)) {
     return `U.S. ${parenthetical}`;

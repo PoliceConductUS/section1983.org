@@ -2,6 +2,7 @@ import assert from "node:assert/strict";
 import test from "node:test";
 
 import { caseTitle, fullTitle, metaDescription } from "../src/lib/seo.ts";
+import { buildHubIndex } from "../src/lib/case-hub-index.ts";
 import { withTrailingSlash } from "../src/lib/trailing-slash.mjs";
 
 test("internal page links gain one trailing slash", () => {
@@ -46,6 +47,57 @@ test("a description stops at a sentence end, not at a case name", () => {
   const first =
     "The court applied Graham v. Connor and held that the force was objectively unreasonable.";
   assert.equal(metaDescription(`${first} ${"More detail ".repeat(20)}`), first);
+});
+
+test("a description keeps whole sentences and whole citations", () => {
+  const first =
+    "The court relied on Smith v. Jones, 12 F. Supp. 3d 45 (N.D. Tex. 2014). Officers were entitled to qualified immunity on the arrest.";
+  assert.equal(metaDescription(`${first} ${"More detail ".repeat(20)}`), first);
+
+  const question =
+    "Did the officers have probable cause to make the arrest at the park?";
+  const rest = "A jury had to decide. ".repeat(10);
+  assert.equal(
+    metaDescription(`${question} ${rest}`),
+    `${question} ${"A jury had to decide. ".repeat(3)}`.trim(),
+  );
+
+  const short = "The plaintiff won.";
+  const long = `${short} ${"The court then explained the ruling at length and ".repeat(5)}ended.`;
+  assert.equal(metaDescription(long), long);
+});
+
+test("case titles name the court, not the kind of hearing", () => {
+  assert.equal(
+    caseTitle("A v. B", "1 F.2d 1 (5th Cir. 1984) (en banc)", "", []),
+    "A v. B (5th Cir. 1984)",
+  );
+});
+
+test("a state gets a hub page at ten cases", () => {
+  const cases = (count, state) =>
+    Array.from({ length: count }, (_, i) => ({
+      id: `${state}-${i}`,
+      tags: [state],
+      court: "",
+    }));
+  const { states } = buildHubIndex([
+    ...cases(10, "texas"),
+    ...cases(9, "ohio"),
+  ]);
+  assert.deepEqual([...states.keys()], ["texas"]);
+});
+
+test("the jail medical care hub leaves out police shootings", () => {
+  const { topics } = buildHubIndex([
+    { id: "jail", tags: ["ignored-medical-needs"], court: "" },
+    {
+      id: "shooting",
+      tags: ["mental-health-crisis", "police-shooting"],
+      court: "",
+    },
+  ]);
+  assert.deepEqual(topics.get("jail-medical-care"), ["jail"]);
 });
 
 test("case titles state the qualified immunity result", () => {

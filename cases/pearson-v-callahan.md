@@ -20,6 +20,7 @@ citedBy:
   - "alexander-v-city-of-round-rock"
   - "allen-v-cisneros"
   - "ashcroft-v-al-kidd"
+  - "baxter-v-bracey"
   - "brooks-v-city-of-west-point-miss"
   - "brown-v-tarrant-county"
   - "carroll-v-ellington"

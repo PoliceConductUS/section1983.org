@@ -62,7 +62,7 @@ At summary judgment, courts normally view the facts in the light most favorable 
 
 Watching the video, the Court saw Harris's car "swerve around more than a dozen other cars, cross the double-yellow line, and force cars traveling in both directions to their respective shoulders to avoid being hit." 550 U.S. at 379–380. Harris's version was that he stayed in control and posed little threat to anyone on mostly empty roads. The Court said no reasonable jury could have believed him in light of the tape.
 
-On the Fourth Amendment question, the Court rejected the idea that [_Garner_](/cases/tennessee-v-garner) created a rigid "deadly force" on/off switch. _Garner_ simply applied the Fourth Amendment's reasonableness test to one set of facts. The proper analysis under [_Graham v. Connor_](/cases/graham-v-connor) is always a balancing of interests: the nature and quality of the intrusion against the governmental interests at stake.
+On the Fourth Amendment question, the Court rejected the idea that [_Garner_](/cases/tennessee-v-garner) created a rigid "deadly force" on/off switch. _Garner_ simply applied the Fourth Amendment's reasonableness test to one set of facts. The proper analysis under [_Graham v. Connor_](/cases/graham-v-connor) is a balancing of interests: the nature and quality of the intrusion against the governmental interests at stake.
 
 Balancing those interests, the Court found Scott's actions reasonable. Harris "intentionally placed himself and the public in danger by unlawfully engaging in the reckless, high-speed flight" that forced Scott's choice. 550 U.S. at 384. The innocent bystanders endangered by the chase were "entirely innocent." The Court rejected Harris's argument that the police should simply have called off the chase — it was not constitutionally required.
 
@@ -72,7 +72,7 @@ Justice Stevens, the lone dissenter, argued that the video wasn't as clear-cut a
 
 _Scott v. Harris_ created two important rules that shape § 1983 litigation.
 
-**First**, it limited the normal summary judgment standard when there is video. Ordinarily, disputed facts go to the jury. But when video blatantly contradicts the plaintiff's version, the court can reject that version and grant summary judgment. This has become enormously important in the age of body cameras and dashcams. Every excessive force case now involves a battle over what the video shows — and courts regularly use _Scott_ to resolve factual disputes that would otherwise go to trial.
+**First**, it limited the normal summary judgment standard when there is video. Ordinarily, disputed facts go to the jury. But when video blatantly contradicts the plaintiff's version, the court can reject that version and grant summary judgment. This has become enormously important in the age of body cameras and dashcams. When there is video, excessive force cases often become a battle over what it shows, and courts regularly use _Scott_ to resolve factual disputes that would otherwise go to trial.
 
 **Second**, _Scott_ expanded the framework for evaluating police use of force during high-speed pursuits. Officers who end dangerous chases — even using methods that risk killing the suspect — can be shielded from liability if the chase posed serious risks to the public. This is a significant extension beyond _Garner_'s "fleeing suspect" framework.
 

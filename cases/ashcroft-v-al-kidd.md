@@ -18,6 +18,7 @@ cites:
   - "pearson-v-callahan"
 citedBy:
   - "allen-v-cisneros"
+  - "baxter-v-bracey"
   - "bevill-v-wheeler"
   - "brown-v-tarrant-county"
   - "curran-v-aleshire"

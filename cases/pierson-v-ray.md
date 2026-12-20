@@ -15,6 +15,7 @@ tags:
 cites:
   - "monroe-v-pape"
 citedBy:
+  - "baxter-v-bracey"
   - "city-of-newport-v-fact-concerts-inc"
   - "esquivel-v-eastburn"
   - "gladden-v-roach"

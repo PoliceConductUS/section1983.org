@@ -4,7 +4,7 @@ import {
   TOPICS,
   circuitForCourt,
   type TopicMeta,
-} from "./case-hubs";
+} from "./case-hubs.ts";
 
 export interface HubCase {
   id: string;

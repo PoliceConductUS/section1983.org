@@ -28,6 +28,7 @@ citedBy:
   - "anderson-v-creighton"
   - "babb-v-dorman"
   - "baker-v-putnal"
+  - "baxter-v-bracey"
   - "campbell-v-city-of-san-antonio"
   - "collins-v-bauer"
   - "estate-of-davis-ex-rel-mccully-v-city-of-n-richland-hills"

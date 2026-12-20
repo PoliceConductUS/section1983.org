@@ -10,6 +10,7 @@ import { loadEnv } from "vite";
 
 import sentry from "@sentry/astro";
 import { checkInternalLinks } from "./src/lib/check-internal-links.mjs";
+import { checkSitemap } from "./src/lib/check-sitemap.mjs";
 import { withTrailingSlash } from "./src/lib/trailing-slash.mjs";
 
 /**
@@ -241,6 +242,7 @@ export default defineConfig({
       },
     }),
     checkInternalLinks(),
+    checkSitemap(),
     sentry(),
   ],
   markdown: {

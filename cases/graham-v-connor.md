@@ -27,6 +27,7 @@ citedBy:
   - "bailey-v-ramos"
   - "barnes-v-felix"
   - "batyukova-v-doege"
+  - "baxter-v-bracey"
   - "brooks-v-city-of-west-point-miss"
   - "brosseau-v-haugen"
   - "buehler-v-dear"

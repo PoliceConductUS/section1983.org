@@ -61,7 +61,7 @@ The Supreme Court vacated the Eighth Circuit's ruling and sent the case back so 
 
 The Court said qualified immunity must be judged at a fairly specific level.
 
-The question is not just whether there is some broad constitutional rule against unreasonable searches. The question is whether, in light of clearly established law and the particular facts the officer faced, a reasonable officer could have believed the search was lawful.
+The question is whether, in light of clearly established law and the particular facts the officer faced, a reasonable officer could have believed the search was lawful. Pointing to the broad rule against unreasonable searches falls short.
 
 That made it easier for defendants to argue that broad constitutional principles were not enough.
 

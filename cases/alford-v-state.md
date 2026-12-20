@@ -32,7 +32,7 @@ At the jail, during the booking process, Officer Ramirez held up the flash drive
 
 ## What the Court Decided
 
-The Texas Court of Criminal Appeals, in a unanimous opinion by Justice Alcala, affirmed the conviction. The court addressed two key issues:
+The Texas Court of Criminal Appeals, in a unanimous opinion by Judge Alcala, affirmed the conviction. The court addressed two key issues:
 
 First, the court held that the standard of review for whether a question falls within the booking-question exception is **de novo**, not abuse of discretion. This was a significant clarification of Texas appellate procedure—because whether a question qualifies as a routine booking question is a legal determination, not a factual finding, appellate courts generally evaluate it independently. They still defer to the trial court's findings on disputed facts.
 

@@ -12,7 +12,7 @@ related:
 
 ## What It Is
 
-Qualified immunity is a defense that protects government officials from civil liability under [§ 1983](/terms-and-concepts/section-1983) unless their conduct violated a "clearly established" constitutional right. It's not in the statute. Congress never enacted it. The Supreme Court invented it in [Harlow v. Fitzgerald, 457 U.S. 800 (1982)](/cases/harlow-v-fitzgerald). If you are trying to beat it in a real case, start with [how to research clearly established law](/articles/how-to-research-clearly-established-law-in-a-section-1983-case).
+Qualified immunity is a defense that protects government officials from civil liability under [§ 1983](/terms-and-concepts/section-1983) unless their conduct violated a "clearly established" constitutional right. It's not in the statute. Congress never enacted it. The Supreme Court invented it in [Pierson v. Ray, 386 U.S. 547 (1967)](/cases/pierson-v-ray) and set the modern test in [Harlow v. Fitzgerald, 457 U.S. 800 (1982)](/cases/harlow-v-fitzgerald). If you are trying to beat it in a real case, start with [how to research clearly established law](/articles/how-to-research-clearly-established-law-in-a-section-1983-case).
 
 ## How It Works
 

@@ -2,44 +2,47 @@
 // name, so one case typed two ways gets two URLs.
 
 const ABBREVIATIONS = {
+  auth: "authority",
   bd: "board",
   cnty: "county",
   comm: "commission",
+  ctr: "center",
   commrs: "commissioners",
   dep: "department",
   dept: "department",
   dist: "district",
+  hosp: "hospital",
   indep: "independent",
   ins: "insurance",
   litig: "litigation",
+  pub: "public",
   sch: "school",
   servs: "services",
   soc: "social",
   tex: "texas",
+  univ: "university",
 };
 
 const IGNORED_WORDS = new Set(
   "a al co corp et ex in inc llc lp no of re rel state the".split(" "),
 );
 
-// "Harris" and "Harris County" are different parties.
-const GOVERNMENT_WORDS = ["city", "county", "town"];
+// "Harris" and "Harris County" are different parties. So are "Texas" and
+// "Texas Department of Public Safety".
+const ENTITY_WORDS =
+  "authority board city commission county department district hospital parish school town university village".split(
+    " ",
+  );
 
-const REPORTERS = [
-  "U\\. ?S\\.",
-  "S\\. ?Ct\\.",
-  "F\\. ?R\\. ?D\\.",
-  "B\\. ?R\\.",
-  "F\\. ?App['’]x",
-  "F\\. ?Supp\\.(?: ?[23]d)?",
-  "F\\. ?(?:[23]d|4th)?",
-  "S\\. ?W\\. ?(?:[23]d)?",
-  "WL",
-].join("|");
-const CITATION = new RegExp(`\\b(\\d+) (${REPORTERS}) ?(\\d+)`);
+// Volume, reporter, page: "495 F.3d 191". A docket such as "14 Civ. 9148" has
+// the same shape.
+const CITATION = /\b(\d+) (?!Civ|Cr)([A-Z][A-Za-z0-9.'’ ]*?) ?(\d+)\b/;
 
+// "3:11-cv-887", "3:2011-cv-887", "SA-06-CA-760", "14 Civ. 9148"
 const DISTRICT_DOCKET =
-  /^(?:(\d+|[a-z]+)[:-])?(\d\d)[ -]+(civ|cv|ca|cr|m)[ .-]+0*(\d+)/;
+  /^(?:(\d+|[a-z]+)[:-])?(?:19|20)?(\d\d)[ -]+(civ|cv|ca|cr|m)[ .-]+0*(\d+)/;
+// "H-03-1642", "3:94-1815-17": older dockets that leave out the case type
+const UNTYPED_DOCKET = /^(?:(\d+):|([a-z]+)-)(\d\d)-0*(\d+)/;
 const CASE_TYPES = { civ: "cv", ca: "cv" };
 
 const compact = (text) => text.toLowerCase().replace(/[^a-z0-9]/g, "");
@@ -48,7 +51,9 @@ const isSubset = (short, long) => [...short].every((word) => long.has(word));
 /** The volume, reporter, and page ("495 f3d 191"), or null if unreported. */
 export function reportedCitation(citation) {
   const match = citation.match(CITATION);
-  return match ? `${match[1]} ${compact(match[2])} ${match[3]}` : null;
+  if (!match) return null;
+  const reporter = compact(match[2]).replace(/^fed/, "f");
+  return `${match[1]} ${reporter} ${match[3]}`;
 }
 
 /** The words that identify a party, with spelling differences removed. */
@@ -70,7 +75,7 @@ function sameParty(a, b) {
   return (
     short.size > 0 &&
     isSubset(short, long) &&
-    GOVERNMENT_WORDS.every((word) => a.has(word) === b.has(word))
+    ENTITY_WORDS.every((word) => a.has(word) === b.has(word))
   );
 }
 
@@ -88,18 +93,26 @@ function sameName(titleA, titleB) {
 function dockets(docketNumber) {
   return docketNumber
     .toLowerCase()
-    .replace(/\bnos?\. ?/g, "")
-    .split(/[,;&]| and /)
+    .replace(/\b(?:civil action|civ\. ?a\.|case|nos?\.) ?/g, "")
+    .split(/[,;&/]| and | consolidated with /)
     .map((part) => part.trim())
     .filter((part) => /\d/.test(part))
     .map((part) => {
-      const match = part.match(DISTRICT_DOCKET);
-      if (!match) return { number: compact(part) };
-      const [, division, year, type, number] = match;
-      return {
-        division,
-        number: `${year}-${CASE_TYPES[type] ?? type}-${number}`,
-      };
+      const typed = part.match(DISTRICT_DOCKET);
+      if (typed) {
+        const [, division, year, type, number] = typed;
+        return {
+          division,
+          type: CASE_TYPES[type] ?? type,
+          number: `${year}-${number}`,
+        };
+      }
+      const untyped = part.match(UNTYPED_DOCKET);
+      if (untyped) {
+        const [, digits, letters, year, number] = untyped;
+        return { division: digits ?? letters, number: `${year}-${number}` };
+      }
+      return { number: compact(part) };
     });
 }
 
@@ -116,7 +129,9 @@ function sameDocket(a, b) {
   return dockets(a.docketNumber).some((x) =>
     dockets(b.docketNumber).some(
       (y) =>
-        x.number === y.number && !divisionsConflict(x.division, y.division),
+        x.number === y.number &&
+        (!x.type || !y.type || x.type === y.type) &&
+        !divisionsConflict(x.division, y.division),
     ),
   );
 }

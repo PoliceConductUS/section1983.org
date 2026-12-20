@@ -22,7 +22,7 @@ const page = (id, title, citation, docketNumber, court = FIFTH) => ({
 
 function readCases() {
   const dir = new URL("../cases/", import.meta.url);
-  return readdirSync(dir)
+  return readdirSync(dir, { recursive: true })
     .filter((file) => file.endsWith(".md"))
     .map((file) => {
       const frontmatter = readFileSync(new URL(file, dir), "utf8").split(
@@ -30,7 +30,7 @@ function readCases() {
       )[0];
       const field = (name) => {
         const match = frontmatter.match(
-          new RegExp(`^${name}: (["']?)(.+)\\1$`, "m"),
+          new RegExp(`^${name}: (["']?)([^>|].*)\\1$`, "m"),
         );
         assert.ok(match, `${file} has no ${name}`);
         return match[2];
@@ -53,6 +53,13 @@ test("every case page covers a different ruling", () => {
     [],
     "Merge the pages, or add the pair to SEPARATE_RULINGS if both rulings are real and different.",
   );
+});
+
+test("every case page cites a reporter, or a docket if it has none", () => {
+  const unread = readCases()
+    .map(({ citation }) => citation)
+    .filter((c) => !reportedCitation(c) && !/^No\. |U\.S\. ___/.test(c));
+  assert.deepEqual(unread, []);
 });
 
 test("one name typed two ways is a duplicate, even with a wrong docket", () => {
@@ -102,6 +109,14 @@ test("one docket number written two ways matches", () => {
     ["No. 07-30119", "07-30119"],
     ["92-5208, 93-4090", "93-4090"],
     ["Nos. 07-1 and 07-2", "07-2"],
+    ["07-30119/07-30120", "07-30120"],
+    ["07-30119 consolidated with 07-30120", "07-30120"],
+    ["Civil Action No. 3:11-cv-39", "3:11-cv-39"],
+    ["3:2011-cv-887", "3:11-cv-887"],
+    ["CIV.A.H-03-1642", "4:03-cv-1642"],
+    ["G-97-246", "3:97-cv-00246"],
+    ["RDB-11-0751", "1:11-cv-00751"],
+    ["3:94-1815-17", "3:94-cv-1815"],
   ]) {
     assert.equal(byDocket(a, b), true, `${a} / ${b}`);
   }
@@ -113,6 +128,8 @@ test("different docket numbers stay separate", () => {
     ["SA-12-CV-55", "EP-12-CV-55"],
     ["3:11-cv-887", "3:11-cr-887"],
     ["3:11-cv-887", "3:11-cv-8870"],
+    ["H-03-1642", "G-03-1642"],
+    ["PD-0225-11", "PD-0324-17"],
     ["N/A", "N/A"],
     ["", ""],
   ]) {
@@ -138,6 +155,18 @@ test("one case name written two ways matches", () => {
       "Spiller v. City of Tex. City, Police Dep't",
     ],
     ["In re Katrina Litig.", "In re Katrina Litigation"],
+    [
+      "Doe v. Dallas Indep. Sch. Dist.",
+      "Doe v. Dallas Independent School District",
+    ],
+    ["Doe v. Bd. of Comm'rs", "Doe v. Board of Commissioners"],
+    [
+      "Monell v. Dep't of Soc. Servs.",
+      "Monell v. Department of Social Services",
+    ],
+    ["Doe v. Univ. Hosp. Auth.", "Doe v. University Hospital Authority"],
+    ["Doe v. Pub. Ins. Comm.", "Doe v. Public Insurance Commission"],
+    ["Doe v. Legal Ctr.", "Doe v. Legal Center"],
   ]) {
     assert.equal(byName(a, b), true, `${a} / ${b}`);
   }
@@ -149,6 +178,10 @@ test("different parties stay separate", () => {
     ["Smith v. City of Dallas", "Smith v. Dallas County"],
     ["Johnson v. Harris", "Johnson v. Harris County"],
     ["United States v. Jones", "Jones v. United States"],
+    ["Doe v. Smith", "Doe v. Town of Smith"],
+    ["Doe v. Texas", "Doe v. Texas Department of Public Safety"],
+    ["Doe v. Dallas", "Doe v. Dallas Police Dep't"],
+    ["Harris v. Doe", "Harris Hospital v. Doe"],
   ]) {
     assert.equal(byName(a, b), false, `${a} / ${b}`);
   }
@@ -160,9 +193,19 @@ test("reporter spacing does not change a citation", () => {
     ["1 F. Supp. 3d 4", "1 F.Supp.3d 4"],
     ["299 F. R. D. 527", "299 F.R.D. 527 (N.D. Tex. 2014)"],
     ["453 B.R. 645", "453 B. R. 645"],
+    ["751 F. App'x 869", "751 Fed. Appx. 869 (6th Cir. 2018)"],
+    ["495 F.3d 191", "495 Fed. 3d 191"],
+    ["2024 WL 1250181", "2024 WL 1250181 (W.D. Tex. Mar. 25, 2024)"],
+    ["123 N.E.2d 4", "123 N.E. 2d 4"],
   ]) {
     assert.ok(reportedCitation(a), a);
     assert.equal(reportedCitation(a), reportedCitation(b));
   }
-  assert.equal(reportedCitation("No. 3:11-CV-39 (N.D. Tex. 2012)"), null);
+  for (const unreported of [
+    "No. 3:11-CV-39 (N.D. Tex. 2012)",
+    "No. 14 Civ. 9148 (S.D.N.Y. 2015)",
+    "605 U.S. ___ (2025)",
+  ]) {
+    assert.equal(reportedCitation(unreported), null);
+  }
 });
