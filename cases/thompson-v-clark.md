@@ -19,8 +19,10 @@ cites:
   - "mcdonough-v-smith"
   - "nieves-v-bartlett"
 citedBy:
+  - "chiaverini-v-city-of-napoleon"
   - "escalante-v-hammel"
   - "hughes-v-garcia"
+  - "santander-v-salazar"
   - "winegarner-v-city-of-irving"
 ---
 

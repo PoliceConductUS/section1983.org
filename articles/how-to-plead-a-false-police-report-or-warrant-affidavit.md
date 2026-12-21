@@ -90,6 +90,8 @@ A false report or affidavit usually supports two different claims with two diffe
 
 **Fabricated evidence** is a due-process claim that the false statement was used against you in the criminal proceeding. Under [_McDonough v. Smith_](/cases/mcdonough-v-smith), it does not accrue until the criminal case ends in your favor. A related Fourth Amendment malicious-prosecution claim also requires favorable termination, and under [_Thompson v. Clark_](/cases/thompson-v-clark), any termination without a conviction counts.
 
+If the false statement supported one charge among several, test each charge separately. Under [_Chiaverini v. City of Napoleon_](/cases/chiaverini-v-city-of-napoleon), a baseless charge can support a malicious-prosecution claim even when a valid charge was filed with it. Plead what the baseless charge did to you, such as a higher bond or a longer detention.
+
 Plead them as separate counts. If the false-arrest count is time-barred, the fabrication count may not be. If you were convicted and the conviction stands, the fabrication count has not accrued and [Heck](/terms-and-concepts/heck-doctrine) bars it. State the disposition of every charge and its date so the court can see which clock applies to which count.
 
 ## What not to do

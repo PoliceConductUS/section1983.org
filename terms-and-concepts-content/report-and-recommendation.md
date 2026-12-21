@@ -18,7 +18,7 @@ The R&R is not a final ruling. The district judge decides whether to adopt it. 2
 
 ## The 14-Day Clock
 
-You have 14 days from service of the R&R to file written objections. Fed. R. Civ. P. 72(b)(2). If the R&R was served on you by mail, add 3 days. Fed. R. Civ. P. 6(d). The other side then has 14 days to respond to your objections.
+You have 14 days from service of the R&R to file written objections. Fed. R. Civ. P. 72(b)(2). If the R&R was mailed to you, add 3 days, but only after you move day 14 past any weekend or holiday. Fed. R. Civ. P. 6(a)(1)(C), 6(d). Electronic service through the court's filing system gets no extra days. See [How to count days](/articles/what-do-i-file-and-when-section-1983-deadline-map#how-to-count-days). The other side then has 14 days to respond to your objections.
 
 Calendar the deadline the day the R&R arrives. If you need more time, ask for it before the deadline runs.
 
@@ -46,5 +46,5 @@ In districts that refer all pro se cases to magistrate judges, the R&R on the mo
 
 - 28 U.S.C. § 636(b)(1) — referral, objections, and de novo review
 - Fed. R. Civ. P. 72(b) — dispositive motions and objection procedure
-- Fed. R. Civ. P. 6(d) — three added days for mail service
+- Fed. R. Civ. P. 6(a) and 6(d) — counting days, and three added days for mail service
 - [_Thomas v. Arn_](/cases/thomas-v-arn), 474 U.S. 140 (1985) — waiver rules for unobjected findings

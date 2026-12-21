@@ -1,7 +1,11 @@
 ---
 import Base from "../../layouts/Base.astro";
 import Breadcrumbs from "../../components/Breadcrumbs.astro";
-import { STATE_LIMITATIONS, SOL_LAST_REVIEWED } from "../../lib/sol-data";
+import {
+  STATE_LIMITATIONS,
+  SOL_LAST_REVIEWED,
+  datedPeriods,
+} from "../../lib/sol-data";
 import { plural } from "../../lib/plural";
 
 const canonicalUrl = "https://www.section1983.org/statute-of-limitations/";
@@ -68,8 +72,10 @@ const structuredData = {
       one in force for your incident date. Confirm the statute on your state
       legislature's website before you calculate a deadline. When in doubt, file
       by the shorter possible date. Rows marked{" "}
-      <span class="font-semibold">recent change</span> have a known amendment or
-      a live dispute described on the state's page.
+      <span class="font-semibold">period changed</span> list the older period
+      that still governs claims from before the amendment. Rows marked{" "}
+      <span class="font-semibold">open question</span> have a live dispute
+      described on the state's page.
     </p>
   </div>
 
@@ -102,8 +108,18 @@ const structuredData = {
                 {s.name}
               </a>
             </td>
-            <td class="px-3 py-2 whitespace-nowrap">
-              {plural(s.years, { one: "# year", other: "# years" })}
+            <td class="px-3 py-2">
+              <span class="whitespace-nowrap">
+                {plural(s.years, { one: "# year", other: "# years" })}
+              </span>
+              {datedPeriods(s)
+                .slice(1)
+                .map((p) => (
+                  <span class="block text-xs text-slate-600">
+                    {plural(p.years, { one: "# year", other: "# years" })} for{" "}
+                    {p.appliesToInline}
+                  </span>
+                ))}
             </td>
             <td class="px-3 py-2 font-mono text-xs">
               {s.source ? (
@@ -120,9 +136,14 @@ const structuredData = {
               )}
             </td>
             <td class="px-3 py-2">
+              {s.earlierPeriods && (
+                <span class="block text-xs font-semibold uppercase tracking-wide text-gold-strong">
+                  period changed
+                </span>
+              )}
               {s.confidence === "verify" && (
-                <span class="text-xs font-semibold uppercase tracking-wide text-gold-strong">
-                  recent change
+                <span class="block text-xs font-semibold uppercase tracking-wide text-gold-strong">
+                  open question
                 </span>
               )}
             </td>
@@ -248,8 +269,9 @@ const structuredData = {
         rules above.
       </li>
       <li>
-        Add the period. If the state's row says recent change, open the state
-        page and read the note. Then confirm the statute yourself either way.
+        Add the period for your incident date. If the state's row says period
+        changed or open question, open the state page and read the note. Then
+        confirm the statute yourself either way.
       </li>
       <li>
         If the result is within a few months, read{" "}

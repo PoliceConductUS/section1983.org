@@ -24,7 +24,7 @@ Four categories of public information, in order of usefulness.
 
 **1. The judge's own rules.** [Standing orders](/terms-and-concepts/standing-order), practice standards, and chambers procedures on the court's website. These are requirements, not preferences. Read them first. See [Before You File Anything](/articles/local-rules-and-standing-orders-in-a-section-1983-case).
 
-**2. The judge's published and unpublished opinions in Section 1983 cases.** How has this judge handled qualified immunity at the motion-to-dismiss stage? Does the judge require the complaint to identify clearly established law, or allow it in the brief? How does the judge treat video attached to a motion to dismiss? Does the judge give pro se plaintiffs a chance to amend before dismissing with prejudice? These are the questions that decide your case, and the answers are in the judge's prior orders.
+**2. The judge's published and unpublished opinions in Section 1983 cases.** How has this judge handled qualified immunity at the motion-to-dismiss stage? Does the judge expect to see clearly established law in the complaint, or only in the brief? The Fifth Circuit held in [_Santander v. Salazar_](/cases/santander-v-salazar) that a complaint cannot be dismissed for citing no cases, but a judge's habits still shape how you draft. How does the judge treat video attached to a motion to dismiss? Does the judge give pro se plaintiffs a chance to amend before dismissing with prejudice? These are the questions that decide your case, and the answers are in the judge's prior orders.
 
 **3. The judge's treatment of reports and recommendations.** If your case is referred to a magistrate judge, how often does the district judge adopt the R&R without discussion? How does the district judge treat specific objections? How does the magistrate judge write an R&R, and what does the magistrate judge cite?
 
@@ -62,7 +62,7 @@ Never attribute a magistrate judge's reasoning to the district judge just becaus
 
 **Write to the format.** If the judge's prior opinions on qualified immunity walk through both prongs officer by officer, structure your complaint and your brief the same way. If the judge tends to quote the complaint's paragraphs directly, make your paragraphs quotable.
 
-**Anticipate the question.** Say the judge has dismissed three pro se Section 1983 complaints for failing to identify a pre-incident Fifth Circuit case. Then you know exactly what your complaint must contain. See [How to Plead Clearly Established Law Inside a Section 1983 Complaint](/articles/how-to-plead-clearly-established-law-in-a-section-1983-complaint).
+**Anticipate the question.** Say the judge has dismissed three pro se Section 1983 complaints because the plaintiffs never identified a pre-incident Fifth Circuit case. Then put a short fair-warning unit in your complaint and name the case again in your response brief. Keep [_Santander v. Salazar_](/cases/santander-v-salazar) ready in case the judge dismisses for missing citations alone. See [How to Set Up Clearly Established Law in a Section 1983 Complaint](/articles/how-to-plead-clearly-established-law-in-a-section-1983-complaint).
 
 **Cite the judge's own rulings when they help.** A district judge's prior opinion is not binding on that judge and does not clearly establish law. But it is persuasive, and it shows the judge that you read it. Cite it accurately, for what it held, at the stage it held it.
 

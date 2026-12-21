@@ -146,7 +146,7 @@ Do not begin each count with "Plaintiff incorporates all preceding paragraphs." 
 
 ### Address qualified immunity inside each count
 
-In the Fifth Circuit, a complaint that will face qualified immunity has to identify the clearly established law. It also has to connect that law to what each officer did. A brief cannot do this for you later. Read [How to Plead Clearly Established Law Inside a Section 1983 Complaint](/articles/how-to-plead-clearly-established-law-in-a-section-1983-complaint) before you finish the counts.
+In the Fifth Circuit, a complaint that will face qualified immunity has to plead specific facts, officer by officer, that would defeat the immunity. Those facts must match the case you will rely on, because a brief cannot add facts later. Citing the case in the complaint is optional under [_Santander v. Salazar_](/cases/santander-v-salazar), but a short fair-warning unit in each count is the recommended practice. Read [How to Set Up Clearly Established Law in a Section 1983 Complaint](/articles/how-to-plead-clearly-established-law-in-a-section-1983-complaint) before you finish the counts.
 
 ### Be clear about capacity
 
@@ -227,7 +227,7 @@ Each constitutional claim has specific elements. If you leave out the key facts 
 
 ### Ignoring qualified immunity exposure
 
-While [qualified immunity](/terms-and-concepts/qualified-immunity) is technically an affirmative defense, in the Fifth Circuit the complaint has to answer it. Identify the right at the level of the conduct, cite a binding case decided before the incident, and compare the facts, for each officer. See [How to Plead Clearly Established Law Inside a Section 1983 Complaint](/articles/how-to-plead-clearly-established-law-in-a-section-1983-complaint).
+[Qualified immunity](/terms-and-concepts/qualified-immunity) is an affirmative defense, but in the Fifth Circuit the complaint has to plead the facts that defeat it. Plead what each officer did and knew in enough detail to match a binding case decided before the incident. The recommended practice also names that case and compares the facts. See [How to Set Up Clearly Established Law in a Section 1983 Complaint](/articles/how-to-plead-clearly-established-law-in-a-section-1983-complaint).
 
 ### Attaching the video or the report
 

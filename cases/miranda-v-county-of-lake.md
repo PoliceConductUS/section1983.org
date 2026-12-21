@@ -28,7 +28,10 @@ cites:
   - "monell-v-dep-t-of-soc-servs"
   - "city-of-canton-v-harris"
   - "pearson-v-callahan"
-citedBy: []
+  - "kingsley-v-hendrickson"
+citedBy:
+  - "brawner-v-scott-county"
+  - "short-v-hartman"
 ---
 
 ## What Happened
@@ -45,7 +48,7 @@ Alfredo Miranda, the administrator of her estate, sued the county, jail official
 
 The Seventh Circuit reversed in part and ordered a new trial against Drs. Elazegui and Singh over Gomes's death. It affirmed judgment for the county defendants.
 
-**Detainees' medical claims use an objective test.** The court held that "medical-care claims brought by pretrial detainees under the Fourteenth Amendment are subject only to the objective unreasonableness inquiry identified in _Kingsley_." _Kingsley v. Hendrickson_ (2015) is the Supreme Court case that set an objective test for force used on pretrial detainees. Under _Miranda_, you must show two things:
+**Detainees' medical claims use an objective test.** The court held that "medical-care claims brought by pretrial detainees under the Fourteenth Amendment are subject only to the objective unreasonableness inquiry identified in _Kingsley_." [_Kingsley v. Hendrickson_](/cases/kingsley-v-hendrickson) (2015) is the Supreme Court case that set an objective test for force used on pretrial detainees. Under _Miranda_, you must show two things:
 
 1. The defendant acted purposefully, knowingly, or perhaps recklessly. Negligence, even gross negligence, is not enough.
 2. The defendant's response was objectively unreasonable.

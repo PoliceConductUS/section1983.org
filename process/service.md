@@ -27,7 +27,7 @@ You can serve an individual by:
 - **State law methods** — whatever your state allows for personal service
 - **Waiver of service** — mailing a request to the defendant asking them to accept service voluntarily (Rule 4(d))
 
-You **cannot** serve the defendant yourself. A process server, the [U.S. Marshals](/terms-and-concepts/in-forma-pauperis) (if [IFP](/terms-and-concepts/in-forma-pauperis)), or any person over 18 who isn't a party can serve.
+Someone other than you must deliver the papers. Any person who is at least 18 and is not a party can serve, including a paid process server. If you are [IFP](/terms-and-concepts/in-forma-pauperis), the court orders the U.S. Marshals to serve for you. Fed. R. Civ. P. 4(c)(2)-(3).
 
 ### Municipal defendants (the city)
 
@@ -40,7 +40,7 @@ Check your local rules — some municipalities have specific requirements.
 Rule 4(d) lets you mail a formal request asking an individual officer to waive personal service. If the officer agrees:
 
 - You save the cost of a process server
-- The defendant gets **60 days** to respond (instead of 21)
+- The defendant gets **60 days from the date you sent the request** to respond, instead of 21 days from service. If you sent it outside the United States, the defendant gets 90 days. Fed. R. Civ. P. 4(d)(3).
 - The defendant avoids paying the costs of service
 
 An officer who refuses without good cause must pay your service costs. Fed. R. Civ. P. 4(d)(2).
@@ -51,20 +51,25 @@ An officer who refuses without good cause must pay your service costs. Fed. R. C
 
 ## The 90-day deadline
 
-You have **90 days** from filing to serve each defendant (Rule 4(m)). If you miss this deadline, the court can:
+You have **90 days** from filing to serve each defendant (Rule 4(m)). If you miss it, the court must do one of two things after notice to you:
 
-- Dismiss the defendant without prejudice (you can re-serve if still within the [statute of limitations](/terms-and-concepts/statute-of-limitations))
-- Grant an extension if you show good cause
+- dismiss that defendant without prejudice, meaning you can sue again only if the [statute of limitations](/terms-and-concepts/statute-of-limitations) has not run
+- order service within a set time
 
-"I didn't know about the deadline" is not good cause. "The [U.S. Marshals](/terms-and-concepts/in-forma-pauperis) lost the paperwork" might be.
+If you show good cause for the delay, the court **must** extend the deadline. Without good cause, the court **may** still extend it. Ask for an extension before the 90 days run, and tell the judge if dismissal would leave you time-barred. See [the Rule 4(m) deadline](/terms-and-concepts/rule-4m-service-deadline).
+
+"I didn't know about the deadline" is not good cause. A marshal's delay after you gave the court everything needed for service usually is.
 
 ### IFP plaintiffs and the Marshals
 
-If you're proceeding [IFP](/terms-and-concepts/in-forma-pauperis), the court typically directs the U.S. Marshals to serve on your behalf (Rule 4(c)(3)). This sounds helpful, but:
+If you're proceeding [IFP](/terms-and-concepts/in-forma-pauperis), the court must order the U.S. Marshals, or a person it appoints, to serve for you. Fed. R. Civ. P. 4(c)(3); 28 U.S.C. § 1915(d). That saves you the cost, but it does not take the deadline off your plate.
 
-- The Marshals are understaffed and slow
-- They may not prioritize your case
-- You're still responsible for the 90-day deadline
+Who caused the delay matters:
+
+- **Delay caused by the marshal.** If you gave the court each defendant's correct name and a service address, courts generally treat the marshal's delay as good cause. The court must then extend your deadline.
+- **Delay caused by you.** If the marshal could not serve because you gave a wrong name, an old address, or nothing at all, that delay stays on you. The court can dismiss that defendant.
+
+The Marshals are often slow, so do your part early and check on theirs.
 
 **Follow up.** Call the Marshals office. Check that service was completed. Get proof of service filed on the docket. Don't assume it happened.
 
@@ -92,4 +97,4 @@ Once all defendants are served, the clock starts ticking on their response — a
 
 - **90 days** to complete service from date of filing
 - **21 days** for defendant to respond after personal service
-- **60 days** for defendant to respond after waiver of service
+- **60 days** for defendant to respond, counted from the date you sent the waiver request

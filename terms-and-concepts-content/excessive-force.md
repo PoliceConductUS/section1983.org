@@ -52,4 +52,4 @@ Without video, it's your word against theirs — and juries tend to believe offi
 - [Graham v. Connor, 490 U.S. 386 (1989)](/cases/graham-v-connor) — Objective reasonableness standard, the three Graham factors
 - [Tennessee v. Garner, 471 U.S. 1 (1985)](/cases/tennessee-v-garner) — Limits on deadly force
 - [Scott v. Harris, 550 U.S. 372 (2007)](/cases/scott-v-harris) — Video evidence standard
-- [Kingsley v. Hendrickson, 576 U.S. 389 (2015)](https://www.courtlistener.com/c/U.S./576/389/) — Objective standard for pretrial detainee force claims (Fourteenth Amendment)
+- [Kingsley v. Hendrickson, 576 U.S. 389 (2015)](/cases/kingsley-v-hendrickson) — Objective standard for pretrial detainee force claims (Fourteenth Amendment)

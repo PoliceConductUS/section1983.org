@@ -20,6 +20,7 @@ cites:
   - "hartman-v-moore"
   - "monell-v-dep-t-of-soc-servs"
 citedBy:
+  - "arnold-v-williams"
   - "ashcroft-v-al-kidd"
   - "bevill-v-fletcher"
   - "bevill-v-wheeler"
@@ -51,6 +52,7 @@ citedBy:
   - "pe-a-v-city-of-rio-grande"
   - "pinedo-v-city-of-dallas"
   - "ratliff-v-aransas-county"
+  - "santander-v-salazar"
   - "spiller-v-harris-county"
   - "tamborello-v-town-of-highland-park"
   - "turner-v-driver"

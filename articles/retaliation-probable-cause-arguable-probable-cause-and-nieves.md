@@ -25,6 +25,8 @@ After reading this article, you should be able to:
 - explain why the officer's motive is not enough by itself
 - tell the difference between probable cause and arguable probable cause
 - decide whether your facts fit the _Nieves_ exception
+- explain why meeting the _Nieves_ exception still leaves qualified immunity to beat
+- spot when a city's official policy of retaliation lets the claim go forward despite probable cause
 - list the evidence you need to gather before you file
 
 Read this with [Retaliation: Retaliatory Arrest After Speech or Recording](/articles/retaliation-retaliatory-arrest-after-speech-or-recording) and [false arrest claim elements and defenses](/articles/false-arrest-claim-elements-and-defenses-in-a-section-1983-case).
@@ -68,7 +70,7 @@ So your job has two parts:
 
 The false-arrest article walks through [how to attack the elements of the charged offense](/articles/false-arrest-claim-elements-and-defenses-in-a-section-1983-case). Do that work here too. Motive alone will not carry you.
 
-## The way around both walls: the _Nieves_ exception
+## The way around wall one: the _Nieves_ exception
 
 _Nieves_ carved out one exception. The probable-cause rule does not apply when you present a certain kind of objective evidence. That evidence shows you were arrested while similarly situated people who were not engaged in the same kind of speech were not.
 
@@ -85,6 +87,19 @@ For years, the Fifth Circuit read this exception very narrowly. It wanted a spec
 
 The exception is still narrow. Justice Alito warned that courts will set a very high bar when probable cause exists. But it is now a real path, not a locked door.
 
+## Wall two still stands after the exception
+
+Meeting the _Nieves_ exception gets you past the probable-cause rule. It does not beat qualified immunity.
+
+The officer can still argue that, on the date of your arrest, no clearly established law told a reasonable officer that this arrest violated the First Amendment. The officer had probable cause, after all. The defense will say a reasonable officer could not have known that the exception applied to these facts.
+
+So you need two things:
+
+1. objective evidence that fits the _Nieves_ exception
+2. case law, in force on your arrest date, that put the officer on notice
+
+Pay attention to the date. _Gonzalez_ was decided in June 2024. For an arrest before then, the defense will argue that Fifth Circuit law still demanded identical comparators, so the law was not clearly established for other kinds of evidence. Read [how to research clearly established law](/articles/how-to-research-clearly-established-law-in-a-section-1983-case) before you plead this count.
+
 ## What does not count at the exception stage
 
 Evidence of the officer's motive does not get you through the exception.
@@ -96,6 +111,23 @@ So sort your evidence into two piles:
 - **Objective evidence** that people like you are not usually arrested for this. Use it to open the door.
 - **Motive evidence** that this officer acted because of your speech. Use it after the door is open.
 
+## A second path: an official city policy of retaliation
+
+[_Lozman v. City of Riviera Beach_](/cases/lozman-v-city-of-riviera-beach) opens a different, narrow path. It applies when the **city itself** ordered your arrest to carry out an official policy of retaliating against you.
+
+In _Lozman_, city council members discussed in a closed session using city resources to "intimidate" a critic who had sued them. Months later, a council member had him handcuffed and removed from a public meeting. He conceded there was probable cause. The Supreme Court still let his claim against the city go forward.
+
+The Court gave these reasons. Proving an official policy of retaliation is much harder than alleging one officer's motive. A policy planned by policymakers is also more dangerous and harder to fix. So the probable-cause rule did not apply. Instead, the question was whether retaliation was the real cause of the arrest. The city could still win by proving it would have arrested him anyway.
+
+Here is how the two paths differ:
+
+- **_Nieves_** is the usual case. One officer arrested you on the spot. Probable cause ends the claim unless you meet the exception.
+- **_Lozman_** is the rare case. City policymakers decided to retaliate against you, and the arrest carried out that decision. Probable cause does not end the claim.
+
+A _Lozman_ claim is a [Monell claim](/articles/monell-claims-the-complete-guide-to-suing-a-city) against the city. Cities do not get qualified immunity, so wall two does not apply to that count. But you need proof of the policy: minutes, closed-session transcripts, emails, or a policymaker's direct order. A general claim that the city tolerates retaliation will not get you there.
+
+The defense will say this was one officer's ordinary arrest, so _Nieves_ controls. Your policy evidence is what separates the two.
+
 ## What the record needs
 
 Start building now, before you file.
@@ -105,6 +137,8 @@ Start building now, before you file.
 **Attack the elements.** For each offense, list the elements. Match the video and witness accounts against them. Mark every element the facts do not support.
 
 **Gather enforcement data.** Send records requests for arrests under the same statute in the same city or county for the last several years. If the statute is almost never used, or never used for conduct like yours, that is _Gonzalez_ evidence. See [how to get police records before filing](/articles/how-to-get-police-records-before-filing-a-section-1983-case).
+
+**Look for a decision above the officer.** If you think city leaders targeted you, request council minutes, closed-session transcripts, and emails or texts among the officials involved. That is _Lozman_ evidence.
 
 **Find the people who walked.** Anyone at the scene who did the same thing and was not arrested is a comparator. Get names, video, and statements.
 
@@ -118,9 +152,10 @@ Answer these honestly before you plead a retaliatory-arrest count:
 
 1. Can the defense name any offense that the facts arguably support?
 2. If yes, do I have objective evidence that people are not usually arrested for that conduct?
-3. If no to question two, does my case belong under false arrest, excessive force, or another theory instead?
+3. If no to question two, do I have evidence that city policymakers ordered the arrest to retaliate against me?
+4. If no to both, does my case belong under false arrest, excessive force, or another theory instead?
 
-If you answer yes to question one and no to question two, the retaliation count is likely to fail. Put your energy where it can win.
+If you answer yes to question one and no to questions two and three, the retaliation count is likely to fail. Put your energy where it can win.
 
 ## Other claims _Nieves_ does not reach
 
@@ -128,6 +163,7 @@ _Nieves_ is about arrests. It does not bar:
 
 - **Excessive force.** Force used after the arrest decision is judged under the Fourth Amendment on its own. See [excessive force claim elements](/articles/excessive-force-claim-elements-and-graham-factors-in-a-section-1983-case).
 - **Retaliation by other means.** A retaliatory traffic stop, citation campaign, or prosecution has its own rules. Retaliatory prosecution is governed by [_Hartman v. Moore_](/cases/hartman-v-moore), which also requires you to plead and prove the absence of probable cause, with no exception. In [_Keenan v. Tejeda_](/cases/keenan-v-tejeda), citizens who reported a constable and were then hit with a felony traffic stop and prosecution stated a claim.
+- **Malicious prosecution on a baseless charge.** If officers filed a valid charge and a baseless one, the baseless charge can still support a Fourth Amendment malicious-prosecution claim. Courts look at each charge separately under [_Chiaverini v. City of Napoleon_](/cases/chiaverini-v-city-of-napoleon). You still have to show the baseless charge caused your detention or made it longer.
 - **Overbroad ordinances.** A law that criminalizes talking back to police can be challenged directly. See [_City of Houston v. Hill_](/cases/city-of-houston-v-hill).
 
 Plead those separately. Do not let the retaliation count drag them down with it.
@@ -149,5 +185,17 @@ Plead those separately. Do not let the retaliation count drag them down with it.
 3. Your records request shows the city has arrested zero people for the charged offense in ten years, except you. Which case do you cite?
    <details>
      <summary>Show answer</summary>
-     Cite <em>Gonzalez v. Trevino</em> alongside <em>Nieves v. Bartlett</em>. <em>Gonzalez</em> holds that a survey showing the statute has never been used for conduct like yours is permissible objective evidence under the exception.
+     Cite <em>Gonzalez v. Trevino</em> alongside <em>Nieves v. Bartlett</em>. <em>Gonzalez</em> holds that a survey showing the statute has never been used for conduct like yours is a permissible type of objective evidence under the exception. It left open whether that survey alone is enough, so pair it with any other evidence you have.
+   </details>
+
+4. Your enforcement data meets the <em>Nieves</em> exception. The officer moves to dismiss on qualified immunity. What will the officer argue?
+   <details>
+     <summary>Show answer</summary>
+     The officer will argue that no clearly established law, on your arrest date, told a reasonable officer that this arrest violated the First Amendment despite probable cause. Meeting the exception does not answer that. You need case law that was in force when you were arrested.
+   </details>
+
+5. Council minutes from a closed session show the city council agreeing to "shut him down" after you sued the city. At the next public meeting, the council chair has an officer arrest you for disorderly conduct, and there was probable cause. Which case gives you a path, and against whom?
+   <details>
+     <summary>Show answer</summary>
+     <em>Lozman v. City of Riviera Beach</em>, against the city. If the minutes show an official city policy of retaliation and the arrest carried it out, probable cause does not bar the claim. The city can still win by proving it would have arrested you anyway.
    </details>

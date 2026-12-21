@@ -18,7 +18,7 @@ Service of process is the formal delivery of the complaint and summons to the de
 ### Individual Officers
 
 - **Personal service** — Hand-deliver to the officer, or leave copies at the officer's home with someone of suitable age who lives there. The federal rule has no mailing step. If you use a state method instead, follow every step it requires, including any mailing.
-- **Waiver of service (Rule 4(d))** — Mail the complaint with a request to waive formal service. If the defendant waives, they get 60 days to respond instead of 21. If they refuse to waive without good cause, they pay the service costs.
+- **Waiver of service (Rule 4(d))** — Mail the complaint with a request to waive formal service. If the defendant waives, they get 60 days from the date you sent the request to respond, instead of 21 days from service. Fed. R. Civ. P. 4(d)(3). If they refuse to waive without good cause, they pay the service costs.
 
 ### Municipalities
 
@@ -28,13 +28,13 @@ Service of process is the formal delivery of the complaint and summons to the de
 
 ### If You're IFP
 
-When proceeding [in forma pauperis](/terms-and-concepts/in-forma-pauperis), the **U.S. Marshals** will serve the complaint for free (28 U.S.C. § 1915(d)). Submit the summons and complaint to the clerk, and the Marshals handle service.
+When proceeding [in forma pauperis](/terms-and-concepts/in-forma-pauperis), the court must order the **U.S. Marshals** or an appointed person to serve the complaint for free (Rule 4(c)(3); 28 U.S.C. § 1915(d)). Give the court each defendant's correct name and a service address. If service fails because that information was wrong or missing, the delay is yours.
 
 ## The 90-Day Deadline
 
-Under Rule 4(m), you must serve all defendants within **90 days** of filing the complaint. If you don't, the court can dismiss the action without prejudice — or extend the deadline if you show good cause.
+Under Rule 4(m), you must serve all defendants within **90 days** of filing the complaint. If you don't, the court must either dismiss that defendant without prejudice or order service within a set time. If you show good cause, the court must extend the deadline. A marshal's delay after you gave correct information usually counts as good cause.
 
-Pro se litigants often get extensions, especially when using the Marshals (who can be slow). But don't count on it — track the deadline and follow up.
+Without good cause, an extension is up to the judge. Track the deadline and follow up.
 
 ## Common Mistakes
 

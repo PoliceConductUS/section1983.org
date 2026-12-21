@@ -24,6 +24,7 @@ citedBy:
   - "kentucky-v-graham"
   - "malley-v-briggs"
   - "meade-v-grubbs"
+  - "mitchell-v-forsyth"
   - "owen-v-city-of-independence"
   - "tower-v-glover"
   - "wyatt-v-cole"

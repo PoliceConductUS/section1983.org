@@ -38,6 +38,8 @@ Under [Devenpeck v. Alford, 543 U.S. 146 (2004)](/cases/devenpeck-v-alford), pro
 
 This means even if the officer's stated reason was bogus, the arrest survives if an objective officer could have found probable cause for something else. Frustrating, but that's the law.
 
+That any-offense rule covers the arrest. Charges filed afterward are tested one by one. If officers added a baseless charge alongside a valid one, a [malicious prosecution](/terms-and-concepts/malicious-prosecution) claim about the baseless charge can still go forward under [Chiaverini v. City of Napoleon, 602 U.S. 556 (2024)](/cases/chiaverini-v-city-of-napoleon).
+
 ## Common Scenarios
 
 - **Arrested for "disorderly conduct" after criticizing an officer** — Was there actual disorderly conduct? If not, no probable cause. (May also be [First Amendment retaliation](/terms-and-concepts/first-amendment-retaliation).)
@@ -49,5 +51,6 @@ This means even if the officer's stated reason was bogus, the arrest survives if
 
 - [Wallace v. Kato, 549 U.S. 384 (2007)](/cases/wallace-v-kato) — SOL accrual for false arrest
 - [Devenpeck v. Alford, 543 U.S. 146 (2004)](/cases/devenpeck-v-alford) — Probable cause is objective. The officer's stated reason doesn't matter
+- [Chiaverini v. City of Napoleon, 602 U.S. 556 (2024)](/cases/chiaverini-v-city-of-napoleon) — For malicious prosecution, each charge is tested separately
 - [Atwater v. City of Lago Vista, 532 U.S. 318 (2001)](/cases/atwater-v-city-of-lago-vista) — Custodial arrest for minor offense (seatbelt violation) is constitutional if probable cause exists
 - [Manuel v. City of Joliet, 580 U.S. 357 (2017)](https://www.courtlistener.com/c/U.S./580/357/) — Pretrial detention without probable cause is a Fourth Amendment violation

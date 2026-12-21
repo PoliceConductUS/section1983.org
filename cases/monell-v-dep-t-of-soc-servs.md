@@ -53,6 +53,7 @@ citedBy:
   - "leatherman-v-tarrant-cnty"
   - "littell-v-hous-indep-sch-dist"
   - "livingston-v-desoto-indep-sch-dist"
+  - "lozman-v-city-of-riviera-beach"
   - "lynch-v-cannatella"
   - "maxwell-v-mesquite-isd"
   - "mckinley-v-city-of-eloy"

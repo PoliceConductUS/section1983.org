@@ -164,7 +164,7 @@ export const CIRCUITS: Record<string, CircuitMeta> = {
     label: "Fifth Circuit",
     shortLabel: "5th Cir.",
     description:
-      "The Fifth Circuit covers Texas, Louisiana, and Mississippi. Its published decisions bind every federal district court in those three states, and it is the circuit that decides most of the cases in this library. It reads qualified immunity strictly and requires a complaint to plead clearly established law with specificity.",
+      "The Fifth Circuit covers Texas, Louisiana, and Mississippi. Its published decisions bind every federal district court in those three states, and it is the circuit that decides most of the cases in this library. It reads qualified immunity strictly and requires a complaint to plead specific facts that would defeat the immunity. The plaintiff names the cases in the response to a motion to dismiss.",
   },
   sixth: {
     slug: "sixth",
@@ -432,7 +432,7 @@ export const TOPICS: TopicMeta[] = [
     description:
       "Section 1983 cases about denied or delayed medical care in jail: deliberate indifference, pretrial detainees under the Fourteenth Amendment, intake screening, and suicide.",
     intro:
-      "A pretrial detainee's medical-care claim requires a serious medical need and an official who knew of the risk and disregarded it. The Fifth Circuit separates claims about a specific jailer's act from claims about the jail's conditions and customs, which run against the county under Monell. These cases show both tracks, including the intake-screening failures that have produced county liability.",
+      "A pretrial detainee's medical-care claim requires a serious medical need. In the Fifth, Eighth, Tenth, and Eleventh Circuits, it also requires an official who actually knew of the risk and disregarded it. The Second, Fourth, Sixth, Seventh, and Ninth Circuits use an objective test instead. The Fifth Circuit separates claims about a specific jailer's act from claims about the jail's conditions and customs, which run against the county under Monell. These cases show both tracks, including the intake-screening failures that have produced county liability.",
     tags: ["ignored-medical-needs", "jail-suicide"],
     articles: [
       "jail-due-process-after-arrest",
@@ -474,7 +474,7 @@ export const TOPICS: TopicMeta[] = [
     label: "Qualified Immunity",
     title: "Qualified Immunity Cases",
     description:
-      "Section 1983 cases where qualified immunity was decided: the two-prong test, clearly established law, Pearson sequencing, and the Fifth Circuit's specificity requirement.",
+      "Section 1983 cases where qualified immunity was decided: the two-prong test, clearly established law, Pearson sequencing, and the Fifth Circuit's rule that a complaint plead specific facts that defeat the immunity.",
     intro:
       "Qualified immunity shields an officer unless the plaintiff shows a constitutional violation and shows that the right was clearly established at the time, at the level of the specific conduct. Courts may decide the second prong first. These cases show how the doctrine has been built and applied, and they are the raw material for the clearly-established-law research every plaintiff has to do.",
     tags: ["qualified-immunity"],
@@ -538,7 +538,7 @@ export const TOPICS: TopicMeta[] = [
     description:
       "Section 1983 cases where the complaint survived Rule 12: what the pleading contained, how the court applied Iqbal and Twombly, and how qualified immunity was handled at the pleading stage.",
     intro:
-      "Surviving the motion to dismiss is the first real test of a Section 1983 case, and in the Fifth Circuit it means pleading specific facts for each officer and addressing qualified immunity in the complaint. These cases show complaints that met that bar. They are the best models for how to structure your own.",
+      "Surviving the motion to dismiss is the first real test of a Section 1983 case, and in the Fifth Circuit it means pleading specific facts for each officer that would defeat qualified immunity. These cases show complaints that met that bar. They are the best models for how to structure your own.",
     tags: ["survived-mtd"],
     articles: [
       "how-to-write-a-section-1983-complaint",
@@ -551,7 +551,7 @@ export const TOPICS: TopicMeta[] = [
     label: "Pleading Standards",
     title: "Pleading Standard Cases",
     description:
-      "The cases that define how a Section 1983 complaint must be written: Twombly, Iqbal, Johnson v. City of Shelby, Erickson v. Pardus, and the Fifth Circuit's qualified-immunity specificity rule.",
+      "The cases that define how a Section 1983 complaint must be written: Twombly, Iqbal, Johnson v. City of Shelby, Erickson v. Pardus, and the Fifth Circuit's rule that a complaint plead specific facts, not case law, to defeat qualified immunity.",
     intro:
       "A complaint must state a plausible claim, not just a possible one. Legal conclusions are disregarded and facts are credited. A pro se complaint is read generously, but not so generously that a missing element is excused. These are the cases courts cite when they decide whether your complaint goes forward.",
     tags: ["how-to-plead"],

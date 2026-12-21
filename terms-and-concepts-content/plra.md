@@ -20,11 +20,11 @@ The Prison Litigation Reform Act of 1996 (42 U.S.C. § 1997e) imposes special re
 
 A "sexual act" meets the requirement without a separate physical injury, but 18 U.S.C. § 2246 defines it narrowly. It covers penetration and certain genital, oral, or anal contact. Groping through clothing usually falls outside it, so plead any physical injury too.
 
-**Filing fees**: Prisoners must pay the full filing fee, even if in installments. No waiver of fees for indigent prisoners — just a payment plan deducted from their prison account.
+**Filing fees** (28 U.S.C. § 1915(b)): Prisoners proceeding in forma pauperis must pay the full filing fee in installments. The court takes an initial partial fee of 20 percent of the greater of average monthly deposits or average monthly balance for the prior six months. After that, it collects 20 percent of each month's income whenever the account holds more than $10. No waiver of fees for indigent prisoners — just a payment plan deducted from their prison account.
 
 **Three strikes rule** (28 U.S.C. § 1915(g)): This rule applies to prisoners. A strike is a prior federal action or appeal you brought while incarcerated or detained that was dismissed as frivolous, malicious, or for failure to state a claim. After three strikes, you can't proceed in forma pauperis while you are a prisoner unless you're "under imminent danger of serious physical injury."
 
-**Screening**: Courts must screen prisoner complaints and dismiss those that are frivolous, malicious, fail to state a claim, or seek monetary relief from immune defendants.
+**Screening** (28 U.S.C. § 1915A): Courts must screen any prisoner complaint against a government entity, officer, or employee, even when the filing fee is paid. They must dismiss claims that are frivolous, malicious, fail to state a claim, or seek monetary relief from immune defendants. A pretrial detainee held on a criminal charge counts as a prisoner.
 
 ## Why It's Brutal
 

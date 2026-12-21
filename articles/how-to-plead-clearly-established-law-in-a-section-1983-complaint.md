@@ -1,7 +1,8 @@
 ---
-title: "How to Plead Clearly Established Law Inside a Section 1983 Complaint"
-description: "In the Fifth Circuit, a complaint that will face qualified immunity has to do the clearly-established-law work itself. The six-part fair-warning unit, one lead case per right, and the mistakes that get counts dismissed."
+title: "How to Set Up Clearly Established Law in a Section 1983 Complaint"
+description: "The Fifth Circuit requires a complaint facing qualified immunity to plead specific facts. The cases go in the response brief. What the law requires, where the case law goes, and why a short fair-warning unit in the complaint still helps."
 pubDate: 2026-09-05
+updatedDate: 2026-12-20
 author: "Institute for Police Conduct, Inc."
 tags:
   [
@@ -14,40 +15,61 @@ tags:
 draft: false
 ---
 
-Most guides tell you that qualified immunity is a defense and the complaint does not have to address it. In the Fifth Circuit, that advice will get your count dismissed.
+In the Fifth Circuit, when an officer raises [qualified immunity](/terms-and-concepts/qualified-immunity), your complaint has to plead specific facts that would defeat it. It does not have to cite cases. In [_Santander v. Salazar_](/cases/santander-v-salazar) (2025), the Fifth Circuit reversed a dismissal that rested on a complaint's missing case citations. It held, quoting [_Arnold v. Williams_](/cases/arnold-v-williams), that qualified immunity "does not subject the complaint to a heightened pleading standard."
 
-When a defendant raises [qualified immunity](/terms-and-concepts/qualified-immunity), Fifth Circuit courts require specific facts in the complaint. Those facts must both show a constitutional violation and defeat the immunity. That second part means the complaint has to identify the [clearly established law](/terms-and-concepts/clearly-established-law) and connect it to what each officer did. A brief filed later cannot supply what the complaint left out.
+The case law still matters. When the officer moves to dismiss, your response brief has to name the [clearly established law](/terms-and-concepts/clearly-established-law), and you carry that burden. If you name no case and the court finds none, you lose the count.
+
+This article separates the two jobs. The law requires the facts. A short fair-warning unit in the complaint is a recommended practice. A fair-warning unit is a short passage in each count that names the case that warned the officer and compares its facts to yours. It makes the facts and the later brief stronger.
 
 After reading this article, you should be able to:
 
-- explain why the complaint, not the response brief, has to carry the clearly-established-law analysis
+- explain what the complaint must contain and what belongs in the response brief
+- explain why a short clearly-established-law section in the complaint still helps
 - write the six-part fair-warning unit for each officer and each count
 - pick one lead case per right and use it correctly
 - avoid the three authority mistakes that undo the whole exercise
 
 Read this after [How to Research Clearly Established Law](/articles/how-to-research-clearly-established-law-in-a-section-1983-case), which covers finding the cases. This article covers what to do with them.
 
-## Why the complaint has to do this
+## What the law requires in the complaint
 
-Rule 8 requires a short and plain statement, and [_Johnson v. City of Shelby_](/cases/johnson-v-city-of-shelby) says a complaint cannot be dismissed for an "imperfect statement of the legal theory." Both are true. But the Fifth Circuit reads them alongside its own rule on qualified immunity.
+Rule 8 requires a short and plain statement. [_Johnson v. City of Shelby_](/cases/johnson-v-city-of-shelby) says a complaint cannot be dismissed for an "imperfect statement of the legal theory." Qualified immunity does not change either rule.
 
-In [_Kelson v. Clark_](/cases/kelson-v-clark) and again in [_Degenhardt v. Bintliff_](/cases/degenhardt-v-bintliff), the court explained the rule. When qualified immunity is raised, the plaintiff must plead facts showing the violation and facts defeating the immunity "with equal specificity." A court reviewing a motion to dismiss decides prong two, whether the right was clearly established, on the complaint's allegations. The complaint must identify the right at the correct level of specificity and the authority that established it. If it does not, the court has nothing to work with, and the count is dismissed.
+What the Fifth Circuit adds is a demand for detail. In [_Kelson v. Clark_](/cases/kelson-v-clark), [_Arnold_](/cases/arnold-v-williams), and [_Santander_](/cases/santander-v-salazar), the court said the plaintiff must plead specific facts that show the violation and that defeat the immunity "with equal specificity." The judge decides the motion on those facts.
 
-Some judges will let you supply the analysis in your response brief. Many will not. The safe practice is to put a concise version in the complaint and expand it in the brief.
+That is where the real risk sits. Qualified immunity has two prongs. Prong one asks whether the officer violated your rights. Prong two asks whether the law was clearly established, and it turns on whether a prior case involved facts like yours. If your complaint leaves out the facts that match that case, such as that you were handcuffed, face down, and not moving, the brief cannot add them. The judge reads the complaint, not your brief, to learn what happened.
+
+## Where the case law goes
+
+The cases go in your response to the motion to dismiss. In _Santander_, the district court dismissed every claim because the complaint cited no cases. The Fifth Circuit called that approach one that "flies in the face of this court's precedents." The plaintiff's job at the pleading stage is to allege facts. Briefing the law comes with the motion.
+
+The response brief is where you carry the burden. In _Santander_, the false arrest claim still failed because the court found no case on point, "and Santander offers none." If a judge dismisses a count only because the complaint cited no cases, cite _Santander_ and _Arnold_ in your objections or your motion to reconsider, and name your cases there.
+
+In the Fifth Circuit, the judge may also order you to file a reply after the officer raises qualified immunity. That is a short filing that answers the defense with more facts. Follow the order exactly.
+
+## Why put a short version in the complaint anyway
+
+A concise fair-warning unit in the complaint is recommended advocacy. It is worth the space for three reasons.
+
+- **It makes you plead the right facts.** Writing the unit forces you to compare your facts to your lead case before you file. Any fact the case turns on that your complaint left out becomes obvious.
+- **It frames the motion.** The judge sees how your facts fit the precedent before the defense argues they do not.
+- **It protects you from a judge who expects it.** Some district judges still look for case law in the complaint, as the judge in _Santander_ did. You can win that point on appeal, but appeals take time.
+
+Keep the unit short. The full analysis goes in the brief.
 
 ## The two prongs, in the complaint
 
-For each individual-capacity count against an officer who can assert qualified immunity, the complaint should answer both prongs.
+Qualified immunity asks two questions. A complaint written with the recommended unit answers both for each individual-capacity count against an officer who can raise the defense.
 
-**Prong one.** Which pleaded facts, taken as true, show that this officer violated the constitutional right? Cite the paragraphs.
+**Prong one.** Which pleaded facts, taken as true, show that this officer violated the constitutional right? Cite the paragraphs. These facts are required.
 
-**Prong two.** Which binding case, decided before the date of the incident, placed the unconstitutionality of this conduct beyond debate? Compare its facts to yours.
+**Prong two.** Which binding case, decided before the date of the incident, placed the unconstitutionality of this conduct beyond debate? Compare its facts to yours. The facts that make the comparison work are required. Naming the case in the complaint is the recommended practice. Naming it in the brief is required.
 
 Address each officer separately. One paragraph that says "Defendants violated clearly established law" covers no one.
 
 ## The six-part fair-warning unit
 
-For each eligible count and each defendant, the complaint should contain a short unit that states:
+The recommended unit is a short passage for each eligible count and each defendant. It states:
 
 1. **The right, at the specificity of the conduct.** Not "the right to be free from unreasonable seizures." Instead: "the right of a person who is handcuffed, on the ground, and not resisting to be free from a knee strike to the head."
 2. **This defendant's act, knowledge, and stage.** What the officer did, what the officer knew at that moment, and where in the sequence it happened.
@@ -98,16 +120,22 @@ If a difference does matter, address it. Sometimes the answer is that the differ
 
 Put the fair-warning unit inside each count, after the element-by-element application and before the count's concluding sentence. Some plaintiffs put a single "Qualified Immunity" section after all the counts. That works less well, because the judge reads count by count and the analysis is different for each officer.
 
-## Counts this does not apply to
+## Counts that skip the unit
 
-A municipality cannot assert qualified immunity. The [Monell](/terms-and-concepts/monell-liability) count against the city does not need a fair-warning unit. Neither does an official-capacity count, which is a claim against the entity. Every individual-capacity count against an officer does.
+Qualified immunity protects individual officers, so a city has no such defense. The [Monell](/terms-and-concepts/monell-liability) count against the city does not need a fair-warning unit. Neither does an official-capacity count, which is a claim against the entity. Every individual-capacity count against an officer should have one.
+
+## What the defense will say
+
+The officer's motion will argue that you have not shown a case, decided before the incident, that placed this officer's conduct beyond debate. It will list every difference between your facts and your lead case. Some motions will also argue that your complaint failed because it cited no case.
+
+Answer each argument in its place. The missing-citation argument fails under _Santander_ and _Arnold_. The fair-warning argument has to be met in your brief with a named case, a pinpoint cite, and a comparison of facts. If your complaint already contains the unit, your brief can expand it instead of starting from nothing.
 
 ## Check Your Understanding
 
-1. Your draft complaint has one paragraph after all the counts. It says, "Defendants' conduct violated clearly established constitutional rights of which a reasonable officer would have known." Does that satisfy the Fifth Circuit's requirement?
+1. Your draft complaint has one paragraph after all the counts. It says, "Defendants' conduct violated clearly established constitutional rights of which a reasonable officer would have known." What does that paragraph do for you?
    <details>
      <summary>Show answer</summary>
-     No. It does not identify the right at the level of the conduct, and it does not name a pre-incident binding case. It does not compare facts or address each officer separately. It is a legal conclusion, and the court will disregard it.
+     It adds nothing the court will use. It is a legal conclusion, and the court will disregard it. It fails to identify the right at the level of the conduct, name a pre-incident binding case, compare facts, or address each officer separately. Missing case citations cannot by themselves justify dismissal. You will still have to name a case in your response brief. Your complaint must already contain the facts that case turns on.
    </details>
 
 2. You found a Fifth Circuit case with nearly identical facts, decided four months after your arrest. Can it be your lead case for prong two?
@@ -120,4 +148,16 @@ A municipality cannot assert qualified immunity. The [Monell](/terms-and-concept
    <details>
      <summary>Show answer</summary>
      Name it and explain it. The controlling similarity is that both plaintiffs were handcuffed and not resisting when struck. The location difference does not supply a justification for force, and arguably removes one. Say so in the fair-warning unit, so the defense cannot present the difference as if you had missed it.
+   </details>
+
+4. The judge dismisses your excessive force count. The order says only that your complaint cited no case clearly establishing the right. What do you argue in your objections or motion to reconsider?
+   <details>
+     <summary>Show answer</summary>
+     Argue that the court applied the wrong standard. Under _Santander v. Salazar_ and _Arnold v. Williams_, qualified immunity adds no heightened pleading standard, and a court may not dismiss a complaint for failing to cite cases. Then do the work the court said was missing. Point to the paragraphs that plead the facts, and name the binding pre-incident case those facts match.
+   </details>
+
+5. Why put a fair-warning unit in the complaint if the law does not require it?
+   <details>
+     <summary>Show answer</summary>
+     It makes you check your facts against your lead case before you file, so you plead every fact the case turns on. It shows the judge the fit before the defense frames the issue. It also protects you before a judge who expects to see case law in the complaint.
    </details>

@@ -2,7 +2,11 @@
 import { getCollection } from "astro:content";
 import Base from "../../layouts/Base.astro";
 import Breadcrumbs from "../../components/Breadcrumbs.astro";
-import { STATE_LIMITATIONS, SOL_LAST_REVIEWED } from "../../lib/sol-data";
+import {
+  STATE_LIMITATIONS,
+  SOL_LAST_REVIEWED,
+  datedPeriods,
+} from "../../lib/sol-data";
 import { CIRCUITS, STATE_CIRCUIT } from "../../lib/case-hubs";
 import { buildHubIndex } from "../../lib/case-hub-index";
 import { plural } from "../../lib/plural";
@@ -35,13 +39,18 @@ const circuitSlug =
 const circuit = circuitSlug ? CIRCUITS[circuitSlug] : undefined;
 const canonicalUrl = `https://www.section1983.org/statute-of-limitations/${s.slug}/`;
 const period = plural(s.years, { one: "# year", other: "# years" });
+const periods = datedPeriods(s);
+const changed = periods.length > 1;
+const years = (n: number) => plural(n, { one: "# year", other: "# years" });
 const inState =
   s.slug === "district-of-columbia"
     ? "in the District of Columbia"
     : `in ${s.name}`;
 
 const title = `${s.name} Section 1983 Statute of Limitations`;
-const description = `Section 1983 filing deadline ${inState}: the borrowed ${s.years}-year personal-injury period, when the clock starts, and how tolling works.`;
+const description = changed
+  ? `Section 1983 filing deadline ${inState}: ${periods.map((p) => `${years(p.years)} for ${p.appliesToInline}`).join("; ")}. When the clock starts, and how tolling works.`
+  : `Section 1983 filing deadline ${inState}: the borrowed ${s.years}-year personal-injury period, when the clock starts, and how tolling works.`;
 
 const others = STATE_LIMITATIONS.filter((o) => o.slug !== s.slug);
 const sameCircuit = others.filter(
@@ -103,6 +112,21 @@ const structuredData = {
     </p>
     <p class="text-4xl font-bold text-navy mb-2">{period}</p>
     <p class="text-sm text-slate-700 font-mono">{s.statute}</p>
+    {changed && (
+      <div class="mt-4">
+        <p class="text-sm font-semibold text-navy mb-1">
+          The period changed. Use the one for your incident date:
+        </p>
+        <ul class="text-sm text-slate-700 list-disc ps-5">
+          {periods.map((p) => (
+            <li>
+              {p.appliesTo}: <strong>{years(p.years)}</strong>{" "}
+              <span class="font-mono">({p.statute})</span>
+            </li>
+          ))}
+        </ul>
+      </div>
+    )}
     {s.source && (
       <p class="text-sm text-slate-600 mt-2">
         <a
@@ -136,8 +160,8 @@ const structuredData = {
   <div class="bg-cream border-s-4 border-gold rounded p-4 mb-8">
     <p class="font-semibold text-navy text-sm mb-1">
       {s.confidence === "verify"
-        ? "Recent change. Verify before you rely on this"
-        : "Not verified. Confirm the statute"}
+        ? "Open question. Verify before you rely on this"
+        : "Confirm the statute"}
     </p>
     {s.note && <p class="text-sm text-slate-700 mb-2">{s.note}</p>}
     <p class="text-sm text-slate-700">
@@ -154,10 +178,17 @@ const structuredData = {
       Section 1983 borrows the state's general personal-injury limitations
       period. <em>Wilson v. Garcia</em>, 471 U.S. 261 (1985);{" "}
       <em>Owens v. Okure</em>, 488 U.S. 235 (1989). For a violation that
-      happened {inState}, that period is {period} under {s.statute}. It applies
-      to every Section 1983 claim from the incident. That includes excessive
-      force, false arrest, unlawful search, retaliation, and a Monell claim
-      against the city.
+      happened {inState}, that period is {period} under {s.statute}
+      {changed && (
+        <>
+          {" "}
+          for a claim that arises today. Older claims keep the period in force
+          when they arose, listed above
+        </>
+      )}
+      . It applies to every Section 1983 claim from the incident. That includes
+      excessive force, false arrest, unlawful search, retaliation, and a Monell
+      claim against the city.
     </p>
     <p>
       Section 1983 uses the general period. If {s.name} has a shorter deadline
@@ -255,8 +286,9 @@ const structuredData = {
         released, and the date of your first court appearance.
       </li>
       <li>
-        Add {period} to the earliest of those dates and file by then. If a note
-        above says the period recently changed, use the shorter result.
+        Add {changed ? "the period for your incident date" : period} to the
+        earliest of those dates and file by then. If you cannot tell which
+        period applies, file by the shorter result.
       </li>
       <li>
         Compare that deadline to today. If it is within six months, read{" "}

@@ -15,12 +15,14 @@ tags:
   - "section-1983"
 cites: []
 citedBy:
+  - "chiaverini-v-city-of-napoleon"
   - "curran-v-aleshire"
   - "deleon-v-city-of-corpus-christi"
   - "hartman-v-moore"
   - "hicks-v-stahl"
   - "hughes-v-lott"
   - "kleinman-v-city-of-cedar-park"
+  - "lozman-v-city-of-riviera-beach"
   - "mcdonough-v-smith"
   - "morris-v-mekdessie"
   - "nieves-v-bartlett"

@@ -56,6 +56,7 @@ citedBy:
   - "padilla-v-mason"
   - "pe-a-v-city-of-rio-grande"
   - "peterson-v-city-of-fort-worth"
+  - "plumhoff-v-rickard"
   - "poole-v-city-of-shreveport"
   - "priester-v-city-of-riviera-beach"
   - "ramirez-v-martinez"

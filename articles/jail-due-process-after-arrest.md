@@ -23,6 +23,7 @@ After reading this article, you should be able to:
 
 - name the amendment that protects you in jail before conviction
 - tell a medical-care claim from a conditions claim
+- find which medical-care test your federal circuit uses
 - identify who to sue for each kind of jail abuse
 - list the records that prove what happened inside
 
@@ -46,7 +47,7 @@ Do not blend them together. The legal tests are different, and a judge will sort
 
 ## The core rule: no punishment before conviction
 
-The Supreme Court set the baseline in _Bell v. Wolfish_. A pretrial detainee may be held, but may not be **punished**. Every restriction must serve a real government purpose, such as security or orderly operation of the jail.
+The Supreme Court set the baseline in [_Bell v. Wolfish_](/cases/bell-v-wolfish). A pretrial detainee may be held, but may not be **punished**. Every restriction must serve a real government purpose, such as security or orderly operation of the jail.
 
 If a condition is imposed to punish you, it violates due process. If a condition has no reasonable connection to a legitimate purpose, a court may infer that it is punishment.
 
@@ -67,9 +68,25 @@ Examples:
 - a guard uses force on you in your cell
 - staff leave you in restraints long after you calmed down
 
-For medical claims, the test is [deliberate indifference](/terms-and-concepts/deliberate-indifference). You must show two things. First, you had a serious medical need. Second, the defendant knew about the risk and disregarded it. Knowing is the hard part. Grievances, sick-call slips, and witnesses who heard you ask for help are how you prove it.
+For medical claims, the test is [deliberate indifference](/terms-and-concepts/deliberate-indifference). What you must prove about the defendant's state of mind depends on your federal circuit. See [which medical-care test your circuit uses](#which-medical-care-test-your-circuit-uses) below.
 
-For force claims, the test is easier for you. After _Kingsley v. Hendrickson_, force against a pretrial detainee is judged by whether it was objectively unreasonable. You do not have to prove the guard meant to hurt you.
+For force claims, the test is easier for you. After [_Kingsley v. Hendrickson_](/cases/kingsley-v-hendrickson), force against a pretrial detainee is judged by whether it was objectively unreasonable. You do not have to prove the guard meant to hurt you.
+
+### Which medical-care test your circuit uses
+
+The federal circuits split over medical-care claims after _Kingsley_. _Kingsley_ was a force case. The question is whether its objective test also covers a jailer who ignores a detainee's medical need. The Supreme Court has not answered it. Find your circuit on the [federal circuit map](/terms-and-concepts/federal-circuit-courts) first.
+
+**The subjective test: the Fifth, Eighth, Tenth, and Eleventh Circuits.** You must show two things. First, you had a serious medical need. Second, the defendant actually knew about the risk and disregarded it. This is the same test a convicted prisoner faces under [_Farmer v. Brennan_](/cases/farmer-v-brennan). In [_Cope v. Cogdill_](/cases/cope-v-cogdill), the Fifth Circuit held that _Kingsley_ did not change this rule, so Texas, Louisiana, and Mississippi detainees must prove actual knowledge. Proving knowledge is the hard part. Grievances, sick-call slips, intake forms, and witnesses who heard you ask for help are how you prove it.
+
+**The objective test: the Second, Fourth, Sixth, Seventh, and Ninth Circuits.** You still need a serious medical need. You do not have to prove the defendant actually knew of the risk. You must show the defendant acted on purpose or recklessly, and that a reasonable official in that spot would have known the risk was too high. The cases are [_Darnell v. Pineiro_](/cases/darnell-v-pineiro) (2d Cir., a jail-conditions case the Second Circuit later applied to medical care), [_Short v. Hartman_](/cases/short-v-hartman) (4th Cir.), [_Brawner v. Scott County_](/cases/brawner-v-scott-county) (6th Cir.), [_Miranda v. County of Lake_](/cases/miranda-v-county-of-lake) (7th Cir.), and [_Gordon v. County of Orange_](/cases/gordon-v-county-of-orange) (9th Cir.).
+
+The objective test is easier for you, but it has limits. Negligence still loses in every circuit. A nurse who misreads a chart or forgets a dose made a mistake, and a mistake is not a due-process violation.
+
+If your circuit is missing from both lists, look up its most recent published medical-care decision before you draft. Plead facts that meet the subjective test anyway. If you can show the jailer actually knew, you win under either test.
+
+The defense will say the jailer did not know. Or it will say the jailer did something, such as calling a supervisor, and that the law did not clearly require more. In _Cope_, a jailer watched a suicidal detainee strangle himself with a phone cord. He called his supervisor instead of 911. The court held his response unconstitutional but gave him [qualified immunity](/terms-and-concepts/qualified-immunity) because no earlier case was close enough.
+
+**If you were already convicted,** the Eighth Amendment applies, not the Fourteenth. Every circuit uses the subjective _Farmer_ test for convicted prisoners.
 
 ### Track two: conditions of confinement
 
@@ -104,7 +121,7 @@ A conditions claim is a claim against the county or city itself. That makes it a
 
 **Being held on a valid warrant even though you were innocent.** In [_Baker v. McCollan_](/cases/baker-v-mccollan), the wrong man was held for three days on a valid warrant. The Supreme Court held that the sheriff had no constitutional duty to investigate his claims of innocence. Mistaken identity alone is not a due-process violation.
 
-**Negligence.** A jailer who should have known you were sick but did not is negligent, not deliberately indifferent. You need facts showing the defendant actually knew, or that the risk was so obvious a jury could infer knowledge.
+**Negligence.** A jailer who failed to notice that you were sick, or made an honest mistake treating you, is negligent. Negligence loses under both tests. In a subjective-test circuit like the Fifth, you need facts showing the defendant actually knew, or that the risk was so obvious a jury could infer knowledge. In an objective-test circuit, you need facts showing the defendant acted on purpose or recklessly when a reasonable official would have seen the risk.
 
 **Suing the sheriff for what a jailer did.** The sheriff is not liable just because he runs the jail. You need his personal involvement, or a policy or custom he set. See [supervisory liability](/terms-and-concepts/supervisory-liability).
 
@@ -159,7 +176,13 @@ Each count should say which defendant, which act, which right, and what harm. Fo
      That the condition was punishment, or had no reasonable connection to a legitimate purpose. Facts that help: you were calm and compliant, or other detainees got mattresses. It also helps if staff said something about teaching you a lesson, or the jail's own rules required bedding.
    </details>
 
-3. You were arrested on a valid warrant meant for someone with the same name and held for three days. Is that a due-process claim?
+3. You were held in a Texas county jail before trial. A jailer saw you vomiting all night and wrote "sleeping it off" in the log. Your lawyer friend in California says you only need to show the jailer should have known you were in danger. Is that the test you face?
+   <details>
+     <summary>Show answer</summary>
+     No. Texas is in the Fifth Circuit, which still requires proof that the jailer actually knew of the risk. The log entry helps: it shows the jailer saw your symptoms. The objective "should have known" test applies in the Ninth Circuit, which covers California.
+   </details>
+
+4. You were arrested on a valid warrant meant for someone with the same name and held for three days. Is that a due-process claim?
    <details>
      <summary>Show answer</summary>
      Usually not, under <em>Baker v. McCollan</em>. Detention on a valid warrant is not a due-process violation just because the wrong person was arrested. Look instead at whether officers had reason to know the warrant was wrong, or at what happened to you inside.

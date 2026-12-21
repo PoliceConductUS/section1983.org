@@ -36,6 +36,7 @@ citedBy:
   - "kuha-v-city-of-minnetonka"
   - "mullenix-v-luna"
   - "pinedo-v-city-of-dallas"
+  - "plumhoff-v-rickard"
   - "roque-v-harvel"
   - "scott-v-harris"
   - "shaw-v-stroud"

@@ -91,7 +91,7 @@ That is why your factual record has to be concrete. If the case depends on your 
 
 [Qualified immunity](/terms-and-concepts/qualified-immunity) is still a major obstacle. Even when a court thinks the force looks excessive, the officer can still win unless earlier case law clearly warned officers in similar circumstances.
 
-That is why research matters. If your facts involve a prone suspect, a handcuffed suspect, repeated taser use, or force after surrender, look for circuit cases on those exact patterns. Start with [how to research clearly established law](/articles/how-to-research-clearly-established-law-in-a-section-1983-case). Then put the analysis in the complaint itself, officer by officer. See [How to Plead Clearly Established Law Inside a Section 1983 Complaint](/articles/how-to-plead-clearly-established-law-in-a-section-1983-complaint).
+That is why research matters. If your facts involve a prone suspect, a handcuffed suspect, repeated taser use, or force after surrender, look for circuit cases on those exact patterns. Start with [how to research clearly established law](/articles/how-to-research-clearly-established-law-in-a-section-1983-case). Then put the analysis in the complaint itself, officer by officer. See [How to Set Up Clearly Established Law in a Section 1983 Complaint](/articles/how-to-plead-clearly-established-law-in-a-section-1983-complaint).
 
 ## How these cases usually fail
 

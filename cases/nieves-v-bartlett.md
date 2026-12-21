@@ -27,6 +27,7 @@ cites:
   - "atwater-v-city-of-lago-vista"
   - "devenpeck-v-alford"
   - "wallace-v-kato"
+  - "lozman-v-city-of-riviera-beach"
 citedBy:
   - "bailey-v-ramos"
   - "batyukova-v-doege"

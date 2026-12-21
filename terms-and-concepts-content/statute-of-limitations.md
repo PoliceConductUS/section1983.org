@@ -18,8 +18,8 @@ Here's the complication: § 1983 doesn't have its own statute of limitations. Un
 
 This means the deadline varies by state:
 
-- **1 year**: Kentucky, Tennessee, Puerto Rico, and Louisiana for incidents before July 1, 2024
-- **2 years**: Texas, California, Pennsylvania, New Jersey, and most other states
+- **1 year**: Kentucky, Tennessee, Puerto Rico, and Louisiana for claims that arose on or before July 1, 2024
+- **2 years**: Texas, California, Pennsylvania, New Jersey, Louisiana for claims that arose after July 1, 2024, and most other states
 - **3 years**: New York, Connecticut, Massachusetts, Michigan, Mississippi, Washington
 - **4 years**: Nebraska, Utah, Wyoming, and Florida (with a live dispute after a 2023 change)
 - **5 years**: Missouri

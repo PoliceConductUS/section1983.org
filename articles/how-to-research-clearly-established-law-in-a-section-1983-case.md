@@ -120,7 +120,7 @@ Your brief should do more than drop citations. Explain the fit:
 
 That is how you turn research into a qualified-immunity argument the judge can actually use.
 
-In the Fifth Circuit, the analysis belongs in the complaint as well as the brief. For how to write it there, officer by officer, read [How to Plead Clearly Established Law Inside a Section 1983 Complaint](/articles/how-to-plead-clearly-established-law-in-a-section-1983-complaint).
+The full analysis belongs in your response brief. A short version in the complaint is a recommended practice, and the complaint must plead the facts your lead case turns on. For how to write it there, officer by officer, read [How to Set Up Clearly Established Law in a Section 1983 Complaint](/articles/how-to-plead-clearly-established-law-in-a-section-1983-complaint).
 
 ### An empty search proves nothing
 

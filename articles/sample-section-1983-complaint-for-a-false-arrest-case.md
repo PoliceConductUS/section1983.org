@@ -182,10 +182,9 @@ Fourth Amendment: False Arrest
     there was probable cause to arrest Plaintiff for disorderly
     conduct or any other offense.
 
-27. The law was clearly established on March 3, 2025. [Fifth
-    Circuit: name a binding case decided before March 3, 2025, and
-    compare its facts to what this officer did. Do this for each
-    officer.]
+27. The law was clearly established on March 3, 2025. [Recommended:
+    name a binding case decided before March 3, 2025, and compare
+    its facts to what this officer did. Do this for each officer.]
 
 28. The arrest caused Plaintiff's loss of liberty and the injuries
     in paragraph 17.
@@ -212,8 +211,8 @@ First Amendment: Retaliatory Arrest
     what you stopped doing, when, and why].
 
 34. The right to record police in public was clearly established on
-    March 3, 2025. [Fifth Circuit: Turner v. Driver, 848 F.3d 678
-    (5th Cir. 2017). Compare its facts to what each officer did.]
+    March 3, 2025. [Recommended: Turner v. Driver, 848 F.3d 678 (5th
+    Cir. 2017). Compare its facts to what each officer did.]
 
 35. The arrest caused Plaintiff's loss of liberty and the injuries
     in paragraph 17.
@@ -305,7 +304,7 @@ The sample asks for money because the harm is over. A court declaration or an or
 
 ### Show the clearly established law
 
-In the Fifth Circuit, the complaint itself has to answer [qualified immunity](/terms-and-concepts/qualified-immunity). The bracketed notes in Counts I and II mark the place. Read [How to Plead Clearly Established Law Inside a Section 1983 Complaint](/articles/how-to-plead-clearly-established-law-in-a-section-1983-complaint).
+In the Fifth Circuit, the complaint must plead the facts that defeat [qualified immunity](/terms-and-concepts/qualified-immunity). Citing the cases is optional under [_Santander v. Salazar_](/cases/santander-v-salazar), and the cases must appear in your response to a motion to dismiss. The bracketed notes in Counts I and II mark where a short fair-warning unit goes. It is recommended because it makes you check that you pleaded every fact your lead case turns on. Read [How to Set Up Clearly Established Law in a Section 1983 Complaint](/articles/how-to-plead-clearly-established-law-in-a-section-1983-complaint).
 
 ### Separate the officer claims from the city claim
 

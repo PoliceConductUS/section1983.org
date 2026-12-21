@@ -45,6 +45,8 @@ This is the standard from [_Graham v. Connor_](/cases/graham-v-connor), 490 U.S.
 
 This is harder than objective reasonableness because you need to show the defendant actually knew about the danger. Negligence — even gross negligence — isn't enough.
 
+**Pretrial detainees:** If you were in jail and not yet convicted, your circuit may use an easier objective version. The Second, Fourth, Sixth, Seventh, and Ninth Circuits do not require proof that the defendant actually knew. The Fifth, Eighth, Tenth, and Eleventh Circuits still do. See [the circuit split](/terms-and-concepts/deliberate-indifference#the-circuit-split-for-pretrial-detainees).
+
 **Example:** A jail nurse knows an inmate is having chest pains and showing signs of a heart attack. But the nurse doesn't call for emergency medical care for six hours. The nurse was aware of the serious risk and deliberately ignored it. That's deliberate indifference.
 
 **Not enough:** A jail nurse misreads symptoms and makes an incorrect medical judgment. That's negligence at most — not a constitutional violation.
@@ -92,16 +94,16 @@ The tricky part: if the officer had [probable cause](/terms-and-concepts/probabl
 
 ## Quick Reference
 
-| Claim                               | Amendment | Standard                   | What to Prove                                               |
-| ----------------------------------- | --------- | -------------------------- | ----------------------------------------------------------- |
-| Excessive force (arrest)            | 4th       | Objective reasonableness   | Force was unreasonable under the circumstances              |
-| False arrest                        | 4th       | Objective reasonableness   | No probable cause existed                                   |
-| Excessive force (pretrial detainee) | 14th      | Objective reasonableness   | Force was unreasonable (post-_Kingsley_)                    |
-| Excessive force (prisoner)          | 8th       | Malicious and sadistic     | Force was used to cause harm, not maintain order            |
-| Jail/prison conditions              | 8th       | Deliberate indifference    | Knew of serious risk, ignored it                            |
-| Failure to provide medical care     | 8th/14th  | Deliberate indifference    | Knew of serious medical need, ignored it                    |
-| Supervisory liability               | 14th      | Deliberate indifference    | Knew of pattern, failed to act                              |
-| Failure to train (Monell)           | 14th      | Deliberate indifference    | Training gap was obvious, closely linked to harm            |
-| Substantive due process             | 14th      | Shocks the conscience      | Conduct was egregious and outrageous                        |
-| Equal protection                    | 14th      | Intentional discrimination | Treated differently because of protected class              |
-| First Amendment retaliation         | 1st       | Retaliatory intent         | Protected activity was substantial factor in adverse action |
+| Claim                               | Amendment | Standard                   | What to Prove                                                                                         |
+| ----------------------------------- | --------- | -------------------------- | ----------------------------------------------------------------------------------------------------- |
+| Excessive force (arrest)            | 4th       | Objective reasonableness   | Force was unreasonable under the circumstances                                                        |
+| False arrest                        | 4th       | Objective reasonableness   | No probable cause existed                                                                             |
+| Excessive force (pretrial detainee) | 14th      | Objective reasonableness   | Force was unreasonable (post-_Kingsley_)                                                              |
+| Excessive force (prisoner)          | 8th       | Malicious and sadistic     | Force was used to cause harm, not maintain order                                                      |
+| Jail/prison conditions              | 8th       | Deliberate indifference    | Knew of serious risk, ignored it                                                                      |
+| Failure to provide medical care     | 8th/14th  | Deliberate indifference    | Knew of serious medical need, ignored it (some circuits use an objective test for pretrial detainees) |
+| Supervisory liability               | 14th      | Deliberate indifference    | Knew of pattern, failed to act                                                                        |
+| Failure to train (Monell)           | 14th      | Deliberate indifference    | Training gap was obvious, closely linked to harm                                                      |
+| Substantive due process             | 14th      | Shocks the conscience      | Conduct was egregious and outrageous                                                                  |
+| Equal protection                    | 14th      | Intentional discrimination | Treated differently because of protected class                                                        |
+| First Amendment retaliation         | 1st       | Retaliatory intent         | Protected activity was substantial factor in adverse action                                           |

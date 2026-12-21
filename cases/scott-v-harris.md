@@ -34,6 +34,7 @@ citedBy:
   - "mullenix-v-luna"
   - "pe-a-v-city-of-rio-grande"
   - "pearson-v-callahan"
+  - "plumhoff-v-rickard"
   - "poole-v-city-of-shreveport"
   - "ramirez-v-martinez"
   - "rich-v-palko"

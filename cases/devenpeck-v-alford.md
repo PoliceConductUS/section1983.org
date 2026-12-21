@@ -18,6 +18,7 @@ citedBy:
   - "allen-v-cisneros"
   - "club-retro-v-hilton"
   - "freeman-v-gore"
+  - "lozman-v-city-of-riviera-beach"
   - "nieves-v-bartlett"
   - "rose-v-herrera"
   - "spencer-v-rau"
@@ -61,6 +62,8 @@ Devenpeck v. Alford has major implications for false arrest claims:
 - **Officers benefit from hindsight justifications.** In defending against a false arrest claim, officers and their lawyers can point to any offense supported by the facts known at the time. They can do this even if the arresting officer was unaware of that legal theory.
 
 - **Focus on the facts, not the label.** To decide whether your arrest was lawful, look at the totality of facts known to the officer. The charge that was filed and the reason given verbally do not decide it.
+
+- **This rule covers the arrest. Charges are tested one by one.** For a Fourth Amendment malicious-prosecution claim, courts test each charge separately. Under [_Chiaverini v. City of Napoleon_](/cases/chiaverini-v-city-of-napoleon), a baseless charge can support a claim even when a valid charge was filed alongside it.
 
 - **This cuts both ways.** _Devenpeck_ helps officers, but it also works against them. If the facts known to the officer give no probable cause for any offense, the arrest is unlawful. That is true regardless of what the officer believed.
 

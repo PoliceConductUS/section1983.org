@@ -25,8 +25,8 @@ The court reviews the affidavit and decides whether you qualify. There's no hard
 
 ## What IFP Gets You
 
-- **No filing fee** (or reduced fee)
-- **No service costs** — the U.S. Marshals will serve your complaint on the defendants for free
+- **No filing fee** if you are not a prisoner. A prisoner still owes the full fee, paid in installments from the inmate account (28 U.S.C. § 1915(b))
+- **No service costs** — the court must order the U.S. Marshals to serve your complaint on the defendants for free (Fed. R. Civ. P. 4(c)(3); 28 U.S.C. § 1915(d))
 - **Appointed counsel** — the court _can_ request an attorney to represent you, but this is discretionary and uncommon in § 1983 cases
 
 ## What IFP Does Not Cover
@@ -43,7 +43,9 @@ IFP status triggers **judicial screening** under 28 U.S.C. § 1915(e)(2). The co
 - Fails to state a claim
 - Seeks monetary relief from a defendant who is immune
 
-This screening happens _before_ the defendant is even served. Your complaint has to survive the judge's initial review, or it dies immediately.
+The court can screen at any time, and it often does so _before_ the defendant is even served. Your complaint has to survive the judge's initial review.
+
+If you are a prisoner, a second screening statute applies. Under 28 U.S.C. § 1915A, the court must screen any prisoner complaint against a government entity, officer, or employee, even if the filing fee was paid. A pretrial detainee in jail counts as a prisoner for this rule.
 
 ## The Practical Reality
 

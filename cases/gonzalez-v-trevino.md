@@ -20,6 +20,7 @@ tags:
 cites:
   - "nieves-v-bartlett"
   - "hartman-v-moore"
+  - "lozman-v-city-of-riviera-beach"
 citedBy:
   - "bailey-v-ramos"
   - "degenhardt-v-bintliff"

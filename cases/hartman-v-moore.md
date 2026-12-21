@@ -24,6 +24,7 @@ citedBy:
   - "degenhardt-v-bintliff"
   - "gonzalez-v-trevino"
   - "hernandez-v-mesa"
+  - "lozman-v-city-of-riviera-beach"
   - "nieves-v-bartlett"
 ---
 

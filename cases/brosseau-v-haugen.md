@@ -25,6 +25,7 @@ citedBy:
   - "chacon-v-copeland"
   - "curran-v-aleshire"
   - "mullenix-v-luna"
+  - "plumhoff-v-rickard"
   - "ramirez-v-martinez"
   - "roque-v-harvel"
   - "tamborello-v-town-of-highland-park"

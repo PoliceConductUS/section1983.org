@@ -17,6 +17,8 @@ tags:
 cites: []
 citedBy:
   - "carlson-v-green"
+  - "farmer-v-brennan"
+  - "gordon-v-county-of-orange"
 ---
 
 ## What Happened

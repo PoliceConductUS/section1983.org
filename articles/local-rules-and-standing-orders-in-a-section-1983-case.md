@@ -118,7 +118,7 @@ FORUM
 
 Before each filing, open the worksheet and check four things: the deadline, the length limit, the mechanics for that document type, and any judge-specific rule. Then check the judges' pages again for new orders. Judges update them.
 
-When a local rule and the federal rule differ, the stricter one controls your conduct. When a standing order and a local rule differ, follow the judge's order.
+A local rule must be consistent with the Federal Rules. Fed. R. Civ. P. 83(a)(1). Most apparent conflicts are a local rule filling a gap the federal rule left open, such as the motion response deadline. If a local rule seems to require less than a federal rule, meet the federal rule. When a standing order and a local rule differ, follow the judge's order.
 
 ## An example of why this matters
 

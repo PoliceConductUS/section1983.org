@@ -93,11 +93,31 @@ Don't miss this deadline. Fee recovery can be substantial — in some cases, fee
 
 ### Notice of appeal
 
-If you want to appeal the judgment (or any final order), you must file a notice of appeal within **30 days** of entry of judgment.
+If you want to appeal the judgment (or any final order), you must file a notice of appeal within **30 days** of entry of judgment. Fed. R. App. P. 4(a)(1)(A).
 
-**This deadline is jurisdictional.** It cannot be waived, extended (except in narrow circumstances), or excused. If you miss it by one day, the circuit court has no power to hear your appeal. Your case is over.
+**This deadline is jurisdictional.** The court cannot waive or excuse it, and it can extend it only under the two narrow rules below. If you miss it by one day, the circuit court has no power to hear your appeal. Your case is over.
 
-The notice of appeal is a simple document — typically one page — filed in the district court. It states that you are appealing [specific orders/judgment] to the [circuit] court of appeals.
+### When the clock starts: entry of judgment
+
+The clock starts at **entry of judgment**, which is a different docket event from the ruling itself. A memorandum opinion or an order granting a motion to dismiss explains the decision. The judgment is usually a separate short document, titled "Judgment" or "Final Judgment," that states the result. Rule 58(a) requires that separate document for most judgments.
+
+Look at the docket. Find the entry for the judgment and count from that date. It is often the same day as the ruling, but it can be later.
+
+If the court never enters the separate document, the judgment counts as entered 150 days after the final order was docketed. The 30 days, and the 28 days for Rule 50, 52, and 59 motions, run from that point. Fed. R. Civ. P. 58(c)(2); Fed. R. App. P. 4(a)(7)(A). You can appeal as soon as the final order is entered, and a missing separate document does not make your appeal invalid. Fed. R. App. P. 4(a)(7)(B).
+
+### The two narrow exits
+
+**Extension for excusable neglect or good cause.** The district court may extend the deadline if you file a motion no later than 30 days after the original deadline expires. You must show excusable neglect or good cause. The extension cannot run past 30 days after the original deadline or 14 days after the order granting it, whichever is later. Fed. R. App. P. 4(a)(5). Excusable neglect is hard to show. A calendaring mistake usually fails.
+
+**Reopening when you never got notice.** The district court may reopen the time to appeal for 14 days, but only if all three of these are true. Fed. R. App. P. 4(a)(6).
+
+1. You did not receive the clerk's notice that the judgment was entered within 21 days after entry.
+2. You file the motion within 180 days after the judgment was entered, or within 14 days after you receive notice of it, whichever is earlier.
+3. No party would be prejudiced.
+
+This is one more reason to keep your address current with the clerk. Treat both exits as emergency tools, not as extra time.
+
+The notice of appeal is a simple document — typically one page — filed with the district court clerk, not the circuit court. Fed. R. App. P. 3(a)(1). It states that you are appealing [specific orders/judgment] to the [circuit] court of appeals.
 
 **Some post-trial motions move the appeal deadline.** If you file a timely Rule 50(b), Rule 52(b), or Rule 59 motion, the 30-day appeal clock starts later. It starts when the court rules on the last such motion. A Rule 60 motion has the same effect only if you file it within 28 days after judgment. Fed. R. App. P. 4(a)(4)(A).
 
@@ -156,8 +176,8 @@ If you lost: evaluate honestly whether you have appellate issues. Not every loss
 
 ## Timeline
 
-- **Post-trial motions**: 28 days after judgment
-- **Notice of appeal**: 30 days after judgment (or after post-trial motion ruling)
+- **Post-trial motions**: 28 days after entry of judgment
+- **Notice of appeal**: 30 days after entry of judgment (or after the ruling on the last timely post-trial motion), filed with the district clerk
 - **Appellate briefing**: 3-6 months
 - **Oral argument**: if granted, 2-6 months after briefing
 - **Circuit court decision**: 2-12 months after argument/submission

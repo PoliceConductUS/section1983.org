@@ -30,7 +30,7 @@ After Thompson v. Clark and circuit precedent:
 
 1. **The defendant initiated or continued a criminal proceeding against you**
 2. **The proceeding terminated in your favor** — a dismissal is enough. You don't need an affirmative indication of innocence (Thompson v. Clark)
-3. **There was no probable cause**
+3. **There was no probable cause** for the charge you are suing over. Courts test each charge separately. A baseless charge can support a claim even when another charge was valid ([Chiaverini v. City of Napoleon](/cases/chiaverini-v-city-of-napoleon))
 4. **The proceeding was brought with malice** (required in the Fifth Circuit; some circuits don't require this separately)
 5. **You suffered a Fourth Amendment seizure** as a result
 6. **You suffered damages** (the Fifth Circuit lists this as its own element)
@@ -45,7 +45,7 @@ Thompson fixed this: you need only show the criminal prosecution ended **without
 
 Malicious prosecution is harder to prove than unlawful arrest because:
 
-- You must show the **entire prosecution** lacked probable cause, not just the initial arrest
+- You must show the **charge** lacked probable cause, not just the initial arrest. If officers filed several charges, a baseless one can support your claim even when another was valid ([Chiaverini v. City of Napoleon](/cases/chiaverini-v-city-of-napoleon)). You still have to show the baseless charge caused your detention or made it longer
 - You must wait for the criminal case to **end** before suing (and the [statute of limitations](/terms-and-concepts/statute-of-limitations) clock starts at termination)
 - Prosecutors have [absolute immunity](/terms-and-concepts/absolute-immunity) for the decision to prosecute — so your claim usually targets the **officer** who initiated the proceedings, not the prosecutor
 
@@ -61,5 +61,6 @@ Malicious prosecution is especially strong when:
 ## Key Cases
 
 - [Thompson v. Clark, 596 U.S. 36 (2022)](/cases/thompson-v-clark) — Favorable termination doesn't require affirmative innocence indication
+- [Chiaverini v. City of Napoleon, 602 U.S. 556 (2024)](/cases/chiaverini-v-city-of-napoleon) — A baseless charge can support a claim even when a different charge had probable cause
 - [Albright v. Oliver, 510 U.S. 266 (1994)](https://www.courtlistener.com/c/U.S./510/266/) — § 1983 malicious prosecution grounded in specific constitutional provisions, not substantive due process
 - [Manuel v. City of Joliet, 580 U.S. 357 (2017)](https://www.courtlistener.com/c/U.S./580/357/) — Pretrial detention without probable cause violates the Fourth Amendment
