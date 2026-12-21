@@ -15,7 +15,7 @@ The Fifth Amendment protects you against being compelled to provide testimonial 
 
 You can assert the privilege during official questioning when an answer could incriminate you in a future criminal proceeding. The protection can matter before charges exist and outside police custody. [Vega v. Tekoh](/cases/vega-v-tekoh) explains that scope before distinguishing the privilege from Miranda's warning rules.
 
-This page focuses on self-incrimination during police or jail questioning. The Fifth Amendment also contains grand-jury, double-jeopardy, due-process, and takings provisions. Read the [amendment's text](https://www.archives.gov/founding-docs/bill-of-rights-transcript#toc-amendment-v) for those separate protections.
+This page focuses on self-incrimination during police or jail questioning. The Fifth Amendment also contains grand-jury, double-jeopardy, due-process, and takings provisions. Read the [amendment's text](https://www.archives.gov/founding-docs/bill-of-rights-transcript#amendmentV) for those separate protections.
 
 ## What You Should Be Able to Identify
 

@@ -32,7 +32,13 @@ Note: `npm run build` expects Mermaid CLI (`mmdc`) for diagram generation.
 npm run validate
 ```
 
-Runs the format check (`npm run format:validate`), lint, the OpenSpec schema and artifact validation, the type check, the Terraform format and configuration check (`npm run infra:format:validate`), and the unit tests. It needs Terraform installed. The type check (`npm run typecheck`) covers the `.astro` files with `astro check` and the remaining TypeScript and JavaScript with `tsc`. The `Validate` workflow runs it on every pull request.
+Runs the format check (`npm run format:validate`), lint, the OpenSpec schema and artifact validation, the type check, the Terraform format and configuration check (`npm run infra:format:validate`), the unit tests, and the link check (`npm run links:validate`). It needs Terraform and [lychee](https://github.com/lycheeverse/lychee) installed: run `mise install` to get the lychee version pinned in `mise.toml`. The type check (`npm run typecheck`) covers the `.astro` files with `astro check` and the remaining TypeScript and JavaScript with `tsc`. The `Validate` workflow runs it on every pull request.
+
+The link check builds the site and runs lychee over every page in `dist/`. It checks each internal link and its `#section` against the built files, and each external link over the network. `lychee.toml` lists the sites it skips because they refuse automated requests. CourtListener is one of them, so check its links through its API instead:
+
+```sh
+COURTLISTENER_API_TOKEN=<your token> npm run links:courtlistener
+```
 
 ## Agent Workflow
 

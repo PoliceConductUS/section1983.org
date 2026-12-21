@@ -1,7 +1,7 @@
-# External link check for site content, run by `npm run links:validate`.
-# Internal links (/cases/..., /terms-and-concepts/...) are checked against the
-# built site by src/lib/check-internal-links.mjs during `npm run build`, so
-# root-relative links are resolved to files here and then excluded.
+# Link check for the built site, run by `npm run links:validate` after
+# `astro build`. lychee reads every page in dist/ and checks each link:
+# internal links (with their #sections) against the files in dist/, and
+# external links over the network.
 
 max_concurrency = 32
 timeout = 20
@@ -9,6 +9,9 @@ max_retries = 2
 retry_wait_time = 2
 accept = ["200..=299"]
 no_progress = true
+include_fragments = "anchor-only"
+# A link to a folder (/cases/x/) opens its index.html; check #sections there.
+index_files = ["index.html"]
 
 # Reuse results for a day so repeated runs stay fast and do not hammer sites.
 cache = true
@@ -16,14 +19,13 @@ max_cache_age = "1d"
 cache_exclude_status = ["429", "500..=599"]
 
 exclude = [
-  # Root-relative site links, resolved against root_dir and checked at build time.
-  '^file://',
+  # Absolute links to this site (canonical, Open Graph and sitemap URLs) point
+  # at the live site, where a new page does not exist yet. The build checks
+  # them against dist/ (src/lib/check-internal-links.mjs).
+  '^https?://(www\.)?section1983\.org/',
   # CourtListener blocks automated page requests (HTTP 403) even for valid
   # links. `npm run links:courtlistener` checks them through its API.
   '^https://www\.courtlistener\.com/',
-  # Template URLs in .astro files: the real address is filled in at build time.
-  '\$\{',
-  '%7B',
   # Share endpoints that only work in a signed-in browser.
   '^https://www\.facebook\.com/sharer/',
   '^https://www\.linkedin\.com/sharing/',
@@ -35,9 +37,11 @@ exclude = [
   '^https://www\.cato\.org/',
   '^https://www\.uscourts\.gov/',
   '^https://ij\.org/',
+  '^https://law\.justia\.com/',
   '^https://gemini\.google\.com/',
   '^https://claude\.ai/',
   # Sites that refuse requests from GitHub's CI runners (403, connection refused).
   '^https://(www\.)?reddit\.com/',
   '^https://statutes\.capitol\.texas\.gov/',
+  '^https://scholar\.google\.com/',
 ]
