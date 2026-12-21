@@ -15,7 +15,7 @@
     "format": "prettier --write .",
     "format:validate": "prettier --check .",
     "links:courtlistener": "node scripts/check-courtlistener-links.mjs",
-    "links:validate": "astro build && lychee --config lychee.toml --root-dir \"$PWD/dist\" 'dist/**/*.html'",
+    "links:validate": "astro build && lychee --config lychee.toml ${CI:+--config lychee.ci.toml} --root-dir \"$PWD/dist\" 'dist/**/*.html'",
     "typecheck": "astro check && tsc --noEmit",
     "validate": "npm run format:validate && npm run lint && npm run validate:openspec && npm run typecheck && npm run infra:format:validate && npm run test:infra && npm run test:analytics-config && npm run test:consent && npm run test:seo && npm run test:cases && npm run links:validate",
     "analytics:pull": "bash scripts/analytics.sh pull",

@@ -1,0 +1,10 @@
+# Extra skips for CI only, added to lychee.toml when CI is set. These sites
+# refuse requests from GitHub's runners (HTTP 403 or connection refused) but
+# answer from a local machine, so `npm run links:validate` run locally still
+# checks them.
+exclude = [
+  '^https://(www\.)?reddit\.com/',
+  '^https://statutes\.capitol\.texas\.gov/',
+  '^https://scholar\.google\.com/',
+  '^https://codes\.findlaw\.com/',
+]

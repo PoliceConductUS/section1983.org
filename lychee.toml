@@ -1,7 +1,8 @@
 # Link check for the built site, run by `npm run links:validate` after
 # `astro build`. lychee reads every page in dist/ and checks each link:
 # internal links (with their #sections) against the files in dist/, and
-# external links over the network.
+# external links over the network. In CI, lychee.ci.toml adds the sites
+# that refuse requests from GitHub's runners.
 
 max_concurrency = 32
 timeout = 20
@@ -40,11 +41,7 @@ exclude = [
   '^https://law\.justia\.com/',
   '^https://gemini\.google\.com/',
   '^https://claude\.ai/',
-  # Sites that refuse requests from GitHub's CI runners (403, connection refused).
-  '^https://(www\.)?reddit\.com/',
-  '^https://statutes\.capitol\.texas\.gov/',
-  '^https://scholar\.google\.com/',
-  '^https://codes\.findlaw\.com/',
+  # These two block repeated automated runs from a local machine too.
   '^https://leginfo\.legislature\.ca\.gov/',
   '^https://www\.nysenate\.gov/',
 ]
