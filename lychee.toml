@@ -44,4 +44,7 @@ exclude = [
   '^https://(www\.)?reddit\.com/',
   '^https://statutes\.capitol\.texas\.gov/',
   '^https://scholar\.google\.com/',
+  '^https://codes\.findlaw\.com/',
+  '^https://leginfo\.legislature\.ca\.gov/',
+  '^https://www\.nysenate\.gov/',
 ]
