@@ -37,4 +37,7 @@ exclude = [
   '^https://ij\.org/',
   '^https://gemini\.google\.com/',
   '^https://claude\.ai/',
+  # Sites that refuse requests from GitHub's CI runners (403, connection refused).
+  '^https://(www\.)?reddit\.com/',
+  '^https://statutes\.capitol\.texas\.gov/',
 ]
