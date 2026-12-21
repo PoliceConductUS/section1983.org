@@ -27,6 +27,11 @@ jobs:
 
       - run: npm ci
 
+      # The link check runs lychee, pinned in mise.toml.
+      - uses: jdx/mise-action@v5
+        with:
+          install_args: lychee
+
       # The Terraform format and configuration check needs the terraform
       # binary. It reads only the files, so it needs no AWS credentials.
       - uses: hashicorp/setup-terraform@v4

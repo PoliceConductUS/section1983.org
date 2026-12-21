@@ -13,7 +13,7 @@ related:
 
 [Pearson v. Callahan, 555 U.S. 223 (2009)](/cases/pearson-v-callahan) overruled the mandatory two-step sequence from _Saucier v. Katz_ and gave courts discretion to resolve qualified immunity on **either prong** without addressing the other.
 
-Before Pearson, under [Saucier v. Katz, 533 U.S. 194 (2001)](https://www.courtlistener.com/c/U.S./533/194/), courts had to answer the constitutional question first: _Did the officer violate a constitutional right?_ Only then could they ask whether the right was clearly established.
+Before Pearson, under [Saucier v. Katz, 533 U.S. 194 (2001)](https://www.courtlistener.com/opinion/118449/saucier-v-katz-et-al/), courts had to answer the constitutional question first: _Did the officer violate a constitutional right?_ Only then could they ask whether the right was clearly established.
 
 Saucier's logic was straightforward: if courts always decide the constitutional question, they build precedent. Future plaintiffs can point to those decisions to show the right was "clearly established."
 
@@ -40,4 +40,4 @@ Studies have shown that after Pearson, courts dramatically reduced their willing
 ## Key Cases
 
 - [Pearson v. Callahan, 555 U.S. 223 (2009)](/cases/pearson-v-callahan) — Discretion to skip constitutional question
-- [Saucier v. Katz, 533 U.S. 194 (2001)](https://www.courtlistener.com/c/U.S./533/194/) — The mandatory two-step sequence Pearson overruled
+- [Saucier v. Katz, 533 U.S. 194 (2001)](https://www.courtlistener.com/opinion/118449/saucier-v-katz-et-al/) — The mandatory two-step sequence Pearson overruled

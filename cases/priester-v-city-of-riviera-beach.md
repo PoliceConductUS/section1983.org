@@ -4,7 +4,7 @@ citation: "208 F.3d 919 (11th Cir. 2000)"
 court: "United States Court of Appeals for the Eleventh Circuit"
 dateDecided: 2000-04-04
 docketNumber: "98-5227"
-courtlistener: "https://www.courtlistener.com/c/F.3d/208/919/"
+courtlistener: "https://www.courtlistener.com/opinion/74531/priester-v-city-of-riviera-beach/"
 holding: "An officer who ordered a police dog to attack a compliant suspect, and a sergeant who watched and did nothing, had no qualified immunity. The Eleventh Circuit reinstated the jury's verdict against the sergeant and affirmed the verdict against the officer. The violation was so obvious that no closely similar prior case was needed."
 tags:
   - "alabama"

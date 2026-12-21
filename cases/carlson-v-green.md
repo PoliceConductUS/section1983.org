@@ -4,7 +4,7 @@ citation: "446 U.S. 14 (1980)"
 court: "U.S. Supreme Court"
 dateDecided: 1980-04-22
 docketNumber: "78-1261"
-courtlistener: "https://www.courtlistener.com/c/U.S./446/14/"
+courtlistener: "https://www.courtlistener.com/opinion/110245/carlson-v-green/"
 holding: "The estate of a federal prisoner who died after prison officials allegedly ignored his serious medical needs could bring a Bivens damages claim under the Eighth Amendment, even though the Federal Tort Claims Act also covered the conduct. Federal law, not state survival law, decided whether the claim survived his death."
 tags:
   - "national"

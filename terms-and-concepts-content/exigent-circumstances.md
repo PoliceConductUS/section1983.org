@@ -31,7 +31,7 @@ If police reasonably believe evidence is about to be **destroyed**, they may act
 
 ### Hot Pursuit
 
-When police are in **hot pursuit of a fleeing suspect**, they can follow the suspect into a building without a warrant. But the Supreme Court limited this in [Lange v. California, 594 U.S. 295 (2021)](https://www.courtlistener.com/c/U.S./594/295/) — pursuit of a **misdemeanor** suspect does not automatically create exigent circumstances. Courts must evaluate the totality of the circumstances.
+When police are in **hot pursuit of a fleeing suspect**, they can follow the suspect into a building without a warrant. But the Supreme Court limited this in [Lange v. California, 594 U.S. 295 (2021)](https://www.courtlistener.com/opinion/4894054/lange-v-california/) — pursuit of a **misdemeanor** suspect does not automatically create exigent circumstances. Courts must evaluate the totality of the circumstances.
 
 ### Preventing Escape
 

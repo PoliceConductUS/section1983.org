@@ -4,7 +4,7 @@ citation: "361 F.3d 113 (2d Cir. 2004)"
 court: "United States Court of Appeals for the Second Circuit"
 dateDecided: 2004-03-15
 docketNumber: "03-7332"
-courtlistener: "https://www.courtlistener.com/c/F.3d/361/113/"
+courtlistener: "https://www.courtlistener.com/opinion/8438132/amnesty-america-v-town-of-west-hartford/"
 holding: "A town can be liable under § 1983 when its police chief watches officers use excessive force and deliberately fails to stop it. The Second Circuit sent the protesters' excessive force and failure-to-supervise claims back for trial and affirmed summary judgment for the town on failure to train."
 tags:
   - "connecticut"

@@ -45,4 +45,4 @@ After [Iqbal](/terms-and-concepts/plausibility-pleading), circuits generally req
 
 - [Ashcroft v. Iqbal, 556 U.S. 662 (2009)](/cases/ashcroft-v-iqbal) — Narrowed supervisory liability and required personal involvement
 - [Rizzo v. Goode, 423 U.S. 362 (1976)](https://www.courtlistener.com/c/U.S./423/362/) — Supervisors need direct, personal responsibility
-- [Taylor v. List, 880 F.2d 1040 (9th Cir. 1989)](https://www.courtlistener.com/c/F.2d/880/1040/) — Supervisor's knowledge of violations and failure to act can establish liability
+- [Taylor v. List, 880 F.2d 1040 (9th Cir. 1989)](https://www.courtlistener.com/opinion/8980251/taylor-v-list/) — Supervisor's knowledge of violations and failure to act can establish liability

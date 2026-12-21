@@ -4,6 +4,7 @@ citation: "367 F.3d 337 (5th Cir. 2004) (en banc)"
 court: "United States Court of Appeals for the Fifth Circuit"
 dateDecided: 2004-04-15
 docketNumber: "00-40557"
+courtlistener: "https://www.courtlistener.com/opinion/34821/kinney-v-weaver/"
 holding: "Police chiefs and sheriffs who boycotted two police academy instructors and pressed the academy to fire them, because the instructors testified against police in a federal excessive force case, were denied qualified immunity at summary judgment on the § 1985(2) witness-retaliation claim and the First Amendment claim. The full court split 9 to 6. Officials kept immunity on the due process claim."
 officers:
   - name: "Sheriff Bobby Weaver"

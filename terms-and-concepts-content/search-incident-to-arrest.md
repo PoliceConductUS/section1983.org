@@ -30,7 +30,7 @@ They may **not** use the arrest as an excuse to search the entire house, car tru
 
 ## Cell Phones Are Different
 
-In [Riley v. California, 573 U.S. 373 (2014)](https://www.courtlistener.com/c/U.S./573/373/), the Supreme Court unanimously held that officers **cannot** search a cell phone incident to arrest without a warrant. The Court recognized that modern smartphones contain vast amounts of private information — far beyond what a physical search of pockets would reveal. If police searched your phone without a warrant after arresting you, that search likely violated the Fourth Amendment.
+In [Riley v. California, 573 U.S. 373 (2014)](https://www.courtlistener.com/opinion/2680439/riley-v-cal-united-states/), the Supreme Court unanimously held that officers **cannot** search a cell phone incident to arrest without a warrant. The Court recognized that modern smartphones contain vast amounts of private information — far beyond what a physical search of pockets would reveal. If police searched your phone without a warrant after arresting you, that search likely violated the Fourth Amendment.
 
 ## Vehicle Searches After Arrest
 
@@ -54,6 +54,6 @@ Common issues include:
 ## Key Cases
 
 - [Chimel v. California, 395 U.S. 752 (1969)](https://www.courtlistener.com/c/U.S./395/752/) — Defined the "grab area" rule
-- [Riley v. California, 573 U.S. 373 (2014)](https://www.courtlistener.com/c/U.S./573/373/) — Warrant required for cell phone searches
+- [Riley v. California, 573 U.S. 373 (2014)](https://www.courtlistener.com/opinion/2680439/riley-v-cal-united-states/) — Warrant required for cell phone searches
 - [Arizona v. Gant, 556 U.S. 332 (2009)](https://www.courtlistener.com/c/U.S./556/332/) — Limited vehicle searches after arrest
 - [United States v. Robinson, 414 U.S. 218 (1973)](https://www.courtlistener.com/c/U.S./414/218/) — Full search of person is allowed after custodial arrest

@@ -4,7 +4,7 @@ citation: "13 F.3d 791 (4th Cir. 1994)"
 court: "United States Court of Appeals for the Fourth Circuit"
 dateDecided: 1994-01-06
 docketNumber: "92-2029, 92-2109, 92-2252, 92-2253"
-courtlistener: "https://www.courtlistener.com/c/F.3d/13/791/"
+courtlistener: "https://www.courtlistener.com/opinion/7027657/shaw-v-stroud/"
 holding: "A sergeant who laughed off reports of a trooper's beatings could face § 1983 supervisory liability for a fatal shooting 15 months after he transferred. The court denied him qualified immunity and affirmed summary judgment for the next supervisor, who had looked into complaints."
 tags:
   - "maryland"

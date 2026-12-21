@@ -4,7 +4,7 @@ citation: "164 F.3d 215 (4th Cir. 1999)"
 court: "United States Court of Appeals for the Fourth Circuit"
 dateDecided: 1999-01-14
 docketNumber: "98-1020"
-courtlistener: "https://www.courtlistener.com/c/F.3d/164/215/"
+courtlistener: "https://www.courtlistener.com/opinion/7075237/carter-v-morris/"
 holding: "The Fourth Circuit upheld summary judgment for a city and its police chief in a suit over a home raid, an arrest, and a search. Evidence of unrelated police misconduct did not prove a city policy or custom that caused the plaintiff's own injuries, or deliberate indifference by the chief."
 tags:
   - "maryland"

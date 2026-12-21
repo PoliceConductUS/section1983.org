@@ -4,7 +4,7 @@ citation: "403 U.S. 388 (1971)"
 court: "U.S. Supreme Court"
 dateDecided: 1971-06-21
 docketNumber: "301"
-courtlistener: "https://www.courtlistener.com/c/U.S./403/388/"
+courtlistener: "https://www.courtlistener.com/opinion/108375/bivens-v-six-unknown-named-agents-of-federal-bureau-of-narcotics/"
 holding: "A person whose Fourth Amendment rights are violated by federal agents can sue those agents for money damages in federal court, even though no statute creates that remedy. The Court left the agents' immunity defense for the lower courts."
 tags:
   - "national"

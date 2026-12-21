@@ -4,7 +4,7 @@ citation: "587 U.S. 391 (2019)"
 court: "U.S. Supreme Court"
 dateDecided: 2019-05-28
 docketNumber: "17-1174"
-courtlistener: "https://www.courtlistener.com/c/U.S./587/391/"
+courtlistener: "https://www.courtlistener.com/opinion/9231236/nieves-v-bartlett/"
 holding: "The existence of probable cause generally defeats a First Amendment retaliatory arrest claim under § 1983, with a narrow exception for cases where the plaintiff shows that similarly situated individuals not engaged in protected speech were not arrested."
 officers:
   - name: "Sergeant Luis Nieves"

@@ -4,7 +4,7 @@ citation: "442 U.S. 228 (1979)"
 court: "U.S. Supreme Court"
 dateDecided: 1979-06-05
 docketNumber: "78-5072"
-courtlistener: "https://www.courtlistener.com/c/U.S./442/228/"
+courtlistener: "https://www.courtlistener.com/opinion/110097/davis-v-passman/"
 holding: "A congressional employee fired because of her sex could sue the Congressman for damages directly under the equal protection component of the Fifth Amendment's Due Process Clause. The Court left open whether the Speech or Debate Clause shielded him and did not decide the merits."
 tags:
   - "national"

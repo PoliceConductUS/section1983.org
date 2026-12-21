@@ -4,7 +4,7 @@ citation: "602 U.S. 653 (2024)"
 court: "U.S. Supreme Court"
 dateDecided: 2024-06-20
 docketNumber: "22-1025"
-courtlistener: "https://www.courtlistener.com/c/U.S./602/653/"
+courtlistener: "https://www.courtlistener.com/opinion/9598786/gonzalez-v-trevino/"
 holding: "A retaliatory-arrest plaintiff can use objective evidence other than specific comparators to invoke the Nieves exception to the probable-cause rule. The Court sent the case back to decide whether a survey of past charges was enough to meet the exception."
 officers:
   - name: "Special Detective Alex Wright"

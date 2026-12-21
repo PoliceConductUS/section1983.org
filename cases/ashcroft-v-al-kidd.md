@@ -4,7 +4,7 @@ citation: "563 U.S. 731 (2011)"
 court: "U.S. Supreme Court"
 dateDecided: 2011-05-31
 docketNumber: "10-98"
-courtlistener: "https://www.courtlistener.com/c/U.S./563/731/"
+courtlistener: "https://www.courtlistener.com/opinion/7344719/ashcroft-v-al-kidd/"
 holding: "The objectively reasonable arrest and detention of a material witness pursuant to a validly obtained warrant cannot be challenged as unconstitutional on the basis of allegations that the arresting authority had an improper motive."
 tags:
   - "national"

@@ -4,6 +4,7 @@ citation: "595 F.3d 327 (6th Cir. 2010)"
 court: "United States Court of Appeals for the Sixth Circuit"
 dateDecided: 2010-02-16
 docketNumber: "09-3089"
+courtlistener: "https://www.courtlistener.com/opinion/2978906/robert-kennedy-v-city-of-cincinnati/"
 holding: "A $10 city pool token is too small an interest to trigger due process protection. But a person has a clearly established liberty interest in using public property, so an officer who banned a man from all city recreational property without due process was denied qualified immunity at summary judgment."
 officers:
   - name: "Officer Jeffrey Zucker"

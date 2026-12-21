@@ -4,7 +4,7 @@ citation: "973 F.2d 1518 (10th Cir. 1992)"
 court: "United States Court of Appeals for the Tenth Circuit"
 dateDecided: 1992-08-17
 docketNumber: "92-1068"
-courtlistener: "https://www.courtlistener.com/c/F.2d/973/1518/"
+courtlistener: "https://www.courtlistener.com/opinion/9009812/northington-v-jackson/"
 holding: "A prisoner's allegations that an officer held a gun to his head and a guard labeled him a snitch to get him beaten may state Eighth Amendment claims. A court may not dismiss a complaint under Rule 12(b)(6) because it disbelieves the plaintiff's facts."
 tags:
   - "colorado"

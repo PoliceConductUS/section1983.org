@@ -4,7 +4,7 @@ citation: "563 U.S. 51 (2011)"
 court: "U.S. Supreme Court"
 dateDecided: 2011-03-29
 docketNumber: "09-571"
-courtlistener: "https://www.courtlistener.com/c/U.S./563/51/"
+courtlistener: "https://www.courtlistener.com/opinion/7343085/connick-v-thompson/"
 holding: "A district attorney's office may not be held liable under § 1983 for failure to train prosecutors based on a single Brady violation — absent a pattern of similar violations, a single incident is generally insufficient to prove deliberate indifference."
 tags:
   - "national"

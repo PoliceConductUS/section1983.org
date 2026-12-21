@@ -4,6 +4,7 @@ citation: "397 U.S. 254 (1970)"
 court: "U.S. Supreme Court"
 dateDecided: 1970-03-23
 docketNumber: "62"
+courtlistener: "https://www.courtlistener.com/opinion/108100/goldberg-v-kelly/"
 holding: "Due process requires an evidentiary hearing before a State cuts off welfare benefits. The recipient must get timely notice of the reasons, a chance to appear and speak in person, a chance to confront and cross-examine adverse witnesses, the right to bring a retained lawyer, a decision based only on the hearing record with reasons stated, and an impartial decision maker."
 tags:
   - "national"

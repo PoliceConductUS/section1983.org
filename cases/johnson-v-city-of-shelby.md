@@ -4,7 +4,7 @@ citation: "574 U.S. 10 (2014)"
 court: "U.S. Supreme Court"
 dateDecided: 2014-11-10
 docketNumber: "13-1318"
-courtlistener: "https://www.courtlistener.com/c/U.S./574/10/"
+courtlistener: "https://www.courtlistener.com/opinion/2750101/johnson-v-city-of-shelby/"
 holding: "A complaint that adequately states a constitutional claim against a city can proceed despite omitting an express citation to § 1983."
 tags:
   - "national"

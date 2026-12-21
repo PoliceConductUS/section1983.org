@@ -4,6 +4,7 @@ citation: "429 U.S. 97 (1976)"
 court: "U.S. Supreme Court"
 dateDecided: 1976-11-30
 docketNumber: "75-929"
+courtlistener: "https://www.courtlistener.com/opinion/109561/estelle-v-gamble/"
 holding: "Deliberate indifference to a prisoner's serious medical needs is cruel and unusual punishment under the Eighth Amendment and states a § 1983 claim. Negligence or medical malpractice is not enough. Gamble's claim against the prison doctor failed because he was seen and treated 17 times in three months. The claims against the director and warden went back for the Fifth Circuit to consider."
 tags:
   - "national"

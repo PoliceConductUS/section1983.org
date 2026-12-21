@@ -4,6 +4,7 @@ citation: "436 U.S. 584 (1978)"
 court: "U.S. Supreme Court"
 dateDecided: 1978-05-31
 docketNumber: "77-178"
+courtlistener: "https://www.courtlistener.com/opinion/109877/robertson-v-wegmann/"
 holding: "Under 42 U.S.C. § 1988, state survival law decides whether a § 1983 claim survives the plaintiff's death unless that law is inconsistent with federal law. Louisiana law, which ended Shaw's suit because no spouse, child, parent, or sibling survived him, applied. The Court left open cases where the violation caused the death or where state law blocks survival of most claims."
 tags:
   - "national"

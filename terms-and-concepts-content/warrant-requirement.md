@@ -33,7 +33,7 @@ A valid warrant must have:
 
 The Supreme Court has repeatedly emphasized that the home is entitled to the **highest Fourth Amendment protection**. [Payton v. New York, 445 U.S. 573 (1980)](https://www.courtlistener.com/c/U.S./445/573/) held that police need an arrest warrant to enter a home to arrest someone, absent [exigent circumstances](/terms-and-concepts/exigent-circumstances).
 
-In the digital age, [Riley v. California, 573 U.S. 373 (2014)](https://www.courtlistener.com/c/U.S./573/373/) extended warrant protection to **cell phones**, and [Carpenter v. United States, 585 U.S. 296 (2018)](https://www.courtlistener.com/c/U.S./585/296/) required warrants for historical cell-site location data.
+In the digital age, [Riley v. California, 573 U.S. 373 (2014)](https://www.courtlistener.com/opinion/2680439/riley-v-cal-united-states/) extended warrant protection to **cell phones**, and [Carpenter v. United States, 585 U.S. 296 (2018)](https://www.courtlistener.com/c/U.S./585/296/) required warrants for historical cell-site location data.
 
 ## Exceptions to the Warrant Requirement
 
