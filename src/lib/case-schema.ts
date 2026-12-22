@@ -94,7 +94,7 @@ function hostOf(url: URL): string {
 }
 
 function dayOf(date: Date): string {
-  return date.toISOString().slice(0, 10);
+  return Number.isNaN(date.getTime()) ? "" : date.toISOString().slice(0, 10);
 }
 
 /** Issues for one decision, with paths relative to that decision. */
@@ -153,15 +153,19 @@ function decisionIssues(
   }
 
   if (decision.opinionUrl !== undefined) {
-    const url = new URL(decision.opinionUrl);
-    if (url.username !== "" || url.password !== "") {
-      add(["opinionUrl"], "opinionUrl may not carry userinfo");
-    }
-    if (isPersonalStorage(decision.opinionUrl)) {
-      add(["opinionUrl"], "opinionUrl may not be on a personal-storage host");
-    }
-    if (BLOCKED_SOURCE_HOSTS.includes(hostOf(url))) {
-      add(["opinionUrl"], `opinionUrl may not be on ${hostOf(url)}`);
+    // z.url() failures are continuable, so this refinement can still see a
+    // value that does not parse; the field check has already reported it.
+    if (URL.canParse(decision.opinionUrl)) {
+      const url = new URL(decision.opinionUrl);
+      if (url.username !== "" || url.password !== "") {
+        add(["opinionUrl"], "opinionUrl may not carry userinfo");
+      }
+      if (isPersonalStorage(decision.opinionUrl)) {
+        add(["opinionUrl"], "opinionUrl may not be on a personal-storage host");
+      }
+      if (BLOCKED_SOURCE_HOSTS.includes(hostOf(url))) {
+        add(["opinionUrl"], `opinionUrl may not be on ${hostOf(url)}`);
+      }
     }
     if (decision.sourceKind === undefined) {
       add(["sourceKind"], "opinionUrl requires sourceKind");

@@ -462,6 +462,39 @@ test("schema rejects an opinionUrl with userinfo", () => {
   );
 });
 
+test("schema returns an error, not a throw, for a malformed opinionUrl", () => {
+  for (const opinionUrl of [
+    "www.courtlistener.com/opinion/1/young/",
+    "nope",
+    "javascript:alert(1)",
+  ]) {
+    bothReject(oneDecision({ opinionUrl }));
+  }
+});
+
+test("schema returns an error, not a throw, for a bad id or date", () => {
+  bothReject(
+    validCase({
+      decisions: [
+        decision({ id: "Bad Id" }),
+        decision({
+          id: "Bad Id",
+          dateDecided: "2025-03-21",
+          supersedes: [{ id: "Bad Id" }],
+        }),
+      ],
+    }),
+  );
+  bothReject(
+    validCase({
+      decisions: [
+        decision(),
+        decision({ id: "b-1", dateDecided: "not a date" }),
+      ],
+    }),
+  );
+});
+
 test("schema rejects an opinionUrl on personal storage", () => {
   bothReject(oneDecision({ opinionUrl: "https://drive.google.com/file/d/x" }));
   bothReject(oneDecision({ opinionUrl: "https://www.dropbox.com/s/x" }));
