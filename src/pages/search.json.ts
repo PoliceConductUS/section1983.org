@@ -1,12 +1,11 @@
 import { getCollection } from "astro:content";
-import type { APIContext } from "astro";
 import {
   caseInForceOutcomes,
   headlineDecision,
   outcomeLabel,
 } from "../lib/case-decisions";
 
-export async function GET(_context: APIContext) {
+export async function GET() {
   const articles = await getCollection("articles", ({ data }) => !data.draft);
   const termsAndConcepts = await getCollection("termsAndConcepts");
   const process = await getCollection("process");

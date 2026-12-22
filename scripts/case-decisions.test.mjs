@@ -17,6 +17,7 @@ import {
   laterRulingNotes,
   OUTCOMES,
   outcomeLabel,
+  PLAINTIFF_GROUPS,
   POSTURES,
   postureLabel,
 } from "../src/lib/case-decisions.ts";
@@ -509,6 +510,63 @@ test("schema returns an error, not a throw, for a bad id or date", () => {
       ],
     }),
   );
+});
+
+test("schema rejects a dateDecided that is not a date or YYYY-MM-DD", () => {
+  for (const dateDecided of [
+    null,
+    "",
+    0,
+    true,
+    "2024",
+    "March 1, 2024",
+    "2024-02-30",
+  ]) {
+    bothReject(validCase({ decisions: [{ ...decision(), dateDecided }] }));
+  }
+});
+
+test("schema accepts a dateDecided Date or YYYY-MM-DD string", () => {
+  for (const dateDecided of [new Date("2024-03-01"), "2024-03-01"]) {
+    const data = oneDecision({ dateDecided });
+    bothAccept(data);
+    assert.deepEqual(
+      caseSchema.parse(data).decisions[0].dateDecided,
+      new Date("2024-03-01"),
+    );
+  }
+});
+
+test("schema rejects empty and whitespace-only text fields", () => {
+  const treatment = (overrides) =>
+    oneDecision({
+      laterTreatment: [
+        { kind: "limited", note: "Limited by a later case.", ...overrides },
+      ],
+    });
+  bothAccept(treatment({ case: "a-v-b" }));
+  for (const value of ["", "   "]) {
+    for (const [field, data] of [
+      ["title", validCase({ title: value })],
+      ["citation", oneDecision({ citation: value })],
+      ["docketNumber", oneDecision({ docketNumber: value })],
+      ["holding", oneDecision({ holding: value })],
+      ["note", treatment({ note: value })],
+      ["case", treatment({ case: value })],
+    ]) {
+      for (const [name, schema] of SCHEMAS) {
+        rejects(schema, data, `${name} ${field} ${JSON.stringify(value)}`);
+      }
+    }
+  }
+});
+
+test("every plaintiff-side outcome is in exactly one plaintiff group", () => {
+  for (const { value, side } of OUTCOMES) {
+    if (side !== "plaintiff") continue;
+    const groups = PLAINTIFF_GROUPS.filter((g) => g.outcomes.includes(value));
+    assert.equal(groups.length, 1, value);
+  }
 });
 
 test("schema rejects an opinionUrl on personal storage", () => {

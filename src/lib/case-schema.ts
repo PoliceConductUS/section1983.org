@@ -31,6 +31,9 @@ export const LATER_TREATMENT_KINDS = [
 const DECISION_ID = /^[a-z0-9]+(-[a-z0-9]+)*$/;
 const BLOCKED_SOURCE_HOSTS: readonly string[] = ["storage.courtlistener.com"];
 
+const nonEmptyString = z.string().trim().min(1);
+/** A YAML date (parsed to `Date`) or a quoted `YYYY-MM-DD` string. */
+const calendarDate = z.union([z.date(), z.iso.date()]).pipe(z.coerce.date());
 const outcomeSchema = z.enum(OUTCOMES.map((outcome) => outcome.value));
 const postureSchema = z.enum(POSTURES.map((posture) => posture.value));
 const outcomeListSchema = z.array(outcomeSchema).min(1);
@@ -45,8 +48,8 @@ const supersedesSchema = z
 const laterTreatmentSchema = z
   .object({
     kind: z.enum(LATER_TREATMENT_KINDS),
-    note: z.string(),
-    case: z.string().optional(),
+    note: nonEmptyString,
+    case: nonEmptyString.optional(),
     decision: z.string().optional(),
     outcomes: outcomeListSchema.optional(),
   })
@@ -54,14 +57,14 @@ const laterTreatmentSchema = z
 
 const decisionShape = z.object({
   id: z.string().regex(DECISION_ID),
-  citation: z.string(),
+  citation: nonEmptyString,
   court: z.string(),
-  dateDecided: z.coerce.date(),
-  docketNumber: z.string(),
+  dateDecided: calendarDate,
+  docketNumber: nonEmptyString,
   posture: postureSchema.optional(),
   outcomes: outcomeListSchema.optional(),
   published: z.boolean().optional(),
-  holding: z.string(),
+  holding: nonEmptyString,
   opinionUrl: z.url({ protocol: /^https?$/ }).optional(),
   sourceKind: z.enum(SOURCE_KINDS).optional(),
   unconfirmed: z.literal(true).optional(),
@@ -73,7 +76,7 @@ const decisionShape = z.object({
 type DecisionInput = z.infer<typeof decisionShape>;
 
 const caseShape = z.object({
-  title: z.string(),
+  title: nonEmptyString,
   updatedDate: z.coerce.date().nullable().optional(),
   officers: z
     .array(
@@ -93,8 +96,9 @@ function hostOf(url: URL): string {
   return url.hostname.replace(/\.$/, "");
 }
 
+/** "" when the date check failed, which leaves the raw input on the decision. */
 function dayOf(date: Date): string {
-  return Number.isNaN(date.getTime()) ? "" : date.toISOString().slice(0, 10);
+  return date instanceof Date ? date.toISOString().slice(0, 10) : "";
 }
 
 /** Issues for one decision, with paths relative to that decision. */

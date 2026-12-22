@@ -10,6 +10,7 @@ import {
   caseInForceOutcomes,
   headlineDecision,
   type Decision,
+  type OutcomeValue,
 } from "./case-decisions.ts";
 import { courtInfo } from "./courts.ts";
 
@@ -18,7 +19,7 @@ export interface HubCase {
   /** Stored tags plus the derived states (and `national`) of design Decision 4. */
   tags: string[];
   /** The case's in-force outcomes. */
-  outcomes: string[];
+  outcomes: OutcomeValue[];
   /** The headline decision's court. */
   court: string;
 }

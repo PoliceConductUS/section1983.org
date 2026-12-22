@@ -1,4 +1,4 @@
-import { OUTCOMES, outcomeLabel } from "./case-decisions.ts";
+import { OUTCOMES, outcomeLabel, type OutcomeValue } from "./case-decisions.ts";
 
 const SITE_NAME = "section1983.org";
 const MAX_TITLE_LENGTH = 60;
@@ -96,10 +96,10 @@ const CASE_TOPIC_LABELS: [string, string][] = [
   ["punitive-damages", "Punitive Damages"],
 ];
 
-const OUTCOME_ORDER: readonly string[] = OUTCOMES.map((o) => o.value);
+const OUTCOME_ORDER: readonly OutcomeValue[] = OUTCOMES.map((o) => o.value);
 
 /** Final wins and appeals won: with one in force, a QI split is not the headline. */
-const WINS_OVER_QI_SPLIT: ReadonlySet<string> = new Set([
+const WINS_OVER_QI_SPLIT: ReadonlySet<OutcomeValue> = new Set([
   "judgment-for-plaintiff",
   "damages-awarded",
   "reversed-for-plaintiff",
@@ -110,7 +110,7 @@ const WINS_OVER_QI_SPLIT: ReadonlySet<string> = new Set([
 /** The second title label (design Decision 9). */
 function resultLabel(
   tagSet: ReadonlySet<string>,
-  outcomes: string[],
+  outcomes: OutcomeValue[],
 ): string | undefined {
   if (
     outcomes.includes("qi-denied") &&
@@ -149,7 +149,7 @@ export function caseTitle(
   citation: string,
   court: string,
   tags: string[] | undefined,
-  outcomes: string[],
+  outcomes: OutcomeValue[],
   maxLength = 60,
 ): string {
   const label = courtLabel(citation, court);

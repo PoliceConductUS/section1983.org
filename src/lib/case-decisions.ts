@@ -114,7 +114,7 @@ export type PostureValue = (typeof POSTURES)[number]["value"];
 
 export interface SupersedesEntry {
   id: string;
-  outcomes?: readonly string[];
+  outcomes?: readonly OutcomeValue[];
 }
 
 export type LaterTreatmentKind = "reversed" | "overruled" | "limited";
@@ -124,7 +124,7 @@ export interface LaterTreatmentEntry {
   note: string;
   case?: string;
   decision?: string;
-  outcomes?: readonly string[];
+  outcomes?: readonly OutcomeValue[];
 }
 
 /** One `decisions[]` element, from the content collection or parsed YAML. */
@@ -134,8 +134,8 @@ export interface Decision {
   court: string;
   dateDecided: Date | string;
   docketNumber: string;
-  posture?: string;
-  outcomes?: readonly string[];
+  posture?: PostureValue;
+  outcomes?: readonly OutcomeValue[];
   published?: boolean;
   holding: string;
   opinionUrl?: string;
@@ -171,7 +171,7 @@ export interface DecisionBlockEntry {
   date: string;
   levelLabel: string;
   postureLabel?: string;
-  outcomes: { value: string; label: string; inForce: boolean }[];
+  outcomes: { value: OutcomeValue; label: string; inForce: boolean }[];
   notes: string[];
   treatment: { note: string; href?: string }[];
   marker?: SupersededMarker;
@@ -186,27 +186,27 @@ export interface DecisionBlockEntry {
 // Labels
 // ---------------------------------------------------------------------------
 
-const OUTCOME_BY_VALUE: ReadonlyMap<string, OutcomeMeta> = new Map(
+const OUTCOME_BY_VALUE: ReadonlyMap<OutcomeValue, OutcomeMeta> = new Map(
   OUTCOMES.map((outcome) => [outcome.value, outcome]),
 );
-const OUTCOME_RANK: ReadonlyMap<string, number> = new Map(
+const OUTCOME_RANK: ReadonlyMap<OutcomeValue, number> = new Map(
   OUTCOMES.map((outcome, index) => [outcome.value, index]),
 );
-const POSTURE_BY_VALUE: ReadonlyMap<string, PostureMeta> = new Map(
+const POSTURE_BY_VALUE: ReadonlyMap<PostureValue, PostureMeta> = new Map(
   POSTURES.map((posture) => [posture.value, posture]),
 );
 
-function outcomeMeta(value: string): OutcomeMeta {
+function outcomeMeta(value: OutcomeValue): OutcomeMeta {
   const meta = OUTCOME_BY_VALUE.get(value);
   if (!meta) throw new Error(`Unknown outcome "${value}"`);
   return meta;
 }
 
-export function outcomeLabel(value: string): string {
+export function outcomeLabel(value: OutcomeValue): string {
   return outcomeMeta(value).label;
 }
 
-export function postureLabel(value: string): string {
+export function postureLabel(value: PostureValue): string {
   const meta = POSTURE_BY_VALUE.get(value);
   if (!meta) throw new Error(`Unknown posture "${value}"`);
   return meta.label;
@@ -273,8 +273,8 @@ function decisionAt(decisions: Decision[], index: number): Decision {
 
 /** True when an entry with these `outcomes` covers every outcome given. */
 function coversAll(
-  limit: readonly string[] | undefined,
-  outcomes: readonly string[],
+  limit: readonly OutcomeValue[] | undefined,
+  outcomes: readonly OutcomeValue[],
 ): boolean {
   return (
     limit === undefined ||
@@ -298,12 +298,12 @@ function undoingEntries(
   index: number,
 ): {
   source: "supersedes" | LaterTreatmentKind;
-  outcomes?: readonly string[];
+  outcomes?: readonly OutcomeValue[];
 }[] {
   const decision = decisionAt(decisions, index);
   const entries: {
     source: "supersedes" | LaterTreatmentKind;
-    outcomes?: readonly string[];
+    outcomes?: readonly OutcomeValue[];
   }[] = [];
   for (const later of decisions.slice(index + 1)) {
     for (const entry of later.supersedes ?? []) {
@@ -323,9 +323,9 @@ function undoingEntries(
 export function inForceOutcomes(
   decisions: Decision[],
   index: number,
-): string[] {
+): OutcomeValue[] {
   const outcomes = decisionAt(decisions, index).outcomes ?? [];
-  const undone = new Set<string>();
+  const undone = new Set<OutcomeValue>();
   for (const entry of undoingEntries(decisions, index)) {
     for (const outcome of entry.outcomes ?? outcomes) undone.add(outcome);
   }
@@ -333,8 +333,8 @@ export function inForceOutcomes(
 }
 
 /** Every in-force outcome of the case, once each, in title-priority order. */
-export function caseInForceOutcomes(decisions: Decision[]): string[] {
-  const all = new Set<string>();
+export function caseInForceOutcomes(decisions: Decision[]): OutcomeValue[] {
+  const all = new Set<OutcomeValue>();
   decisions.forEach((_, index) => {
     for (const outcome of inForceOutcomes(decisions, index)) all.add(outcome);
   });
@@ -365,7 +365,8 @@ export function isSuperseded(
 const DEFENSE_NOTE = "A later ruling in this case went for the defense";
 const UNKNOWN_NOTE = "A later ruling in this case has an unknown outcome";
 
-const sideOf = (outcome: string): OutcomeSide => outcomeMeta(outcome).side;
+const sideOf = (outcome: OutcomeValue): OutcomeSide =>
+  outcomeMeta(outcome).side;
 
 /** The Outcome-states notes for the decision at `index`, defense note first. */
 export function laterRulingNotes(
@@ -475,10 +476,10 @@ export function courtLevelLabel(decisions: Decision[], index: number): string {
 // Plaintiff grouping (design Decision 3)
 // ---------------------------------------------------------------------------
 
-const PLAINTIFF_GROUPS: readonly {
+export const PLAINTIFF_GROUPS: readonly {
   heading: string;
   intro: string;
-  outcomes: readonly string[];
+  outcomes: readonly OutcomeValue[];
 }[] = [
   {
     heading: "Final wins",

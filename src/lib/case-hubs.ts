@@ -6,7 +6,7 @@
  * collections at build time, so a stale slug degrades to "no link" rather
  * than a broken one.
  */
-import { OUTCOMES } from "./case-decisions.ts";
+import { OUTCOMES, type OutcomeValue } from "./case-decisions.ts";
 import { courtInfo } from "./courts.ts";
 
 export const STATE_LABELS: Record<string, string> = {
@@ -232,7 +232,7 @@ export interface TopicMeta {
   intro: string;
   tags: string[];
   /** In-force outcomes that also place a case on this hub. */
-  outcomes?: string[];
+  outcomes?: OutcomeValue[];
   /** Show the cases in the Rulings for the Plaintiff groups. */
   grouped?: boolean;
   articles: string[];
