@@ -29,7 +29,7 @@ citedBy: []
 
 ## What This Case Is About
 
-Kourtni Livingston, a high school freshman, died after a two-mile training run for her school's girls' basketball program. Her parents sued the basketball coach, the head athletic trainer, and the DeSoto Independent School District under [§ 1983](/terms-and-concepts/section-1983), saying the school failed to get her adequate medical care. The district court granted [summary judgment](/terms-and-concepts/summary-judgment) to all three on May 12, 2005. The evidence pointed at most to negligence, and the Constitution requires proof of [deliberate indifference](/terms-and-concepts/deliberate-indifference). The Fifth Circuit affirmed in an unpublished opinion on March 2, 2006 (No. 05-10778).
+Kourtni Livingston, a high school freshman, died after a two-mile training run for her school's girls' basketball program. Her parents sued the basketball coach, the head athletic trainer, and the DeSoto Independent School District under [§ 1983](/terms-and-concepts/section-1983). They said the school failed to get her adequate medical care. The district court granted [summary judgment](/terms-and-concepts/summary-judgment) to all three on May 12, 2005. The evidence pointed at most to negligence, and the Constitution requires proof of [deliberate indifference](/terms-and-concepts/deliberate-indifference). The Fifth Circuit affirmed in an unpublished opinion on March 2, 2006 (No. 05-10778).
 
 ## The Facts
 
@@ -37,10 +37,10 @@ On August 23, 2002, Kourtni ran around the outdoor track at DeSoto Freshman High
 
 Her parents' account of what followed included these points:
 
-- Coach Larry Goad left teammates to look after Kourtni for about the first five minutes and did not respond for several minutes to their cries that she was having trouble breathing.
+- Coach Larry Goad left teammates to look after Kourtni for about the first five minutes. The coach did not respond for several minutes to their cries that she was having trouble breathing.
 - Goad "slapped Kourtni on the face" and told her that she should not show these symptoms during a game.
 - Two teammates helped her to the training room. She arrived about seventeen minutes after the run ended.
-- Trainer Scott Galloway shined a light into her eyes, said they were not tracking, and left the room to call 911 about a possible heat stroke. He did not take her temperature.
+- Trainer Scott Galloway shined a light into her eyes and said they were not tracking. He then left the room to call 911 about a possible heat stroke. He did not take her temperature.
 - Galloway put a wet towel on her face. Neither man performed CPR.
 - Paramedics arrived within five minutes of the 911 call.
 
@@ -48,7 +48,7 @@ The medical examiner concluded that Kourtni "died of a sudden cardiac death due 
 
 ## What the Court Decided
 
-**The coach and the trainer – [qualified immunity](/terms-and-concepts/qualified-immunity) granted.** Students have a Fourteenth Amendment liberty interest in bodily integrity. To prove that a school employee violated it here, the parents had to show deliberate indifference, meaning that the employee consciously disregarded a known and excessive risk to Kourtni's health and safety.
+**The coach and the trainer – [qualified immunity](/terms-and-concepts/qualified-immunity) granted.** Students have a Fourteenth Amendment liberty interest in bodily integrity. To prove that a school employee violated it here, the parents had to show deliberate indifference. That means the employee consciously disregarded a known and excessive risk to Kourtni's health and safety.
 
 The court said a genuine factual dispute "might exist if this were a simple negligence case." Goad attended to Kourtni about five minutes after the run and got her to the training room. Galloway called 911 within minutes of her arrival. Even viewed in the parents' favor, those facts did not show conscious disregard. Because the court found no constitutional violation, it stopped there and did not decide whether the conduct was objectively reasonable.
 
@@ -66,7 +66,7 @@ The district had a written policy of providing first aid "in case of accident or
 
 ## Why This Case Matters for Your § 1983 Case
 
-**Prove what each person knew.** Comparing the coach to a reasonable coach, or to University Interscholastic League guidelines, made this sound like a negligence case. For your claim, look for evidence that the defendant knew about a serious danger and chose to ignore it: what people told them, what they saw, and what they said back.
+**Prove what each person knew.** Comparing the coach to a reasonable coach, or to University Interscholastic League guidelines, made this sound like a negligence case. For your claim, look for evidence that the defendant knew about a serious danger and chose to ignore it. Look at what people told them, what they saw, and what they said back.
 
 **The defense will point to everything the defendant did.** A 911 call, a trip to the training room, and a wet towel were enough to defeat deliberate indifference here. Build a minute-by-minute timeline and be ready to explain why those steps still show conscious disregard.
 

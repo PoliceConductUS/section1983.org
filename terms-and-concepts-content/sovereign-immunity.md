@@ -17,7 +17,7 @@ tags:
 
 Sovereign immunity is the ancient legal principle that **the government cannot be sued without its consent**. In the United States, this doctrine primarily protects **states** (not cities or counties) from being hauled into court.
 
-The [Eleventh Amendment](/terms-and-concepts/eleventh-amendment) enshrines this protection in the Constitution, barring lawsuits against a state in federal court by its own citizens or citizens of other states.
+The [Eleventh Amendment](/terms-and-concepts/eleventh-amendment) enshrines this protection in the Constitution. It bars lawsuits against a state in federal court by its own citizens or citizens of other states.
 
 ## How It Affects § 1983 Cases
 

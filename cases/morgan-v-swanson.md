@@ -37,8 +37,8 @@ The case came up on a motion to dismiss, so these facts are the families' allega
 **Stephanie Versher, Rasor Elementary.** Principal Jackie Bomchill allegedly stopped Stephanie three times:
 
 - She had school staff stop Stephanie from giving classmates tickets to a church passion play and collect the tickets already given out.
-- She let Stephanie share brownies and "Moon" pencils at her half-birthday party but barred pencils reading "Jesus loves me this I know for the Bible tells me so."
-- After school, on the school sidewalk and lawn, she stopped Stephanie from giving the "Jesus" pencils to friends and threatened that she would be "kicked out of the school."
+- She let Stephanie share brownies and "Moon" pencils at her half-birthday party. But she barred pencils reading "Jesus loves me this I know for the Bible tells me so."
+- After school, on the school sidewalk and lawn, she stopped Stephanie from giving the "Jesus" pencils to friends. She also threatened that she would be "kicked out of the school."
 
 The families sued under § 1983 for damages. The principals moved to dismiss based on [qualified immunity](/terms-and-concepts/qualified-immunity). The district court denied the motion, and a three-judge panel affirmed. The full Fifth Circuit then reheard the case.
 
@@ -64,9 +64,9 @@ Judge Elrod and the four judges who joined that opinion in full would have denie
 
 _Morgan v. Swanson_ shows how you can establish a constitutional violation and still lose your damages claim.
 
-1. **You need both halves**: To get past qualified immunity, you must show a violation and show that the right was [clearly established](/terms-and-concepts/clearly-established-law) when the defendant acted. The students' complaint met only the first half.
+1. **You need both halves**: To get past qualified immunity, you must show a violation. You must also show that the right was [clearly established](/terms-and-concepts/clearly-established-law) when the defendant acted. The students' complaint met only the first half.
 
-2. **A broad rule is usually too general**: The court required controlling authority, or a "robust 'consensus of persuasive authority,'" that defines the right with a high degree of particularity. Look for cases with facts close to yours.
+2. **A broad rule is usually too general**: The court required authority that defines the right with a high degree of particularity. That authority must be controlling, or a "robust 'consensus of persuasive authority,'" in the court's words. Look for cases with facts close to yours.
 
 3. **A circuit split helps the defense**: When no controlling case prohibits the conduct and the federal circuits disagree, the court treats the law as unsettled.
 
@@ -74,7 +74,7 @@ _Morgan v. Swanson_ shows how you can establish a constitutional violation and s
 
 ## How You Can Use It
 
-- **Viewpoint discrimination claims**: Cite Parts III.A, III.C, and III.D of Judge Elrod's opinion for the rule that public schools may not single out private, non-disruptive student speech because of its religious viewpoint.
+- **Viewpoint discrimination claims**: Cite Parts III.A, III.C, and III.D of Judge Elrod's opinion. They support the rule that public schools may not single out private, non-disruptive student speech because of its religious viewpoint.
 - **Later events**: If the conduct happened in the Fifth Circuit after this 2011 decision, argue that _Morgan_ itself gave school officials fair warning. Match your facts to the four incidents.
 - **Key quote**: "What one child says to another child is within the protection of the First Amendment unless one of the narrow exceptions discussed above applies."
 - **Template**: "Under _Morgan v. Swanson_, 659 F.3d 359 (5th Cir. 2011) (en banc) (Elrod, J., writing for the majority in Part III.D), [defendant] violated the First Amendment by stopping [student]'s private, non-disruptive speech solely because of its religious viewpoint."
@@ -88,4 +88,12 @@ _Morgan v. Swanson_ shows how you can establish a constitutional violation and s
 - **Early-stage ruling**: The violation ruling rests on the complaint's allegations. The defense can offer a different version of the facts at [summary judgment](/terms-and-concepts/summary-judgment).
 - **Establishment Clause concerns**: Defendants will say they were avoiding the appearance that the school endorsed religion.
 
-**How to counter**: Plead facts showing the speech was private: who chose the item, who paid for it, whose name was on it, when and where it was shared, and whether a teacher was running the activity. Show that comparable secular items were allowed. On the Establishment Clause, Judge Elrod's majority relied on _Board of Education v. Mergens_ to separate government speech endorsing religion from private speech endorsing religion, which the First Amendment protects.
+**How to counter**: Plead facts showing the speech was private:
+
+- who chose the item
+- who paid for it
+- whose name was on it
+- when and where it was shared
+- whether a teacher was running the activity
+
+Show that comparable secular items were allowed. On the Establishment Clause, Judge Elrod's majority relied on _Board of Education v. Mergens_ to separate government speech endorsing religion from private speech endorsing religion, which the First Amendment protects.

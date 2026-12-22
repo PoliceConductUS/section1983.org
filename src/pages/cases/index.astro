@@ -3,6 +3,7 @@ import { getCollection } from "astro:content";
 import Base from "../../layouts/Base.astro";
 import Breadcrumbs from "../../components/Breadcrumbs.astro";
 import { CIRCUITS, STATE_LABELS, TOPICS } from "../../lib/case-hubs";
+import { plural } from "../../lib/plural";
 import { buildHubIndex } from "../../lib/case-hub-index";
 
 const cases = await getCollection("cases");
@@ -430,10 +431,11 @@ const structuredData = {
           </li>
         </ul>
         <p class="text-sm text-slate-700 mt-2">
-          Open a group below, then click tags to filter — you can select{" "}
-          <strong>more than one</strong> to narrow results. For example, click
-          "Texas" and "qi-defeated" to find Texas cases where qualified immunity
-          was defeated. Click a tag again to remove it. Click "All" to reset.
+          Open a group below, then select tags to filter the list. You can
+          select <strong>more than one</strong> to narrow results. For example,
+          select "Texas" and "qi defeated" to find Texas cases where qualified
+          immunity was defeated. Select a tag again to remove it. Select "All"
+          to reset.
         </p>
         <p class="text-sm text-slate-700 mt-2">
           Want to see how hard it is to win pro se? Try filtering by{" "}
@@ -464,7 +466,9 @@ const structuredData = {
       <details class="border border-slate-200 rounded-lg">
         <summary class={filterGroupSummaryClass}>
           📍 State{" "}
-          <span class={filterGroupCountClass}>· {stateTags.length} tags</span>
+          <span class={filterGroupCountClass}>
+            · {plural(stateTags.length, { one: "# tag", other: "# tags" })}
+          </span>
         </summary>
         <div class="flex flex-wrap gap-1.5 px-4 pb-4">
           {stateTags.map((tag) => (
@@ -487,7 +491,7 @@ const structuredData = {
         <summary class={filterGroupSummaryClass}>
           🚨 What the police did{" "}
           <span class={filterGroupCountClass}>
-            · {behaviorTags.length} tags
+            · {plural(behaviorTags.length, { one: "# tag", other: "# tags" })}
           </span>
         </summary>
         <div class="flex flex-wrap gap-1.5 px-4 pb-4">
@@ -509,7 +513,9 @@ const structuredData = {
       <details class="border border-slate-200 rounded-lg">
         <summary class={filterGroupSummaryClass}>
           ⚖️ What happened in court{" "}
-          <span class={filterGroupCountClass}>· {outcomeTags.length} tags</span>
+          <span class={filterGroupCountClass}>
+            · {plural(outcomeTags.length, { one: "# tag", other: "# tags" })}
+          </span>
         </summary>
         <div class="flex flex-wrap gap-1.5 px-4 pb-4">
           {outcomeTags.map((tag) => (
@@ -530,7 +536,9 @@ const structuredData = {
       <details class="border border-slate-200 rounded-lg">
         <summary class={filterGroupSummaryClass}>
           📂 What kind of case{" "}
-          <span class={filterGroupCountClass}>· {typeTags.length} tags</span>
+          <span class={filterGroupCountClass}>
+            · {plural(typeTags.length, { one: "# tag", other: "# tags" })}
+          </span>
         </summary>
         <div class="flex flex-wrap gap-1.5 px-4 pb-4">
           {typeTags.map((tag) => (
@@ -551,7 +559,9 @@ const structuredData = {
       <details class="border border-slate-200 rounded-lg">
         <summary class={filterGroupSummaryClass}>
           📜 Legal basis{" "}
-          <span class={filterGroupCountClass}>· {legalTags.length} tags</span>
+          <span class={filterGroupCountClass}>
+            · {plural(legalTags.length, { one: "# tag", other: "# tags" })}
+          </span>
         </summary>
         <div class="flex flex-wrap gap-1.5 px-4 pb-4">
           {legalTags.map((tag) => (
@@ -582,7 +592,7 @@ const structuredData = {
         type="button"
         class="touch-target-inline focus-ring text-sm text-navy surface-link underline ms-2 cursor-pointer"
       >
-        clear all
+        Clear all filters
       </button>
       <span
         id="active-count"
@@ -621,6 +631,8 @@ const structuredData = {
   </div>
 
   <script>
+    import { plural } from "../../lib/plural";
+
     document.addEventListener("DOMContentLoaded", () => {
       const buttons = document.querySelectorAll<HTMLElement>(".tag-btn");
       const cards = document.querySelectorAll(".case-card");
@@ -742,7 +754,12 @@ const structuredData = {
         const countText =
           activeTags.size === 0
             ? ""
-            : `Showing ${visibleCount} case${visibleCount !== 1 ? "s" : ""}`;
+            : visibleCount === 0
+              ? "No cases have every selected tag. Remove a tag, or select Clear all filters."
+              : plural(visibleCount, {
+                  one: "Showing # case",
+                  other: "Showing # cases",
+                });
         if (countEl) countEl.textContent = countText;
         if (statusEl) statusEl.textContent = countText;
       }

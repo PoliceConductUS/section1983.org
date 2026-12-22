@@ -59,6 +59,9 @@ The opinion repeats an important point about the statute: § 1983 "creates a spe
 
 ## How It Can Be Used Against You
 
-Defendants will point out that _Wyatt_ did not eliminate all possible defenses for private parties. The Court left open whether private defendants could raise a defense based on good faith or probable cause, and whether plaintiffs suing private parties might carry extra burdens.
+Defendants will point out that _Wyatt_ left some possible defenses open for private parties. The Court left two questions undecided:
+
+- whether private defendants could raise a defense based on good faith or probable cause
+- whether plaintiffs suing private parties might carry extra burdens
 
 That is true. But _Wyatt_ still stands for the important point that private defendants do not automatically get the same court-made shield that government officials get.

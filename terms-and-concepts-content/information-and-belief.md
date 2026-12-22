@@ -15,9 +15,14 @@ related:
 
 ## When It Is Permitted
 
-Courts allow information-and-belief pleading for facts that are peculiarly within the defendants' knowledge or control: what the officers said to each other after the arrest, what the department's training covered, how many prior complaints were filed against an officer, whether a supervisor reviewed the body-camera footage.
+Courts allow information-and-belief pleading for facts that are peculiarly within the defendants' knowledge or control. Examples:
 
-It is not permitted as a substitute for facts you could know but did not bother to find out, and it does not lower the plausibility standard of [_Ashcroft v. Iqbal_](/cases/ashcroft-v-iqbal) and [_Bell Atlantic Corp. v. Twombly_](/cases/bell-atlantic-corp-v-twombly). A conclusion pleaded "on information and belief" is still a conclusion.
+- what the officers said to each other after the arrest
+- what the department's training covered
+- how many prior complaints were filed against an officer
+- whether a supervisor reviewed the body-camera footage
+
+It is not permitted as a substitute for facts you could know but did not bother to find out. It also does not lower the plausibility standard of [_Ashcroft v. Iqbal_](/cases/ashcroft-v-iqbal) and [_Bell Atlantic Corp. v. Twombly_](/cases/bell-atlantic-corp-v-twombly). A conclusion pleaded "on information and belief" is still a conclusion.
 
 ## What a Proper Allegation Contains
 
@@ -40,7 +45,7 @@ The second version tells the court what you know, what you expect to find, and w
 
 ## Rule 11
 
-Rule 11(b)(3) lets you plead a factual contention that "will likely have evidentiary support after a reasonable opportunity for further investigation or discovery," but only if the allegation is "specifically so identified." Information-and-belief language is how you identify it. You still need a reasonable basis for the belief. See [Rule 11](/terms-and-concepts/rule-11).
+Rule 11(b)(3) lets you plead a factual contention that "will likely have evidentiary support after a reasonable opportunity for further investigation or discovery." You can do so only if the allegation is "specifically so identified." Information-and-belief language is how you identify it. You still need a reasonable basis for the belief. See [Rule 11](/terms-and-concepts/rule-11).
 
 ## Common Mistakes
 

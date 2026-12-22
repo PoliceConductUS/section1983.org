@@ -21,7 +21,7 @@ His underlying argument concerned an alleged denial of a telephone call after ar
 
 ## What the Court Decided
 
-Meals's brief failed to challenge the magistrate judge's reasons: he had presented no newly discovered evidence, and a Rule 60 motion was an improper substitute for an appeal. Repeating his underlying telephone-call argument left those reasons unanswered.
+Meals's brief failed to challenge the magistrate judge's two reasons. First, he had presented no newly discovered evidence. Second, a Rule 60 motion was an improper substitute for an appeal. Repeating his underlying telephone-call argument left those reasons unanswered.
 
 The Fifth Circuit denied permission to proceed without prepayment and dismissed the appeal as frivolous. It counted two strikes against Meals under 28 U.S.C. § 1915(g): one for the dismissal of his complaint and one for this appeal. It warned that a third strike would bar him from filing without prepayment while incarcerated, unless he faced imminent danger of serious physical injury. See opinion pages 2–3.
 

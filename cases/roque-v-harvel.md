@@ -52,7 +52,7 @@ The Fifth Circuit affirmed the denial of summary judgment on the second and thir
 
 **The first shot was justified**: Nobody disputed the district court's conclusion on this point. Right before the first shot, Jason had pointed the gun in the officers' general direction.
 
-**A jury must decide on the later shots**: Whether the second and third shots were excessive depended on whether a reasonable officer would have known that Jason was incapacitated after the first one. The parties disputed whether a reasonable officer should have seen the gun drop and what Jason's movements showed. If Jason was incapacitated, he was no longer a threat, and the later shots were excessive and unreasonable.
+**A jury must decide on the later shots**: The question was whether a reasonable officer would have known Jason was incapacitated after the first shot. The answer decided whether the second and third shots were excessive. The parties disputed whether a reasonable officer should have seen the gun drop and what Jason's movements showed. If Jason was incapacitated, he was no longer a threat, and the later shots were excessive and unreasonable.
 
 **Clearly established law**: By May 2017, it was clearly established "that after incapacitating a suspect who posed a threat, an officer cannot continue using deadly force." The court relied most on _Mason v. Lafayette City-Parish Consolidated Government_, 806 F.3d 268 (5th Cir. 2015), and on [_Tennessee v. Garner_](/cases/tennessee-v-garner).
 
@@ -62,9 +62,9 @@ The Fifth Circuit affirmed the denial of summary judgment on the second and thir
 
 - **Later shots can be judged separately**: An officer may be justified in firing the first shot and still be liable for the next ones. Break your timeline down shot by shot, with the seconds between them.
 - **Video can carry the dispute**: The video showed the black gun hitting a white sidewalk in daylight and Jason moving away from everyone. Look for home security footage as well as police video. Both videos in this case came from home systems.
-- **Match your facts to _Mason_**: The court compared the facts closely to _Mason_, where an officer fired again at a man who was already shot and on the ground. If you were incapacitated before the last use of force, cite both cases.
+- **Match your facts to _Mason_**: The court compared the facts closely to _Mason_. In that case, an officer fired again at a man who was already shot and on the ground. If you were incapacitated before the last use of force, cite both cases.
 - **An officer's stated belief does not settle the issue**: Harvel said he thought Jason was still a threat. The question is what a reasonable officer would have seen and concluded.
-- **Expect an early appeal**: Harvel appealed before trial. On that kind of appeal, the Fifth Circuit accepts the district court's finding that the facts are genuinely disputed and decides only whether the disputes matter to qualified immunity.
+- **Expect an early appeal**: Harvel appealed before trial. On that kind of appeal, the Fifth Circuit accepts the district court's finding that the facts are genuinely disputed. It decides only whether the disputes matter to qualified immunity.
 
 ## Key Takeaway
 

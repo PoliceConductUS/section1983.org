@@ -41,7 +41,7 @@ citedBy: []
 
 ## What This Case Is About
 
-Daphne Hicks sued the City of Irving and seven police officers after two entries into her apartments. Judge Jorge A. Solis dismissed her claims in a November 13, 2012 order. The city claims lacked specific facts connecting a city policy to her injuries, and the court treated her challenges to the officers' searches and warrants as an attack on her marijuana conviction. (Order at 9–12.)
+Daphne Hicks sued the City of Irving and seven police officers after two entries into her apartments. Judge Jorge A. Solis dismissed her claims in a November 13, 2012 order. The city claims lacked specific facts connecting a city policy to her injuries. The court also treated her challenges to the officers' searches and warrants as an attack on her marijuana conviction. (Order at 9–12.)
 
 For your own case, the useful distinction is between the reason each claim failed and the facts Hicks alleged. The court decided [motions to dismiss](/terms-and-concepts/motion-to-dismiss), applying rules about the complaint and legal obstacles to relief. Its background section recounts allegations from Hicks' filings. (Order at 1–6.)
 
@@ -51,7 +51,7 @@ For your own case, the useful distinction is between the reason each claim faile
 
 According to the allegations summarized in the order, Officers Jonathan Rowan and Robert Turner responded to an anonymous disturbance call at Hicks' apartment. She alleged that they knocked out her door's peephole, threatened to break down the door, and forced their way inside when it opened slightly. The order identifies a dispute about whether the officers smelled marijuana before or after the door opened. (Order at 2 & n.3.)
 
-Hicks alleged that officers detained her and a guest for four to five hours. During that time, she said, officers forced her to undress in their view, monitored her use of the restroom, and prevented her from speaking. She alleged that Sergeant Kirk LeCroy later arrived wearing fatigue pants, a T-shirt, and a ski mask and repeatedly touched his holstered pistol while questioning them. (Order at 2.)
+Hicks alleged that officers detained her and a guest for four to five hours. During that time, she said, officers forced her to undress in their view, monitored her use of the restroom, and prevented her from speaking. She alleged that Sergeant Kirk LeCroy later arrived wearing fatigue pants, a T-shirt, and a ski mask. She said he repeatedly touched his holstered pistol while questioning them. (Order at 2.)
 
 The order recounts the issuance of a drug-trafficking search warrant and the seizure of money, electronics, and other property. It also notes the later release of most of the property, followed by the release of her graphic-design workstation. (Order at 2–3 & n.5.)
 
@@ -77,13 +77,13 @@ Hicks alleged that Irving permitted civil-rights violations and covered up relev
 
 The officers argued for [qualified immunity](/terms-and-concepts/qualified-immunity). The court resolved the federal claims against them under [_Heck v. Humphrey_](/cases/heck-v-humphrey), which addresses damages claims that would invalidate an existing conviction or sentence. (Order at 11–12.)
 
-The court treated Hicks' challenges to probable cause and allegedly false warrants as an attack on her marijuana conviction. Her conviction remained in place, and she had supplied no evidence of a reversal or other qualifying invalidation. The court also used her own words against her: she conceded that one officer's affidavit supported simple marijuana possession, which the court said was enough for a warrant. The order dismissed these claims “with prejudice until such time as the requirements of Heck are satisfied.” That condition matters: the order expressly tied this dismissal to the status of the conviction. (Order at 12.)
+The court treated Hicks' challenges to probable cause and allegedly false warrants as an attack on her marijuana conviction. Her conviction remained in place, and she had supplied no evidence of a reversal or other qualifying invalidation. The court also used her own words against her. She conceded that one officer's affidavit supported simple marijuana possession. The court said that was enough for a warrant. The order dismissed these claims “with prejudice until such time as the requirements of Heck are satisfied.” That condition matters: the order expressly tied this dismissal to the status of the conviction. (Order at 12.)
 
 ### Separate rules defeated the remaining claims
 
 - **Claims based directly on criminal statutes:** The court found that the criminal provisions Hicks invoked gave her no private civil claim. It dismissed those claims with prejudice. (Order at 6.)
-- **State-law claims against Irving:** The court applied governmental immunity, which protects a government from suit unless the law permits the claim. It found that the Texas Tort Claims Act's exceptions for police protection and intentional torts left Irving immune from these claims, including negligence allegations arising from the same conduct. (Order at 6–8.)
-- **State-law claims against the officers:** Hicks sued both Irving and its employees over the same events. Irving moved to dismiss the employees under Texas Civil Practice and Remedies Code § 101.106(e), and the court granted that motion. This ruling concerned the state-law claims; the court addressed the federal claims separately. (Order at 8.)
+- **State-law claims against Irving:** The court applied governmental immunity, which protects a government from suit unless the law permits the claim. It applied the Texas Tort Claims Act's exceptions for police protection and intentional torts. It found that those exceptions left Irving immune from these claims, including negligence allegations arising from the same conduct. (Order at 6–8.)
+- **State-law claims against the officers:** Hicks sued both Irving and its employees over the same events. Irving moved to dismiss the employees under Texas Civil Practice and Remedies Code § 101.106(e), and the court granted that motion. This ruling concerned the state-law claims. The court addressed the federal claims separately. (Order at 8.)
 - **Eighth Amendment claims:** The court found that Hicks' allegations about the two incidents supplied no factual basis for an Eighth Amendment claim concerning incarceration. It dismissed those claims with prejudice. (Order at 8–9.)
 
 The conclusion dismissed all claims against all defendants with prejudice. Read that conclusion together with the specific condition attached to the officers' federal claims on page 12. (Order at 12–13.)
@@ -102,4 +102,4 @@ The dismissal turned on several different grounds: insufficient facts about city
 
 ## Source
 
-Order, Document 140, _Hicks v. Stahl_, No. 3:11-cv-02703-P (N.D. Tex. Nov. 13, 2012), 13 pages. Page references above refer to that order. The account of the incidents follows the allegations summarized by the court; the rulings and disposition follow the court's analysis.
+Order, Document 140, _Hicks v. Stahl_, No. 3:11-cv-02703-P (N.D. Tex. Nov. 13, 2012), 13 pages. Page references above refer to that order. The account of the incidents follows the allegations summarized by the court. The rulings and disposition follow the court's analysis.

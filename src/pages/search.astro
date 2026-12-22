@@ -128,15 +128,17 @@ const structuredData = {
         return;
       }
       if (!matches.length) {
-        setMessage(`No results for “${query.trim()}”. Try different terms.`);
+        setMessage(
+          `No results for “${query.trim()}”. Try fewer or different words.`,
+        );
         return;
       }
       const items = matches.slice(0, maxResults);
       status.textContent =
         matches.length > maxResults
           ? `Showing ${maxResults} of ${matches.length} results. Add a word to narrow the list.`
-          : matches.length === 1
-            ? "1 result"
+          : new Intl.PluralRules("en-US").select(matches.length) === "one"
+            ? `${matches.length} result`
             : `${matches.length} results`;
       results.innerHTML = items
         .map(

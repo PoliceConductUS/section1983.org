@@ -5,7 +5,7 @@ court: "U.S. Supreme Court"
 dateDecided: 1993-03-03
 docketNumber: "91-1657"
 courtlistener: "https://www.courtlistener.com/c/U.S./507/163/"
-holding: "The ordinary Rule 8 pleading requirements apply to § 1983 municipal-liability claims; a special heightened pleading standard is improper."
+holding: "The ordinary Rule 8 pleading requirements apply to § 1983 municipal-liability claims. A special heightened pleading standard is improper."
 tags:
   - "national"
   - "how-to-plead"
@@ -41,7 +41,7 @@ Municipalities remained subject to suit despite the limits on employer liability
 
 ## How the Rule Applies Now
 
-Your municipal claim follows the ordinary Rule 8 standard. The later decisions in [Twombly](/cases/bell-atlantic-corp-v-twombly) and [Iqbal](/cases/ashcroft-v-iqbal) require facts that plausibly support liability. [Leatherman](/cases/leatherman-v-tarrant-cnty) prevents a special, more demanding pleading rule for municipal claims; it leaves the judge able to dismiss a complaint that fails the ordinary standard.
+Your municipal claim follows the ordinary Rule 8 standard. The later decisions in [Twombly](/cases/bell-atlantic-corp-v-twombly) and [Iqbal](/cases/ashcroft-v-iqbal) require facts that plausibly support liability. [Leatherman](/cases/leatherman-v-tarrant-cnty) prevents a special, more demanding pleading rule for municipal claims. It leaves the judge able to dismiss a complaint that fails the ordinary standard.
 
 ## What the Defense Will Say
 

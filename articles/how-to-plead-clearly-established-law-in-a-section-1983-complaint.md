@@ -16,7 +16,7 @@ draft: false
 
 Most guides tell you that qualified immunity is a defense and the complaint does not have to address it. In the Fifth Circuit, that advice will get your count dismissed.
 
-When a defendant raises [qualified immunity](/terms-and-concepts/qualified-immunity), Fifth Circuit courts require the complaint to plead specific facts that both show a constitutional violation and defeat the immunity. That second part means the complaint has to identify the [clearly established law](/terms-and-concepts/clearly-established-law) and connect it to what each officer did. A brief filed later cannot supply what the complaint left out.
+When a defendant raises [qualified immunity](/terms-and-concepts/qualified-immunity), Fifth Circuit courts require specific facts in the complaint. Those facts must both show a constitutional violation and defeat the immunity. That second part means the complaint has to identify the [clearly established law](/terms-and-concepts/clearly-established-law) and connect it to what each officer did. A brief filed later cannot supply what the complaint left out.
 
 After reading this article, you should be able to:
 
@@ -31,7 +31,7 @@ Read this after [How to Research Clearly Established Law](/articles/how-to-resea
 
 Rule 8 requires a short and plain statement, and [_Johnson v. City of Shelby_](/cases/johnson-v-city-of-shelby) says a complaint cannot be dismissed for an "imperfect statement of the legal theory." Both are true. But the Fifth Circuit reads them alongside its own rule on qualified immunity.
 
-In [_Kelson v. Clark_](/cases/kelson-v-clark) and again in [_Degenhardt v. Bintliff_](/cases/degenhardt-v-bintliff), the court explained that when qualified immunity is raised, the plaintiff must plead facts showing the violation and facts defeating the immunity "with equal specificity." A court reviewing a motion to dismiss decides prong two, whether the right was clearly established, on the complaint's allegations. If the complaint does not identify the right at the correct level of specificity and the authority that established it, the court has nothing to work with, and the count is dismissed.
+In [_Kelson v. Clark_](/cases/kelson-v-clark) and again in [_Degenhardt v. Bintliff_](/cases/degenhardt-v-bintliff), the court explained the rule. When qualified immunity is raised, the plaintiff must plead facts showing the violation and facts defeating the immunity "with equal specificity." A court reviewing a motion to dismiss decides prong two, whether the right was clearly established, on the complaint's allegations. The complaint must identify the right at the correct level of specificity and the authority that established it. If it does not, the court has nothing to work with, and the count is dismissed.
 
 Some judges will let you supply the analysis in your response brief. Many will not. The safe practice is to put a concise version in the complaint and expand it in the brief.
 
@@ -61,8 +61,8 @@ The unit is a paragraph or two per officer. It is not a research memo.
 ## An example
 
 > 48. At the time Officer Martinez struck Plaintiff, Plaintiff was handcuffed behind his back, lying face down on the sidewalk, and not moving. Compl. ¶¶ 31–34. Officer Martinez had placed the handcuffs himself and had said "he's secured" to Officer Lewis seconds earlier. ¶ 33.
-> 49. On March 3, 2025, it was clearly established in the Fifth Circuit that an officer may not use significant force against a suspect who is restrained, subdued, and not resisting. _[Lead case]_, [cite], [pinpoint] (5th Cir. [year]) (denying qualified immunity where officers struck a handcuffed, prone arrestee who was not resisting). As in _[Lead case]_, Plaintiff was handcuffed and prone, and the striking officer knew it. Unlike _[Lead case]_, Plaintiff was not being moved to a vehicle at the time, which makes the absence of any justification for force clearer, not less clear.
-> 50. A reasonable officer in Officer Martinez's position would have known that striking a restrained, nonresisting arrestee in the head violated the Fourth Amendment. Taking these facts as true, Officer Martinez violated Plaintiff's Fourth Amendment right to be free from excessive force, and that right was clearly established on the date of the incident.
+> 49. On March 3, 2025, it was clearly established in the Fifth Circuit that an officer may not use significant force against a suspect who is restrained, subdued, and not resisting. _[Lead case]_, [cite], [pinpoint] (5th Cir. [year]) (denying qualified immunity where officers struck a handcuffed, prone arrestee who was not resisting). As in _[Lead case]_, Plaintiff was handcuffed and prone, and the striking officer knew it. Unlike _[Lead case]_, Plaintiff was not being moved to a vehicle at the time. That difference makes the absence of any justification for force clearer, not less clear.
+> 50. A reasonable officer in Officer Martinez's position would have known that striking a restrained, nonresisting arrestee in the head violated the Fourth Amendment. Taking these facts as true, Officer Martinez violated Plaintiff's Fourth Amendment right to be free from excessive force. That right was clearly established on the date of the incident.
 
 Three paragraphs. Every sentence does a job.
 
@@ -76,11 +76,17 @@ Save the full case stack, the later history, and the discussion of competing aut
 
 ## Three authority mistakes that undo the unit
 
-**Using a district court or unpublished decision as the source.** In the Fifth Circuit, clearly established law comes from the Supreme Court, the Fifth Circuit's published opinions, and in some cases a robust consensus of other circuits. A district court opinion or an unpublished Fifth Circuit decision does not clearly establish anything. You may cite one to show how a rule has been applied, but only if you say what it is and do not present it as the source of the right.
+**Using a district court or unpublished decision as the source.** In the Fifth Circuit, clearly established law comes from three sources:
+
+- the Supreme Court
+- the Fifth Circuit's published opinions
+- in some cases, a robust consensus of other circuits
+
+A district court opinion or an unpublished Fifth Circuit decision does not clearly establish anything. You may cite one to show how a rule has been applied, but only if you say what it is and do not present it as the source of the right.
 
 **Using a case decided after the incident.** The question is what the officer had fair warning of on the day. A case decided a month later is irrelevant to prong two, however helpful it is on prong one.
 
-**Stating the right too generally.** "The Fourth Amendment prohibits unreasonable seizures" is true and useless. The Supreme Court has said repeatedly that the right must be defined at the level of the specific conduct, and the Fifth Circuit enforces that rule strictly. If you cannot find a case with materially similar facts, say so honestly and argue the narrow exception for conduct so obviously unconstitutional that no prior case is needed. See [_Taylor v. Riojas_](/cases/taylor-v-riojas) and [_Hope v. Pelzer_](/cases/hope-v-pelzer). That exception is real but rarely successful. Do not rely on it if a factually similar case exists.
+**Stating the right too generally.** "The Fourth Amendment prohibits unreasonable seizures" is true and useless. The Supreme Court has said repeatedly that the right must be defined at the level of the specific conduct. The Fifth Circuit enforces that rule strictly. Sometimes you cannot find a case with materially similar facts. Then say so honestly and argue the narrow exception for conduct so obviously unconstitutional that no prior case is needed. See [_Taylor v. Riojas_](/cases/taylor-v-riojas) and [_Hope v. Pelzer_](/cases/hope-v-pelzer). That exception is real but rarely successful. Do not rely on it if a factually similar case exists.
 
 ## Explain differences instead of hiding them
 
@@ -98,10 +104,10 @@ A municipality cannot assert qualified immunity. The [Monell](/terms-and-concept
 
 ## Check Your Understanding
 
-1. Your draft complaint says, in one paragraph after all the counts, "Defendants' conduct violated clearly established constitutional rights of which a reasonable officer would have known." Does that satisfy the Fifth Circuit's requirement?
+1. Your draft complaint has one paragraph after all the counts. It says, "Defendants' conduct violated clearly established constitutional rights of which a reasonable officer would have known." Does that satisfy the Fifth Circuit's requirement?
    <details>
      <summary>Show answer</summary>
-     No. It does not identify the right at the level of the conduct, does not name a pre-incident binding case, does not compare facts, and does not address each officer separately. It is a legal conclusion, and the court will disregard it.
+     No. It does not identify the right at the level of the conduct, and it does not name a pre-incident binding case. It does not compare facts or address each officer separately. It is a legal conclusion, and the court will disregard it.
    </details>
 
 2. You found a Fifth Circuit case with nearly identical facts, decided four months after your arrest. Can it be your lead case for prong two?
@@ -110,7 +116,7 @@ A municipality cannot assert qualified immunity. The [Monell](/terms-and-concept
      No. Fair warning is measured on the date of the incident. The later case may help on prong one, whether a violation occurred, and you can cite it for that limited purpose. For prong two, you need a case decided before your arrest.
    </details>
 
-3. The best case you can find is a published Fifth Circuit opinion, but the plaintiff there was struck while being placed in a patrol car, and you were struck while lying on the sidewalk. What do you do with that difference?
+3. The best case you can find is a published Fifth Circuit opinion. But the plaintiff there was struck while being placed in a patrol car, and you were struck while lying on the sidewalk. What do you do with that difference?
    <details>
      <summary>Show answer</summary>
      Name it and explain it. The controlling similarity is that both plaintiffs were handcuffed and not resisting when struck. The location difference does not supply a justification for force, and arguably removes one. Say so in the fair-warning unit, so the defense cannot present the difference as if you had missed it.

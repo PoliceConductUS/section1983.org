@@ -30,9 +30,9 @@ If you are anywhere near day 28 and unsure, file the notice of appeal too. A not
 
 ## What the motion is for
 
-Rule 59(e) has no list of grounds in its text. Courts recognize three: a manifest error of law or fact, newly discovered evidence, and an intervening change in controlling law. In the Fifth Circuit, a motion filed within 28 days of judgment that asks the court to change its ruling is treated as a Rule 59(e) motion whatever it is called.
+Rule 59(e) has no list of grounds in its text. Courts recognize three: a manifest error of law or fact, newly discovered evidence, and an intervening change in controlling law. In the Fifth Circuit, some motions are treated as Rule 59(e) motions whatever they are called. That covers any motion filed within 28 days of judgment that asks the court to change its ruling.
 
-It is not a second chance to argue the motion to dismiss. Repeating your response brief with "the court erred" in front of each paragraph will be denied, and courts say so in almost every order denying one.
+Rule 59(e) is not a second chance to argue the motion to dismiss. Repeating your response brief with "the court erred" in front of each paragraph will be denied. Courts say so in almost every order denying one.
 
 ## The most common real error
 
@@ -45,7 +45,7 @@ Here is the pattern that recurs in Section 1983 cases filed without a lawyer.
 
 The court ruled that a pleading it never saw would fail. That is a reviewable error when you asked to amend and described what the amendment would add.
 
-The Fifth Circuit reviews the denial of leave to amend after judgment under Rule 59(e), but it applies the Rule 15(a) considerations, the same _Foman_ factors, in deciding whether the denial was an abuse of discretion. A court that declares futility without testing the actual proposed pleading has usually not applied those factors to anything.
+The Fifth Circuit reviews the denial of leave to amend after judgment under Rule 59(e). But it applies the Rule 15(a) considerations, the same _Foman_ factors, in deciding whether the denial was an abuse of discretion. A court that declares futility without testing the actual proposed pleading has usually not applied those factors to anything.
 
 ## Build one path, not three arguments
 
@@ -97,7 +97,15 @@ One row per claim, defendant, or theory when the defect or the cure differs. Gro
 
 You do not need to prove that every claim in Exhibit A survives. You need to show that the blanket futility ruling was wrong, which one solid example does.
 
-Pick the one or two claims with the clearest defect identified by the court and the clearest cure in Exhibit A. For each, state the dismissal premise, the decisive new paragraphs with cites, the inference Rule 12 requires the court to draw, the relevant immunity or Monell point, and the result. Stop there. Add another example only if it answers a different kind of defect.
+Pick the one or two claims with the clearest defect identified by the court and the clearest cure in Exhibit A. For each, state:
+
+- the dismissal premise
+- the decisive new paragraphs with cites
+- the inference Rule 12 requires the court to draw
+- the relevant immunity or Monell point
+- the result
+
+Stop there. Add another example only if it answers a different kind of defect.
 
 ## The anti-replay test
 
@@ -123,13 +131,13 @@ An appellate court can affirm on any ground the record supports. Assume the defe
 
 ## Ask for the claim-specific ruling
 
-If the court dismissed several claims with one sentence and never said which element failed for which claim, say so accurately and ask for a ruling that identifies the deficient element or immunity prong for each claim it denies. Do not invent a defect the court did not name. A vague dismissal is hard to appeal. A specific one can be reviewed.
+The court may have dismissed several claims with one sentence and never said which element failed for which claim. If so, say so accurately. Ask for a ruling that identifies the deficient element or immunity prong for each claim it denies. Do not invent a defect the court did not name. A vague dismissal is hard to appeal. A specific one can be reviewed.
 
 ## Keep the record clean without saying why
 
 Write the motion as a genuine request for district-court relief. Do not tell the judge you are filing to set up an appeal. Make the record reviewable by stating the issues, citing the sources, and requesting specific rulings.
 
-Reproduce in an appendix every record page you quote or rely on for preservation: the request for leave in your response, the R&R's futility paragraph, the judgment. If your district's local rules require appendix citations, cite the appendix page for every record assertion. A docket cite alone is not enough under those rules.
+Reproduce in an appendix every record page you quote or rely on for preservation. These include the request for leave in your response, the R&R's futility paragraph, and the judgment. If your district's local rules require appendix citations, cite the appendix page for every record assertion. A docket cite alone is not enough under those rules.
 
 ## The packet
 
@@ -138,7 +146,10 @@ Depending on the court and the local rules, the filing usually includes:
 - the motion
 - a brief in support, if the district requires a separate brief
 - Exhibit A, the complete proposed amended complaint
-- a proposed order with branches: vacate and accept Exhibit A; alternatively, leave as to claims not found futile with a deadline for a conformed pleading; and for each denied claim, a ruling naming the deficient element or prong
+- a proposed order with branches:
+  - vacate and accept Exhibit A
+  - alternatively, leave as to claims not found futile, with a deadline for a conformed pleading
+  - for each denied claim, a ruling naming the deficient element or prong
 - an appendix of record pages
 - a certificate of conference, if required
 
@@ -161,11 +172,11 @@ If the motion is denied, your notice of appeal is due 30 days after the order de
 2. Your response to the motion to dismiss said, "Plaintiff requests leave to amend if the Court finds any deficiency," and nothing else. The court dismissed without addressing it. Is that the "manifest error" pattern?
    <details>
      <summary>Show answer</summary>
-     Only weakly. A bare request that does not say what the amendment would add is routinely treated as insufficient. Your Rule 59(e) motion can still attach the proposed pleading and argue futility was never tested, but expect the court to say you never gave it anything to test. This is why the response brief should always describe the cure.
+     Only weakly. A bare request that does not say what the amendment would add is routinely treated as insufficient. Your Rule 59(e) motion can still attach the proposed pleading and argue futility was never tested. But expect the court to say you never gave it anything to test. This is why the response brief should always describe the cure.
    </details>
 
 3. Your draft motion is 20 pages, and 14 of them restate your objections to the R&R. What test do you run?
    <details>
      <summary>Show answer</summary>
-     The anti-replay test. Each repeated paragraph must establish the error, explain the amendment sequence, show how Exhibit A changes the pleading, demonstrate nonfutility through a strongest example, or preserve a requested ruling. Cut everything else. The court has already read the rest once.
+     The anti-replay test. Each repeated paragraph must do one of five jobs. It must establish the error, explain the amendment sequence, or show how Exhibit A changes the pleading. Or it must demonstrate nonfutility through a strongest example, or preserve a requested ruling. Cut everything else. The court has already read the rest once.
    </details>

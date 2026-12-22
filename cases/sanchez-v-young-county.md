@@ -29,7 +29,7 @@ Diana Simpson died of a drug overdose while a pretrial detainee at the Young Cou
 
 ## The Facts
 
-Simpson's husband knew she was suicidal—she had previously told him that if she tried again, she would withdraw cash, go to a motel, and overdose on pills. When he noticed a cash withdrawal and couldn't reach her, he filed missing-person reports. Police found Simpson asleep in her vehicle on the side of a road. Her speech was slurred, she could barely keep her eyes open, and she needed assistance walking. Officers found empty blister packs for twenty-four pills in her car, including antihistamines, muscle relaxers, and antipsychotics. When asked how much she had taken, she said "all of it." She told a medic she was trying to kill herself, though she denied it to officers.
+Simpson's husband knew she was suicidal. She had previously told him what she would do if she tried again: withdraw cash, go to a motel, and overdose on pills. When he noticed a cash withdrawal and couldn't reach her, he filed missing-person reports. Police found Simpson asleep in her vehicle on the side of a road. Her speech was slurred, she could barely keep her eyes open, and she needed assistance walking. Officers found empty blister packs for twenty-four pills in her car, including antihistamines, muscle relaxers, and antipsychotics. When asked how much she had taken, she said "all of it." She told a medic she was trying to kill herself, though she denied it to officers.
 
 Officers arrested Simpson for public intoxication and took her to Young County Jail. During the book-in process, jailers completed only the detainee-question portion of the suicide-screening form, leaving the jailer-observation portion blank. They left the rest of the book-in process for later. Several jailers said the computer-based medical intake form could also wait. They did not review the state-mandated Continuity of Care Query results, which would have confirmed that Simpson had received state-provided mental health services. Because they thought Simpson was merely drunk, jailers put her in a holding cell at 6:30 p.m. to "sleep it off." Her husband called twice to warn the jail that she was suicidal and ask for help.
 
@@ -52,10 +52,10 @@ The court affirmed dismissal of the failure-to-train claim. The Fifth Circuit tr
 
 **Incomplete intake screenings can prove a custom.** When a jail has mandatory screening procedures but routinely fails to complete them, that pattern can establish the [custom](/terms-and-concepts/custom) element required for [municipal liability](/terms-and-concepts/municipal-liability).
 
-**A "sleep it off" practice can support a claim.** The court pointed out that someone who has taken a lethal dose of drugs will never sober up, so a jail that waits for sobriety before screening will never screen that person.
+**A "sleep it off" practice can support a claim.** The court pointed out that someone who has taken a lethal dose of drugs will never sober up. So a jail that waits for sobriety before screening will never screen that person.
 
 **State inspection reports are evidence.** Texas Commission on Jail Standards reports from before and after the death helped show a pattern involving other detainees. Look for the same reports on your jail.
 
 ## Key Takeaway
 
-When a jail has a persistent custom of failing to complete mandatory intake screening forms—and a detainee dies as a result of the information those forms would have revealed—a jury can be asked to hold the county liable under § 1983 for unconstitutional conditions of confinement. This case demonstrates that systemic failures in booking and intake procedures, not just individual officer negligence, can give rise to municipal liability under the Fourteenth Amendment.
+Suppose a jail has a persistent custom of failing to complete mandatory intake screening forms. A detainee dies as a result of the information those forms would have revealed. Then a jury can be asked to hold the county liable under § 1983 for unconstitutional conditions of confinement. This case shows that municipal liability under the Fourteenth Amendment can come from systemic failures in booking and intake procedures, beyond individual officer negligence.

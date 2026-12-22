@@ -29,7 +29,7 @@ The question was whether the use of an un-Mirandized statement could itself supp
 
 The Supreme Court said no.
 
-The Court held that a Miranda violation does not itself create a Section 1983 damages claim. In other words, failing to give Miranda warnings, even when the statement is later used in the criminal case, does not automatically create a damages remedy under Section 1983.
+The Court held that a Miranda violation does not itself create a Section 1983 damages claim. In other words, failing to give Miranda warnings does not automatically create a damages remedy under Section 1983. That is true even when the statement is later used in the criminal case.
 
 ## What It Means in Practice
 

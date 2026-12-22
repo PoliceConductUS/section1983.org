@@ -16,9 +16,9 @@ tags:
 
 ## What It Is
 
-A failure-to-supervise claim alleges that a supervisor or municipality failed to adequately monitor and control subordinate officers, and that this failure led directly to a constitutional violation. It is closely related to [failure to train](/terms-and-concepts/failure-to-train) and [supervisory liability](/terms-and-concepts/supervisory-liability), but focuses specifically on the **ongoing oversight** of officers' conduct.
+A failure-to-supervise claim alleges two things. First, a supervisor or municipality failed to adequately monitor and control subordinate officers. Second, this failure led directly to a constitutional violation. It is closely related to [failure to train](/terms-and-concepts/failure-to-train) and [supervisory liability](/terms-and-concepts/supervisory-liability), but focuses specifically on the **ongoing oversight** of officers' conduct.
 
-The idea: if a police department knows (or should know) that an officer is a ticking time bomb — racking up complaints, using excessive force, violating rights — and does nothing, the department's inaction can itself be a constitutional violation.
+Suppose a police department knows (or should know) that an officer is a ticking time bomb — racking up complaints, using excessive force, violating rights. If the department does nothing, its inaction can itself be a constitutional violation.
 
 ## The Legal Standard
 
@@ -56,5 +56,5 @@ Failure to supervise can support two types of claims:
 ## Key Cases
 
 - [City of Canton v. Harris, 489 U.S. 378 (1989)](/cases/city-of-canton-v-harris) — Established the deliberate indifference standard for failure-to-train/supervise claims
-- [Connick v. Thompson, 563 U.S. 51 (2011)](/cases/connick-v-thompson) — Pattern of violations generally required; single incident usually insufficient
-- [Ashcroft v. Iqbal, 556 U.S. 662 (2009)](/cases/ashcroft-v-iqbal) — Supervisors need personal involvement; no vicarious liability in § 1983
+- [Connick v. Thompson, 563 U.S. 51 (2011)](/cases/connick-v-thompson) — Pattern of violations generally required. Single incident usually insufficient
+- [Ashcroft v. Iqbal, 556 U.S. 662 (2009)](/cases/ashcroft-v-iqbal) — Supervisors need personal involvement. No vicarious liability in § 1983

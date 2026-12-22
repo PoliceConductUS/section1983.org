@@ -42,7 +42,7 @@ David Allen preached on the streets of Houston and sounded a shofar, a trumpet m
 
 ## The Facts
 
-**Officer Montelongo (October 31, 2011).** Allen was preaching at a bus stop with David Stokes and two others. Montelongo answered a disturbance call and used a template to check their signs and objects against Houston Ordinance § 28-33, which limits what people may carry at a demonstration. He told Stokes the signs did not comply and told Allen he could not have his shofar, which was about 37 inches long and six inches wide. Allen kept it.
+**Officer Montelongo (October 31, 2011).** Allen was preaching at a bus stop with David Stokes and two others. Montelongo answered a disturbance call. He used a template to check their signs and objects against Houston Ordinance § 28-33. That ordinance limits what people may carry at a demonstration. He told Stokes the signs did not comply. He told Allen he could not have his shofar, which was about 37 inches long and six inches wide. Allen kept it.
 
 A supervising officer detained Stokes. Montelongo said Allen then stepped into oncoming traffic. Allen said he never entered the street and was handcuffed as he tried to record Stokes's treatment on his cell phone. Montelongo cited Allen under the ordinance and took the shofar.
 

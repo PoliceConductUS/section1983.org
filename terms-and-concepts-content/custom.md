@@ -15,7 +15,7 @@ tags:
 
 ## What It Is
 
-In [Monell v. Department of Social Services, 436 U.S. 658 (1978)](/cases/monell-v-dep-t-of-soc-servs), the Supreme Court held that municipalities can be liable under [§ 1983](/terms-and-concepts/section-1983) when an unconstitutional **"policy or custom"** causes a constitutional violation. While a "policy" is a formal, officially adopted rule, a **"custom"** is something different — it's an informal practice so widespread and persistent that it carries the force of law, even though no one officially wrote it down.
+In [Monell v. Department of Social Services, 436 U.S. 658 (1978)](/cases/monell-v-dep-t-of-soc-servs), the Supreme Court held that municipalities can be liable under [§ 1983](/terms-and-concepts/section-1983). Liability applies when an unconstitutional **"policy or custom"** causes a constitutional violation. A "policy" is a formal, officially adopted rule. A **"custom"** is something different. It's an informal practice so widespread and persistent that it carries the force of law, even though no one officially wrote it down.
 
 This is important because cities rarely adopt written policies that say "violate people's rights." The real-world harm usually comes from unofficial but deeply ingrained practices.
 
@@ -25,7 +25,7 @@ To prove a [municipal liability](/terms-and-concepts/municipal-liability) claim 
 
 1. **A pattern of similar conduct** — Not just your incident, but a history of the same type of misconduct by the municipality's employees
 2. **The pattern was widespread** — Isolated incidents aren't enough. You need to show it happened frequently
-3. **Officials knew or should have known** — The practice was so common that policymakers must have been aware of it, and their failure to stop it amounted to [deliberate indifference](/terms-and-concepts/deliberate-indifference)
+3. **Officials knew or should have known** — The practice was so common that policymakers must have been aware of it. Their failure to stop it amounted to [deliberate indifference](/terms-and-concepts/deliberate-indifference)
 4. **The custom caused your injury** — Your specific constitutional violation was a direct result of this entrenched practice
 
 ## How to Prove a Custom

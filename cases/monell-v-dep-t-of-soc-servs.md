@@ -47,7 +47,9 @@ citedBy:
   - "james-v-harris-county"
   - "jett-v-dallas-independent-school-district"
   - "keenan-v-tejeda"
+  - "kennedy-v-city-of-cincinnati"
   - "kentucky-v-graham"
+  - "kuha-v-city-of-minnetonka"
   - "leatherman-v-tarrant-cnty"
   - "littell-v-hous-indep-sch-dist"
   - "livingston-v-desoto-indep-sch-dist"
@@ -85,7 +87,7 @@ citedBy:
 
 ## What Happened
 
-A group of female employees of the New York City Department of Social Services and the Board of Education were forced to take unpaid maternity leave well before it was medically necessary. The city had an official policy requiring pregnant employees to leave work before the end of their pregnancy — regardless of whether they could still do their jobs.
+A group of women worked for the New York City Department of Social Services and the Board of Education. They were forced to take unpaid maternity leave well before it was medically necessary. The city had an official policy requiring pregnant employees to leave work before the end of their pregnancy. The policy applied regardless of whether they could still do their jobs.
 
 The women sued under [§ 1983](/terms-and-concepts/section-1983), naming the Department, the Board of Education, the city of New York, and their respective leaders as defendants. Each individual was sued only in their official capacity. The women sought backpay for the periods of unconstitutional forced leave.
 
@@ -93,17 +95,17 @@ The problem was [_Monroe v. Pape_](/cases/monroe-v-pape) (1961), which had held 
 
 ## What the Court Decided
 
-In a landmark 7-2 decision written by Justice Brennan, the Supreme Court overruled the part of _Monroe v. Pape_ that made local governments immune, and held that local governments are "persons" subject to suit under § 1983. The Court undertook an exhaustive re-examination of the legislative history of the Civil Rights Act of 1871, also called the Ku Klux Klan Act, and concluded that _Monroe_ had misread the historical record. Congress in 1871 did intend municipalities to be covered by the statute.
+In a landmark 7-2 decision written by Justice Brennan, the Supreme Court overruled the part of _Monroe v. Pape_ that made local governments immune, and held that local governments are "persons" subject to suit under § 1983. The Court re-examined the legislative history of the Civil Rights Act of 1871, also called the Ku Klux Klan Act, in exhaustive detail. It concluded that _Monroe_ had misread the historical record. Congress in 1871 did intend municipalities to be covered by the statute.
 
-But the Court drew a critical line: a municipality can be sued only when the unconstitutional action "implements or executes a policy statement, ordinance, regulation, or decision officially adopted and promulgated by that body's officers." 436 U.S. at 690. The policy can be made by the government's "lawmakers or by those whose edicts or acts may fairly be said to represent official policy." 436 U.S. at 694. Cities can also be liable for constitutional deprivations caused by governmental "custom" even if that custom hasn't been formally adopted through official channels.
+But the Court drew a critical line. A municipality can be sued only when the unconstitutional action "implements or executes a policy statement, ordinance, regulation, or decision officially adopted and promulgated by that body's officers." 436 U.S. at 690. The policy can be made by the government's "lawmakers or by those whose edicts or acts may fairly be said to represent official policy." 436 U.S. at 694. Cities can also be liable for constitutional deprivations caused by governmental "custom" even if that custom hasn't been formally adopted through official channels.
 
 However — and this is the part that matters most in practice — "a municipality cannot be held liable under § 1983 on a _respondeat superior_ theory." 436 U.S. at 691. You cannot sue a city simply because it employs a police officer who violated your rights. You must show that the city's own policy or custom caused the violation.
 
 ## What It Means in Practice
 
-_Monell_ opened the courthouse door to suits against cities, counties, school boards, and other local government entities — but it installed a demanding gatekeeper. The "no _respondeat superior_" rule means that the most common scenario — a single officer violating your rights — isn't enough by itself to establish municipal liability. You need to connect the officer's conduct to something bigger: a policy, a custom, a failure to train, or a deliberate choice by a final policymaker.
+_Monell_ opened the courthouse door to suits against cities, counties, school boards, and other local government entities — but it installed a demanding gatekeeper. The "no _respondeat superior_" rule means that the most common scenario — a single officer violating your rights — isn't enough by itself to establish municipal liability. You need to connect the officer's conduct to something bigger. That can be a policy, a custom, a failure to train, or a deliberate choice by a final policymaker.
 
-This matters enormously because [qualified immunity](/terms-and-concepts/qualified-immunity) often shields individual officers from damages. If you can't get past QI against the officer and you can't establish _Monell_ liability against the city, you have no one left to pay damages — even if your rights were clearly violated.
+This matters enormously because [qualified immunity](/terms-and-concepts/qualified-immunity) often shields individual officers from damages. Suppose you can't get past QI against the officer, and you can't establish _Monell_ liability against the city. Then you have no one left to pay damages, even if your rights were clearly violated.
 
 _Monell_ held that cities have no absolute immunity under § 1983 and left open whether they had any lesser immunity. Two years later, [_Owen v. City of Independence_](/cases/owen-v-city-of-independence) held that cities cannot claim [qualified immunity](/terms-and-concepts/qualified-immunity). Cities are on the hook if their policies or customs cause constitutional violations, regardless of whether the illegality was "clearly established."
 
@@ -124,6 +126,6 @@ _Monell_'s "no _respondeat superior_" rule is the city's most powerful defense:
 - **"Isolated incident" argument.** The city will argue that one officer's misconduct is just an isolated incident, not evidence of a policy or custom. Without a pattern, you're stuck.
 - **"Not a final policymaker."** The city will argue that the person who made the decision wasn't a "final policymaker" with authority to set municipal policy. A patrol officer's choices, or even a sergeant's, typically don't represent "city policy."
 - **Moving force requirement.** Even if you identify a policy, you must show it was the "moving force" behind your specific constitutional injury. A vague connection isn't enough — you need a direct causal link.
-- **Separate from the officer's conduct.** The city will try to sever its liability from the individual officer's actions, arguing that the officer was acting on their own rather than carrying out city policy.
+- **Separate from the officer's conduct.** The city will try to sever its liability from the individual officer's actions. It will argue that the officer was acting on their own rather than carrying out city policy.
 
 **How to counter**: Build your _Monell_ case from the start. File public records requests for use-of-force data, training materials, internal affairs files, and prior complaints. Look for DOJ investigations or consent decrees involving the department. Depose the chief and policymakers about their knowledge of the pattern. The stronger your evidence of a systemic problem, the harder it is for the city to claim it was just one bad apple.

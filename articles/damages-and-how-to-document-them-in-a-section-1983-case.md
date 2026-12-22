@@ -1,6 +1,6 @@
 ---
 title: "Damages and How to Document Them in a § 1983 Case"
-description: "Learn what damages you can claim in a Section 1983 case, what records actually prove them, and how to tell whether the case is worth the fight."
+description: "Learn what damages you can claim in a Section 1983 case and what records actually prove them. Then learn how to tell whether the case is worth the fight."
 pubDate: 2026-03-15
 author: "Institute for Police Conduct, Inc."
 tags: ["damages", "getting-started", "filing", "evidence"]
@@ -9,7 +9,11 @@ draft: false
 
 One of the first practical questions in your case is what the violation cost you and what you can prove.
 
-That question matters early. It affects whether a lawyer will take the case, whether the city feels pressure to settle, and whether the fight is worth the time and stress.
+That question matters early. It affects three things:
+
+- whether a lawyer will take the case
+- whether the city feels pressure to settle
+- whether the fight is worth the time and stress
 
 After reading this article, you should be able to:
 
@@ -113,13 +117,13 @@ Look for:
 
 What makes this stronger is speed and continuity.
 
-If you were hurt on Saturday and saw a doctor on Sunday, that is easier to tie to the incident than waiting four months and then trying to explain the gap.
+Say you were hurt on Saturday and saw a doctor on Sunday. That is easier to tie to the incident than waiting four months and then trying to explain the gap.
 
 If treatment started later, explain the gap honestly. Maybe you could not afford care, were in jail, were afraid, or thought the pain would go away. Expect the defense to attack that gap.
 
 ## Lost wages and work harm
 
-If the incident caused you to miss work, lose hours, lose a job, or lose business income, document it like a money problem, not a feeling.
+Did the incident cause you to miss work, lose hours, lose a job, or lose business income? Then document it like a money problem, not a feeling.
 
 Strong proof looks like:
 
@@ -156,7 +160,7 @@ A stronger statement is:
 
 - `Since the arrest, I wake up three or four nights a week, avoid driving near that intersection, and started counseling on March 2, 2026.`
 
-If you were in custody, remember the [PLRA](/terms-and-concepts/plra) can limit some emotional-distress recovery for prisoner claims without physical injury. If that may apply to you, check it early.
+If you were in custody, remember the [PLRA](/terms-and-concepts/plra) can limit some emotional-distress recovery for prisoner claims without a physical injury or a sexual act. If that may apply to you, check it early.
 
 ## Property damage
 
@@ -213,7 +217,7 @@ That matters. It means the right was violated.
 
 But it does not solve the economics problem. [_Farrar v. Hobby_](/cases/farrar-v-hobby) is one reason low-damages cases are hard to litigate. A technical win with tiny damages may still leave you with very little practical leverage.
 
-That is not just about pride or symbolism. Fee shifting is what makes many civil-rights cases economically possible. If the case ends in tiny damages and weak fee recovery, the victim may still be left with a win that made little financial sense to pursue.
+The problem is money, not only pride or symbolism. Fee shifting is what makes many civil-rights cases economically possible. The case may end in tiny damages and weak fee recovery. Then the victim may still be left with a win that made little financial sense to pursue.
 
 So yes, include nominal damages when they fit. Just do not confuse them with a strong damages case.
 
@@ -232,7 +236,7 @@ Use columns like:
 Example:
 
 - urgent care visit | 2026-02-11 | $340 | bill and records | nothing missing
-- missed work | 2026-02-12 to 2026-02-18 | $1,120 | pay stubs and employer email | confirm exact missed shifts
+- missed work | 2026-02-12 to 2026-02-18 | $1,120 | pay stubs and employer email | check exact missed shifts
 - broken glasses | 2026-02-10 | $280 | receipt and photos | replacement receipt
 - therapy | started 2026-02-24 | ongoing | intake note and invoice | future records
 
@@ -300,20 +304,20 @@ The constitutional violation may get you into court. Your damages proof is what 
 
 ## Check Your Understanding
 
-1. This article teaches that the first damages number that matters is not the one you feel is fair. It is the one you can prove. In your own case, which two damages categories are strongest right now, and what records prove them?
+1. This article teaches that the first damages number that matters is the one you can prove, not the one you feel is fair. In your own case, which two damages categories are strongest right now? What records prove them?
    <details>
      <summary>Show answer</summary>
-     A strong answer names two specific categories and the records behind them, such as urgent-care bills and pay stubs, or booking records and therapy notes.
+     A strong answer names two specific categories and the records behind them. Examples: urgent-care bills and pay stubs, or booking records and therapy notes.
    </details>
 
 2. Which part of your damages file is weakest right now: medical proof, lost wages, emotional distress, property loss, or jail-time documentation? What is the first document you need to fix that?
    <details>
      <summary>Show answer</summary>
-     A strong answer identifies one weak category and one next document, such as employer confirmation of missed work, a therapy intake note, booking records, or replacement receipts.
+     A strong answer identifies one weak category and one next document. Examples: employer confirmation of missed work, a therapy intake note, booking records, or replacement receipts.
    </details>
 
-3. If the defense tried to minimize your case tomorrow, what would be their easiest damages argument: no treatment, no records, preexisting problems, exaggeration, or low-dollar harm? What fact or document can you use to answer it?
+3. Say the defense tried to minimize your case tomorrow. What would be their easiest damages argument: no treatment, no records, preexisting problems, exaggeration, or low-dollar harm? What fact or document can you use to answer it?
    <details>
      <summary>Show answer</summary>
-     A strong answer names the defense's easiest attack and one concrete answer, such as a treatment record, timeline, wage document, or witness who saw the change.
+     A strong answer names the defense's easiest attack and one concrete answer. Examples: a treatment record, timeline, wage document, or witness who saw the change.
    </details>

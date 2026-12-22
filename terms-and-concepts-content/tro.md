@@ -21,7 +21,7 @@ A TRO is the fastest form of [injunctive relief](/terms-and-concepts/injunctive-
 
 ## How Long Does It Last?
 
-Under Federal Rule of Civil Procedure 65(b), a TRO lasts **no more than 14 days**, though the court can extend it for another 14 days for good cause. After that, it must either convert into a preliminary injunction (after a hearing with both sides) or expire.
+Under Federal Rule of Civil Procedure 65(b), a TRO lasts **no more than 14 days**. The court can extend it for another 14 days for good cause. After that, it must either convert into a preliminary injunction (after a hearing with both sides) or expire.
 
 ## What You Must Show
 

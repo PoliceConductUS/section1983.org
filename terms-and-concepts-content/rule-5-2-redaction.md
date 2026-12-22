@@ -38,7 +38,7 @@ Certain records are exempt from the rule, including the record of a state-court 
 
 ## How to Comply
 
-1. Before filing anything, search the document and every exhibit for numbers that look like Social Security numbers, birth dates, and account numbers, and for the names of minors.
+1. Before filing anything, search the document and every exhibit. Look for numbers that look like Social Security numbers, birth dates, and account numbers. Also look for the names of minors.
 2. Black out or replace each one. Leave the last four digits of account and Social Security numbers and the birth year.
 3. If you must file a full identifier, use a sealed filing or a motion, and say so in the filing.
 4. Keep the unredacted originals in your own files. The court may ask for them.

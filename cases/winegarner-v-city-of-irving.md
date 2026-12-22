@@ -44,7 +44,7 @@ citedBy: []
 
 ## What This Case Is About
 
-_Winegarner v. City of Irving_ is a pro se [§ 1983](/terms-and-concepts/section-1983) civil rights action filed against the City of Irving, the Irving Police Department, and four individual officers (Preston Hammel, Travis Reyes, Justin Ivey, and John Phillips). The plaintiff alleged excessive force, wrongful arrest, and malicious prosecution arising from his August 23, 2022 arrest. The Magistrate Judge recommended dismissal of all claims on August 20, 2025, and the district judge accepted the recommendation on September 8, 2025.
+_Winegarner v. City of Irving_ is a pro se [§ 1983](/terms-and-concepts/section-1983) civil rights action. It was filed against the City of Irving, the Irving Police Department, and four individual officers (Preston Hammel, Travis Reyes, Justin Ivey, and John Phillips). The plaintiff alleged excessive force, wrongful arrest, and malicious prosecution arising from his August 23, 2022 arrest. The Magistrate Judge recommended dismissal of all claims on August 20, 2025, and the district judge accepted the recommendation on September 8, 2025.
 
 ## The Facts
 
@@ -52,7 +52,11 @@ Plaintiff David Winegarner, proceeding pro se, alleged that during his August 23
 
 The officers submitted Officer Hammel's body-camera footage. The court considered it because the complaint repeatedly referred to it. The footage showed Hammel put his hand on Winegarner's wrist and order him out of the car, and Winegarner pull away.
 
-Three separate motions to dismiss were filed: (1) by the Irving Police Department, arguing it is not a separate legal entity; (2) by the City of Irving, arguing failure to plead [Monell liability](/terms-and-concepts/monell-liability); and (3) by the four officers, asserting [qualified immunity](/terms-and-concepts/qualified-immunity).
+Three separate motions to dismiss were filed:
+
+1. The Irving Police Department argued it is not a separate legal entity.
+2. The City of Irving argued failure to plead [Monell liability](/terms-and-concepts/monell-liability).
+3. The four officers asserted [qualified immunity](/terms-and-concepts/qualified-immunity).
 
 ## What the Court Decided
 
@@ -72,7 +76,7 @@ Phillips had qualified immunity because the complaint alleged no personal involv
 
 **Failure to intervene and selective enforcement dismissed.** The failure-to-intervene claim fell with the excessive force claim. The selective enforcement claim failed because Winegarner alleged no facts showing a racial motive or different treatment of similarly situated people.
 
-**Title VI claim dismissed.** The plaintiff's Title VI claim failed because he did not allege intentional discrimination based on race, color, or national origin—a required element for Title VI liability.
+**Title VI claim dismissed.** The plaintiff's Title VI claim failed because he did not allege intentional discrimination based on race, color, or national origin. That is a required element for Title VI liability.
 
 **No leave to amend.** The magistrate judge recommended against further leave to amend unless Winegarner used his objections to explain how he could plead a plausible claim. The district judge reviewed the recommendation for plain error and found none.
 
@@ -88,7 +92,7 @@ Phillips had qualified immunity because the complaint alleged no personal involv
 
 **Pro se plaintiffs face the same substantive standards.** While pro se complaints are construed liberally, they must still meet the plausibility pleading standard. Courts will not fill in factual gaps for you.
 
-**Title VI requires intentional discrimination.** If you're bringing a race discrimination claim alongside your § 1983 claims, you must allege specific facts showing intentional discrimination—not just that force was used and you are a member of a protected class.
+**Title VI requires intentional discrimination.** If you're bringing a race discrimination claim alongside your § 1983 claims, you must allege specific facts showing intentional discrimination. It is not enough to allege that force was used and you are a member of a protected class.
 
 ## Key Takeaway
 

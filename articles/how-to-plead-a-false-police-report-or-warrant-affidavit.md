@@ -38,7 +38,14 @@ For every challenged statement or omission, the complaint should state, in order
 
 **3. Correction.** State what the account looks like after the false assertion is removed and the omitted facts are added. Say what facts remain, not just that the original was wrong.
 
-**4. Materiality.** Connect the correction to the exact thing it changes: an element of the charged offense, the probable-cause determination, a use-of-force factor, the decision to hold you, the decision to prosecute, or a later harm.
+**4. Materiality.** Connect the correction to the exact thing it changes:
+
+- an element of the charged offense
+- the probable-cause determination
+- a use-of-force factor
+- the decision to hold you
+- the decision to prosecute
+- a later harm
 
 An example, all four steps in two paragraphs:
 
@@ -49,7 +56,7 @@ Paragraph 41 is steps one and two. Paragraph 42 is steps three and four. The cou
 
 ## When to say "false" and when not to
 
-Say a statement is false only when you can back it up: you were there and know it did not happen, or an identified recording or record shows otherwise.
+Say a statement is false only when you can back it up. Either you were there and know it did not happen, or an identified recording or record shows otherwise.
 
 When you cannot, be exact about what you can say:
 
@@ -63,23 +70,23 @@ Each of those is a fact. "The officer lied" is a conclusion the court will ignor
 
 **A later statement cannot become an earlier fact.** A report written after the arrest cannot supply probable cause for the arrest. Probable cause is measured by the facts the officer knew at the moment of the seizure. If the report adds facts the officer did not know then, say so. If the defense later uses the report to justify the arrest, point out that the report postdates the decision it is offered to justify.
 
-**But a later statement can cause later harm.** The false report may not have caused the arrest, but it may have caused the charging decision, the denial of release, the prosecution, a supervisor's approval of the officer's conduct, or a permanent record. Plead materiality to the decision the statement actually affected.
+**But a later statement can cause later harm.** The false report may not have caused the arrest. But it may have caused the charging decision, the denial of release, the prosecution, a supervisor's approval of the officer's conduct, or a permanent record. Plead materiality to the decision the statement actually affected.
 
 ## Warrant affidavits
 
-When the arrest or search was made under a warrant, the pattern has a fifth step. Under [_Franks v. Delaware_](/cases/franks-v-delaware), a warrant procured by a deliberately or recklessly false statement, or by an omission that makes the affidavit misleading, violates the Fourth Amendment if the corrected affidavit would not support probable cause.
+When the arrest or search was made under a warrant, the pattern has a fifth step. [_Franks v. Delaware_](/cases/franks-v-delaware) covers a warrant procured by a deliberately or recklessly false statement, or by an omission that makes the affidavit misleading. That warrant violates the Fourth Amendment if the corrected affidavit would not support probable cause.
 
 So, for each challenged statement in an affidavit, also plead:
 
 **5. Transmission and contribution.** Who supplied the false information to the affiant, who wrote the affidavit, who approved it, and how each defendant's contribution reached the magistrate. An officer who fed a false fact to the affiant can be liable even though someone else signed. See [_Malley v. Briggs_](/cases/malley-v-briggs) for the rule that an officer who applies for a warrant no reasonable officer would have sought is not shielded by the magistrate's signature.
 
-The corrected-affidavit test is the materiality step. State what the affidavit says with the false statements struck and the omitted facts added, and explain why that corrected affidavit does not establish probable cause.
+The corrected-affidavit test is the materiality step. State what the affidavit says with the false statements struck and the omitted facts added. Then explain why that corrected affidavit does not establish probable cause.
 
 ## Two claims, two clocks
 
 A false report or affidavit usually supports two different claims with two different accrual dates.
 
-**False arrest** covers the seizure without probable cause. It accrues when you are first held under legal process, usually at your first court appearance, under [_Wallace v. Kato_](/cases/wallace-v-kato). In a two-year state, that clock runs out fast.
+**False arrest** covers the seizure without probable cause. It accrues when you are released or first held under legal process, such as a first court appearance, whichever comes first. [_Wallace v. Kato_](/cases/wallace-v-kato). Count from the arrest to be safe. In a two-year state, that clock runs out fast.
 
 **Fabricated evidence** is a due-process claim that the false statement was used against you in the criminal proceeding. Under [_McDonough v. Smith_](/cases/mcdonough-v-smith), it does not accrue until the criminal case ends in your favor. A related Fourth Amendment malicious-prosecution claim also requires favorable termination, and under [_Thompson v. Clark_](/cases/thompson-v-clark), any termination without a conviction counts.
 
@@ -87,7 +94,15 @@ Plead them as separate counts. If the false-arrest count is time-barred, the fab
 
 ## What not to do
 
-- **Do not plead motive as fact.** "Officer Doe wrote the false report to cover up his use of force" is a conclusion. Plead the sequence: the force at 11:24 p.m., the report at 11:40 p.m., the omission of the force from the report, and the inclusion of resistance that the video does not show. Then state the inference you draw and label it as one.
+- **Do not plead motive as fact.** "Officer Doe wrote the false report to cover up his use of force" is a conclusion. Plead the sequence:
+
+  1. the force at 11:24 p.m.
+  2. the report at 11:40 p.m.
+  3. the omission of the force from the report
+  4. the inclusion of resistance that the video does not show
+
+  Then state the inference you draw and label it as one.
+
 - **Do not attach the report to prove it is false.** Attaching it makes the whole report part of the complaint, including the parts you dispute. Quote the specific statements you challenge instead. See [Should You Attach the Video to Your Complaint?](/articles/video-evidence-and-your-section-1983-complaint).
 - **Do not treat dismissal as proof.** The fact that the charges were dropped does not establish that the report was false or that probable cause was lacking. Plead the contradiction from the record, not from the outcome.
 - **Do not skip the correction step.** Many complaints state the false statement and the contradiction and stop. The court is left to figure out whether anything remains. Do that work yourself.
@@ -97,7 +112,7 @@ Plead them as separate counts. If the false-arrest count is time-barred, the fab
 1. The report says a witness told the officer you threatened her. You know of no such witness. How do you plead it?
    <details>
      <summary>Show answer</summary>
-     Do not call it false unless you can support that. Plead what you can: the report names no witness, no witness statement was produced with the report, the body-camera audio from the time of your arrest contains no such conversation, and you made no threat to anyone. Then state the correction and its materiality to the charged offense.
+     Call it false only if you can support that. Plead the facts you can support, such as these. The report names no witness. No witness statement was produced with the report. The body-camera audio from the time of your arrest contains no such conversation. You made no threat to anyone. Then state the correction and its materiality to the charged offense.
    </details>
 
 2. The false report was written an hour after the arrest. The defense argues the report shows probable cause. What is your answer?
@@ -109,5 +124,5 @@ Plead them as separate counts. If the false-arrest count is time-barred, the fab
 3. You were arrested on a false report 26 months ago, and the charges were dismissed 4 months ago. Which claim is timely?
    <details>
      <summary>Show answer</summary>
-     In a two-year state, the false-arrest claim accrued at your first court appearance about 26 months ago and is likely time-barred absent tolling. The fabricated-evidence due-process claim and the Fourth Amendment malicious-prosecution claim accrued at the dismissal 4 months ago and are timely. Plead those as separate counts.
+     In a two-year state, the false-arrest claim accrued about 26 months ago, at your release or first court appearance. It is likely time-barred absent tolling. The fabricated-evidence due-process claim and the Fourth Amendment malicious-prosecution claim accrued at the dismissal 4 months ago and are timely. Plead those as separate counts.
    </details>

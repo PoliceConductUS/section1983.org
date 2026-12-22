@@ -9,7 +9,11 @@ draft: false
 
 If the defense files a [motion to dismiss](/terms-and-concepts/motion-to-dismiss), your job is to show the judge exactly which facts in your complaint make each claim plausible.
 
-This is often the first real fight in a [Section 1983](/terms-and-concepts/section-1983) case. The defense will say your complaint is too vague, your [Monell](/terms-and-concepts/monell-liability) allegations are conclusory, and the officers should get [qualified immunity](/terms-and-concepts/qualified-immunity) before any evidence is exchanged.
+This is often the first real fight in a [Section 1983](/terms-and-concepts/section-1983) case. The defense will make three arguments:
+
+- your complaint is too vague
+- your [Monell](/terms-and-concepts/monell-liability) allegations are conclusory
+- the officers should get [qualified immunity](/terms-and-concepts/qualified-immunity) before any evidence is exchanged
 
 This sample is a model for structure, not a document to copy word for word. Use it with [how to write your complaint](/articles/how-to-write-a-section-1983-complaint), [sample false arrest complaint](/articles/sample-section-1983-complaint-for-a-false-arrest-case), and [how to research clearly established law](/articles/how-to-research-clearly-established-law-in-a-section-1983-case).
 
@@ -25,79 +29,131 @@ Your response has three jobs:
 
 ## Sample response structure
 
+The paragraph numbers match the [sample false arrest complaint](/articles/sample-section-1983-complaint-for-a-false-arrest-case). Change every number to match your own complaint.
+
 ```text
-UNITED STATES DISTRICT COURT
+IN THE UNITED STATES DISTRICT COURT
 FOR THE [DISTRICT]
+[DIVISION]
 
-[YOUR NAME],                                   )
-                                               )
-       Plaintiff,                              )
-                                               )
-v.                                             )      Civil Action No. __________
-                                               )
-OFFICER JANE MARTINEZ, et al.,                 )
-                                               )
-       Defendants.                             )
+[YOUR NAME],                       )
+                                   )
+       Plaintiff,                  )
+                                   )
+v.                                 )  Civil Action No. __________
+                                   )
+OFFICER JANE MARTINEZ, et al.,     )
+                                   )
+       Defendants.                 )
 
-PLAINTIFF'S RESPONSE IN OPPOSITION TO DEFENDANTS' MOTION TO DISMISS
+PLAINTIFF'S RESPONSE TO DEFENDANTS' MOTION TO DISMISS
 
-Plaintiff respectfully submits this response in opposition to Defendants' Motion to Dismiss.
+Plaintiff files this response to Defendants' Motion to Dismiss
+(Dkt. [__]). Citations to "¶" are to the Complaint (Dkt. [__]).
 
 I. INTRODUCTION
 
-Defendants seek dismissal by ignoring the actual factual allegations of the Complaint and
-recasting them as legal conclusions. The Complaint alleges that Plaintiff stood on a public
-sidewalk, recorded police activity, did not interfere with officers, and was arrested for
-"disorderly conduct" without probable cause and in retaliation for protected speech.
-Those allegations are specific, plausible, and sufficient under Rule 8.
+Plaintiff stood on a public sidewalk and recorded a traffic stop. ¶
+8. Officer Martinez told Plaintiff to stop recording. ¶ 10.
+Plaintiff said there was a right to record, and the officers
+arrested Plaintiff for disorderly conduct. ¶¶ 10–13. Plaintiff was
+held for about six hours and released without charges. ¶ 16. These
+facts state each claim in the Complaint.
 
-II. RULE 12(b)(6) STANDARD
+II. STANDARD
 
-At the motion-to-dismiss stage, the Court must accept well-pleaded factual allegations as
-true and draw reasonable inferences in Plaintiff's favor. The Court does not weigh evidence
-or resolve factual disputes.
+On a Rule 12(b)(6) motion, the Court accepts the well-pleaded facts
+as true and draws reasonable inferences for Plaintiff. A complaint
+survives when those facts make the claim plausible. Ashcroft v.
+Iqbal, 556 U.S. 662, 678 (2009); Bell Atl. Corp. v. Twombly, 550
+U.S. 544, 570 (2007).
 
-III. THE FALSE ARREST CLAIM IS PLAUSIBLY PLED
+III. THE COMPLAINT STATES A FALSE ARREST CLAIM (COUNT I)
 
-The Complaint alleges:
+An arrest without probable cause violates the Fourth Amendment. The
+Complaint pleads both parts:
 
-- Plaintiff was seized and arrested;
-- Defendants lacked probable cause;
-- Plaintiff was released without charges after a brief detention;
-- Plaintiff's conduct consisted of recording police from a public sidewalk without
-  interfering.
+- Each officer took part in the arrest. Officer Martinez seized
+  Plaintiff and announced the arrest. ¶ 11. Officer Lewis held
+  Plaintiff's wrists for the handcuffs and drove Plaintiff to jail.
+  ¶ 13.
 
-Taken as true, those facts give the court a solid reason to let the Fourth Amendment false-arrest claim go forward.
+- The officers lacked probable cause. Plaintiff stood on the
+  sidewalk, recorded, and spoke. ¶¶ 8–10, 14. Plaintiff did not
+  block, touch, or threaten anyone. ¶ 9. Those facts do not meet
+  the elements of disorderly conduct. ¶ 15.
 
-IV. THE FIRST AMENDMENT RETALIATION CLAIM IS PLAUSIBLY PLED
+[Answer each other offense the motion says the officers could have
+arrested you for, with paragraph cites.]
 
-The Complaint alleges that Plaintiff was recording police in public, that such recording is
-protected activity, and that Defendants arrested Plaintiff because of that activity.
+IV. THE COMPLAINT STATES A RETALIATION CLAIM (COUNT II)
 
-V. QUALIFIED IMMUNITY DOES NOT WARRANT DISMISSAL
+Plaintiff engaged in protected activity by recording police in
+public and saying so. ¶¶ 8, 10. The officers arrested Plaintiff
+because of it. Officer Martinez gave the recording as the reason. ¶
+12. Officer Lewis said, "You should have put the phone away." ¶ 13.
+The officers had no probable cause. ¶¶ 14–15; see Nieves v.
+Bartlett, 587 U.S. 391 (2019). The arrest would stop a person of
+ordinary firmness from recording, and Plaintiff [state the effect
+pleaded in ¶ 33].
 
-Accepting the pleaded facts as true, no reasonable officer could believe there was probable
-cause to arrest a person who merely stood on a public sidewalk and recorded police without
-interference. In addition, the right to record police in public was clearly established in
-[controlling authority].
+V. QUALIFIED IMMUNITY DOES NOT SUPPORT DISMISSAL
 
-At a minimum, dismissal on qualified-immunity grounds is inappropriate where the defense
-depends on disputed facts, including what Plaintiff was doing, what officers observed, and
-what basis officers claimed for the arrest.
+Qualified immunity has two questions: whether the facts show a
+violation, and whether the law was clearly established at the time.
+Sections III and IV answer the first for each officer.
 
-VI. THE MONELL CLAIM IS SUFFICIENTLY PLED
+On the second, the right to record police in public was clearly
+established before March 3, 2025. ¶ 34. [Fifth Circuit: Turner v.
+Driver, 848 F.3d 678 (5th Cir. 2017).] The law on the false arrest
+was clearly established too. ¶ 27. [Name the binding case you
+pleaded and compare its facts, for each officer.]
 
-Plaintiff alleges more than boilerplate. The Complaint identifies the municipal defendant,
-the type of policy or custom at issue, prior incidents revealed through public records and
-prior lawsuits, and the City's failure to train and supervise officers regarding lawful
-recording and probable cause limits.
+VI. THE COMPLAINT STATES CLAIMS AGAINST THE CITY (COUNTS III AND IV)
 
-Those allegations are sufficient at the pleading stage to permit discovery into municipal
-liability.
+Custom. The Complaint identifies the final policymaker (¶ 18),
+lists earlier incidents of the same kind with dates and sources (¶
+19), says how the policymaker knew of them (¶ 20), and says what
+the policymaker did next (¶ 21). The policymaker knew of the custom
+and accepted it. ¶ 38. The custom caused this arrest. ¶ 39.
 
-VII. CONCLUSION
+Failure to train. The Complaint says what the training covered and
+what it left out (¶ 22), and that the City kept it unchanged after
+notice of the earlier incidents (¶ 23). Keeping it unchanged after
+that notice was deliberate indifference. ¶ 42. The gap caused this
+arrest. ¶ 43.
 
-For these reasons, the Motion to Dismiss should be denied.
+VII. IN THE ALTERNATIVE, PLAINTIFF REQUESTS LEAVE TO AMEND
+
+If the Court finds any claim insufficient, Plaintiff asks for leave
+to amend under Rule 15(a)(2). The Court "should freely give leave
+when justice so requires." An amended complaint would add these
+facts: [list each new fact, the claim it supports, and its source].
+[If your court requires it: The proposed amended complaint is
+attached as Exhibit A.]
+
+VIII. CONCLUSION
+
+Plaintiff asks the Court to deny the Motion to Dismiss or, in the
+alternative, to grant leave to amend.
+
+Dated: [date]                   Respectfully submitted,
+
+                                ______________________________
+                                [Your Name]
+                                Plaintiff, pro se
+                                [Street address]
+                                [City, State ZIP]
+                                [Telephone]
+                                [Email]
+
+CERTIFICATE OF SERVICE
+
+On [date], I served this response on all counsel of record by
+[method].
+
+                                ______________________________
+                                [Your Name]
 ```
 
 ## Why this structure works
@@ -105,6 +161,16 @@ For these reasons, the Motion to Dismiss should be denied.
 ### Lead with the actual facts
 
 The defense brief will try to abstract your case into labels like "conclusory" and "threadbare." Your opening paragraph should force the judge back into the actual timeline: public sidewalk, recording, no interference, arrest, release without charges.
+
+### Cite the paragraph for every fact
+
+A paragraph number lets the judge check you in seconds. If a fact has no number, it is missing from your complaint. Put it in the request for leave to amend.
+
+### Ask for leave to amend, and say what you would add
+
+**Check your 21-day window first.** You can usually amend once without permission within 21 days after the motion to dismiss is served. Fed. R. Civ. P. 15(a)(1)(B). If you can fix the problem, file the amended complaint in that window. Read [How and When to Amend](/articles/how-to-amend-a-section-1983-complaint).
+
+After that window, ask in your response. A bare request is easy to deny. List the new facts and the claim each one supports. Check whether your court wants a separate motion with the proposed complaint attached. See the [sample motion for leave to amend](/articles/sample-motion-for-leave-to-amend).
 
 ### Use the pleading standard correctly
 

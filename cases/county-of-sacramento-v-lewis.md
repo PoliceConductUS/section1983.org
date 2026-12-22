@@ -22,7 +22,7 @@ citedBy: []
 
 ## What This Case Is About
 
-County of Sacramento v. Lewis is a landmark Supreme Court decision that establishes the standard for substantive due process claims arising from high-speed police pursuits. The Court held that in the context of a high-speed chase, only conduct that "shocks the conscience" — meaning conduct undertaken with a purpose to cause harm unrelated to legitimate law enforcement — violates the Fourteenth Amendment. Mere deliberate indifference or reckless disregard for life is not enough.
+County of Sacramento v. Lewis is a landmark Supreme Court decision that establishes the standard for substantive due process claims arising from high-speed police pursuits. The Court held that in a high-speed chase, only conduct that "shocks the conscience" violates the Fourteenth Amendment. Here, that means conduct undertaken with a purpose to cause harm unrelated to legitimate law enforcement. Mere deliberate indifference or reckless disregard for life is not enough.
 
 ## The Facts
 
@@ -43,9 +43,9 @@ The Supreme Court reversed the Ninth Circuit and held that Smith did not violate
 **Context matters for the conscience-shocking standard.** The Court distinguished between different contexts:
 
 - In **custodial settings** (like prisons), where officials have time to deliberate, "deliberate indifference" to known risks can shock the conscience.
-- In **high-speed pursuit situations**, where officers must make split-second decisions under extreme pressure, only a "purpose to cause harm unrelated to the legitimate object of arrest" rises to the conscience-shocking level.
+- In **high-speed pursuit situations**, officers must make split-second decisions under extreme pressure. There, only a "purpose to cause harm unrelated to the legitimate object of arrest" rises to the conscience-shocking level.
 
-Because there was no evidence that Smith intended to harm Lewis — he was trying to apprehend a fleeing motorcyclist — his conduct did not violate substantive due process, even if it was reckless. The Court decided the case on that ground and did not rest on qualified immunity.
+There was no evidence that Smith intended to harm Lewis. Smith was trying to apprehend a fleeing motorcyclist. So his conduct did not violate substantive due process, even if it was reckless. The Court decided the case on that ground and did not rest on qualified immunity.
 
 ## Why This Case Matters for Your § 1983 Case
 
@@ -53,7 +53,7 @@ County of Sacramento v. Lewis is essential for understanding when police conduct
 
 - **High-speed chases require "intent to harm."** If your claim arises from a police chase, you must show the officer had a purpose to cause harm unrelated to legitimate law enforcement. Recklessness alone is not enough.
 
-- **The Fourth Amendment requires an intentional seizure.** If an officer did not intentionally apply force to stop you, the Fourth Amendment does not apply, and you must rely on the more demanding substantive due process standard.
+- **The Fourth Amendment requires an intentional seizure.** If an officer did not intentionally apply force to stop you, the Fourth Amendment does not apply. You must then rely on the more demanding substantive due process standard.
 
 - **Context determines the standard.** The level of culpability required to "shock the conscience" varies by context. In situations requiring split-second decisions, the bar is very high. In custodial settings where officials have time to reflect, the bar is lower.
 
@@ -61,4 +61,4 @@ County of Sacramento v. Lewis is essential for understanding when police conduct
 
 ## Key Takeaway
 
-County of Sacramento v. Lewis sets a very high bar for § 1983 claims arising from high-speed police pursuits. Unless you can show that the officer had a purpose to cause harm unrelated to catching the fleeing suspect — not just recklessness or even deliberate indifference — the claim will fail. This "shocks the conscience" standard reflects the Court's recognition that officers in pursuit situations face extreme time pressure and cannot be held liable for split-second judgments that turn out badly.
+County of Sacramento v. Lewis sets a very high bar for § 1983 claims arising from high-speed police pursuits. You must show that the officer had a purpose to cause harm unrelated to catching the fleeing suspect. Recklessness or even deliberate indifference is not enough. Without that showing, the claim will fail. This "shocks the conscience" standard reflects what the Court recognized about pursuits. Officers in pursuit situations face extreme time pressure. Even reckless split-second judgments do not violate due process. An officer who chases with a purpose to cause harm unrelated to the arrest can still be held liable.

@@ -33,13 +33,13 @@ citedBy:
 
 ## What This Case Is About
 
-Inessa Batyukova was stopped in the left lane of a highway late at night when off-duty Deputy Brandon Doege pulled up behind her and activated his red and blue lights. When Batyukova exited her vehicle and refused to comply with Doege's commands—instead giving him the middle finger, shouting profanities, and reaching behind her back toward her waistband—Doege shot her. Batyukova sued under [§ 1983](/terms-and-concepts/section-1983), alleging [excessive force](/terms-and-concepts/excessive-force), First Amendment retaliation, and failure to render medical aid. The Fifth Circuit affirmed [qualified immunity](/terms-and-concepts/qualified-immunity) and summary judgment for Doege.
+Inessa Batyukova was stopped in the left lane of a highway late at night. Off-duty Deputy Brandon Doege pulled up behind her and activated his red and blue lights. Batyukova exited her vehicle and refused to comply with Doege's commands. Instead, she gave him the middle finger, shouted profanities, and reached behind her back toward her waistband. Doege shot her. Batyukova sued under [§ 1983](/terms-and-concepts/section-1983), alleging [excessive force](/terms-and-concepts/excessive-force), First Amendment retaliation, and failure to render medical aid. The Fifth Circuit affirmed [qualified immunity](/terms-and-concepts/qualified-immunity) and summary judgment for Doege.
 
 ## The Facts
 
-Shortly before midnight on June 28, 2018, Deputy Brandon Doege of the Bexar County Sheriff's Office was driving home from a shift in his personal vehicle, which was equipped with red and blue police-style lights. He was in uniform. After crossing from Bexar County into Medina County on U.S. Highway 90, Doege encountered Batyukova's vehicle stopped in the left-hand lane with its hazard lights on.
+Shortly before midnight on June 28, 2018, Deputy Brandon Doege of the Bexar County Sheriff's Office was driving home from a shift. He was in his personal vehicle, which was equipped with red and blue police-style lights. He was in uniform. After crossing from Bexar County into Medina County on U.S. Highway 90, Doege encountered Batyukova's vehicle stopped in the left-hand lane with its hazard lights on.
 
-Doege activated his lights, parked behind her, and called 911 to inform the Medina County dispatcher that he was an off-duty deputy who had encountered a stopped vehicle in the road. He had not yet approached the vehicle.
+Doege activated his lights, parked behind her, and called 911. He told the Medina County dispatcher that he was an off-duty deputy who had encountered a stopped vehicle in the road. He had not yet approached the vehicle.
 
 Batyukova began to exit her car. Doege yelled commands from his vehicle: "Let me see your hands," "Get out of the vehicle," and "Put your hands on the hood." Instead of complying, Batyukova gave Doege the middle finger, shouted "f\*\*\* you," and said she hated America. Doege asked the dispatcher to send a police unit.
 
@@ -60,11 +60,15 @@ The Fifth Circuit affirmed the district court's grant of qualified immunity and 
 - repeatedly ignored commands to show her hands, put them on the hood, or get down, and then
 - reached behind her back toward her waistband, which the officer took as a reach for a weapon.
 
-She had none. The cases she cited involved people who were compliant, subdued, surrendering, passively resisting, or shot without warning. The court found two cases closer to hers, and in both it had upheld deadly force against a person who reached for what could have been a weapon.
+She had none. The cases she cited involved people who were compliant, subdued, surrendering, passively resisting, or shot without warning. The court found two cases closer to hers. In both, it had upheld deadly force against a person who reached for what could have been a weapon.
 
 **On First Amendment retaliation**, the court held that Batyukova had no evidence that her protected speech caused the shooting. Doege did not fire when she cursed at him or walked toward him. He fired when she reached behind her back.
 
-**On failure to provide medical aid**, the court held that the Fourteenth Amendment required reasonable medical care once Doege shot her, and that he knew she faced a serious medical risk. The claim failed because he called for help immediately, another deputy attended to her, and she had no evidence that the delay of up to 15 minutes caused substantial harm.
+**On failure to provide medical aid**, the court held that the Fourteenth Amendment required reasonable medical care once Doege shot her. It also held that he knew she faced a serious medical risk. The claim failed because:
+
+- he called for help immediately
+- another deputy attended to her
+- she had no evidence that the delay of up to 15 minutes caused substantial harm
 
 ## Why This Case Matters for Your § 1983 Case
 

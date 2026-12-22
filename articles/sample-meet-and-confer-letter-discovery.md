@@ -1,6 +1,6 @@
 ---
 title: "Sample Meet-and-Confer Letter for Discovery Disputes"
-description: "A sample letter to defense counsel identifying deficient discovery responses request by request, the rule that requires the cure, and a response date, with a separate conference record for the certificate of conference."
+description: "A sample letter to defense counsel identifying deficient discovery responses request by request. It names the rule that requires the cure and a response date and includes a separate conference record for the certificate of conference."
 pubDate: 2026-09-05
 author: "Institute for Police Conduct, Inc."
 tags: ["sample", "discovery", "meet-and-confer", "motion-to-compel", "drafting"]
@@ -158,11 +158,11 @@ Silence is a fact you record. It is not consent, agreement, or waiver, and the r
 
 ## How to adapt it
 
-**If the local rules require a phone conference.** Send the letter first so the call has an agenda, then hold the call, then send a short follow-up email confirming what was agreed and what remains open.
+**If the local rules require a phone conference.** Send the letter first so the call has an agenda. Then hold the call. Then send a short follow-up email confirming what was agreed and what remains open.
 
 **If counsel proposes a narrower production.** Decide item by item whether to accept. If you accept a narrowed version, say so in writing so the record shows what you agreed to and what you did not.
 
-**If counsel does not respond at all.** Record the attempts and dates. After a reasonable interval, usually the proposed cure date plus a few days, file the motion to compel with the letter and the conference record attached.
+**If counsel does not respond at all.** Record the attempts and dates. Wait a reasonable interval, usually the proposed cure date plus a few days. Then file the motion to compel with the letter and the conference record attached.
 
 ## What not to put in the letter
 

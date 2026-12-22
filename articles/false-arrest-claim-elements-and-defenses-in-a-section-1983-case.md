@@ -11,7 +11,11 @@ False arrest is one of the most common [Section 1983](/terms-and-concepts/sectio
 
 The key question is whether the officer had [probable cause](/terms-and-concepts/probable-cause) for any arrestable offense based on the facts known at the time. The defense can point to a different offense later, even if the officer gave another reason at the scene.
 
-If you are preparing or testing a false arrest case, read this with [Terms and Concepts: False Arrest](/terms-and-concepts/false-arrest), the [sample false arrest complaint](/articles/sample-section-1983-complaint-for-a-false-arrest-case), and [how to stress-test your case before filing](/articles/how-to-stress-test-your-case-before-filing).
+If you are preparing or testing a false arrest case, read this with three other pages:
+
+- [Terms and Concepts: False Arrest](/terms-and-concepts/false-arrest)
+- the [sample false arrest complaint](/articles/sample-section-1983-complaint-for-a-false-arrest-case)
+- [how to stress-test your case before filing](/articles/how-to-stress-test-your-case-before-filing)
 
 ## What you usually need to prove
 
@@ -33,7 +37,10 @@ That standard is lower than most people expect.
 
 Under [_Devenpeck v. Alford_](/cases/devenpeck-v-alford), the defense can switch to some other offense if the facts supported it. And under [_Atwater v. City of Lago Vista_](/cases/atwater-v-city-of-lago-vista), even a fine-only misdemeanor supports a full custodial arrest.
 
-That is why a good complaint should do two things: say why the stated charge was unsupported and plead facts showing there was no fallback offense that the facts actually raised.
+That is why a good complaint should do two things:
+
+1. Say why the stated charge was unsupported.
+2. Plead facts showing there was no fallback offense that the facts actually raised.
 
 Address an alternative offense when the defense, a court ruling, or the obvious facts put it in play. Do not inventory every offense you can imagine. A complaint that negates twelve hypothetical charges reads like a brief and invites the court to find one you missed.
 
@@ -41,7 +48,7 @@ Address an alternative offense when the defense, a court ruling, or the obvious 
 
 Probable cause is measured at the moment you were seized, using only the facts the officer knew then. So the complaint has to say when that moment was.
 
-A seizure by show of authority is complete when you submit to it: you stop when told to stop, you put your hands up on command. A seizure by physical force is complete when the officer touches you. Whichever came first is the seizure point. Later handcuffing, later touching, and later "resistance" happen inside an existing seizure. They do not move its start.
+A seizure by show of authority is complete when you submit to it. For example, you stop when told to stop, or you put your hands up on command. A seizure by physical force is complete when the officer touches you. Whichever came first is the seizure point. Later handcuffing, later touching, and later "resistance" happen inside an existing seizure. They do not move its start.
 
 Plead the earliest supported moment by exact time or the narrowest interval the record supports. Then plead what each officer knew at that moment. Anything the officer learned afterward, including what you did after being grabbed and what the report says, cannot justify the decision already made.
 
@@ -91,7 +98,7 @@ If the offense was [public intoxication](/terms-and-concepts/probable-cause), fo
 
 ### Heck doctrine
 
-If you were convicted of the offense for which you were arrested, or of a related offense whose validity would be undermined by your civil claim, the [Heck doctrine](/terms-and-concepts/heck-doctrine) may bar the case unless the conviction has been invalidated.
+Were you convicted of the offense for which you were arrested? Or of a related offense whose validity would be undermined by your civil claim? Then the [Heck doctrine](/terms-and-concepts/heck-doctrine) may bar the case unless the conviction has been invalidated.
 
 That is why you should ask two separate questions:
 
@@ -155,7 +162,7 @@ Most bad pleadings fail in predictable ways:
 Two more habits that are not on the list but sink cases anyway:
 
 - ignoring the possibility of [Heck](/terms-and-concepts/heck-doctrine)
-- assuming the clock started when the charges were dropped. A false-arrest claim accrues at your first court appearance under [_Wallace v. Kato_](/cases/wallace-v-kato), not at dismissal.
+- assuming the clock started when the charges were dropped. A false-arrest claim accrues at your release or your first court appearance, whichever comes first, under [_Wallace v. Kato_](/cases/wallace-v-kato). Count from the arrest to be safe.
 
 ## What dismissal of the charges does not prove
 
@@ -163,7 +170,14 @@ A dismissal, a nolle prosequi, or a suppression ruling in the criminal case does
 
 ## When the report is false
 
-If the arrest report or the probable-cause affidavit contains statements the video or your own knowledge contradicts, plead each one in four steps: the statement, the contradiction and its source, the corrected account, and why the correction matters to the offense element or the probable-cause decision. Read [How to Plead a False Police Report or Warrant Affidavit](/articles/how-to-plead-a-false-police-report-or-warrant-affidavit).
+Look for statements in the arrest report or the probable-cause affidavit that the video or your own knowledge contradicts. Plead each one in four steps:
+
+1. the statement
+2. the contradiction and its source
+3. the corrected account
+4. why the correction matters to the offense element or the probable-cause decision
+
+Read [How to Plead a False Police Report or Warrant Affidavit](/articles/how-to-plead-a-false-police-report-or-warrant-affidavit).
 
 If you are writing one now, compare your draft against the [sample false arrest complaint](/articles/sample-section-1983-complaint-for-a-false-arrest-case).
 
@@ -189,7 +203,7 @@ False arrest cases are often won or lost before filing, when you decide whether 
      A strong answer would say that the defense may point to probable cause for a different offense. That is one reason you need to test your facts against obvious fallback charges before you file.
    </details>
 
-2. If you were convicted or took a plea tied to the same arrest, what is the first extra issue you need to analyze before assuming you can bring a false-arrest claim?
+2. Say you were convicted or took a plea tied to the same arrest. What is the first extra issue you need to analyze before you assume you can bring a false-arrest claim?
    <details>
      <summary>Show answer</summary>
      The Heck problem. You need to ask whether winning the false-arrest claim would require the court to say the conviction or plea-based result was invalid.
@@ -198,5 +212,5 @@ False arrest cases are often won or lost before filing, when you decide whether 
 3. What is the strongest concrete fact in your own record against probable cause: video, witness statements, the charge being dropped, inconsistent reports, or something else?
    <details>
      <summary>Show answer</summary>
-     The right answer depends on your case, but a strong answer picks one record that directly undercuts probable cause and explains why it matters more than a general sense that the arrest felt unfair.
+     The right answer depends on your case. A strong answer picks one record that directly undercuts probable cause. It explains why that record matters more than a general sense that the arrest felt unfair.
    </details>

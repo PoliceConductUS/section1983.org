@@ -7,13 +7,13 @@ tags: ["heck", "getting-started", "criminal-case", "damages"]
 draft: false
 ---
 
-If you have a conviction, a sentence, a plea deal, or some kind of criminal-case resolution tied to the same events, one of the first questions you need to ask is whether [Heck](/terms-and-concepts/heck-doctrine) blocks your civil case.
+You may have a conviction, a sentence, a plea deal, or some kind of criminal-case resolution tied to the same events. If so, one of the first questions you need to ask is whether [Heck](/terms-and-concepts/heck-doctrine) blocks your civil case.
 
 This article is about a specific problem:
 
 - `Will your Section 1983 damages claim require the court to say your conviction or sentence was invalid?`
 
-If the answer is yes, your damages claim usually cannot go forward unless the conviction or sentence has already been reversed, vacated, expunged, or otherwise set aside.
+If the answer is yes, your damages claim usually cannot go forward. The exception is a conviction or sentence that has already been reversed, vacated, expunged, or otherwise set aside.
 
 After reading this article, you should be able to:
 
@@ -21,7 +21,7 @@ After reading this article, you should be able to:
 - spot the criminal-case outcomes that create the most Heck risk
 - gather the facts you need before you spend time drafting the wrong complaint
 
-Read this after [Section 1983 Is Getting Harder to Win](/articles/section-1983-is-getting-harder-to-win) and before [Why No Lawyer Will Take Your § 1983 Case](/articles/why-no-lawyer-will-take-your-section-1983-case). If Heck blocks your claim, that changes everything that comes after.
+Read this after [Section 1983 Is Getting Harder to Win](/articles/section-1983-is-getting-harder-to-win) and before [Why No Lawyer Will Take Your § 1983 Case](/articles/why-no-lawyer-will-take-your-section-1983-case). If Heck blocks your claim, that changes everything that comes after. To see how a plea and a dismissal can both protect a bad arrest, read [How Minor Arrests Escape Section 1983](/articles/how-minor-arrests-escape-section-1983).
 
 ## What the judge is going to ask
 
@@ -97,7 +97,7 @@ The same arrest can produce:
 
 A guilty plea can create the same Heck problem too.
 
-If you pleaded guilty or no contest, the judge is still going to ask whether winning your civil claim would mean that plea-based conviction was invalid.
+Did you plead guilty or no contest? The judge is still going to ask whether winning your civil claim would mean that plea-based conviction was invalid.
 
 For your claim, look for:
 
@@ -111,7 +111,7 @@ If your civil claim depends on saying the conduct behind the plea could not lawf
 
 Deferred prosecution, diversion, and similar programs need separate analysis.
 
-If the case was dismissed after you completed the program and there is no conviction left standing, Heck may not apply the same way.
+If the case was dismissed after you completed the program and there is no conviction left standing, the answer depends on your circuit. In [_Morris v. Mekdessie_](/cases/morris-v-mekdessie), the Fifth Circuit applied Heck to block a false arrest claim after the charges were dismissed through pretrial diversion.
 
 For your case, get the actual paperwork and find out:
 
@@ -128,7 +128,9 @@ This matters because people often use the same everyday words for very different
 
 Deferred adjudication can create a mess that the defense will try to use against you.
 
-Sometimes it works enough like a conviction, or enough like an unresolved criminal judgment, that the defense will still raise Heck aggressively and ask the judge to dismiss first and sort out the details later.
+Sometimes it works enough like a conviction, or enough like an unresolved criminal judgment, that the defense will still raise Heck aggressively. The defense will ask the judge to dismiss first and resolve the details later.
+
+In Texas, Louisiana, and Mississippi, the Fifth Circuit has already ruled on this. [_DeLeon v. City of Corpus Christi_](/cases/deleon-v-city-of-corpus-christi) treats a Texas deferred adjudication order as a conviction under Heck. It left open what happens after you complete the deferral. Your filing deadline keeps running in the meantime.
 
 That means you need the exact paperwork before you decide whether Heck applies or let the defense define the criminal result for you.
 
@@ -175,7 +177,7 @@ That is one reason lawyers care about Heck so much. A case can look strong on th
 
 Heck is one of the most important early filters in Section 1983 cases.
 
-If winning your damages claim would require the court to say your conviction or sentence was invalid, that claim usually cannot go forward unless the conviction or sentence has already been reversed, vacated, expunged, or otherwise set aside.
+Ask whether winning your damages claim would require the court to say your conviction or sentence was invalid. If it would, that claim usually cannot go forward. The exception is a conviction or sentence that has already been reversed, vacated, expunged, or otherwise set aside.
 
 Also ask:
 
@@ -183,13 +185,17 @@ Also ask:
 
 ## Check Your Understanding
 
-1. If you pleaded guilty to resisting arrest, and your civil claim says the officers had no lawful basis to arrest you at all, what document should you read first to test the Heck problem: the police report, the plea paperwork, or the medical records?
+1. You pleaded guilty to resisting arrest. Your civil claim says the officers had no lawful basis to arrest you at all. To test the Heck problem, which document should you read first: the police report, the plea paperwork, or the medical records?
    <details>
      <summary>Show answer</summary>
      The plea paperwork. The first issue is whether your civil claim would contradict the factual basis of the plea and create a Heck problem.
    </details>
 
-2. If you completed a diversion program and the charge was later dismissed, what is the first thing you should verify before assuming Heck does or does not apply: whether there was ever a conviction entered, whether the officer wrote a report, or whether the prosecutor was rude to you?
+2. You completed a diversion program, and the charge was later dismissed. Before you assume Heck does or does not apply, what should you check first?
+   - whether there was ever a conviction entered
+   - whether the officer wrote a report
+   - whether the prosecutor was rude to you
+
    <details>
      <summary>Show answer</summary>
      Whether there was ever a conviction entered. Diversion-style programs can look similar from the outside, but Heck analysis turns heavily on the actual criminal disposition.

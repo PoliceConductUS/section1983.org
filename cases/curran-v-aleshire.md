@@ -33,7 +33,7 @@ citedBy:
 
 ## What This Case Is About
 
-Curran v. Aleshire involves a school resource officer who allegedly slammed a 15-year-old student into walls during an encounter over a cell phone violation. The Fifth Circuit dismissed the officer's interlocutory appeal, finding that the factual disputes identified by the district court were material to the qualified immunity analysis and could not be resolved on appeal.
+Curran v. Aleshire involves a school resource officer who allegedly slammed a 15-year-old student into walls during an encounter over a cell phone violation. The Fifth Circuit dismissed the officer's interlocutory appeal. It found that the factual disputes identified by the district court were material to the qualified immunity analysis. Those disputes could not be resolved on appeal.
 
 ## The Facts
 
@@ -43,9 +43,9 @@ Teacher Leonard Abram saw Curran on her phone and told her to hand it over or go
 
 The accounts diverge sharply from here:
 
-**Curran's account:** Aleshire began grabbing at her student ID card hanging on a lanyard around her neck. He yanked her head and neck, causing her to reflexively jerk back. Aleshire then "threw" her against a wall — allegedly headfirst — and handcuffed her. Later, during a walk to the disciplinarian's office while she was cooperating, Aleshire "slammed" her into another wall hard enough to dislodge a cell phone hidden in her shirt.
+**Curran's account:** Aleshire began grabbing at her student ID card hanging on a lanyard around her neck. He yanked her head and neck, causing her to reflexively jerk back. Aleshire then "threw" her against a wall — allegedly headfirst — and handcuffed her. Later, they walked to the disciplinarian's office, and she was cooperating. During the walk, Aleshire "slammed" her into another wall hard enough to dislodge a cell phone hidden in her shirt.
 
-**Aleshire's account:** Curran fought him when he reached for her ID, smacking his hand and striking him across the head hard enough to knock off his glasses. He spun her against the wall to gain control. During the walk, she attempted to free herself and he placed her against the wall.
+**Aleshire's account:** Curran fought him when he reached for her ID. She smacked his hand and struck him across the head hard enough to knock off his glasses. He spun her against the wall to gain control. During the walk, she attempted to free herself and he placed her against the wall.
 
 Curran suffered bruising on the back of her head and on her arms and wrists. She was arrested for battery of an officer, tried in juvenile court, and found guilty.
 
@@ -71,7 +71,7 @@ Curran v. Aleshire addresses several important issues:
 
 - **Video must clearly disprove your testimony.** Under _Scott v. Harris_, a plaintiff's account is rejected when it is "blatantly contradicted" and "utterly discredited" by video. Inconclusive video does not override testimony.
 
-- **Interlocutory appeals cannot relitigate facts.** Officers seeking qualified immunity on appeal cannot use the appeal to challenge whether a factual dispute is genuine — only whether it is material to the legal analysis. Video that clearly disproves your account is the exception.
+- **Interlocutory appeals cannot relitigate facts.** Officers seeking qualified immunity on appeal can challenge only whether a factual dispute is material to the legal analysis. They cannot use the appeal to challenge whether the dispute is genuine. Video that clearly disproves your account is the exception.
 
 ## Key Takeaway
 

@@ -42,7 +42,7 @@ On June 8, 2010, the city council held a public meeting about the business and K
 
 ## What the Court Decided
 
-The case reached the Fifth Circuit on a motion to dismiss, so the court took Jabary's factual allegations as true. It held that Jabary adequately stated a procedural due process claim against Mayor Terrell and Chief Building Official McCullough. The court found that Jabary plausibly alleged he had a protected property interest in his Certificate of Occupancy — and that the city deprived him of that interest without adequate pre-deprivation process. The court also denied Terrell and McCullough [qualified immunity](/terms-and-concepts/qualified-immunity) at this stage because the right to notice and a hearing before losing a license was clearly established.
+The case reached the Fifth Circuit on a motion to dismiss, so the court took Jabary's factual allegations as true. It held that Jabary adequately stated a procedural due process claim against Mayor Terrell and Chief Building Official McCullough. The court found that Jabary plausibly alleged he had a protected property interest in his Certificate of Occupancy. It also found that he plausibly alleged the city deprived him of that interest without adequate pre-deprivation process. The court also denied Terrell and McCullough [qualified immunity](/terms-and-concepts/qualified-immunity) at this stage. The right to notice and a hearing before losing a license was clearly established.
 
 The court affirmed dismissal of the procedural due process claim against the city attorney, planning director, city manager, and two police officials. Jabary had not alleged facts showing that each one was personally involved in the revocation.
 
@@ -65,4 +65,4 @@ _Jabary_ shows how [plausibility pleading](/terms-and-concepts/plausibility-plea
 
 ## Key Takeaway
 
-When the government revokes a license or permit without a hearing, a procedural [due process](/terms-and-concepts/fourteenth-amendment) claim under [§ 1983](/terms-and-concepts/section-1983) can survive a motion to dismiss against the officials personally involved. [Conspiracy](/terms-and-concepts/section-1983-conspiracy) claims require specific factual allegations of an agreement, not just conclusory assertions.
+Suppose the government revokes a license or permit without a hearing. A procedural [due process](/terms-and-concepts/fourteenth-amendment) claim under [§ 1983](/terms-and-concepts/section-1983) can survive a motion to dismiss against the officials personally involved. [Conspiracy](/terms-and-concepts/section-1983-conspiracy) claims require specific factual allegations of an agreement, not just conclusory assertions.

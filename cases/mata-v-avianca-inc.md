@@ -24,7 +24,7 @@ Avianca told the court that it could not find the cases. The court then ordered 
 
 The district court imposed sanctions under [Rule 11](/terms-and-concepts/rule-11) and, alternatively, its inherent power.
 
-The court found that both attorneys acted in bad faith. One signed the filing without reading any case it cited. The other searched for one of the cases, could not find it, and kept that from the court. The court pointed to their conduct after the cases were questioned: they "continued to stand by the fake opinions after judicial orders called their existence into question."
+The court found that both attorneys acted in bad faith. One signed the filing without reading any case it cited. The other searched for one of the cases, could not find it, and kept that from the court. The court pointed to their conduct after the cases were questioned. They "continued to stand by the fake opinions after judicial orders called their existence into question."
 
 The two attorneys and their law firm were ordered to pay a $5,000 penalty. They also had to send the ruling to their client and to each judge falsely named as the author of a fake opinion.
 
@@ -32,11 +32,11 @@ The two attorneys and their law firm were ordered to pay a $5,000 penalty. They 
 
 _Mata v. Avianca_ is the warning case for anyone using AI in legal work.
 
-The lesson is simple: AI can help you think, organize, and draft, but you must still verify every case, quote, and citation before you rely on it.
+The lesson is simple. AI can help you think, organize, and draft. But you must still verify every case, quote, and citation before you rely on it.
 
 ## How You Can Use It
 
-Use _Mata_ to explain why [CourtListener](https://www.courtlistener.com) or another primary source check is not optional when AI gives you legal citations.
+Use _Mata_ to explain why you must verify legal citations from AI against [CourtListener](https://www.courtlistener.com) or another primary source.
 
 ## How It Can Be Used Against You
 

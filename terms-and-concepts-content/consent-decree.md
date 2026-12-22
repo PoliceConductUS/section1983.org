@@ -11,7 +11,7 @@ related:
 
 ## What It Is
 
-A consent decree is a negotiated agreement between parties in a lawsuit that is approved and enforced by a federal court. In the § 1983 context, consent decrees have been used to reform entire police departments — requiring changes to use-of-force policies, training, oversight, complaint processes, and data collection.
+A consent decree is a negotiated agreement between parties in a lawsuit that is approved and enforced by a federal court. In the § 1983 context, consent decrees have been used to reform entire police departments. Those reforms required changes to use-of-force policies, training, oversight, complaint processes, and data collection.
 
 ## How They Work
 
@@ -31,7 +31,7 @@ A consent decree is a negotiated agreement between parties in a lawsuit that is 
 
 ## Can You Get One?
 
-Private § 1983 plaintiffs can negotiate consent decree-like settlements, but full-scale consent decrees are typically the result of DOJ pattern-or-practice investigations under 34 U.S.C. § 12601 (formerly 42 U.S.C. § 14141).
+Private § 1983 plaintiffs can negotiate consent decree-like settlements. But full-scale consent decrees are typically the result of DOJ pattern-or-practice investigations under 34 U.S.C. § 12601 (formerly 42 U.S.C. § 14141).
 
 If your case reveals systemic problems, consider:
 

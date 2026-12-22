@@ -34,7 +34,7 @@ citedBy:
 
 ## What Happened
 
-Respondents were arrested following the warrantless raid of a house in Kentucky by local and state police officers who were seeking a murder suspect. Claiming a deprivation of federal rights from the officers' use of excessive force and other constitutional violations during the raid, respondents sued under § 1983 seeking money damages. Among the named defendants were the Commissioner of the Kentucky State Police, "individually and as Commissioner," and the Commonwealth of Kentucky — which was sued only for attorney's fees if respondents eventually prevailed. The District Court dismissed the Commonwealth as a party based on the Eleventh Amendment. On the second day of trial the case settled for $60,000. Respondents then sought costs and attorney's fees from the Commonwealth under 42 U.S.C. § 1988. The District Court ordered Kentucky to pay $58,521 in fees, and the Sixth Circuit affirmed.
+In the Supreme Court, the respondents are the parties who answer the appeal. Here, the respondents were the people who sued. They were arrested following the warrantless raid of a house in Kentucky by local and state police officers who were seeking a murder suspect. Respondents sued under § 1983 for money damages. They claimed the officers deprived them of federal rights through excessive force and other constitutional violations during the raid. Among the named defendants were the Commissioner of the Kentucky State Police, "individually and as Commissioner," and the Commonwealth of Kentucky. The Commonwealth was sued only for attorney's fees if respondents eventually prevailed. The District Court dismissed the Commonwealth as a party based on the Eleventh Amendment. On the second day of trial the case settled for $60,000. Respondents then sought costs and attorney's fees from the Commonwealth under 42 U.S.C. § 1988. The District Court ordered Kentucky to pay $58,521 in fees, and the Sixth Circuit affirmed.
 
 ## What the Court Decided
 
@@ -50,11 +50,12 @@ Because this was necessarily a personal-capacity action (the Eleventh Amendment 
 
 _Kentucky v. Graham_ is the case every § 1983 plaintiff must understand when deciding _whom_ to sue and _how_ to caption the complaint. Getting this wrong can be fatal:
 
-- Sue an officer in **personal capacity** → you can get damages from the officer personally, but you face qualified immunity, and the judgment and any fee award do not run against the government
-- Sue an officer in **official capacity** → it's really a suit against the entity, you must prove _Monell_, no QI defense, but you face Eleventh Amendment if it's a state
-- Sue the **municipality directly** → same as official capacity against local officials, but municipalities have no Eleventh Amendment immunity
+- Sue an officer in **personal capacity** → you can get damages from the officer personally, but you face qualified immunity. The judgment and any fee award do not run against the government.
+- Sue a **local officer** in official capacity → it's really a suit against the city or county. You must prove _Monell_. The entity has no QI defense.
+- Sue a **state officer** in official capacity → it's really a suit against the state. You cannot get damages. Under [_Will v. Michigan Department of State Police_](/cases/will-v-michigan-department-of-state-police), a state official sued for damages in official capacity is not a "person" under § 1983. You can still seek an injunction.
+- Sue the **municipality directly** → same as official capacity against local officials, but municipalities have no Eleventh Amendment immunity.
 
-The practical takeaway: in a city or county case, name the officer in individual capacity for personal liability. If you have facts showing a policy or custom, also name the municipality directly for _Monell_ liability. An added official-capacity claim against the local officer duplicates the claim against the municipality. If suing state officials, official-capacity suits for damages in federal court are barred by the Eleventh Amendment unless the state has waived its immunity or Congress has overridden it. Official-capacity suits for prospective relief, such as an injunction, are allowed under _Ex parte Young_.
+The practical takeaway: in a city or county case, name the officer in individual capacity for personal liability. If you have facts showing a policy or custom, also name the municipality directly for _Monell_ liability. An added official-capacity claim against the local officer duplicates the claim against the municipality. If you sue state officials, the Eleventh Amendment bars official-capacity suits for damages in federal court. That bar applies unless the state has waived its immunity or Congress has overridden it. Official-capacity suits for prospective relief, such as an injunction, are allowed under _Ex parte Young_.
 
 ## How You Can Use It
 
@@ -67,6 +68,6 @@ The practical takeaway: in a city or county case, name the officer in individual
 
 - **Wrong capacity = wrong defendant**: If you sue a state official in official capacity for damages, the Eleventh Amendment bars the claim. If you sue in personal capacity only, you can't recover fees from the government.
 - **No respondeat superior**: "[A] municipality cannot be made liable under 42 U. S. C. § 1983 on a respondeat superior basis." You cannot bootstrap fee liability against the government from a personal-capacity victory against an officer.
-- **Ambiguous complaints**: If your complaint doesn't specify capacity, courts may construe it against you — particularly if you failed to serve the entity or give it notice.
+- **Ambiguous complaints**: If your complaint doesn't specify capacity, courts may construe it against you. This is especially likely if you failed to serve the entity or give it notice.
 
 **How to counter**: Draft complaints with explicit capacity designations. Name the municipality directly as a defendant for _Monell_ claims. Name officers in their individual capacities for personal liability. This belt-and-suspenders approach preserves all avenues for relief and fee recovery.

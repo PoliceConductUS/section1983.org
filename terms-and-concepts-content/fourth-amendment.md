@@ -20,7 +20,7 @@ The Fourth Amendment to the U.S. Constitution protects against "unreasonable sea
 - **Illegal search** (search without warrant or exception)
 - **False imprisonment** (continued detention without justification)
 
-Fourth Amendment claims use the **[objective reasonableness](/terms-and-concepts/state-of-mind)** standard — you don't need to prove the officer intended to violate your rights, only that their conduct was unreasonable under the circumstances. This makes Fourth Amendment claims the most accessible for pro se plaintiffs.
+Fourth Amendment claims use the **[objective reasonableness](/terms-and-concepts/state-of-mind)** standard. You need to prove only that the officer's conduct was unreasonable under the circumstances. You don't need to prove the officer intended to violate your rights. This makes Fourth Amendment claims the most accessible for pro se plaintiffs.
 
 The text:
 

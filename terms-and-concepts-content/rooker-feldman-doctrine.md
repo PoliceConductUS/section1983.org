@@ -10,7 +10,7 @@ related:
   - "collateral-estoppel"
 ---
 
-The Rooker-Feldman doctrine is a jurisdictional rule that prevents federal courts from acting as appeals courts for state court decisions. If you lost in state court and then file a § 1983 case in federal court trying to undo that state court ruling, the federal court will dismiss your case for lack of jurisdiction.
+The Rooker-Feldman doctrine is a jurisdictional rule that prevents federal courts from acting as appeals courts for state court decisions. Suppose you lost in state court and then file a § 1983 case in federal court trying to undo that state court ruling. The federal court will dismiss your case for lack of jurisdiction.
 
 This comes from two Supreme Court cases: _Rooker v. Fidelity Trust Co._, 263 U.S. 413 (1923), and _District of Columbia Court of Appeals v. Feldman_, 460 U.S. 462 (1983).
 
@@ -41,13 +41,13 @@ If you're challenging the outcome of a state prosecution, that's an appeal — n
 
 ### "Child protective services took my kids based on lies"
 
-State family court proceedings are among the most common Rooker-Feldman dismissals. If you're challenging the custody decision itself, federal court can't help. But if you're challenging the _conduct_ of the officials independent of the court ruling (e.g., social workers fabricated evidence, officers conducted an illegal search during the investigation), those claims may survive.
+State family court proceedings are among the most common Rooker-Feldman dismissals. If you're challenging the custody decision itself, federal court can't help. But suppose you're challenging the _conduct_ of the officials independent of the court ruling (e.g., social workers fabricated evidence, officers conducted an illegal search during the investigation). Those claims may survive.
 
 ## When It Doesn't Apply
 
 Rooker-Feldman is narrower than defendants often claim. It does **not** bar your case when:
 
-**You're challenging conduct, not the judgment.** If a police officer used excessive force during your arrest, that claim exists independently of whatever happened in the criminal case. You're not asking the federal court to overturn the state court — you're suing the officer for violating your rights. The state court judgment is irrelevant to the excessive force claim.
+**You're challenging conduct, not the judgment.** If a police officer used excessive force during your arrest, that claim exists independently of whatever happened in the criminal case. You're suing the officer for violating your rights. You're not asking the federal court to overturn the state court. The state court judgment is irrelevant to the excessive force claim.
 
 **The state case is still pending.** Rooker-Feldman only applies to final state court judgments. If the state case is ongoing, look at [Younger abstention](/terms-and-concepts/younger-abstention) instead.
 
@@ -59,6 +59,6 @@ Rooker-Feldman is narrower than defendants often claim. It does **not** bar your
 
 **Frame your claims around the officers' conduct, not the court outcome.** Don't write your complaint as "the state court wrongly convicted me." Write it as "Officer Smith used excessive force during the arrest" or "Detective Jones fabricated evidence in the affidavit." The constitutional violation is the officer's behavior, not the court's decision.
 
-**Separate your claims clearly.** If some claims challenge the state court judgment and others challenge independent conduct, the court may dismiss the judgment-related claims under Rooker-Feldman but keep the independent claims alive.
+**Separate your claims clearly.** Some claims may challenge the state court judgment, and others may challenge independent conduct. If so, the court may dismiss the judgment-related claims under Rooker-Feldman but keep the independent claims alive.
 
 **Appeal through the proper channels.** If the state court actually got it wrong, appeal within the state court system. That's what appellate courts are for. Save federal court for the constitutional violations committed by the government actors themselves.

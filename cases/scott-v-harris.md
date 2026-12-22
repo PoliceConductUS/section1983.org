@@ -66,17 +66,17 @@ On the Fourth Amendment question, the Court rejected the idea that [_Garner_](/c
 
 Balancing those interests, the Court found Scott's actions reasonable. Harris "intentionally placed himself and the public in danger by unlawfully engaging in the reckless, high-speed flight" that forced Scott's choice. 550 U.S. at 384. The innocent bystanders endangered by the chase were "entirely innocent." The Court rejected Harris's argument that the police should simply have called off the chase — it was not constitutionally required.
 
-Justice Stevens, the lone dissenter, argued that the video wasn't as clear-cut as the majority suggested and that a jury should have decided whether the force was reasonable.
+Justice Stevens was the lone dissenter. He argued that the video wasn't as clear-cut as the majority suggested. He said a jury should have decided whether the force was reasonable.
 
 ## What It Means in Practice
 
 _Scott v. Harris_ created two important rules that shape § 1983 litigation.
 
-**First**, it limited the normal summary judgment standard when there is video. Ordinarily, disputed facts go to the jury. But when video blatantly contradicts the plaintiff's version, the court can reject that version and grant summary judgment. This has become enormously important in the age of body cameras and dashcams. When there is video, excessive force cases often become a battle over what it shows, and courts regularly use _Scott_ to resolve factual disputes that would otherwise go to trial.
+**First**, it limited the normal summary judgment standard when there is video. Ordinarily, disputed facts go to the jury. But when video blatantly contradicts the plaintiff's version, the court can reject that version and grant summary judgment. This has become enormously important in the age of body cameras and dashcams. When there is video, excessive force cases often become a battle over what it shows. Courts regularly use _Scott_ to resolve factual disputes that would otherwise go to trial.
 
-**Second**, _Scott_ expanded the framework for evaluating police use of force during high-speed pursuits. Officers who end dangerous chases — even using methods that risk killing the suspect — can be shielded from liability if the chase posed serious risks to the public. This is a significant extension beyond _Garner_'s "fleeing suspect" framework.
+**Second**, _Scott_ expanded the framework for evaluating police use of force during high-speed pursuits. Officers who end dangerous chases can be shielded from liability if the chase posed serious risks to the public. That is true even when they use methods that risk killing the suspect. This is a significant extension beyond _Garner_'s "fleeing suspect" framework.
 
-The combination of these two holdings gives defendants a powerful one-two punch: argue that the video supports the officer's version, then argue that the officer's actions were reasonable even under the plaintiff's version.
+The combination of these two holdings gives defendants a powerful one-two punch. First, they argue that the video supports the officer's version. Then they argue that the officer's actions were reasonable even under the plaintiff's version.
 
 ## How You Can Use It
 
@@ -84,14 +84,14 @@ _Scott_ is primarily a defense case, but understanding it helps you litigate aro
 
 - **The video doesn't always tell the whole story.** Challenge the assumption that video evidence is unambiguous. Camera angles are limited, body cameras turn on late, and dashcams don't capture what happened before the recording began. Argue that the video is incomplete or susceptible to multiple interpretations.
 - **"Blatantly contradicted" is a high bar.** _Scott_ applies only when the plaintiff's version is "blatantly contradicted by the record, so that no reasonable jury could believe it." 550 U.S. at 380. If the video is ambiguous — if reasonable people could disagree about what it shows — the case should go to the jury.
-- **Distinguish your chase from _Scott_'s.** Not every pursuit is a ten-mile, 85-mph rampage through traffic. If the chase was short, at moderate speeds, or on empty roads, the risk to the public was lower and the force less justified.
+- **Distinguish your chase from _Scott_'s.** A pursuit can be far less dangerous than _Scott_'s ten-mile, 85-mph rampage through traffic. If the chase was short, at moderate speeds, or on empty roads, the risk to the public was lower and the force less justified.
 - **Template**: "Unlike the account 'blatantly contradicted by the record' in _Scott v. Harris_, 550 U.S. 372, 380 (2007), the video evidence here is ambiguous and susceptible to multiple reasonable interpretations. A reasonable jury viewing this footage could conclude that [describe plaintiff-favorable interpretation]. Summary judgment is therefore inappropriate."
 
 ## How It Can Be Used Against You
 
 _Scott_ is one of the defense's favorite cases:
 
-- **"Watch the tape."** If body camera or dashcam footage exists, the defense will use _Scott_ to argue that the video tells the whole story — and that your version of events is not credible. Courts regularly grant summary judgment on this basis.
+- **"Watch the tape."** If body camera or dashcam footage exists, the defense will use _Scott_ to argue that the video tells the whole story. It will also argue that your version of events is not credible. Courts regularly grant summary judgment on this basis.
 - **Deference to high-speed pursuit decisions.** The defense will cite _Scott_ for the broad principle that officers who end dangerous chases don't violate the Fourth Amendment. The more dangerous the chase appears, the more latitude the officer gets.
 - **Rejecting the "call off the chase" argument.** Under _Scott_, the court will not require officers to abandon a pursuit and hope the suspect stops on their own. The risk of continuing flight — to the suspect and to the public — justifies intervention.
 

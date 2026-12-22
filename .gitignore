@@ -45,3 +45,6 @@ playwright-report/
 
 # Superpowers local session state
 .superpowers/
+
+# lychee link-check cache
+.lycheecache

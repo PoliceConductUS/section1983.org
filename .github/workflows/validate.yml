@@ -22,10 +22,15 @@ jobs:
 
       - uses: actions/setup-node@v7
         with:
-          node-version: "26.13.1"
+          node-version: "26.15.1"
           cache: npm
 
       - run: npm ci
+
+      # The link check runs lychee, pinned in mise.toml.
+      - uses: jdx/mise-action@v5
+        with:
+          install_args: lychee
 
       # The Terraform format and configuration check needs the terraform
       # binary. It reads only the files, so it needs no AWS credentials.
@@ -34,9 +39,9 @@ jobs:
           terraform_version: "1.17.3"
           terraform_wrapper: false
 
-      # Formatting, lint, type check, and the unit tests. The type check loads
-      # the Astro config, which requires the Sentry values; placeholders are
-      # enough because nothing is built or sent.
+      # Formatting, lint, type check, the unit tests, and the link check, which
+      # builds the site and checks every link in it. The Astro config requires
+      # the Sentry values; placeholders are enough because nothing is sent.
       - name: Validate
         run: npm run validate
         env:

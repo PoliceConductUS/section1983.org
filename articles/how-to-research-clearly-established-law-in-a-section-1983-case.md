@@ -7,20 +7,15 @@ tags: ["qualified-immunity", "research", "clearly-established-law", "case-law"]
 draft: false
 ---
 
-If the defense raises [qualified immunity](/terms-and-concepts/qualified-immunity), one of the first questions the judge is going to ask is whether earlier cases clearly told the officer this conduct was unlawful.
+Say the defense raises [qualified immunity](/terms-and-concepts/qualified-immunity). One of the first questions the judge is going to ask is whether earlier cases clearly told the officer this conduct was unlawful.
 
-Most pro se readers are told to "find a case on point" without anyone explaining what that means, where to look, or how close the facts need to be.
+Most pro se readers are told to "find a case on point." Nobody explains what that means, where to look, or how close the facts need to be.
 
 This guide is about the research workflow. Use it with [Terms and Concepts: Qualified Immunity](/terms-and-concepts/qualified-immunity), [You Will Probably Lose. You Might Sue Anyway. Here's Why That Still Matters.](/articles/you-will-probably-lose-you-might-sue-anyway-heres-why-that-still-matters), and the [sample response to a motion to dismiss](/articles/sample-response-to-a-motion-to-dismiss-in-a-section-1983-case).
 
 ## What clearly established law really means
 
-Usually, you need precedent from:
-
-- the Supreme Court, or
-- your federal circuit
-
-with facts close enough to yours that a reasonable officer would have understood the conduct was unlawful.
+Usually, you need precedent from the Supreme Court or your federal circuit. The precedent's facts must be close enough to yours that a reasonable officer would have understood the conduct was unlawful.
 
 Not morally wrong. Not generally unconstitutional. Unlawful under facts the court will view as materially similar.
 
@@ -71,17 +66,17 @@ This helps you see whether the case is actually useful or just emotionally satis
 
 ## Verify each case before you rely on it
 
-A search result, a headnote, or an AI summary is a lead, not a citation. Before a case goes into your comparison table, confirm from the opinion itself:
+A search result, a headnote, or an AI summary is a lead, not a citation. Before a case goes into your comparison table, verify from the opinion itself:
 
 1. **Identity.** The case exists, and the name, reporter, volume, page, court, and year are right.
-2. **Status.** It has not been reversed, vacated, overruled, or limited. Check later history.
+2. **Status.** It has not been reversed, vacated, overruled, or limited. Verify later history.
 3. **Date.** It was decided before your incident. A case decided afterward cannot have given the officer fair warning.
 4. **Court.** For clearly established law in this circuit, only the Supreme Court and the Fifth Circuit's published opinions count. Unpublished decisions and district court opinions do not, though they may show how a rule has been applied.
-5. **Voice.** The sentence you rely on is the majority speaking as a holding, not dicta, not a party's argument, not the lower court's ruling being reviewed, not a dissent.
+5. **Voice.** The sentence you rely on is the majority speaking as a holding. It is not dicta, a party's argument, the lower court's ruling being reviewed, or a dissent.
 6. **Pinpoint.** The page you cite says what you claim.
 7. **Posture.** A statement about what the evidence showed at summary judgment is not a rule about what must be pleaded.
 
-Mark anything not yet verified with a flag such as `[VERIFY]` in your draft, and resolve every flag before filing. If you use AI tools to find cases, read [How to Use AI in Your Section 1983 Case](/articles/how-to-use-ai-in-your-section-1983-case) for the verification habits that keep you out of trouble.
+Mark anything not yet verified with a flag such as `[VERIFY]` in your draft. Resolve every flag before filing. Do you use AI tools to find cases? Then read [How to Use AI in Your Section 1983 Case](/articles/how-to-use-ai-in-your-section-1983-case). It covers the verification habits that keep you out of trouble.
 
 ## Where to look
 
@@ -135,7 +130,7 @@ Clearly established law research is not about finding a quote you like. It is ab
 
 ## Check Your Understanding
 
-1. What is usually stronger in a qualified-immunity fight: a broad statement that unreasonable searches violate the Fourth Amendment, or a case with facts close to yours?
+1. What is usually stronger in a qualified-immunity fight? Is it a broad statement that unreasonable searches violate the Fourth Amendment, or a case with facts close to yours?
    <details>
      <summary>Show answer</summary>
      A case with facts close to yours. The fight is usually over factual similarity, not over broad constitutional principles.
@@ -147,7 +142,7 @@ Clearly established law research is not about finding a quote you like. It is ab
      Treat it cautiously. It may still help with background or general framing, but you should build your qualified-immunity argument around a case with much closer facts.
    </details>
 
-3. What is the next case you should look for in your own research: one from your circuit with similar facts, one from any court saying the Constitution matters, or one with the strongest rhetoric?
+3. What is the next case you should look for in your own research? Is it a case from your circuit with similar facts? A case from any court saying the Constitution matters? Or the case with the strongest rhetoric?
    <details>
      <summary>Show answer</summary>
      Usually a case from your circuit with similar facts. That is the kind of precedent most likely to matter when the court asks whether the law was clearly established.

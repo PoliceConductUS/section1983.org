@@ -40,9 +40,9 @@ Guadalupe Sustaita-Thompson sued the City of Galveston, Galveston County, and De
 
 On May 1, 1995, Morris obtained a warrant to arrest Sustaita-Thompson for contributing to the delinquency of a minor. She was arrested that day. Jonathan was taken into custody and sent to the Juvenile Detention Center.
 
-While in custody, Jonathan confessed to an April 13, 1995 arson fire in Galveston. His mother alleged that the detectives checked him out of detention every day, "consistently placed words in the mouth of this 10-year old child," and got statements that resembled a "Mother Goose tale." She alleged that police charged Jonathan with capital murder and announced his confession at a press conference. She also alleged that the detectives made no reports and said the report had been stolen from their desks.
+While in custody, Jonathan confessed to an April 13, 1995 arson fire in Galveston. His mother alleged that the detectives checked him out of detention every day. She alleged they "consistently placed words in the mouth of this 10-year old child." She said they got statements that resembled a "Mother Goose tale." She alleged that police charged Jonathan with capital murder and announced his confession at a press conference. She also alleged that the detectives made no reports and said the report had been stolen from their desks.
 
-A suspect in a later arson fire admitted to setting the fire. The complaint said the charges against Jonathan were apparently dismissed. He then stayed in state facilities for more than a year under a state court order, based on reports of his severe depression and of his mother's unfitness.
+A suspect in a later arson fire admitted to setting the fire. The complaint said the charges against Jonathan were apparently dismissed. He then stayed in state facilities for more than a year under a state court order. The order was based on reports of his severe depression and of his mother's unfitness.
 
 In March 1996, Sustaita-Thompson pleaded nolo contendere (no contest) and was convicted of contributing to the delinquency of a minor.
 
@@ -58,7 +58,7 @@ In March 1996, Sustaita-Thompson pleaded nolo contendere (no contest) and was co
 
 **Excessive force.** The complaint alleged that Jonathan was handcuffed, thrown to the floor, and threatened. The plaintiff admitted the injuries were psychological only. The court dismissed the claim because the Fifth Circuit had not yet awarded damages for psychological injuries alone.
 
-**County and conspiracy claims.** The court ruled that the district attorney acted for the state, not the county, when enforcing state criminal law, and that the complaint did not show a county custom. It dismissed the conspiracy claims against the detectives and the city under the [intracorporate conspiracy doctrine](/terms-and-concepts/intracorporate-conspiracy-doctrine), which treats a police department and its employees as one entity that cannot conspire with itself.
+**County and conspiracy claims.** The court ruled that the district attorney acted for the state, not the county, when enforcing state criminal law. It also ruled that the complaint did not show a county custom. It dismissed the conspiracy claims against the detectives and the city under the [intracorporate conspiracy doctrine](/terms-and-concepts/intracorporate-conspiracy-doctrine). That doctrine treats a police department and its employees as one entity that cannot conspire with itself.
 
 **State-law claims and immunity.** The court dismissed the claims for intentional infliction of emotional distress and abuse of process. It also found that [qualified immunity](/terms-and-concepts/qualified-immunity) protected both detectives in their individual capacities.
 
@@ -66,7 +66,7 @@ In March 1996, Sustaita-Thompson pleaded nolo contendere (no contest) and was co
 
 ## Why This Case Matters for Your § 1983 Case
 
-**A no-contest plea can block your claims.** If winning your § 1983 claim would necessarily imply that your conviction is invalid, _Heck_ bars the claim until the conviction is reversed, expunged, or otherwise set aside.
+**A no-contest plea can block your claims.** Would winning your § 1983 claim necessarily imply that your conviction is invalid? Then _Heck_ bars the claim until the conviction is reversed, expunged, or otherwise set aside.
 
 **Name the right violation for a coerced confession.** This court analyzed the interrogation as false arrest, false imprisonment, malicious prosecution, and emotional distress. Each claim failed on its own requirements. Identify the specific constitutional right the interrogation violated and plead the facts that fit it.
 

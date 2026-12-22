@@ -1,6 +1,6 @@
 ---
 title: "FOIA & Records Requests"
-description: "How to use public records laws to obtain body camera footage, arrest data, department policies, and statistical evidence before you file your § 1983 complaint."
+description: "How to use public records laws to get body camera footage, arrest data, department policies, and statistical evidence before you file your § 1983 complaint."
 order: 1.5
 movant: "You (not yet a plaintiff)"
 respondent: "Government agencies (records custodians)"
@@ -22,7 +22,7 @@ You were there. You know what happened to you. But a federal judge reviewing a [
 
 Public records requests are your pre-filing discovery. They're cheaper, faster, and less adversarial than formal [discovery](/process/discovery) — and critically, they're available _before_ you file suit. Many agencies become significantly less cooperative once litigation begins.
 
-**For a deep dive on strategy — how to request without tipping your hand, how agencies fight you, and when you may need to sue for access — read [How to Get Police Records Before Filing a § 1983 Case](/articles/how-to-get-police-records-before-filing-a-section-1983-case).**
+**For a deep dive on strategy, read [How to Get Police Records Before Filing a § 1983 Case](/articles/how-to-get-police-records-before-filing-a-section-1983-case).** It covers how to request without tipping your hand, how agencies fight you, and when you may need to sue for access.
 
 ## What to request
 
@@ -32,22 +32,22 @@ This is usually your most important evidence. BWC footage is close to objective 
 
 **Request**: All body-worn camera footage from every officer present at the incident, including footage from officers who arrived as backup, even briefly.
 
-**Why every officer**: The primary officer's camera may show only their perspective. A backup officer's camera often captures the moments before and after — the approach, the takedown from a different angle, what was said when the primary officer's camera was conveniently obscured.
+**Why every officer**: The primary officer's camera may show only their perspective. A backup officer's camera often captures the moments before and after. That includes the approach, the takedown from a different angle, and what was said when the primary officer's camera was conveniently obscured.
 
 **What to do with it**:
 
 - **Transcribe every word** — audio is evidence. Note who said what and the exact timestamp.
 - **Screenshot key frames** — the moment of contact, the handcuff position, facial expressions, visible injuries.
-- **Note gaps** — cameras turned off, "buffering" periods (most BWC systems record video without audio for 30–120 seconds before activation), angles that conveniently miss the critical moment.
+- **Note gaps** — cameras turned off, "buffering" periods, and angles that conveniently miss the critical moment. Most BWC systems record video without audio for 30–120 seconds before activation.
 - **Compare to reports** — the incident report says "subject was actively resisting." Does the footage show that? Discrepancies between reports and footage are powerful evidence.
 
 ### Dispatch audio and CAD records
 
-Computer-Aided Dispatch (CAD) records show the timeline the department created in real time — what was reported, what code was used, which units were dispatched, and when they arrived.
+Computer-Aided Dispatch (CAD) records show the timeline the department created in real time. They show what was reported, what code was used, which units were dispatched, and when they arrived.
 
-**Request**: CAD logs and dispatch audio for all calls related to the incident, including the initial call, all dispatched units, and any related calls within 30 minutes before and after.
+**Request**: CAD logs and dispatch audio for all calls related to the incident. Include the initial call, all dispatched units, and any related calls within 30 minutes before and after.
 
-**Why it matters**: CAD records are created in real time by dispatchers with no motive to shade the facts. If the arrest report says officers responded to a "disturbance" but dispatch audio shows the call was for a "man taking photographs," that discrepancy is evidence of post-hoc justification.
+**Why it matters**: CAD records are created in real time by dispatchers with no motive to shade the facts. Suppose the arrest report says officers responded to a "disturbance," but dispatch audio shows the call was for a "man taking photographs." That discrepancy is evidence of post-hoc justification.
 
 ### Incident and arrest reports
 
@@ -71,7 +71,7 @@ Computer-Aided Dispatch (CAD) records show the timeline the department created i
 - Complaint procedures
 - Early warning systems for officers with repeated complaints
 
-**Why it matters**: Policy violations don't automatically establish constitutional violations — but they're relevant evidence. An officer who violates their own department's use-of-force policy is harder to defend as "objectively reasonable" under [_Graham v. Connor_](/cases/graham-v-connor). Department policies also feed [Monell](/terms-and-concepts/monell-liability) claims: a policy that authorizes unconstitutional conduct, or the absence of a policy where one is obviously needed, can establish [municipal liability](/terms-and-concepts/municipal-liability).
+**Why it matters**: Policy violations don't automatically establish constitutional violations — but they're relevant evidence. An officer who violates their own department's use-of-force policy is harder to defend as "objectively reasonable" under [_Graham v. Connor_](/cases/graham-v-connor). Department policies also feed [Monell](/terms-and-concepts/monell-liability) claims. A policy that authorizes unconstitutional conduct can establish [municipal liability](/terms-and-concepts/municipal-liability). So can the absence of a policy where one is obviously needed.
 
 ### Internal affairs and complaint history
 
@@ -79,7 +79,7 @@ Computer-Aided Dispatch (CAD) records show the timeline the department created i
 
 **Expect resistance here.** Many agencies will claim personnel records are exempt. The scope of this exemption varies dramatically by state. Some states (like New York, until the 2020 repeal of § 50-a) shielded nearly everything. Others are more open. Research your state's specific exemptions before requesting.
 
-**Even partial disclosure helps**: If you learn that Officer Smith had 12 prior excessive force complaints with zero sustained findings, that pattern is relevant to a [failure to supervise](/terms-and-concepts/failure-to-supervise) or [_Canton_](/cases/city-of-canton-v-harris) failure-to-train claim — even if the details of each complaint are withheld.
+**Even partial disclosure helps**: Suppose you learn that Officer Smith had 12 prior excessive force complaints with zero sustained findings. That pattern is relevant to a [failure to supervise](/terms-and-concepts/failure-to-supervise) or [_Canton_](/cases/city-of-canton-v-harris) failure-to-train claim, even if the details of each complaint are withheld.
 
 ### Statistical data
 
@@ -97,7 +97,7 @@ This is what separates mediocre complaints from strong ones. Statistical pattern
 
 - **Compare your officer(s) to the department average.** If Officer Smith accounts for 3% of the department but 15% of use-of-force incidents, that's a pattern.
 - **Compare across officers.** Are the officers involved in your incident statistical outliers? Or is the entire department aggressive?
-- **Look for demographic patterns.** If the charge used against you is disproportionately applied to a particular demographic, that's relevant — especially to [First Amendment retaliation](/terms-and-concepts/first-amendment-retaliation) claims where selective enforcement is at issue.
+- **Look for demographic patterns.** Is the charge used against you disproportionately applied to a particular demographic? That's relevant, especially to [First Amendment retaliation](/terms-and-concepts/first-amendment-retaliation) claims where selective enforcement is at issue.
 - **Calculate rates, not just totals.** An officer with 10 complaints who made 5,000 arrests has a different profile than an officer with 10 complaints who made 200 arrests.
 
 ### Other records to consider
@@ -106,13 +106,13 @@ This is what separates mediocre complaints from strong ones. Statistical pattern
 - **911 recordings** — what the caller actually reported vs. what officers said was reported
 - **Surveillance camera footage** — many agencies have fixed cameras that captured the area
 - **Training materials** — what officers were taught about the exact situation in your case
-- **Prior lawsuits** — check PACER and your state court records for prior § 1983 cases against the same officer(s) or department. These are public records. Install the <a href="https://free.law/recap" target="_blank" rel="noopener">RECAP browser extension ↗</a> to access PACER documents others have already saved for free via <a href="https://www.courtlistener.com/" target="_blank" rel="noopener">CourtListener ↗</a> — and to contribute the ones you pull.
+- **Prior lawsuits** — check PACER and your state court records for prior § 1983 cases against the same officer(s) or department. These are public records. Install the <a href="https://free.law/recap" target="_blank" rel="noopener">RECAP browser extension ↗</a> to access PACER documents others have already saved for free via <a href="https://www.courtlistener.com/" target="_blank" rel="noopener">CourtListener ↗</a>. The extension also contributes the ones you pull.
 
 ## How to file requests
 
 ### Federal agencies: FOIA
 
-The [Freedom of Information Act](https://www.foia.gov/) (5 U.S.C. § 552) applies to federal agencies. Most § 1983 cases involve state or local police, so you'll typically use state law instead — but if federal agents were involved (DEA, FBI, CBP, ICE), FOIA is your tool.
+The [Freedom of Information Act](https://www.foia.gov/) (5 U.S.C. § 552) applies to federal agencies. Most § 1983 cases involve state or local police, so you'll typically use state law instead. If federal agents were involved (DEA, FBI, CBP, ICE), FOIA is your tool.
 
 - **Response deadline**: 20 business days (often exceeded)
 - **Appeals**: You can appeal denials to the agency's FOIA appeals office
@@ -120,21 +120,21 @@ The [Freedom of Information Act](https://www.foia.gov/) (5 U.S.C. § 552) applie
 
 ### State and local agencies: Open records laws
 
-Every state has its own public records law. The name varies — "Freedom of Information Act," "Public Records Act," "Open Records Act," "Right to Know Law" — but the principle is the same: government records are presumptively public.
+Every state has its own public records law. The name varies: "Freedom of Information Act," "Public Records Act," "Open Records Act," "Right to Know Law." The principle is the same: government records are presumptively public.
 
 **Key variables by state**:
 
 - **Response deadlines**: Range from 3 business days (some states) to 30+ days
 - **Exemptions**: Personnel records, ongoing investigations, and attorney-client privilege are common exemptions — but the scope varies enormously
-- **Fees**: Some states allow only actual copying costs; others allow agencies to charge for search time
-- **Appeals**: Most states have an administrative appeal process; some allow direct court action
+- **Fees**: Some states allow only actual copying costs. Others allow agencies to charge for search time
+- **Appeals**: Most states have an administrative appeal process. Some allow direct court action
 - **Penalties**: Some states impose penalties on agencies that fail to comply
 
 **Find your state's law**: The [Reporters Committee for Freedom of the Press](https://www.rcfp.org/open-government-guide/) maintains a comprehensive, free, state-by-state guide to open records laws.
 
 ### Practical tips
 
-If you want a practical companion on drafting, submitting, and tracking requests, MuckRock's [FOIA 101: Tips and Tricks to Make You a Transparency Master](https://www.muckrock.com/project/foia-101-tips-and-tricks-to-make-you-a-transparency-master-234/) is worth reading alongside this guide.
+For drafting, submitting, and tracking requests, read MuckRock's [FOIA 101: Tips and Tricks to Make You a Transparency Master](https://www.muckrock.com/project/foia-101-tips-and-tricks-to-make-you-a-transparency-master-234/) alongside this guide.
 
 1. **Be specific but broad.** "All body-worn camera footage from officers present at [location] on [date] between [time] and [time]" is better than "all records related to my arrest." Specific requests get faster responses. But don't be so narrow that you miss relevant records.
 
@@ -151,7 +151,7 @@ If you want a practical companion on drafting, submitting, and tracking requests
 | 2024-03-15 | Irving PD | BWC footage       | 2024-03-25 | 2024-03-22    | Received    |
 | 2024-03-15 | Irving PD | Complaint history | 2024-03-25 | —             | No response |
 
-6. **Appeal every denial.** Agencies routinely deny requests that they're legally required to fulfill. The appeal process exists because initial denials are often wrong. Don't accept "exempt" without verifying the claimed exemption applies in your state.
+6. **Appeal every denial.** Agencies routinely deny requests that they're legally required to fulfill. The appeal process exists because initial denials are often wrong. Don't accept "exempt" without checking that the claimed exemption applies in your state.
 
 7. **Document obstruction.** If an agency ignores your requests, sends you in circles, or charges unreasonable fees, document everything. Obstruction of public records requests can be relevant to your case — it shows the agency's approach to transparency and accountability.
 

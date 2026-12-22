@@ -26,7 +26,7 @@ A later Dallas case shows how courts use that point. In _Vasquez v. Chacon_, the
 
 ## Why This Case Matters for Your § 1983 Case
 
-**Know what the crime requires.** Texas Penal Code § 49.02 covers a person who appears in a public place while intoxicated to the degree that the person may endanger themselves or someone else. Drinking alone falls short of that. The officer needs facts suggesting both intoxication and danger.
+**Know what the crime requires.** Texas Penal Code § 49.02 covers a person who appears in a public place while intoxicated. The intoxication must reach the degree that the person may endanger themselves or someone else. Drinking alone falls short of that. The officer needs facts suggesting both intoxication and danger.
 
 **Plead facts that answer each observation.** Officers often list the smell of alcohol, slurred speech, red eyes, or unsteady balance. State what you drank, how you were walking and speaking, and any medical reason for a symptom.
 

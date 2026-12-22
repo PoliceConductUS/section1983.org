@@ -17,7 +17,7 @@ tags:
 
 Irreparable harm means injury that **cannot be adequately compensated by money damages** after the fact. It is one of the key requirements for obtaining [injunctive relief](/terms-and-concepts/injunctive-relief) — including [temporary restraining orders](/terms-and-concepts/tro) and [preliminary injunctions](/terms-and-concepts/preliminary-injunction).
 
-The logic is straightforward: courts generally prefer to let cases play out and award money at the end. But when money can't undo the damage — because the harm is ongoing, because a right will be permanently lost, or because the injury can't be quantified — a court may step in with an order to stop the harmful conduct now.
+The logic is straightforward: courts generally prefer to let cases play out and award money at the end. But sometimes money can't undo the damage: the harm is ongoing, a right will be permanently lost, or the injury can't be quantified. In those cases, a court may step in with an order to stop the harmful conduct now.
 
 ## What Qualifies as Irreparable Harm
 

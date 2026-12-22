@@ -24,12 +24,13 @@ cites: []
 citedBy:
   - "escalante-v-hammel"
   - "hughes-v-garcia"
+  - "morris-v-mekdessie"
   - "westfall-v-luna"
 ---
 
 ## What This Case Is About
 
-Whitley v. Hanna is a [§ 1983](/terms-and-concepts/section-1983) lawsuit about whether investigators can be held liable for letting abuse continue while they built a criminal case. Natasha Whitley was fifteen when Brownwood, Texas police sergeant Vincent Ariaz began sexually abusing her. She sued a Texas Ranger, his lieutenant, the district attorney, and the sheriff involved in investigating him, saying they used her as "sexual bait" to strengthen their case.
+Whitley v. Hanna is a [§ 1983](/terms-and-concepts/section-1983) lawsuit about whether investigators can be held liable for letting abuse continue while they built a criminal case. Natasha Whitley was fifteen when Brownwood, Texas police sergeant Vincent Ariaz began sexually abusing her. She sued a Texas Ranger, his lieutenant, the district attorney, and the sheriff involved in investigating him. She said they used her as "sexual bait" to strengthen their case.
 
 The defendants won. The Fifth Circuit affirmed the dismissal of every claim and the denial of her request to amend the complaint.
 
@@ -51,7 +52,7 @@ On the **deliberate indifference claim**, the court ruled for all four defendant
 
 On the **bystander liability claim**, the court also ruled for all four. Under [_Hale v. Townley_](/cases/hale-v-townley), an officer who is present and fails to take reasonable steps to stop another officer's violation may be liable. Bullock, Murray, and Grubbs were not present during the abuse. Hanna was present on July 17, but the court said he was collecting evidence against Ariaz rather than acquiescing, meaning going along with the abuse.
 
-On **[qualified immunity](/terms-and-concepts/qualified-immunity)**, finding no constitutional violation by these defendants resolved the defense. In a footnote, the court added that Hanna and Bullock would win on the bystander claim anyway, because Whitley identified no clearly established law requiring an officer to intervene immediately during covert surveillance.
+On **[qualified immunity](/terms-and-concepts/qualified-immunity)**, finding no constitutional violation by these defendants resolved the defense. In a footnote, the court added that Hanna and Bullock would win on the bystander claim anyway. Whitley identified no clearly established law requiring an officer to intervene immediately during covert surveillance.
 
 On the **motion to amend**, the court found that the new version added no substantive facts that would change the result. Its policy and custom claims only attached the words "policies, practices, and/or customs" to the alleged wrongs.
 
@@ -61,7 +62,14 @@ Judge Elrod agreed only with the result. She would have held that Whitley stated
 
 **Expect the defense to call the delay an investigation.** If you claim officials knew about abuse and let it continue, they will point to every step they took. Your complaint needs facts showing what each official knew, when they knew it, and what they chose to leave undone.
 
-**Bystander claims turn on presence and acquiescence.** For each officer, look for facts showing that they were at the scene, knew what was happening, had a chance to stop it, and went along with it. [Failure to intervene](/terms-and-concepts/failure-to-intervene) claims against people who were elsewhere face dismissal under this case.
+**Bystander claims turn on presence and acquiescence.** For each officer, look for facts showing four things:
+
+- they were at the scene
+- they knew what was happening
+- they had a chance to stop it
+- they went along with it
+
+[Failure to intervene](/terms-and-concepts/failure-to-intervene) claims against people who were elsewhere face dismissal under this case.
 
 **Say exactly what the officer saw.** The majority pointed out that Whitley's complaint did not say whether Hanna could see Ariaz touching her. A missing detail like that can hurt your claim.
 
@@ -69,4 +77,4 @@ Judge Elrod agreed only with the result. She would have held that Whitley stated
 
 ## Key Takeaway
 
-Whitley v. Hanna is a defense win. The Fifth Circuit held that officials who continued surveillance to build a criminal case, and then arrested the abuser, were not deliberately indifferent and were not liable as bystanders. If your case involves officials who delayed stopping known abuse, the defense will likely cite it, so be ready to show how your facts differ.
+Whitley v. Hanna is a defense win. The officials here continued surveillance to build a criminal case and then arrested the abuser. The Fifth Circuit held that they were not deliberately indifferent and were not liable as bystanders. If your case involves officials who delayed stopping known abuse, the defense will likely cite it, so be ready to show how your facts differ.

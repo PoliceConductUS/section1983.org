@@ -33,7 +33,7 @@ Congress wrote that sentence broadly.
 
 The original 1871 text makes the point even clearer. Congress wrote the remedy broadly, included no immunity exceptions or special defenses, and said contrary state law, custom, or usage could not block liability.
 
-There is a strong argument that contrary common-law rules fit comfortably within the original text's reference to contrary law, custom, or usage, especially given how closely nineteenth-century lawyers connected common law to custom and usage.
+There is a strong argument that contrary common-law rules fit comfortably within the original text's reference to contrary law, custom, or usage. That argument is especially strong given how closely nineteenth-century lawyers connected common law to custom and usage.
 
 The statute promises liability without carving out these later protections:
 
@@ -97,11 +97,15 @@ That is why [Who You Cannot Sue Under § 1983](/articles/who-you-cannot-sue-unde
 
 Courts created the rule that officials are only liable if the right was clearly established.
 
-Then courts made it stronger by requiring more fact-specific precedent, making early dismissal easier, and letting judges skip the question whether the Constitution was violated at all.
+Then courts made it stronger in three ways:
 
-The result is that an officer can win even when a judge thinks what happened may have violated the Constitution, if the court says earlier case law did not put the issue beyond debate.
+- requiring more fact-specific precedent
+- making early dismissal easier
+- letting judges skip the question whether the Constitution was violated at all
 
-That is not a small procedural detail. It changes what liability means.
+The result: an officer can win even when a judge thinks what happened may have violated the Constitution. The officer wins if the court says earlier case law did not put the issue beyond debate.
+
+That change goes beyond procedure. It changes what liability means.
 
 ## Monell narrowed city liability too
 
@@ -131,11 +135,11 @@ That is still a major filter that the statute itself does not spell out.
 
 Some of the most important barriers are not full immunity doctrines. They are the everyday filters that kill cases before the facts are fully developed.
 
-Take [probable cause](/terms-and-concepts/probable-cause). Courts turned it into a broader defense filter by letting officers point to some other offense later, even if that was not the reason you were given at the time. [_Devenpeck v. Alford_](/cases/devenpeck-v-alford) moved the law in that direction. In retaliatory-arrest cases, [_Nieves v. Bartlett_](/cases/nieves-v-bartlett) made probable cause an even stronger defense filter.
+Take [probable cause](/terms-and-concepts/probable-cause). Courts turned it into a broader defense filter by letting officers point to some other offense later. The officer can do this even if that offense was not the reason you were given at the time. [_Devenpeck v. Alford_](/cases/devenpeck-v-alford) moved the law in that direction. In retaliatory-arrest cases, [_Nieves v. Bartlett_](/cases/nieves-v-bartlett) made probable cause an even stronger defense filter.
 
 Then there is arguable probable cause, which usually shows up through [qualified immunity](/terms-and-concepts/qualified-immunity). The statute does not say an officer escapes liability because the court thinks the probable-cause call was close enough. Courts built that protection too.
 
-And the same pattern appears at the complaint stage. Courts made [plausibility pleading](/terms-and-concepts/plausibility-pleading) a major early barrier through [_Twombly_](/cases/bell-atlantic-corp-v-twombly) and [_Iqbal_](/cases/ashcroft-v-iqbal), especially in civil-rights cases where much of the key evidence is still in the government's hands.
+And the same pattern appears at the complaint stage. Courts made [plausibility pleading](/terms-and-concepts/plausibility-pleading) a major early barrier through [_Twombly_](/cases/bell-atlantic-corp-v-twombly) and [_Iqbal_](/cases/ashcroft-v-iqbal). The barrier is especially heavy in civil-rights cases where much of the key evidence is still in the government's hands.
 
 These are not side details. They are part of how courts turned a broad civil-rights remedy into a system full of early exits.
 
@@ -169,7 +173,7 @@ That is why the fight is not only about doctrine. It is also about method.
 
 This is another reason the textualist objection is strong.
 
-If the rule were really that Congress always legislates against the backdrop of common law and old protections survive unless Congress clearly abolishes them, you would expect the Court to apply that rule consistently.
+Suppose the rule were really this: Congress always legislates against the backdrop of common law, and old protections survive unless Congress clearly abolishes them. Then you would expect the Court to apply that rule consistently.
 
 The Court switches to a different rule in other cases.
 
@@ -177,11 +181,11 @@ In some cases, the Court has refused to extend common-law-style protections wher
 
 - in [_Tower v. Glover_](/cases/tower-v-glover), the Court refused to give public defenders immunity for intentional conspiratorial misconduct under § 1983
 - in [_Wyatt v. Cole_](/cases/wyatt-v-cole), the Court refused to give private parties qualified immunity when they used a state procedure later held unconstitutional
-- in [_Jama v. Immigration and Customs Enforcement_](/cases/jama-v-immigration-and-customs-enforcement), the Court used the opposite textual rule and said it should not lightly assume Congress omitted a requirement it still meant to apply
+- in [_Jama v. Immigration and Customs Enforcement_](/cases/jama-v-immigration-and-customs-enforcement), the Court used the opposite textual rule. It said it should not lightly assume Congress omitted a requirement it still meant to apply
 
 That matters because it shows the Court has not used one stable interpretive rule across statutes.
 
-In the § 1983 immunity cases, the Court has often been willing to preserve or create protections not written into the statute, especially when those protections shield the government or the people working for it.
+In the § 1983 immunity cases, the Court has often been willing to preserve or create protections not written into the statute. It does this especially when those protections shield the government or the people working for it.
 
 In other settings, the Court has said the opposite:
 
@@ -199,7 +203,7 @@ The result is straightforward:
 
 You do not need to prove every doctrine was created in bad faith to see the structural effect. These rules often protect the government and the people working for it more than the text does and narrow the remedy Congress wrote.
 
-The overall pattern is hard to miss. The major Supreme Court decisions that shaped modern Section 1983 doctrine have overwhelmingly narrowed the citizen's remedy or protected the government and the people working for it. Even the few decisions that opened one door often closed another.
+The overall pattern is hard to miss. Look at the major Supreme Court decisions that shaped modern Section 1983 doctrine. They have overwhelmingly narrowed the citizen's remedy or protected the government and the people working for it. Even the few decisions that opened one door often closed another.
 
 If you are the person who was arrested, beaten, searched, jailed, or ignored, the practical message often sounds like this:
 
@@ -244,15 +248,15 @@ If the barrier is court-made, the fix could come from:
 
 That is one reason the reform debate matters so much. The main barriers discussed in this article are not in the text of § 1983 itself.
 
-And the pattern is not slowing down. The gaps between new barriers have gotten shorter. Every case that could truly hold the government accountable gives courts another chance to invent a new way to limit the remedy unless the Supreme Court reverses course or Congress intervenes.
+And the pattern is not slowing down. The gaps between new barriers have gotten shorter. Every case that could truly hold the government accountable gives courts another chance to invent a new way to limit the remedy. That will continue unless the Supreme Court reverses course or Congress intervenes.
 
-If courts are going to impose a court-made barrier that limits a remedy Congress wrote, they should not do it based on speculation, institutional preference, or imagined floodgates. They should have real evidence that the problem actually exists and that the chosen barrier is necessary. Otherwise, courts are imposing policy on millions of people without democratic authorization and without proof that the restriction is justified.
+Sometimes courts impose a court-made barrier that limits a remedy Congress wrote. When they do, they should not base it on speculation, institutional preference, or imagined floodgates. They should have real evidence that the problem actually exists and that the chosen barrier is necessary. Otherwise, courts are imposing policy on millions of people without democratic authorization and without proof that the restriction is justified.
 
 ## The bottom line
 
 Section 1983's text is broad. Over time, courts narrowed that broad remedy with immunity doctrines, liability limits, and procedural filters that are not written into the statute.
 
-The main barriers discussed in this article are not in the text of § 1983. Congress did not write them. Courts did. Whatever the stated rationale, their repeated effect is to protect the government and the people working for it while narrowing the citizen's ability to enforce constitutional rights.
+The main barriers discussed in this article are not in the text of § 1983. Congress did not write them. Courts did. Whatever the stated rationale, their repeated effect is to protect the government and the people working for it. At the same time, they narrow the citizen's ability to enforce constitutional rights.
 
 > A right without a remedy is no right at all.
 
@@ -268,13 +272,13 @@ If you understand that gap, you will understand both your case and this site bet
      No. Courts can and do enforce barriers they created or imported. The point of this article is that many important barriers are real in practice even though they are not written into the statute.
    </details>
 
-2. What is the key difference this article is trying to teach: the difference between federal and state court, or the difference between what § 1983 says and the extra barriers courts added later?
+2. What is the key difference this article is trying to teach? Is it the difference between federal and state court? Or is it the difference between what § 1983 says and the extra barriers courts added later?
    <details>
      <summary>Show answer</summary>
      The difference between what § 1983 says and the extra barriers courts added later. That gap is one of the main reasons the system feels much narrower than the text first suggests.
    </details>
 
-3. For your own case, which court-made rule is most likely to matter first: absolute immunity, qualified immunity, probable cause, pleading, Heck, Monell limits, or something else?
+3. For your own case, which court-made rule is most likely to matter first? Choose from absolute immunity, qualified immunity, probable cause, pleading, Heck, Monell limits, or something else.
    <details>
      <summary>Show answer</summary>
      A strong answer picks the first likely filter and ties it to the facts. If your target is a judge or prosecutor, immunity may come first. If the defense will argue probable cause or arguable probable cause, that may come first. If your complaint is still thin, pleading may come first. If you have a conviction, Heck may come first.

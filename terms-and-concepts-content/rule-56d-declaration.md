@@ -11,7 +11,7 @@ related:
 
 ## What It Is
 
-Rule 56(d) provides that if the party opposing summary judgment "shows by affidavit or declaration that, for specified reasons, it cannot present facts essential to justify its opposition," the court may defer ruling or deny the motion, allow time to take discovery, or issue any other appropriate order.
+Rule 56(d) applies when the party opposing summary judgment "shows by affidavit or declaration that, for specified reasons, it cannot present facts essential to justify its opposition." The court may then defer ruling or deny the motion, allow time to take discovery, or issue any other appropriate order.
 
 It exists because defendants sometimes move for summary judgment early, before discovery, or after producing only what helps them. Without Rule 56(d), you would have to oppose the motion with evidence you have no way to obtain.
 
@@ -20,7 +20,11 @@ It exists because defendants sometimes move for summary judgment early, before d
 Courts deny vague requests. A Rule 56(d) declaration must state, specifically:
 
 1. the facts you need and do not have
-2. why you cannot present them now: discovery has not opened, the defendants have not produced a category of documents, a deposition has not been taken, a motion to compel is pending
+2. why you cannot present them now, for example:
+   - discovery has not opened
+   - the defendants have not produced a category of documents
+   - a deposition has not been taken
+   - a motion to compel is pending
 3. what discovery would obtain them, and from whom
 4. how those facts would create a genuine dispute on an element the motion attacks
 

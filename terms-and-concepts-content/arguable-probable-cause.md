@@ -29,7 +29,7 @@ The judge may resolve the case on immunity without deciding that the arrest was 
 
 In [Club Retro, L.L.C. v. Hilton](/cases/club-retro-v-hilton), the Fifth Circuit allowed false-arrest claims to proceed beyond a motion to dismiss. The allegations supported an inference that deputies learned their asserted factual justification after arresting the nightclub owners. Later discoveries could not supply the missing basis for the earlier arrests.
 
-The court called arguable probable cause reasonable but mistaken probable cause. It accepted the pleaded facts for that appeal; the ruling allowed the claims to continue rather than establishing final liability. [Read the opinion, page 33](https://www.ca5.uscourts.gov/opinions/pub/08/08-30512-CV0.wpd.pdf).
+The court called arguable probable cause reasonable but mistaken probable cause. It accepted the pleaded facts for that appeal. The ruling allowed the claims to continue rather than establishing final liability. [Read the opinion, page 33](https://www.ca5.uscourts.gov/opinions/pub/08/08-30512-CV0.wpd.pdf).
 
 ## What the Defense Will Say
 

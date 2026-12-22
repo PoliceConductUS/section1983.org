@@ -5,7 +5,7 @@ court: "U.S. Supreme Court"
 dateDecided: 1972-02-24
 docketNumber: "70-29"
 courtlistener: "https://www.courtlistener.com/c/U.S./405/150/"
-holding: "The prosecution violates due process when it fails to disclose a material promise of leniency made to a key witness; impeachment evidence falls within Brady, and the government's disclosure duty is not avoided because one prosecutor did not know what another prosecutor promised."
+holding: "The prosecution violates due process when it fails to disclose a material promise of leniency made to a key witness. Impeachment evidence falls within Brady. The government's disclosure duty is not avoided because one prosecutor did not know what another prosecutor promised."
 tags:
   - "national"
   - "brady-violation"
@@ -22,9 +22,9 @@ citedBy:
 
 John Giglio was prosecuted for passing forged money orders. The government's case depended heavily on testimony from a coconspirator, Taliento, who linked Giglio to the scheme.
 
-After trial, it emerged that an assistant United States attorney had promised Taliento he would not be prosecuted if he testified before the grand jury and at trial. The prosecutor who actually tried the case told the jury that no such promise had been made. The trial prosecutor later said the first prosecutor had assured him that no promise was made.
+After trial, new facts emerged. An assistant United States attorney had promised Taliento he would not be prosecuted if he testified before the grand jury and at trial. The prosecutor who actually tried the case told the jury that no such promise had been made. The trial prosecutor later said the first prosecutor had assured him that no promise was made.
 
-That set up the key question: when the government fails to disclose a promise that could be used to impeach its main witness, does due process require a new trial?
+That set up the key question. Suppose the government fails to disclose a promise that could be used to impeach its main witness. Does due process require a new trial?
 
 ## What the Court Decided
 
@@ -52,4 +52,8 @@ For Section 1983 plaintiffs, _Giglio_ helps explain why hidden impeachment mater
 - **The defense will narrow the promise.** They may argue there was no real agreement, only vague hope or informal conversation.
 - **Civil causation still matters.** In a Section 1983 case, you still need to connect the nondisclosure to a constitutional injury and a proper defendant.
 
-**How to counter**: Document the witness's importance, identify exactly what benefit was offered, and show how disclosure would have changed cross-examination or the jury's view of the case.
+**How to counter**:
+
+- Document the witness's importance.
+- Identify exactly what benefit was offered.
+- Show how disclosure would have changed cross-examination or the jury's view of the case.

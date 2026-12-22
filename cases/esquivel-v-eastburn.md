@@ -34,15 +34,15 @@ citedBy: []
 
 ## What This Case Is About
 
-Robert Esquivel, a [pro se](/terms-and-concepts/pro-se) plaintiff, sued Texas Department of Public Safety (DPS) troopers Eastburn, Bibby, and Windgate (spelled Wingate in later orders) under [§ 1983](/terms-and-concepts/section-1983) after a 2018 traffic stop. He alleged that he was held for more than ten months on an evading-arrest charge that was later dismissed.
+Robert Esquivel, a [pro se](/terms-and-concepts/pro-se) plaintiff, sued three Texas Department of Public Safety (DPS) troopers under [§ 1983](/terms-and-concepts/section-1983) after a 2018 traffic stop. The troopers were Eastburn, Bibby, and Windgate (spelled Wingate in later orders). He alleged that he was held for more than ten months on an evading-arrest charge that was later dismissed.
 
 On April 28, 2021, a [magistrate judge](/terms-and-concepts/magistrate-judge) recommended dismissing some of his claims and letting others continue. The district court later adopted that result.
 
 ## The Facts
 
-These are the facts Esquivel alleged. DPS troopers stopped him on April 29, 2018. One trooper came to the driver's side with his weapon drawn, shone a blinding flashlight in his face, threw his cell phone to the ground, and forced him to the ground. Another broke the passenger window.
+These are the facts Esquivel alleged. DPS troopers stopped him on April 29, 2018. One trooper came to the driver's side with his weapon drawn. That trooper shone a blinding flashlight in his face, threw his cell phone to the ground, and forced him to the ground. Another broke the passenger window.
 
-Esquivel identified San Antonio Police Officer David Kendrick as the arresting officer. He was held for 10 months and 20 days, through a combination of jail and GPS monitoring, until the charge of evading arrest with a vehicle was dismissed in March 2019. He also alleged unjustified strip searches at the county jail.
+Esquivel identified San Antonio Police Officer David Kendrick as the arresting officer. He was held for 10 months and 20 days through a combination of jail and GPS monitoring. The hold lasted until the charge of evading arrest with a vehicle was dismissed in March 2019. He also alleged unjustified strip searches at the county jail.
 
 The court had already dismissed all claims against Kendrick and the San Antonio Police Department in October 2020.
 
@@ -50,11 +50,19 @@ The court had already dismissed all claims against Kendrick and the San Antonio 
 
 **DPS:** The magistrate judge recommended dismissing the § 1983 claims against DPS. Under [_Will v. Michigan Department of State Police_](/cases/will-v-michigan-department-of-state-police), a state agency is not a "person" who can be sued under § 1983. The same rule ended the § 1983 claims against the troopers in their [official capacities](/terms-and-concepts/official-capacity).
 
-**[False arrest](/terms-and-concepts/false-arrest):** This claim against the troopers individually failed, and they had raised [qualified immunity](/terms-and-concepts/qualified-immunity). Esquivel's filings said nothing about the reason for the stop, the details of the arrest, or why [probable cause](/terms-and-concepts/probable-cause) was missing. They named Kendrick, rather than a trooper, as the arresting officer. The later dismissal of the charge did not matter, because probable cause depends on what the officer could reasonably believe at the time of the arrest.
+**[False arrest](/terms-and-concepts/false-arrest):** This claim against the troopers individually failed, and they had raised [qualified immunity](/terms-and-concepts/qualified-immunity). Esquivel's filings said nothing about the reason for the stop, the details of the arrest, or why [probable cause](/terms-and-concepts/probable-cause) was missing. They named Kendrick, rather than a trooper, as the arresting officer. The later dismissal of the charge did not matter. Probable cause depends on what the officer could reasonably believe at the time of the arrest.
 
 **[Malicious prosecution](/terms-and-concepts/malicious-prosecution):** This claim failed because Fifth Circuit law at the time did not recognize a § 1983 claim based on malicious prosecution alone. The Supreme Court recognized a Fourth Amendment malicious prosecution claim the next year in [_Thompson v. Clark_](/cases/thompson-v-clark).
 
-**Claims that continued:** The defendants' brief motions ignored several claims the court had already identified. The magistrate judge declined to make their arguments for them. The [excessive force](/terms-and-concepts/excessive-force), unlawful search and seizure, due process, jail-treatment, and First Amendment claims against the individual troopers stayed alive, along with the state tort claims.
+**Claims that continued:** The defendants' brief motions ignored several claims the court had already identified. The magistrate judge declined to make their arguments for them. These claims against the individual troopers stayed alive:
+
+- [excessive force](/terms-and-concepts/excessive-force)
+- unlawful search and seizure
+- due process
+- jail treatment
+- First Amendment
+
+The state tort claims also stayed alive.
 
 ## What Happened Next
 

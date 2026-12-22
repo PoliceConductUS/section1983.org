@@ -19,9 +19,9 @@ citedBy: []
 
 ## What This Case Is About
 
-John England Morris was convicted of possessing an unregistered automatic rifle that New Orleans police found in his hands after they forced their way into an apartment. The Fifth Circuit held that the arrest warrants were invalid because an officer's affidavit contained a false statement. It still upheld the entry, the arrest, and the seizure because the officers had [probable cause](/terms-and-concepts/probable-cause) without the warrants.
+John England Morris was convicted of possessing an unregistered automatic rifle. New Orleans police found it in his hands after they forced their way into an apartment. The Fifth Circuit held that the arrest warrants were invalid because an officer's affidavit contained a false statement. It still upheld the entry, the arrest, and the seizure because the officers had [probable cause](/terms-and-concepts/probable-cause) without the warrants.
 
-This is a criminal appeal. It is useful in [§ 1983](/terms-and-concepts/section-1983) cases for its discussion of false statements in warrant affidavits and of arrests that rest on probable cause after a warrant fails.
+This is a criminal appeal. It is useful in [§ 1983](/terms-and-concepts/section-1983) cases for two discussions. One covers false statements in warrant affidavits. The other covers arrests that rest on probable cause after a warrant fails.
 
 ## The Facts
 

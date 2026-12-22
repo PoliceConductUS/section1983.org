@@ -23,7 +23,7 @@ The Eleventh Amendment bars federal courts from hearing lawsuits against a state
 
 - Suits against **municipalities** (cities, counties, school districts) — the Eleventh Amendment only protects states, not local governments. [Monell v. Department of Social Services, 436 U.S. 658 (1978)](/cases/monell-v-dep-t-of-soc-servs).
 - Suits against state officials in their **[individual capacity](/terms-and-concepts/individual-capacity)** — you're suing the person, not the state
-- Suits against state officials in their **[official capacity](/terms-and-concepts/official-capacity)** for **injunctive relief** (an order to stop doing something) — the [Ex parte Young, 209 U.S. 123 (1908)](https://www.courtlistener.com/c/U.S./209/123/) exception
+- Suits against state officials in their **[official capacity](/terms-and-concepts/official-capacity)** for **injunctive relief** (an order to stop doing something). This is the [Ex parte Young, 209 U.S. 123 (1908)](https://www.courtlistener.com/c/U.S./209/123/) exception
 - Cases where the state has **waived** its immunity (rare)
 - Cases where Congress has **abrogated** sovereign immunity under the Fourteenth Amendment (§ 1983 does not do this)
 
@@ -40,5 +40,5 @@ If you accidentally name the state or a state agency, that claim gets dismissed.
 ## Key Cases
 
 - [Ex parte Young, 209 U.S. 123 (1908)](https://www.courtlistener.com/c/U.S./209/123/) — State officials can be sued for injunctive relief
-- [Will v. Michigan Dep't of State Police, 491 U.S. 58 (1989)](/cases/will-v-michigan-department-of-state-police) — States are not "persons" under § 1983; official capacity suits against state officials for damages barred
+- [Will v. Michigan Dep't of State Police, 491 U.S. 58 (1989)](/cases/will-v-michigan-department-of-state-police) — States are not "persons" under § 1983. Official capacity suits against state officials for damages are barred
 - [Edelman v. Jordan, 415 U.S. 651 (1974)](https://www.courtlistener.com/c/U.S./415/651/) — Eleventh Amendment bars retroactive monetary relief from states

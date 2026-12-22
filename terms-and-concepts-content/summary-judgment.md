@@ -11,7 +11,7 @@ related:
 
 ## What It Is
 
-Summary judgment (Federal Rule of Civil Procedure 56) is a motion arguing that even after discovery, there is **no genuine dispute of material fact** and the moving party is entitled to judgment **as a matter of law**.
+Summary judgment (Federal Rule of Civil Procedure 56) is a motion arguing that, even after discovery, there is **no genuine dispute of material fact**. It also argues that the moving party is entitled to judgment **as a matter of law**.
 
 Translation: "We've done discovery, and even viewing the evidence in your favor, you can't win. Let's skip the trial."
 
@@ -48,5 +48,5 @@ This is both better and worse for you than at the motion to dismiss stage. Bette
 
 - [Anderson v. Liberty Lobby, Inc., 477 U.S. 242 (1986)](https://www.courtlistener.com/c/U.S./477/242/) — "Genuine dispute of material fact" standard
 - [Celotex Corp. v. Catrett, 477 U.S. 317 (1986)](https://www.courtlistener.com/c/U.S./477/317/) — Moving party's burden
-- [Tolan v. Cotton, 572 U.S. 650 (2014)](/cases/tolan-v-cotton) — Courts must not weigh evidence or resolve disputed facts at summary judgment; reversed Fifth Circuit for crediting officer's version
+- [Tolan v. Cotton, 572 U.S. 650 (2014)](/cases/tolan-v-cotton) — Courts must not weigh evidence or resolve disputed facts at summary judgment. Reversed the Fifth Circuit for crediting the officer's version
 - [Scott v. Harris, 550 U.S. 372 (2007)](/cases/scott-v-harris) — Video evidence can override the plaintiff's version when that version is "blatantly contradicted by the record"

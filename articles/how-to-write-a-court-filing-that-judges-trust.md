@@ -1,6 +1,6 @@
 ---
 title: "How to Write a Court Filing That Judges Trust"
-description: "The writing rules that make a Section 1983 filing read like a record instead of a rant: facts over adjectives, one point per sentence, named actors, attribution instead of adoption, and the words to cut before you file."
+description: "The writing rules that make a Section 1983 filing read like a record instead of a rant. Facts over adjectives, one point per sentence, named actors, attribution instead of adoption, and the words to cut before you file."
 pubDate: 2026-09-05
 author: "Institute for Police Conduct, Inc."
 tags: ["writing", "drafting", "pro-se", "plain-language", "checklist"]
@@ -9,7 +9,7 @@ draft: false
 
 A judge reading "Officer Doe struck the handcuffed plaintiff four times with a closed fist" needs no help from "brutally." The facts carry the sentence. The adverb tells the judge you are worried they will not.
 
-That is the whole theory of this article. Adjectives and adverbs tell. Facts show. Understatement backed by specific facts is the most persuasive register available in federal court, and it also satisfies the pleading standard, which credits facts and discounts conclusions.
+That is the whole theory of this article. Adjectives and adverbs tell. Facts show. Understatement backed by specific facts is the most persuasive register available in federal court. It also satisfies the pleading standard, which credits facts and discounts conclusions.
 
 After reading this article, you should be able to:
 
@@ -24,7 +24,7 @@ This article is about how to write. For what to write, read the guide for the sp
 
 Every filing has two voices, and they follow different rules.
 
-**Your own voice** is the factual narrative and everything else you write in your own words. It should be plain, dry, short, and repetitive on purpose. Use "show," not "demonstrate." Use "before," not "prior to." Call Officer Doe "Officer Doe" in every paragraph. Repeating a name eleven times is correct. Switching to "the officer," "the defendant," and "Doe" to sound more elegant is a defect, because the reader has to stop and check whether you mean the same person.
+**Your own voice** is the factual narrative and everything else you write in your own words. It should be plain, dry, short, and repetitive on purpose. Use "show," not "demonstrate." Use "before," not "prior to." Call Officer Doe "Officer Doe" in every paragraph. Repeating a name eleven times is correct. Switching to "the officer," "the defendant," and "Doe" to sound more elegant is a defect. The reader has to stop and check whether you mean the same person.
 
 **The law's voice** is the legal standard and the elements. State those in the controlling authority's words, quoted or closely tracked, with a citation. Do not paraphrase a standard into something looser or broader. Terms of art such as "clearly established," "deliberate indifference," and "under color of state law" keep their exact wording. A formal word in the facts section is a violation. A paraphrased standard in a count is a missed citation.
 
@@ -126,7 +126,7 @@ Then read the whole thing once more, out loud if you can.
 
 ## Where these rules come from
 
-They are a merger of plain-language technical writing standards with the advice in two legal editing guides, David Horan's _Bad Words: A Legal Writer's Guide to What Not to Say_ and Elizabeth McAlpin's _Beyond the First Draft_. Both are worth reading. Where their advice conflicts, this article follows the plainer rule.
+They merge plain-language technical writing standards with the advice in two legal editing guides. The guides are David Horan's _Bad Words: A Legal Writer's Guide to What Not to Say_ and Elizabeth McAlpin's _Beyond the First Draft_. Both are worth reading. Where their advice conflicts, this article follows the plainer rule.
 
 ## Check Your Understanding
 

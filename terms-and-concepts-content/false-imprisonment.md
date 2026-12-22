@@ -15,7 +15,7 @@ tags:
 
 ## What It Is
 
-False imprisonment is the unlawful restraint of a person's freedom of movement. In the § 1983 context, it typically means the government detained you — in a jail, a holding cell, a police car, or even on the street — without legal justification.
+False imprisonment is the unlawful restraint of a person's freedom of movement. In the § 1983 context, it typically means the government detained you without legal justification. The detention could be in a jail, a holding cell, a police car, or even on the street.
 
 False imprisonment and [false arrest](/terms-and-concepts/false-arrest) are closely related and often brought together. The key difference: false arrest focuses on the **initial seizure** (the moment you're taken into custody), while false imprisonment covers the **ongoing detention** that follows.
 
@@ -34,18 +34,20 @@ The Supreme Court in [Manuel v. City of Joliet, 580 U.S. 357 (2017)](https://www
 
 ## When the Claim Starts and Ends
 
-Under [Wallace v. Kato, 549 U.S. 384 (2007)](/cases/wallace-v-kato), the [statute of limitations](/terms-and-concepts/statute-of-limitations) for false imprisonment begins to run when the imprisonment **ends** — meaning when you are:
+Under [Wallace v. Kato, 549 U.S. 384 (2007)](/cases/wallace-v-kato), the [statute of limitations](/terms-and-concepts/statute-of-limitations) for false imprisonment starts to run when the imprisonment **ends** — meaning when you are:
 
 - **Released** from custody
 - **Arraigned** before a judge
 - **Bound over** by a magistrate
+
+Whichever comes first starts the clock. File within the time counted from the arrest itself, because that is the earliest date the defense can argue.
 
 Once a judge makes an independent probable cause determination (like at arraignment), the false imprisonment claim based on the initial arrest typically ends. Any continued detention after that point may require a different legal theory, such as [malicious prosecution](/terms-and-concepts/malicious-prosecution).
 
 ## Common Scenarios
 
 - **Held in jail after charges are dropped** — If the system keeps you locked up after there's no legal basis, that's false imprisonment
-- **Detained for an unreasonably long time before arraignment** — You have a right to a prompt judicial determination of probable cause, typically within 48 hours ([County of Riverside v. McLaughlin, 500 U.S. 44 (1991)](https://www.courtlistener.com/c/U.S./500/44/))
+- **Detained for an unreasonably long time before arraignment** — You have a right to a prompt judicial determination of probable cause. This typically means within 48 hours ([County of Riverside v. McLaughlin, 500 U.S. 44 (1991)](https://www.courtlistener.com/c/U.S./500/44/))
 - **Immigration detainer holds** — Held past your release date on an ICE detainer without a judicial warrant
 - **Locked in a police car during an unjustified stop** — Even brief confinement can qualify
 

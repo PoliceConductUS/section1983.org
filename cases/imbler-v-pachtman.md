@@ -16,6 +16,7 @@ cites: []
 citedBy:
   - "baxter-v-bracey"
   - "bevill-v-wheeler"
+  - "carlson-v-green"
   - "city-of-newport-v-fact-concerts-inc"
   - "culbertson-v-lykos"
   - "harlow-v-fitzgerald"
@@ -36,7 +37,7 @@ The question became whether a prosecutor could be sued for damages for that kind
 
 ## What the Court Decided
 
-The Supreme Court said a prosecutor is absolutely immune from Section 1983 damages claims for acts within the prosecutor's role in initiating and pursuing a criminal case and presenting the State's case in court.
+The Supreme Court said a prosecutor is absolutely immune from Section 1983 damages claims for certain acts. Those are acts within the prosecutor's role in initiating and pursuing a criminal case and presenting the State's case in court.
 
 That means the prosecutor could not be sued for damages for those advocacy acts, even though the allegations were serious.
 
@@ -56,11 +57,11 @@ That immunity depends on whether the act falls inside the protected prosecutoria
 ## How You Can Use It
 
 - **Use it to identify the immunity problem early.** If your anger is aimed at the charging decision or the courtroom presentation of the case, _Imbler_ is a major warning sign.
-- **Use it to separate advocacy from investigation.** The case protects advocacy acts, which helps you see why later cases fight over whether the prosecutor was acting as an advocate or as an investigator.
+- **Use it to separate advocacy from investigation.** The case protects advocacy acts. That helps you see why later cases fight over whether the prosecutor was acting as an advocate or as an investigator.
 
 ## How It Can Be Used Against You
 
-- **The defense will use it to dismiss the prosecutor early.** If your complaint focuses on charging decisions, trial strategy, or how the prosecutor handled the case in court, _Imbler_ gives the defense a strong early dismissal argument.
+- **The defense will use it to dismiss the prosecutor early.** Your complaint may focus on charging decisions, trial strategy, or how the prosecutor handled the case in court. If so, _Imbler_ gives the defense a strong early dismissal argument.
 - **It can make serious misconduct non-suable in damages.** That is one reason absolute immunity is such a powerful barrier in Section 1983 cases.
 
 ## Bottom Line

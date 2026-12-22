@@ -39,11 +39,11 @@ David Bailey and his friends went to downtown San Antonio specifically "to film 
 
 ## The Facts
 
-On April 28, 2018, Bailey and three friends went to downtown San Antonio with a plan: one would "be the jerk" to a police officer while Bailey filmed, then Bailey would initially appear to be a "nice citizen" before revealing his true purpose—to say "f\*\*\* you" to the officer over a friend's prior arrest.
+On April 28, 2018, Bailey and three friends went to downtown San Antonio with a plan. One would "be the jerk" to a police officer while Bailey filmed. Then Bailey would initially appear to be a "nice citizen". Then he would reveal his true purpose: to say "f\*\*\* you" to the officer over a friend's prior arrest.
 
 Officers Oscar Ramos and Christopher Dech were on bike patrol and had responded to an assault at a bar. While paramedics treated the victim in an ambulance, the officers guarded the area and interviewed witnesses—it was an active crime scene.
 
-Bailey and his group were immediately hostile, giving officers the middle finger and saying "f*** off." After the initial confrontation, most of the group wandered away. Bailey's friend Jack Miller then approached Ramos while openly carrying a gun, asking aggressively, "What are you shaking your f***ing head at?" When Dech returned, he told Bailey and Miller the area was an active crime scene and instructed them to stand behind a line on the sidewalk. Miller complied and moved away, but Bailey did not immediately comply.
+Bailey and his group were immediately hostile, giving officers the middle finger and saying "f*** off." After the initial confrontation, most of the group wandered away. Bailey's friend Jack Miller then approached Ramos while openly carrying a gun, asking aggressively, "What are you shaking your f***ing head at?" When Dech returned, he told Bailey and Miller the area was an active crime scene. He instructed them to stand behind a line on the sidewalk. Miller complied and moved away, but Bailey did not immediately comply.
 
 Video showed Bailey stop and turn to face Ramos while still in front of the line. What happened next was disputed. Ramos said Bailey swatted his arm away and clenched a fist. Bailey denied both. Ramos pushed Bailey and took him to the ground, and Dech handcuffed him. The district court found that Ramos moved on Bailey about one second after Dech's instruction, possibly before Bailey had a chance to comply.
 
@@ -62,13 +62,13 @@ The Fifth Circuit reversed the district court's denial of summary judgment and o
 - **The push and takedown.** The court agreed that real factual disputes kept it from deciding whether this force was excessive. Ramos still won, because no earlier case clearly established that this amount of force was unlawful against someone who was not yet handcuffed or subdued.
 - **The leg sweep after handcuffing.** The video showed Bailey ignoring orders to sit down, so the court held this force was reasonable.
 
-Chief Judge Elrod dissented on the takedown. The dissent would have dismissed that part of the appeal because the facts were disputed, and it read earlier cases as clearly establishing that tackling a compliant person is excessive.
+Chief Judge Elrod dissented on the takedown. The dissent would have dismissed that part of the appeal because the facts were disputed. It also read earlier cases as clearly establishing that tackling a compliant person is excessive.
 
 ## Why This Case Matters for Your § 1983 Case
 
 **The [right to record police](/terms-and-concepts/right-to-record-police) has limits.** While the First Amendment protects the right to film police in public, that right does not include the right to interfere with active police operations. Remaining in a restricted area near a crime scene after being told to move back can constitute interference.
 
-**What you say and do at the scene becomes evidence.** The court relied on the cursing, the middle finger, and Miller's openly carried gun to explain why an officer could see the scene as tense and dangerous.
+**What you say and do at the scene becomes evidence.** The court relied on the cursing, the middle finger, and Miller's openly carried gun. Those facts explained why an officer could see the scene as tense and dangerous.
 
 **A retaliation claim needs evidence of motive.** Look for what the officer said, and for people in the same position who were not speaking or filming and were left alone. Separately, probable cause defeats most retaliatory arrest claims under _[Nieves v. Bartlett](/cases/nieves-v-bartlett)_, with a narrow exception for arrests officers usually do not make.
 

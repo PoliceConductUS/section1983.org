@@ -163,7 +163,7 @@ These are the files most pro se litigants never create — and the ones attorney
 
 ### A note on file formats
 
-Your strategy documents can be **Google Docs**, **plain text files (.txt)**, or **Word documents (.docx)** — whatever you're comfortable editing. Google Docs is ideal because it handles version history automatically and you can copy-paste the contents into AI tools when you need help analyzing your case. (For more on using AI effectively, see [How to Use AI in Your § 1983 Case](/articles/how-to-use-ai-in-your-section-1983-case).)
+Your strategy documents can be **Google Docs**, **plain text files (.txt)**, or **Word documents (.docx)** — whatever you're comfortable editing. Google Docs is ideal because it handles version history automatically. You can also copy-paste the contents into AI tools when you need help analyzing your case. (For more on using AI effectively, see [How to Use AI in Your § 1983 Case](/articles/how-to-use-ai-in-your-section-1983-case).)
 
 Plain text files (`.txt`) work well too — they open in any program, on any device, and AI tools read them without issues. Use whatever you'll actually keep updated. The format matters less than the habit.
 
@@ -255,7 +255,7 @@ This timeline becomes the backbone of your complaint, your summary judgment brie
 ### 1. Plaintiff raised his voice during the encounter
 - **BWC timestamp**: 02:45-03:00
 - **How defense will use it**: Argue Plaintiff was "disorderly" and provided probable cause
-- **Our response**: Raising one's voice is protected speech. Colten v. Kentucky, 407 U.S. 104 (1972). Volume alone does not constitute disorderly conduct. Officer had no objective basis to believe a crime was occurring.
+- **Our response**: Verbal criticism of an officer is protected speech. [Binding case from your circuit, decided before the arrest.] Raising his voice, without more, does not meet the elements of [state disorderly conduct statute]. Officer had no objective basis to believe a crime was occurring.
 - **Residual risk**: Medium — jury may sympathize with officer regardless of law
 
 ### 2. Plaintiff has a prior arrest (2019, dismissed)
@@ -284,7 +284,8 @@ Before any [settlement](/terms-and-concepts/settlement) discussion, write down:
 - Your minimum acceptable amount
 - What non-monetary terms matter to you (policy changes, admissions, apology)
 - What you're willing to give up (confidentiality, future claims)
-- What you refuse to accept (gag orders, no-admission clauses)
+- What you refuse to accept (such as a gag order)
+- What you expect to see in every offer (a no-admission clause is standard, and refusing one can end the talks)
 - Your realistic assessment of trial value vs. settlement value
 
 You don't have to decide everything now. But when a settlement offer comes — and it often comes suddenly, under time pressure — having thought through your parameters in advance prevents panic decisions.

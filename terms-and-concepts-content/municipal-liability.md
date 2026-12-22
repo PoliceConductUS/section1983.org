@@ -46,7 +46,13 @@ When the municipality's failure to train or supervise its employees amounts to [
 
 **Example**: A city never trains officers on when force is permitted, despite repeated excessive force incidents.
 
-**Proof**: Show (a) the training was inadequate, (b) the inadequacy was obvious and likely to result in violations, and (c) the inadequacy actually caused the violation. [City of Canton v. Harris, 489 U.S. 378 (1989)](/cases/city-of-canton-v-harris).
+**Proof**: Show all three of these:
+
+1. The training was inadequate.
+2. The inadequacy was obvious and likely to result in violations.
+3. The inadequacy actually caused the violation.
+
+[City of Canton v. Harris, 489 U.S. 378 (1989)](/cases/city-of-canton-v-harris).
 
 ## Why Sue the City?
 

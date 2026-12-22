@@ -15,7 +15,7 @@ tags:
 
 ## What It Is
 
-Moving force causation is the **causation requirement** for [municipal liability](/terms-and-concepts/municipal-liability) under [Monell](/terms-and-concepts/monell-liability). It is not enough to show that a city had a bad policy _and_ that you suffered a constitutional violation. You must prove the policy **directly caused** your injury — that it was the "moving force" behind the violation.
+Moving force causation is the **causation requirement** for [municipal liability](/terms-and-concepts/municipal-liability) under [Monell](/terms-and-concepts/monell-liability). You must prove the policy **directly caused** your injury — that it was the "moving force" behind the violation. Showing that a city had a bad policy _and_ that you suffered a constitutional violation is not enough.
 
 The Supreme Court established this standard in [Monell v. Department of Social Services, 436 U.S. 658 (1978)](/cases/monell-v-dep-t-of-soc-servs) and reinforced it in [Board of County Commissioners v. Brown, 520 U.S. 397 (1997)](/cases/bd-of-comm-rs-of-bryan-cnty-v-brown-brown).
 

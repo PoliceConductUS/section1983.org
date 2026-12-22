@@ -18,15 +18,15 @@ Accrual is the legal term for **when your clock starts running** on the [statute
 
 ## The General Rule
 
-Federal law sets the start date. The standard rule is that a § 1983 claim accrues when you have a **"complete and present cause of action,"** meaning you can file suit and obtain relief. [Wallace v. Kato, 549 U.S. 384 (2007)](/cases/wallace-v-kato). Courts often put it this way: the clock starts when you know, or have reason to know, of the injury.
+Federal law sets the start date. The standard rule is that a § 1983 claim accrues when you have a **"complete and present cause of action."** That means you can file suit and obtain relief. [Wallace v. Kato, 549 U.S. 384 (2007)](/cases/wallace-v-kato). Courts often put it this way: the clock starts when you know, or have reason to know, of the injury.
 
-For example, if an officer uses excessive force during an arrest, your claim typically accrues **on the date of the arrest**, because you knew immediately that you were injured.
+For example, if an officer uses excessive force during an arrest, your claim typically accrues **on the date of the arrest**. That is because you knew immediately that you were injured.
 
 ## Special Accrual Rules
 
 Different types of § 1983 claims can have different accrual dates:
 
-- **False arrest**: Accrues when you are detained — or at the latest, when you are bound over by a magistrate or arraigned. [Wallace v. Kato, 549 U.S. 384 (2007)](/cases/wallace-v-kato).
+- **False arrest**: Accrues when you are released or first held under legal process, such as an arraignment, whichever comes first. [Wallace v. Kato, 549 U.S. 384 (2007)](/cases/wallace-v-kato). Count from the arrest date to be safe.
 - **Malicious prosecution**: Accrues when the criminal proceedings end in your favor. [McDonough v. Smith, 588 U.S. 109 (2019)](/cases/mcdonough-v-smith).
 - **Due process (fabricated evidence)**: Also accrues when the criminal case terminates favorably. [McDonough v. Smith](/cases/mcdonough-v-smith).
 - **Continuing violations**: If the unconstitutional conduct is ongoing (like a pattern of harassment), each new act may restart the clock for that particular act.

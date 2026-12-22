@@ -34,7 +34,7 @@ citedBy:
 
 ## What This Case Is About
 
-Fred Tarver, a grandfather, was handcuffed and placed in a police car during a custody dispute between his son and daughter-in-law. Tarver alleged that Officer Bubela slammed the police car door on his foot and then on his head. The Fifth Circuit held the officers were entitled to [qualified immunity](/terms-and-concepts/qualified-immunity) on the arrest and handcuffing claims but that genuine fact issues precluded immunity on the door-slamming claims.
+Fred Tarver, a grandfather, was handcuffed and placed in a police car during a custody dispute between his son and daughter-in-law. Tarver alleged that Officer Bubela slammed the police car door on his foot and then on his head. The Fifth Circuit held the officers were entitled to [qualified immunity](/terms-and-concepts/qualified-immunity) on the arrest and handcuffing claims. But it held that genuine fact issues precluded immunity on the door-slamming claims.
 
 ## The Facts
 
@@ -48,15 +48,15 @@ Tarver says the car's air conditioning was off, and he became hot and distressed
 
 The Fifth Circuit reversed in part, giving Chief Crider [qualified immunity](/terms-and-concepts/qualified-immunity) on every claim and Officer Bubela immunity on the arrest and handcuffing claims. The two door-slamming claims against Bubela went back to the district court:
 
-**Unlawful arrest**: The officers were entitled to qualified immunity. Even if Tarver was arrested rather than merely detained, a reasonable officer could have believed probable cause existed—the officers were confronted with a custody dispute where a non-parent appeared to be interfering with a mother's custodial rights. The court added that arresting or detaining Tarver did not violate his constitutional rights.
+**Unlawful arrest**: The officers were entitled to qualified immunity. Even if Tarver was arrested rather than merely detained, a reasonable officer could have believed probable cause existed. The officers were confronted with a custody dispute where a non-parent appeared to be interfering with a mother's custodial rights. The court added that arresting or detaining Tarver did not violate his constitutional rights.
 
 **Handcuffing**: Tarver's "acute contusions of the wrist" were de minimis injuries insufficient to support an excessive force claim. The court emphasized that handcuffing too tightly, without more, does not amount to [excessive force](/terms-and-concepts/excessive-force).
 
-**Door-slamming**: Genuine fact issues precluded qualified immunity. Under Tarver's version—supported by multiple witnesses—Bubela intentionally and angrily slammed the car door on Tarver's foot and head while he was handcuffed, had medical conditions, and posed no threat. The Graham factors weighed in Tarver's favor: minimal severity of crime, no immediate threat, and, according to four witnesses, no risk of escape. Because these factual disputes were material to immunity, the court lacked jurisdiction to review the denial of summary judgment and dismissed that part of the appeal.
+**Door-slamming**: Genuine fact issues precluded qualified immunity. Multiple witnesses supported Tarver's version. Under that version, Bubela intentionally and angrily slammed the car door on Tarver's foot and head. At the time, Tarver was handcuffed, had medical conditions, and posed no threat. The Graham factors weighed in Tarver's favor: minimal severity of crime, no immediate threat, and, according to four witnesses, no risk of escape. These factual disputes were material to immunity. So the court lacked jurisdiction to review the denial of summary judgment, and it dismissed that part of the appeal.
 
 ## Why This Case Matters for Your § 1983 Case
 
-**Handcuff injuries are usually de minimis.** Bruising or soreness from handcuffs alone, without evidence of intent to inflict harm or an injury that is more than de minimis (trivial), will not support an excessive force claim.
+**Handcuff injuries are usually de minimis.** Bruising or soreness from handcuffs alone will not support an excessive force claim. You need evidence of intent to inflict harm, or an injury that is more than de minimis (trivial).
 
 **Force against restrained, non-threatening detainees is closely scrutinized.** When a suspect is already handcuffed and secured in a vehicle, the justification for any additional force is minimal. Intentionally slamming a car door on a restrained person may constitute clearly excessive force.
 
@@ -66,4 +66,4 @@ The Fifth Circuit reversed in part, giving Chief Crider [qualified immunity](/te
 
 ## Key Takeaway
 
-While handcuffing during a lawful arrest rarely constitutes excessive force, the legal calculus changes dramatically when officers use additional force against a handcuffed, non-threatening detainee. Slamming a car door on a restrained person's body—particularly when witnesses describe the officer as angry and dismissive of the detainee's medical needs—raises genuine fact issues about whether the force was objectively reasonable. A jury, rather than a judge at summary judgment, decides whose version to believe. The court left open that a jury could still side with Bubela and find immunity warranted.
+Handcuffing during a lawful arrest rarely constitutes excessive force. But the legal calculus changes dramatically when officers use additional force against a handcuffed, non-threatening detainee. Slamming a car door on a restrained person's body raises genuine fact issues about whether the force was objectively reasonable. That is especially true when witnesses describe the officer as angry and dismissive of the detainee's medical needs. A jury, rather than a judge at summary judgment, decides whose version to believe. The court left open that a jury could still side with Bubela and find immunity warranted.

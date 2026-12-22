@@ -32,7 +32,7 @@ To modify a scheduling order, you need to show "good cause" under Rule 16(b)(4) 
 ## Pro Se Concerns
 
 - **Calendar everything immediately** — Put each deadline in your calendar with reminders
-- **Work backward from deadlines** — If discovery closes in 6 months, you need to serve discovery requests early enough to get responses, file motions to compel if needed, and take depositions
+- **Work backward from deadlines** — Suppose discovery closes in 6 months. You need to serve discovery requests early enough to get responses, file motions to compel if needed, and take depositions
 - **Don't agree to dates you can't meet** — Speak up at the scheduling conference if the proposed timeline is too aggressive
 - **Request extensions early** — If you need more time, file a motion well before the deadline, not after
 

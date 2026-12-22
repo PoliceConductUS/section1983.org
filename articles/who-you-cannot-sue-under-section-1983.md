@@ -26,7 +26,7 @@ One of the first questions the judge is going to ask is:
 
 - `Can this defendant be sued for this behavior at all?`
 
-That is why this issue matters so much. You may be right about what happened and still lose against one defendant, because the law does not let you sue that person for that act.
+That is why this issue matters so much. You may be right about what happened and still lose against one defendant. The reason is that the law does not let you sue that person for that act.
 
 ## What the defense will argue
 
@@ -56,7 +56,7 @@ So your job is to look for the exceptions before you name that defendant. The ma
 
 Judges have **absolute immunity** for acts done in their role as judges. It does not matter if the judge was biased, wrong, or even corrupt. If they were doing judge work, like ruling on motions, issuing orders, or running your case, the court will usually dismiss the claim under § 1983.
 
-That rule comes from _[Pierson v. Ray](/cases/pierson-v-ray)_, 386 U.S. 547 (1967). In real life, it means that part of your case ends even if you say the ruling was malicious or wildly wrong, as long as the judge was acting within the court's general power.
+That rule comes from _[Pierson v. Ray](/cases/pierson-v-ray)_, 386 U.S. 547 (1967). In real life, it means that part of your case ends even if you say the ruling was malicious or wildly wrong. That holds as long as the judge was acting within the court's general power.
 
 **What does "clear absence of all jurisdiction" mean?** Almost nothing defeats it. A traffic court judge sentencing someone to death would be acting without jurisdiction. A family court judge issuing a criminal warrant might be. But a judge who makes a terrible, biased ruling within their general jurisdiction? Immune.
 
@@ -66,19 +66,19 @@ That rule comes from _[Pierson v. Ray](/cases/pierson-v-ray)_, 386 U.S. 547 (196
 
 ### Prosecutors usually have absolute prosecutorial immunity
 
-Prosecutors have **absolute immunity** for anything tied to their role as advocates: deciding to prosecute, presenting evidence at trial, arguing to the court, and picking charges.
+Prosecutors have **absolute immunity** for anything tied to their role as advocates. That includes deciding to prosecute, presenting evidence at trial, arguing to the court, and picking charges.
 
 In plain English, that usually means work a prosecutor does as the government's lawyer in the case.
 
-That rule comes from _Imbler v. Pachtman_, 424 U.S. 409 (1976). In your case, the practical point is that if your complaint is really about filing charges or handling the case in court, the judge will usually throw those claims out.
+That rule comes from _Imbler v. Pachtman_, 424 U.S. 409 (1976). Here is the practical point for your case. If your complaint is really about filing charges or handling the case in court, the judge will usually throw those claims out.
 
-**When you may be able to sue:** Prosecutors can sometimes be sued when they act as investigators or administrators rather than advocates. If a prosecutor personally told police to run an illegal search, faked evidence before charges were filed, or spoke at a press conference, those acts may fall outside absolute immunity.
+**When you may be able to sue:** Prosecutors can sometimes be sued when they act as investigators or administrators rather than advocates. Say a prosecutor personally told police to run an illegal search, faked evidence before charges were filed, or spoke at a press conference. Those acts may fall outside absolute immunity.
 
 In plain English, an **investigator** helps build the facts of the case, and an **administrator** handles office or management tasks. Those roles are different from standing in court, deciding to file charges, or presenting the government's case.
 
 The line between "advocacy" and "investigation" is blurry, and courts usually give prosecutors the benefit of the doubt. But the line is real. It is worth exploring if the prosecutor took part in the investigation rather than just deciding what to charge.
 
-**The practical trap:** Most pro se filers who are angry at a prosecutor are angry about the decision to prosecute or how the case went in court. Those are exactly the acts that are absolutely immune. Save your energy for the officers who actually violated your rights.
+**The practical trap:** Think about pro se filers who are angry at a prosecutor. Most are angry about the decision to prosecute or how the case went in court. Those are exactly the acts that are absolutely immune. Save your energy for the officers who actually violated your rights.
 
 ### Legislators have absolute immunity for legislative acts
 
@@ -88,7 +88,7 @@ This is called **legislative immunity**.
 
 **What's covered:** A city council member who votes for a policy that leads to police misconduct is immune for that vote. Even if the policy is unconstitutional.
 
-**When you may be able to sue:** A council member who personally tells the police chief to target a specific person is acting in an executive role, not a legislative one. That act may fall outside legislative immunity.
+**When you may be able to sue:** Say a council member personally tells the police chief to target a specific person. That council member is acting in an executive role, not a legislative one. That act may fall outside legislative immunity.
 
 ### Witnesses cannot be sued for testimony
 
@@ -96,7 +96,7 @@ Witnesses who testify in court, including police officers at trial or before a g
 
 Yes, even perjury is shielded under § 1983. The remedy for lying under oath is a criminal perjury charge, not a civil rights lawsuit.
 
-**When you may be able to sue:** This immunity covers **testimony** itself. If an officer faked evidence _before_ testifying, wrote a false report, planted evidence, or lied in a warrant affidavit, you may still be able to sue over those acts. The officer can still raise [qualified immunity](/terms-and-concepts/qualified-immunity), but witness immunity covers only the testimony.
+**When you may be able to sue:** This immunity covers **testimony** itself. Say an officer faked evidence _before_ testifying, wrote a false report, planted evidence, or lied in a warrant affidavit. You may still be able to sue over those acts. The officer can still raise [qualified immunity](/terms-and-concepts/qualified-immunity), but witness immunity covers only the testimony.
 
 ### Grand jurors cannot be sued for indicting you
 
@@ -104,7 +104,7 @@ Grand jurors have absolute immunity for their actions as grand jurors. If you su
 
 ### Court clerks and similar officials often get clerk immunity tied to court work
 
-Court clerks and similar officials usually get **quasi-judicial immunity**. In plain English, that means the court will usually protect them when they were doing routine court work like filing documents, issuing summonses, or keeping the record.
+Court clerks and similar officials usually get **quasi-judicial immunity**. In plain English, the court will usually protect them when they were doing routine court work. Examples: filing documents, issuing summonses, or keeping the record.
 
 ## Who you can still sue in a Section 1983 case
 

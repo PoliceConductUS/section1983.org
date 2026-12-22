@@ -4,7 +4,7 @@ citation: "361 F.3d 113 (2d Cir. 2004)"
 court: "United States Court of Appeals for the Second Circuit"
 dateDecided: 2004-03-15
 docketNumber: "03-7332"
-courtlistener: "https://www.courtlistener.com/c/F.3d/361/113/"
+courtlistener: "https://www.courtlistener.com/opinion/8438132/amnesty-america-v-town-of-west-hartford/"
 holding: "A town can be liable under § 1983 when its police chief watches officers use excessive force and deliberately fails to stop it. The Second Circuit sent the protesters' excessive force and failure-to-supervise claims back for trial and affirmed summary judgment for the town on failure to train."
 tags:
   - "connecticut"
@@ -32,7 +32,7 @@ citedBy:
 
 ## What This Case Is About
 
-Protesters said West Hartford, Connecticut police used brutal force to arrest them while the police chief watched. The Second Circuit held that a jury could find the town liable because the chief, who set police policy, saw what his officers were doing and chose not to stop it. The opinion was written by then-Judge Sonia Sotomayor.
+Protesters said West Hartford, Connecticut police used brutal force to arrest them while the police chief watched. The Second Circuit held that a jury could find the town liable. The reason: the chief, who set police policy, saw what his officers were doing and chose not to stop it. The opinion was written by then-Judge Sonia Sotomayor.
 
 ## The Facts
 
@@ -53,7 +53,7 @@ The lawsuit was filed in 1992. The district court first dismissed it as untimely
 
 **Excessive force goes to a jury.** The court applied the [Graham factors](/terms-and-concepts/graham-factors). A jury could find the force reasonable because of the protesters' tactics. A jury could also find that officers "gratuitously inflicted pain." That dispute required a trial.
 
-**Failure to supervise goes to trial.** The town conceded that McCue had final policymaking authority over the police. A policymaker's [deliberate indifference](/terms-and-concepts/deliberate-indifference) to officers' violations can count as the town's own policy under [_Monell_](/cases/monell-v-dep-t-of-soc-servs). The plaintiffs did not need to prove repeated complaints or a long pattern: "a single instance of deliberate indifference to subordinates' actions can provide a basis for municipal liability."
+**Failure to supervise goes to trial.** The town conceded that McCue had final policymaking authority over the police. A policymaker's [deliberate indifference](/terms-and-concepts/deliberate-indifference) to officers' violations can count as the town's own policy under [_Monell_](/cases/monell-v-dep-t-of-soc-servs). The plaintiffs did not need to prove repeated complaints or a long pattern. The court wrote: "a single instance of deliberate indifference to subordinates' actions can provide a basis for municipal liability."
 
 **Failure to train fails.** The plaintiffs offered no evidence about the town's training program, what was wrong with it, or how better training would have prevented the force. Two incidents of excessive force were not enough to prove bad training. The court affirmed summary judgment for the town on this theory.
 
@@ -63,7 +63,7 @@ The court also warned the plaintiffs' lawyer that his briefs had almost no legal
 
 ## How You Can Use It
 
-- **Find out who was there.** If the chief, sheriff, or another [final policymaker](/terms-and-concepts/final-policymaker) was at the scene, get the video, radio logs, and witness statements that show what that person saw and heard.
+- **Find out who was there.** Was the chief, sheriff, or another [final policymaker](/terms-and-concepts/final-policymaker) at the scene? If so, get the video, radio logs, and witness statements that show what that person saw and heard.
 - **Plead supervision and training separately.** The court analyzed them as separate theories that need different evidence.
 - **Get the training records in discovery.** At summary judgment you need to identify a specific training deficiency and show that it caused your injury. The court noted that a plaintiff is unlikely to have this information at the pleading stage.
 - **Cite your evidence page by page.** Tell the judge which exhibit and page supports each fact, and explain how that fact meets the legal test.

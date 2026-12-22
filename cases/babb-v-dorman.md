@@ -30,7 +30,7 @@ citedBy:
 
 ## What This Case Is About
 
-William Babb pulled over to help a sick passenger and ended up in jail. Officer David Anthony Dorman of the Richardson, Texas, Police Department first arrested him for driving while intoxicated (DWI), then changed the charge to public intoxication after a breath test came in below the legal limit at the time. Babb was acquitted and sued Dorman and the City of Richardson under [§ 1983](/terms-and-concepts/section-1983). The Fifth Circuit affirmed judgment for both. It held that Dorman had [qualified immunity](/terms-and-concepts/qualified-immunity) because a reasonable officer could have believed there was [probable cause](/terms-and-concepts/probable-cause).
+William Babb pulled over to help a sick passenger and ended up in jail. Officer David Anthony Dorman of the Richardson, Texas, Police Department first arrested him for driving while intoxicated (DWI). A breath test then came in below the legal limit at the time, and Dorman changed the charge to public intoxication. Babb was acquitted and sued Dorman and the City of Richardson under [§ 1983](/terms-and-concepts/section-1983). The Fifth Circuit affirmed judgment for both. It held that Dorman had [qualified immunity](/terms-and-concepts/qualified-immunity) because a reasonable officer could have believed there was [probable cause](/terms-and-concepts/probable-cause).
 
 ## The Facts
 
@@ -42,7 +42,13 @@ At the city jail, officers videotaped Babb, and a Breathalyzer showed a blood al
 
 ## What the Court Decided
 
-**Officer Dorman had qualified immunity.** The district court dismissed the claims against Dorman on the complaint alone, and the Fifth Circuit affirmed. In a false arrest case, the question was whether a reasonable officer could have believed the arrest was lawful. Dorman knew that Babb had been driving after five beers, had a 0.08 blood alcohol content, and was responsible for an extremely intoxicated passenger who needed sudden help on a public road. A reasonable officer could have believed Babb was a danger to himself or others, which is what the public intoxication statute required.
+**Officer Dorman had qualified immunity.** The district court dismissed the claims against Dorman on the complaint alone, and the Fifth Circuit affirmed. In a false arrest case, the question was whether a reasonable officer could have believed the arrest was lawful. Dorman knew three things:
+
+- Babb had been driving after five beers.
+- Babb had a 0.08 blood alcohol content.
+- Babb was responsible for an extremely intoxicated passenger who needed sudden help on a public road.
+
+A reasonable officer could have believed Babb was a danger to himself or others, which is what the public intoxication statute required.
 
 Babb argued that public intoxication requires more intoxication than DWI, so dropping the DWI charge proved there was no probable cause. The court held that Texas law did not clearly establish that rule. It stated that it did not decide whether probable cause actually existed.
 
@@ -62,8 +68,8 @@ Babb argued that public intoxication requires more intoxication than DWI, so dro
 
 **Another offense can justify the arrest.** In a footnote, the court said it could also have affirmed because Babb never challenged his first arrest for DWI, a related offense. Challenge every offense the facts could support.
 
-**Plead facts that defeat immunity.** The court applied a heightened pleading standard from _Elliott v. Perez_ and noted that [_Leatherman_](/cases/leatherman-v-tarrant-cnty) had rejected heightened pleading only for claims against cities. Later Fifth Circuit law is more favorable: [_Westfall v. Luna_](/cases/westfall-v-luna) says a court deciding immunity on a motion to dismiss asks only whether the complaint is a short and plain statement that rests on more than conclusions. Specific facts still matter most.
+**Plead facts that defeat immunity.** The court applied a heightened pleading standard from _Elliott v. Perez_ and noted that [_Leatherman_](/cases/leatherman-v-tarrant-cnty) had rejected heightened pleading only for claims against cities. Later Fifth Circuit law is more favorable. [_Westfall v. Luna_](/cases/westfall-v-luna) says a court deciding immunity on a motion to dismiss asks only one question. Is the complaint a short and plain statement that rests on more than conclusions? Specific facts still matter most.
 
 ## Key Takeaway
 
-An officer gets qualified immunity for a mistaken arrest if a reasonable officer could have believed probable cause existed. To beat that defense, plead facts showing that no reasonable officer could have believed you committed the offense, and cite law that was already clear when you were arrested.
+An officer gets qualified immunity for a mistaken arrest if a reasonable officer could have believed probable cause existed. To beat that defense, plead facts showing that no reasonable officer could have believed you committed the offense. Also cite law that was already clear when you were arrested.

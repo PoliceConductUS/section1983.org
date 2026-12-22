@@ -61,7 +61,7 @@ Here's what that calculation actually looks like:
 
 A typical § 1983 case requires 500 to 2,000+ hours of attorney time — researching, drafting motions, fighting [discovery](/terms-and-concepts/discovery) battles, taking [depositions](/terms-and-concepts/deposition), preparing for trial. At even $300/hour, that's $150,000 to $600,000 in time investment the lawyer is risking.
 
-Your damages? If you were wrongfully arrested and spent a few hours in jail with no physical injury, realistic damages might be $5,000 to $25,000. Maybe less. The lawyer is risking $300,000 in time for a _chance_ at recovering $25,000 in damages plus fees — and the fees only come if you win, and then the city fights the fee amount too.
+Your damages? Say you were wrongfully arrested and spent a few hours in jail with no physical injury. Realistic damages might be $5,000 to $25,000. Maybe less. The lawyer is risking $300,000 in time for a _chance_ at recovering $25,000 in damages plus fees. The fees only come if you win. And then the city fights the fee amount too.
 
 The lawyer is also trying to estimate how likely the case is to survive each stage:
 
@@ -88,7 +88,7 @@ The practical message is brutal:
 
 That is why low-dollar cases are so hard to place. The lawyer is not just asking whether the violation happened. The lawyer is asking whether winning will produce anything that can pay for the years of work it took to get there.
 
-Cities know this. Their lawyers often focus on minimizing your damages and then fighting the fee request so the case stops looking worth the risk, even if they cannot seriously dispute the constitutional violation itself.
+Cities know this. Their lawyers often focus on minimizing your damages and then fighting the fee request. The goal is to make the case stop looking worth the risk. They do this even if they cannot seriously dispute the constitutional violation itself.
 
 ## Which § 1983 cases lawyers take and which they avoid
 
@@ -108,15 +108,19 @@ Cities know this. Their lawyers often focus on minimizing your damages and then 
 - **Novel facts** — the officer's conduct doesn't match existing case law closely enough, which means qualified immunity is likely
 - **Small municipality with no insurance** — even if you win, you can't collect
 - **Primarily emotional harm, humiliation, or loss of dignity** — real harm, but hard to quantify in a way that moves juries
-- **Credibility problems the defense can exploit** — prior criminal history, inconsistent statements, anything the defense can use to make the trial about _you_ instead of the officer
+- **Credibility problems the defense can exploit** — prior criminal history, inconsistent statements, or anything else the defense can use to make the trial about _you_ instead of the officer
 
 These facts do not necessarily mean your rights were not violated. They mean the system often does not offer a workable remedy for lower-damages violations.
 
-The government writes the rules. If more lower-damages constitutional cases routinely reached trial, there would be more cases and more municipal payouts. So the system is built to filter many of those cases out: qualified immunity raises the bar, Iqbal raises the [pleading standard](/terms-and-concepts/plausibility-pleading), and the damages math makes it economically irrational for many lawyers to take the risk.
+The government writes the rules. If more lower-damages constitutional cases routinely reached trial, there would be more cases and more municipal payouts. So the system is built to filter many of those cases out:
 
-The practical result is ugly. As long as the case does not involve serious physical injury, death, or unusually strong facts, there are often very few real consequences for constitutional violations. A [wrongful arrest](/terms-and-concepts/false-arrest) that lasts a few hours? An illegal search that turns up nothing? Retaliation for [filming](/terms-and-concepts/right-to-record-police) that does not leave bruises? Those violations are real. They happen often. And they often do not make it through the system.
+- qualified immunity raises the bar
+- Iqbal raises the [pleading standard](/terms-and-concepts/plausibility-pleading)
+- the damages math makes it economically irrational for many lawyers to take the risk
 
-Cases with low damages often do not make it through the system because they are expensive to litigate and the legal rules make them hard to win, even when the harm is real.
+The practical result is ugly. Constitutional violations often bring very few real consequences. That holds as long as the case does not involve serious physical injury, death, or unusually strong facts. A [wrongful arrest](/terms-and-concepts/false-arrest) that lasts a few hours? An illegal search that turns up nothing? Retaliation for [filming](/terms-and-concepts/right-to-record-police) that does not leave bruises? Those violations are real. They happen often. And they often do not make it through the system.
+
+Cases with low damages often do not make it through the system because they are expensive to litigate and the legal rules make them hard to win, even when the harm is real. [How Minor Arrests Escape Section 1983](/articles/how-minor-arrests-escape-section-1983) shows how that protects the same kind of arrest over and over.
 
 ## What to do when no lawyer will take your § 1983 case
 
@@ -124,17 +128,22 @@ Cases with low damages often do not make it through the system because they are 
 
 The lawyer who said no may believe you. They may even think the officers acted badly. But they still may not be able to justify working for free for years on a case that may never pay.
 
-That is the reality you need to understand if you are deciding whether to keep looking for a lawyer, go pro se, or change your strategy.
+You need to understand that reality if you are deciding what to do next. The choices include: keep looking for a lawyer, go pro se, or change your strategy.
 
 ### Your options
 
-**Go [pro se](/terms-and-concepts/pro-se).** Represent yourself. It's brutally hard, and the odds are long, but you have a constitutional right to access the courts. Start with [how to stress-test your case before filing](/articles/how-to-stress-test-your-case-before-filing), [how to write your complaint](/articles/how-to-write-a-section-1983-complaint), the [sample Section 1983 complaint for a false arrest case](/articles/sample-section-1983-complaint-for-a-false-arrest-case), and the [legal process guide](/process) so you do not start from zero.
+**Go [pro se](/terms-and-concepts/pro-se).** Represent yourself. It's brutally hard, and the odds are long, but you have a constitutional right to access the courts. So you do not start from zero, start with these:
+
+- [how to stress-test your case before filing](/articles/how-to-stress-test-your-case-before-filing)
+- [how to write your complaint](/articles/how-to-write-a-section-1983-complaint)
+- the [sample Section 1983 complaint for a false arrest case](/articles/sample-section-1983-complaint-for-a-false-arrest-case)
+- the [legal process guide](/process)
 
 **Legal aid and law school clinics.** Capacity is limited, but they sometimes take cases private attorneys will not because they are not driven by the same economic calculation. Search the [Legal Services Corporation](https://www.lsc.gov/about-lsc/what-legal-aid/get-legal-help) directory.
 
-**Civil liberties organizations.** The ACLU, the Institute for Justice, and similar organizations exist, but they have their own filter: your case has to align with their mission. They take cases that will set precedent, challenge a widespread policy, or create systemic change — cases with broad impact beyond just you. A single wrongful arrest by a single officer in a single city? That usually is not what they are looking for. They want cases that could move the law for a lot of people, which means they still select for the best facts, the clearest legal questions, and the highest chance of producing a ruling that matters beyond your case. Your case probably is not that. Most cases are not.
+**Civil liberties organizations.** The ACLU, the Institute for Justice, and similar organizations exist. But they have their own filter: your case has to align with their mission. They take cases that will set precedent, challenge a widespread policy, or create systemic change. Those are cases with broad impact beyond just you. A single wrongful arrest by a single officer in a single city? That usually is not what they are looking for. They want cases that could move the law for a lot of people. That means they still select for the best facts and the clearest legal questions. They also select for the highest chance of producing a ruling that matters beyond your case. Your case probably is not that. Most cases are not.
 
-**Hybrid approach.** Do the work yourself and hire an attorney for specific motions, trial prep, or the trial itself. Some attorneys will do limited-scope representation (sometimes called "unbundled" legal services). If you reach that stage, read the [sample response to a motion to dismiss in a Section 1983 case](/articles/sample-response-to-a-motion-to-dismiss-in-a-section-1983-case) and [sample declaration for a Section 1983 case](/articles/sample-declaration-for-a-section-1983-case) so you understand what a lawyer would actually be trying to protect.
+**Hybrid approach.** Do the work yourself and hire an attorney for specific motions, trial prep, or the trial itself. Some attorneys will do limited-scope representation (sometimes called "unbundled" legal services). If you reach that stage, read two samples. Start with the [sample response to a motion to dismiss in a Section 1983 case](/articles/sample-response-to-a-motion-to-dismiss-in-a-section-1983-case). Then read the [sample declaration for a Section 1983 case](/articles/sample-declaration-for-a-section-1983-case). They show what a lawyer would actually be trying to protect.
 
 ## What to do with this information
 
@@ -154,13 +163,13 @@ Those questions will help you evaluate the case much better than treating every 
 
 In practice, [qualified immunity](/terms-and-concepts/qualified-immunity) + [Iqbal/Twombly](/terms-and-concepts/plausibility-pleading) + the damages math have gutted that promise for many cases. The result is a large set of constitutional violations that may be real, but that no one is willing or able to litigate.
 
-And the people most likely to have their rights violated — low income, minorities, the people with the least power — are the least likely to find representation.
+Think about the people most likely to have their rights violated: low income, minorities, the people with the least power. They are the least likely to find representation.
 
 ## You can make your case matter even if you do not sue
 
 Whether you find a lawyer, go pro se, or decide the legal fight is not worth it, do not let what happened to you disappear.
 
-**[Report your experience on policeconduct.org](https://policeconduct.org).** Your report might be the pattern evidence that a future lawyer needs to take someone else's case against the same officer — the case with serious injury or death where the math finally works. Your "minor" interaction could be the data point that makes the next case viable.
+**[Report your experience on policeconduct.org](https://policeconduct.org).** Your report might be the pattern evidence that a future lawyer needs to take someone else's case against the same officer. That could be the case with serious injury or death where the math finally works. Your "minor" interaction could be the data point that makes the next case viable.
 
 You review your doctor. Your mechanic. Your kid's teacher. Police officers are the one profession with the power to take your freedom, hurt you, or kill you — and no public review system.
 
@@ -168,7 +177,7 @@ Don't let that stay true.
 
 ## Check Your Understanding
 
-1. If a lawyer says your case is "not economically viable," what is that usually telling you about the case: that the lawyer sees too much economic risk, or that no constitutional violation happened?
+1. Say a lawyer tells you your case is "not economically viable." What is that usually telling you about the case? Is it that the lawyer sees too much economic risk, or that no constitutional violation happened?
    <details>
      <summary>Show answer</summary>
      Usually that the lawyer sees too much economic risk. It does not necessarily mean the lawyer thinks no violation happened.
@@ -183,7 +192,7 @@ Don't let that stay true.
 3. If your damages are modest, what facts in your own record could still make the case more attractive to a lawyer? Write down the two strongest ones.
    <details>
      <summary>Show answer</summary>
-     A strong answer would mention facts like clear video, severe misconduct, strong witnesses, a repeated pattern, a strong city-liability angle, or facts that make qualified immunity easier to beat.
+     A strong answer would mention facts like clear video, severe misconduct, strong witnesses, or a repeated pattern. A strong city-liability angle, or facts that make qualified immunity easier to beat, also count.
    </details>
 
 ---

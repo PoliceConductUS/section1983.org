@@ -75,7 +75,7 @@ The second version gives the district judge a ruling to write.
 
 ## Scope rules
 
-**Argue from the record that was before the magistrate judge.** Courts disfavor arguments and evidence raised for the first time in objections. Many refuse to consider them at all. If you left something out of your response to the motion, the fix is usually a motion for leave to amend, not a new argument in objections.
+**Argue from the record that was before the magistrate judge.** Courts disfavor arguments and evidence raised for the first time in objections. Many refuse to consider them at all. Did you leave something out of your response to the motion? The fix is usually a motion for leave to amend, not a new argument in objections.
 
 **Do not object to everything.** An objection is not a second brief. Object to the findings that decide the result you want. You can leave a harmless point alone without conceding it.
 
@@ -89,7 +89,7 @@ The second version gives the district judge a ruling to write.
 2. Introduction, two or three short paragraphs. What the R&R recommends, that these objections are timely, and what you ask the court to do.
 3. Standard of review, with the rule and statute cited.
 4. Numbered objections. For each: the finding and its page, why it is wrong on the record and the law, and the result the court should reach.
-5. Conclusion. Ask the court to reject or modify the identified portions and state the concrete outcome, such as "deny the motion to dismiss as to Counts I and III."
+5. Conclusion. Ask the court to reject or modify the identified portions. State the concrete outcome, such as "deny the motion to dismiss as to Counts I and III."
 6. Certificate of service.
 
 Check your district's [local rules](/terms-and-concepts/local-rules) and the judge's [standing orders](/terms-and-concepts/standing-order) for page limits and format.
@@ -118,7 +118,7 @@ If the order dismisses some claims and leaves others, the case continues on the 
 | R&R issued                               | Day 0                                                   |
 | Your objections due                      | Day 14 (Day 17 if served by mail)                       |
 | Defendants' response to your objections  | 14 days after service of your objections                |
-| District judge rules                     | No fixed deadline; often 30 to 90 days                  |
+| District judge rules                     | No fixed deadline. Often 30 to 90 days.                 |
 | Notice of appeal, if judgment is entered | 30 days from entry of judgment, Fed. R. App. P. 4(a)(1) |
 
 ## Common traps

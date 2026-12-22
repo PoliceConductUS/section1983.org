@@ -27,6 +27,7 @@ This stage has two parts:
 
 By the time you finish this preparation stage, you should have:
 
+- [ ] The full name of every officer who took part
 - [ ] Body camera footage (or a documented refusal to provide it)
 - [ ] Incident reports, arrest reports, use-of-force reports
 - [ ] Dispatch audio and CAD records
@@ -44,9 +45,9 @@ Not every item will be available in every case. Some agencies will deny requests
 
 Plan for **6 months or more** before you're ready to file. That sounds like a long time. It isn't.
 
-You're not just collecting records during this period — you're learning an entirely new field. Constitutional law, civil procedure, [qualified immunity](/terms-and-concepts/qualified-immunity), [Monell liability](/terms-and-concepts/monell-liability), the [plausibility pleading](/terms-and-concepts/plausibility-pleading) standard. The more you learn, the more clearly you see your own evidence. Facts that seemed minor when you started — the officer's tone of voice, the sequence of commands, the backup officer who stood and watched — become significant once you understand the legal frameworks they fit into.
+During this period you're collecting records and learning an entirely new field. Constitutional law, civil procedure, [qualified immunity](/terms-and-concepts/qualified-immunity), [Monell liability](/terms-and-concepts/monell-liability), the [plausibility pleading](/terms-and-concepts/plausibility-pleading) standard. The more you learn, the more clearly you see your own evidence. Some facts seemed minor when you started: the officer's tone of voice, the sequence of commands, the backup officer who stood and watched. They become significant once you understand the legal frameworks they fit into.
 
-A complaint written after two weeks of preparation reads like a victim's account. A complaint written after six months of preparation reads like a lawyer's. The judge can tell the difference, and so can the defense attorneys deciding whether to take your case seriously or steamroll you at the [motion to dismiss](/process/rule-12-motions).
+A complaint written after two weeks of preparation reads like a victim's account. A complaint written after six months of preparation reads like a lawyer's. The judge can tell the difference. So can the defense attorneys who decide whether to take your case seriously or steamroll you at the [motion to dismiss](/process/rule-12-motions).
 
 **What changes with more preparation time:**
 
@@ -56,15 +57,17 @@ A complaint written after two weeks of preparation reads like a victim's account
 - You identify your own weaknesses before opposing counsel exploits them
 - You write a complaint that's harder to dismiss, harder to attack, and harder to ignore
 
-Use this time. Every fact you nail down now is a fact the defense can't muddy later. Every document you obtain now is one you won't have to fight for in [discovery](/process/discovery). Every statistical pattern you identify now is one that transforms a conclusory allegation into a plausible claim.
+Use this time. Every fact you nail down now is a fact the defense can't muddy later. Every document you get now is one you won't have to fight for in [discovery](/process/discovery). Every statistical pattern you identify now is one that transforms a conclusory allegation into a plausible claim.
 
 ## The [statute of limitations](/terms-and-concepts/statute-of-limitations) clock
 
-While you prepare, the clock is running. § 1983 borrows the state's personal injury statute of limitations — typically 2–3 years from the date of the incident. In Texas, it's 2 years. In New York, it's 3.
+While you prepare, the clock is running. § 1983 borrows the state's personal injury statute of limitations — typically 2–3 years. In Texas, it's 2 years. In New York, it's 3. Most claims count from the incident. A false arrest claim starts at your release or first court appearance, whichever comes first, but count from the arrest to be safe.
 
 Don't let preparation become procrastination. If you're within 8 months of the deadline, consider filing first and preparing in parallel. A thin complaint that preserves your claims is better than a perfect complaint filed one day late.
 
-If you're within 90 days, stop preparing and [file now](/process/filing). You can [amend your complaint](/terms-and-concepts/amended-complaint) later with the additional facts.
+**Put the officers' names first on your list.** In most circuits, including the Fifth, a "John Doe" usually cannot be replaced with a real name after the deadline. Send the requests that identify the officers in your first week. Read [how to find the names](/articles/how-to-name-defendants-in-a-section-1983-lawsuit#avoid-john-doe-defendants).
+
+If you're within 90 days, stop preparing and [file now](/process/filing). You can [amend your complaint](/terms-and-concepts/amended-complaint) later with more facts about the defendants you named. Adding an officer's name after the deadline usually fails, so name everyone you can identify now.
 
 ## Cost
 

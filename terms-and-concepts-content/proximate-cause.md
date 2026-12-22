@@ -15,7 +15,7 @@ tags:
 
 ## What It Is
 
-Proximate cause (sometimes called "legal cause") means the defendant's action was closely enough connected to your injury that it's fair to hold them responsible. It's not enough that the defendant did something wrong — their wrongful conduct must have **foreseeably led** to the specific harm you suffered.
+Proximate cause (sometimes called "legal cause") means the defendant's action was closely enough connected to your injury that it's fair to hold them responsible. The defendant's wrongful conduct must have **foreseeably led** to the specific harm you suffered. Doing something wrong is not enough by itself.
 
 In [§ 1983](/terms-and-concepts/section-1983) cases, you must prove both that the defendant violated your constitutional rights **and** that the violation caused your damages. Proximate cause is the bridge between the two.
 
@@ -26,7 +26,7 @@ There are two types of causation in law:
 - **But-for cause** (cause in fact) — "But for the defendant's action, would the injury have occurred?" This is a broad, factual test.
 - **Proximate cause** — Was the harm a **foreseeable** result of the defendant's action? This is a narrower, legal test that limits liability to consequences that aren't too remote or unexpected.
 
-You need both. An officer might be a but-for cause of your injury (if they hadn't arrested you, you wouldn't have been in jail), but if the actual harm was caused by an unforeseeable intervening event, proximate cause may be missing.
+You need both. An officer might be a but-for cause of your injury (if they hadn't arrested you, you wouldn't have been in jail). But if the actual harm was caused by an unforeseeable intervening event, proximate cause may be missing.
 
 ## Proximate Cause in § 1983
 
@@ -44,7 +44,7 @@ A defendant may argue that something else broke the chain of causation — an "i
 
 ## Proximate Cause and Municipal Liability
 
-In [Monell](/terms-and-concepts/monell-liability) claims against a city or county, you must show the municipality's unconstitutional policy or custom was the "[moving force](/terms-and-concepts/moving-force-causation)" behind your injury — this is essentially a proximate cause requirement. A policy that has no real connection to the violation won't support municipal liability.
+In [Monell](/terms-and-concepts/monell-liability) claims against a city or county, you must show the municipality's unconstitutional policy or custom was the "[moving force](/terms-and-concepts/moving-force-causation)" behind your injury. This is essentially a proximate cause requirement. A policy that has no real connection to the violation won't support municipal liability.
 
 ## Key Cases
 

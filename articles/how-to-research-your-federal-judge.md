@@ -1,15 +1,15 @@
 ---
 title: "How to Research Your Federal Judge Before You File"
-description: "What to read about the district judge and magistrate judge assigned to your Section 1983 case, where to find it for free, what not to research, and how to use what you learn without predicting or pandering."
+description: "What to read about the district judge and magistrate judge assigned to your Section 1983 case, and where to find it for free. Learn what not to research, and how to use what you learn without predicting or pandering."
 pubDate: 2026-09-05
 author: "Institute for Police Conduct, Inc."
 tags: ["research", "judge", "courtlistener", "procedure", "getting-started"]
 draft: false
 ---
 
-The day your case is assigned, two names appear on the docket: a district judge and, in most pro se cases, a magistrate judge. Everything you file will be read by one or both of them. Knowing how they write, what they require, and how they have decided cases like yours is free information that most plaintiffs without lawyers never look up.
+The day your case is assigned, two names appear on the docket: a district judge and, in most pro se cases, a magistrate judge. Everything you file will be read by one or both of them. You can learn how they write, what they require, and how they have decided cases like yours. That information is free, and most plaintiffs without lawyers never look it up.
 
-This article shows you how to do that research, what it can and cannot tell you, and where the line is between preparation and something that will hurt you.
+This article shows you how to do that research and what it can and cannot tell you. It also shows where the line is between preparation and something that will hurt you.
 
 After reading this article, you should be able to:
 
@@ -26,7 +26,7 @@ Four categories of public information, in order of usefulness.
 
 **2. The judge's published and unpublished opinions in Section 1983 cases.** How has this judge handled qualified immunity at the motion-to-dismiss stage? Does the judge require the complaint to identify clearly established law, or allow it in the brief? How does the judge treat video attached to a motion to dismiss? Does the judge give pro se plaintiffs a chance to amend before dismissing with prejudice? These are the questions that decide your case, and the answers are in the judge's prior orders.
 
-**3. The judge's treatment of reports and recommendations.** If your case is referred to a magistrate judge, how often does the district judge adopt the R&R without discussion, and how does the district judge treat specific objections? How does the magistrate judge write an R&R, and what does the magistrate judge cite?
+**3. The judge's treatment of reports and recommendations.** If your case is referred to a magistrate judge, how often does the district judge adopt the R&R without discussion? How does the district judge treat specific objections? How does the magistrate judge write an R&R, and what does the magistrate judge cite?
 
 **4. Public professional background.** Prior positions, such as whether the judge was a prosecutor or a civil-defense lawyer, and any published speeches or articles on judicial method. This is the least useful category. Use it only for context.
 
@@ -38,7 +38,7 @@ Four categories of public information, in order of usefulness.
 
 - _Judge search._ Search for the judge by name and confirm you have the right person. The judge's page lists their court, dates of service, and links to opinions.
 - _Opinion search._ Filter opinions by the judge as author and by keyword. Try "1983" with "qualified immunity," "motion to dismiss," "excessive force," "false arrest," and "Monell." Read the ones that match your claim type. Note the date, the procedural stage, and the result for each claim and defendant.
-- _Docket search (RECAP)._ Filter dockets by the judge as assigned or as referred, and by nature of suit. A docket shows you the sequence of filings in a case like yours, including whether the case was referred, how long the R&R took, and what happened after objections. When a document has been purchased by a RECAP user, you can read it free.
+- _Docket search (RECAP)._ Filter dockets by the judge as assigned or as referred, and by nature of suit. A docket shows you the sequence of filings in a case like yours. It shows whether the case was referred, how long the R&R took, and what happened after objections. When a document has been purchased by a RECAP user, you can read it free.
 
 **Google Scholar.** Case-law search, filterable by court. Useful for finding the judge's opinions that CourtListener has indexed differently.
 
@@ -62,7 +62,7 @@ Never attribute a magistrate judge's reasoning to the district judge just becaus
 
 **Write to the format.** If the judge's prior opinions on qualified immunity walk through both prongs officer by officer, structure your complaint and your brief the same way. If the judge tends to quote the complaint's paragraphs directly, make your paragraphs quotable.
 
-**Anticipate the question.** If the judge has dismissed three pro se Section 1983 complaints for failing to identify a pre-incident Fifth Circuit case, you know exactly what your complaint must contain. See [How to Plead Clearly Established Law Inside a Section 1983 Complaint](/articles/how-to-plead-clearly-established-law-in-a-section-1983-complaint).
+**Anticipate the question.** Say the judge has dismissed three pro se Section 1983 complaints for failing to identify a pre-incident Fifth Circuit case. Then you know exactly what your complaint must contain. See [How to Plead Clearly Established Law Inside a Section 1983 Complaint](/articles/how-to-plead-clearly-established-law-in-a-section-1983-complaint).
 
 **Cite the judge's own rulings when they help.** A district judge's prior opinion is not binding on that judge and does not clearly establish law. But it is persuasive, and it shows the judge that you read it. Cite it accurately, for what it held, at the stage it held it.
 
@@ -80,9 +80,9 @@ Research the judge's public professional conduct and nothing else. Do not look i
 - rumors, complaints, or personality assessments
 - anything that could be read as an attempt to influence the judge by means other than the record and the law
 
-Contacting the judge or chambers about your case outside the docket, other than a procedural question to the clerk, is an ex parte communication and is prohibited. Anything that reads as flattery, threat, or pressure in a filing will be noticed and will cost you.
+Contacting the judge or chambers about your case outside the docket is an ex parte communication, and it is prohibited. A procedural question to the clerk is the exception. Anything that reads as flattery, threat, or pressure in a filing will be noticed and will cost you.
 
-A motion to recuse based on something you found is a serious step with a high standard, and a pro se plaintiff who files one on thin grounds signals to the court that they are the problem. Read [Pro Se: How to Avoid Looking Like the Problem](/articles/pro-se-how-to-avoid-looking-like-the-problem) before you consider it.
+A motion to recuse based on something you found is a serious step with a high standard. A pro se plaintiff who files one on thin grounds signals to the court that they are the problem. Read [Pro Se: How to Avoid Looking Like the Problem](/articles/pro-se-how-to-avoid-looking-like-the-problem) before you consider it.
 
 ## A one-hour version
 
@@ -112,5 +112,5 @@ That hour will change what you file.
 3. You learn from a news article that the judge was a police union lawyer before taking the bench. What do you do with that?
    <details>
      <summary>Show answer</summary>
-     Nothing in your filings. It is public professional background and may be context for how carefully you write to the standard, but it is not a basis for recusal, not a fact about how the judge rules, and mentioning it would mark you as the problem.
+     Nothing in your filings. It is public professional background and may be context for how carefully you write to the standard. But it is not a basis for recusal, and it is not a fact about how the judge rules. Mentioning it would mark you as the problem.
    </details>

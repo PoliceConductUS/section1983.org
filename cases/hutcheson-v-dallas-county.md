@@ -62,10 +62,10 @@ Key lessons:
 
 - **Video can decide the case**: When video contradicts your account, the court follows the video. Watch it frame by frame and describe what it shows before the defense does.
 - **The defense will call movement resistance**: The court treated avoiding handcuffs and trying to roll over as active resistance. Look for facts showing when resistance stopped and whether force continued afterward.
-- **Compare the force in your cases**: A case about striking or tasing a person who was not resisting will not help much if the officers used body weight on someone who was.
+- **Compare the force in your cases**: Suppose the officers used body weight on someone who was resisting. Then a case about striking or tasing a person who was not resisting will not help much.
 - **State training failures as facts**: Say what training was missing, who lacked it, and how that caused the injury. Avoid "if the county failed to train."
 - **Plead a pattern when you can**: The court said the single-incident exception is usually reserved for cases with "no training whatsoever."
 
 ## Key Takeaway
 
-The family lost because the video showed resistance met with limited force, and because the complaint guessed at a training failure instead of alleging one. If you are suing over a restraint death, plead specific facts showing why the force was excessive, and plead [municipal liability](/terms-and-concepts/municipal-liability) with a pattern of similar violations or facts showing the officers received no training on the problem.
+The family lost because the video showed resistance met with limited force, and because the complaint guessed at a training failure instead of alleging one. If you are suing over a restraint death, plead specific facts showing why the force was excessive. Also plead [municipal liability](/terms-and-concepts/municipal-liability) with a pattern of similar violations or with facts showing the officers received no training on the problem.

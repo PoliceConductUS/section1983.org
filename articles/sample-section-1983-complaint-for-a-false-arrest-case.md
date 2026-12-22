@@ -22,16 +22,18 @@ Do not file this word for word. Use it as a model.
 It shows:
 
 - how to caption the case
-- how to plead jurisdiction and venue
+- how to plead jurisdiction, venue, and the parties
 - how to tell the facts in chronological order
-- how to separate individual-officer claims from [municipal liability](/terms-and-concepts/monell-liability) allegations
-- how to ask for relief without overcomplicating the pleading
+- how to point each count to the exact paragraphs that support it
+- how to separate individual-officer claims from [municipal liability](/terms-and-concepts/monell-liability) claims, with one count for each theory
+- how to ask for relief, demand a jury, and sign
 
 The sample below assumes:
 
 - a warrantless arrest
 - no probable cause
-- brief detention
+- brief detention and release without charges
+- both officers' names known before filing
 - no conviction that would trigger the [Heck doctrine](/terms-and-concepts/heck-doctrine)
 - a possible pattern claim against the city based on public records and prior incidents
 
@@ -40,117 +42,239 @@ The sample below assumes:
 ```text
 IN THE UNITED STATES DISTRICT COURT
 FOR THE [DISTRICT]
+[DIVISION]
 
-[YOUR NAME],                                   )
-                                               )
-       Plaintiff,                              )
-                                               )
-v.                                             )      Civil Action No. __________
-                                               )
-OFFICER JANE MARTINEZ, in her                  )
-individual capacity; OFFICER DAVID             )
-LEWIS, in his individual capacity;             )
-CITY OF EXAMPLEVILLE,                          )
-                                               )
-       Defendants.                             )
+[YOUR NAME],                       )
+                                   )
+       Plaintiff,                  )
+                                   )
+v.                                 )  Civil Action No. __________
+                                   )
+OFFICER JANE MARTINEZ, in her      )
+individual capacity; OFFICER       )
+DAVID LEWIS, in his individual     )
+capacity; and CITY OF              )
+EXAMPLEVILLE,                      )  JURY TRIAL DEMANDED
+                                   )
+       Defendants.                 )
 
-COMPLAINT FOR DAMAGES AND INJUNCTIVE RELIEF
+COMPLAINT FOR DAMAGES
 
-1. This action arises under 42 U.S.C. Section 1983 and the Fourth and Fourteenth
-   Amendments to the United States Constitution.
+1. Plaintiff brings this action under 42 U.S.C. § 1983 for
+   violations of the First, Fourth, and Fourteenth Amendments to
+   the United States Constitution.
 
-2. On March 3, 2025, Plaintiff was standing on a public sidewalk outside 400 Main Street
-   in Exampleville, recording police activity with a cell phone.
+JURISDICTION AND VENUE
 
-3. Plaintiff did not interfere with the officers, did not cross police lines, did not touch
-   any officer, and complied with repeated instructions to remain on the sidewalk.
+2. This Court has subject matter jurisdiction under 28 U.S.C. §§
+   1331 and 1343(a)(3).
 
-4. Defendant Officer Jane Martinez approached Plaintiff and ordered Plaintiff to stop
-   recording. Plaintiff stated that Plaintiff was on a public sidewalk and had the right to
-   record the police.
+3. Venue is proper in this district under 28 U.S.C. § 1391(b)(2)
+   because the events described below took place in Exampleville,
+   which is in this district [and division].
 
-5. Officer Martinez then seized Plaintiff, twisted Plaintiff's arms behind Plaintiff's back,
-   and announced that Plaintiff was under arrest for disorderly conduct.
+PARTIES
 
-6. Plaintiff asked what conduct was disorderly. Officer Martinez did not identify any
-   threatening, violent, obstructive, or otherwise unlawful conduct.
+4. Plaintiff [Your Name] lives in [City, State].
 
-7. Defendant Officer David Lewis assisted in handcuffing Plaintiff and transporting
-   Plaintiff to the Exampleville jail.
+5. Defendant Jane Martinez was an Exampleville police officer,
+   badge number [____], on March 3, 2025. She acted under color of
+   state law. She is sued in her individual capacity.
 
-8. Plaintiff was detained for approximately six hours and released without charges.
+6. Defendant David Lewis was an Exampleville police officer, badge
+   number [____], on March 3, 2025. He acted under color of state
+   law. He is sued in his individual capacity.
 
-9. At no time before the arrest did Defendants have probable cause to believe Plaintiff had
-   committed disorderly conduct or any other offense.
+7. Defendant City of Exampleville is a municipality in [State]. It
+   operates the Exampleville Police Department.
 
-10. Plaintiff's conduct consisted of standing in a public place, recording police activity,
-    and verbally asserting constitutional rights.
+FACTS
 
-11. The City of Exampleville, through its police department, maintained policies, customs,
-    or practices of retaliating against members of the public who record police activity and
-    of using disorderly conduct allegations as a pretext for arrest where no probable cause
-    exists.
+A. The arrest
 
-12. Before Plaintiff filed this action, public records and prior lawsuits revealed multiple
-    incidents involving Exampleville officers arresting or threatening citizens for recording
-    police activity in public.
+8. On March 3, 2025, at about 2:30 p.m., Plaintiff stood on the
+   public sidewalk outside 400 Main Street in Exampleville and
+   recorded a traffic stop with a cell phone.
 
-13. The City was deliberately indifferent to the obvious risk that failure to train and
-    supervise officers on the First Amendment right to record and the Fourth Amendment
-    probable-cause requirement would result in constitutional violations.
+9. Plaintiff stood about [number] feet from the stop. Plaintiff
+   stayed on the sidewalk, did not cross a police line, did not
+   block anyone, and did not touch or threaten anyone.
+
+10. Officer Martinez walked up to Plaintiff and said, "Stop
+    recording." Plaintiff answered, "I am on a public sidewalk. I
+    have a right to record."
+
+11. Officer Martinez grabbed Plaintiff's arms, twisted them behind
+    Plaintiff's back, and said Plaintiff was under arrest for
+    disorderly conduct.
+
+12. Plaintiff asked what conduct was disorderly. Officer Martinez
+    said, "You were told to stop recording."
+
+13. Officer Lewis stood next to Officer Martinez and heard this
+    exchange. He told Plaintiff, "You should have put the phone
+    away." He then held Plaintiff's wrists while Officer Martinez
+    applied the handcuffs, and he drove Plaintiff to the
+    Exampleville jail.
+
+14. When they arrested Plaintiff, each officer had seen Plaintiff
+    do only three things: stand on the sidewalk, record, and speak
+    the words quoted above.
+
+15. The officers had no warrant. [State the elements of the
+    disorderly conduct law you were arrested under, and the fact
+    that defeats each one.]
+
+16. Plaintiff was held for about six hours and released that night.
+    No charge was filed.
+
+17. Plaintiff suffered [wrist pain that lasted __ days], [$____ in
+    lost wages], and [trouble sleeping and fear of police, with
+    dates and any treatment].
+
+B. The City
+
+18. Under [state law or city charter provision], the [City Council
+    / Chief of Police] makes final policy for the Exampleville
+    Police Department.
+
+19. Before March 3, 2025, Exampleville officers arrested or
+    threatened at least [number] other people for recording police
+    in public:
+
+    a. On [date], Officer [name] arrested [person] for [charge]
+       while that person recorded [event] at [place]. [Outcome and
+       source.]
+
+    b. On [date], Officer [name] arrested [person] for [charge]
+       while that person recorded [event] at [place]. [Outcome and
+       source.]
+
+    c. [Continue with each incident you can support.]
+
+20. The [City Council / Chief of Police] knew about those incidents
+    before March 3, 2025, because [complaint received on date,
+    lawsuit served on date, or report presented on date].
+
+21. After learning of them, the [City Council / Chief of Police]
+    [took no disciplinary action / issued no instruction / left the
+    practice in place]. [Source.]
+
+22. As of March 3, 2025, the City trained patrol officers on
+    disorderly conduct through [course or policy]. That training
+    did not tell officers that people may record police in public,
+    or that recording alone is not disorderly conduct. [Source.]
+
+23. The [City Council / Chief of Police] kept that training
+    unchanged after learning of the incidents in paragraph 19.
 
 COUNT I
-Fourth Amendment False Arrest
+Fourth Amendment: False Arrest
 (Against Officers Martinez and Lewis)
 
-14. Plaintiff incorporates the preceding paragraphs.
+24. Plaintiff incorporates paragraphs 5, 6, and 8 through 17.
 
-15. Defendants seized and arrested Plaintiff without probable cause.
+25. Officer Martinez and Officer Lewis each seized Plaintiff and
+    took part in arresting Plaintiff without a warrant and without
+    probable cause.
 
-16. A reasonable officer in Defendants' position would not have believed there was probable
-    cause to arrest Plaintiff for disorderly conduct or any other offense.
+26. No reasonable officer who saw what they saw could have believed
+    there was probable cause to arrest Plaintiff for disorderly
+    conduct or any other offense.
 
-17. As a direct result, Plaintiff suffered loss of liberty, emotional distress, humiliation,
-    and other damages.
+27. The law was clearly established on March 3, 2025. [Fifth
+    Circuit: name a binding case decided before March 3, 2025, and
+    compare its facts to what this officer did. Do this for each
+    officer.]
+
+28. The arrest caused Plaintiff's loss of liberty and the injuries
+    in paragraph 17.
 
 COUNT II
-First Amendment Retaliation
+First Amendment: Retaliatory Arrest
 (Against Officers Martinez and Lewis)
 
-18. Plaintiff incorporates the preceding paragraphs.
+29. Plaintiff incorporates paragraphs 5, 6, and 8 through 17.
 
-19. Plaintiff engaged in protected First Amendment activity by recording police conduct in a
-    public place and verbally asserting the right to do so.
+30. The First Amendment protected Plaintiff's recording of police
+    in public and Plaintiff's statement about the right to record.
 
-20. Defendants arrested Plaintiff because of that protected activity.
+31. Each officer arrested Plaintiff because of that recording and
+    that statement. Officer Martinez gave the recording as the
+    reason for the arrest. Officer Lewis told Plaintiff, "You
+    should have put the phone away."
 
-21. The arrest would chill a person of ordinary firmness from continuing to record police.
+32. The officers had no probable cause to arrest Plaintiff for any
+    offense.
+
+33. An arrest would stop a person of ordinary firmness from
+    continuing to record police. After the arrest, Plaintiff [state
+    what you stopped doing, when, and why].
+
+34. The right to record police in public was clearly established on
+    March 3, 2025. [Fifth Circuit: Turner v. Driver, 848 F.3d 678
+    (5th Cir. 2017). Compare its facts to what each officer did.]
+
+35. The arrest caused Plaintiff's loss of liberty and the injuries
+    in paragraph 17.
 
 COUNT III
-Municipal Liability Under Monell
+Municipal Liability: Widespread Custom
 (Against City of Exampleville)
 
-22. Plaintiff incorporates the preceding paragraphs.
+36. Plaintiff incorporates paragraphs 5 through 21.
 
-23. The constitutional violations described above were caused by one or more official
-    policies, widespread customs, decisions of final policymakers, or failures to train and
-    supervise amounting to deliberate indifference.
+37. Before March 3, 2025, Exampleville officers had a widespread
+    and persistent custom of arresting or threatening people for
+    recording police in public.
 
-24. The City knew, from prior incidents, complaints, lawsuits, and public-records requests,
-    that officers were arresting people engaged in lawful observation and recording of police.
+38. The [City Council / Chief of Police] knew of that custom and
+    accepted it.
 
-25. Despite that notice, the City failed to correct the practice, discipline offending
-    officers, or provide adequate training.
+39. That custom was the moving force behind the violations in
+    Counts I and II. The officers arrested Plaintiff for the same
+    conduct, in the same way, as in the incidents in paragraph 19.
+
+COUNT IV
+Municipal Liability: Failure to Train
+(Against City of Exampleville)
+
+40. Plaintiff incorporates paragraphs 5 through 20, 22, and 23.
+
+41. The City's training on recording and disorderly conduct was
+    inadequate for the situations patrol officers regularly face.
+
+42. The incidents in paragraph 19 told the [City Council / Chief of
+    Police] that the training was causing constitutional
+    violations. Keeping it unchanged was deliberate indifference.
+
+43. Officers trained that recording alone is not disorderly conduct
+    would not have arrested Plaintiff. The lack of that training
+    was the moving force behind the violations in Counts I and II.
 
 PRAYER FOR RELIEF
 
-WHEREFORE, Plaintiff requests:
+Plaintiff asks the Court to enter judgment for Plaintiff and award:
 
-A. compensatory damages;
-B. punitive damages against the individual officers;
-C. declaratory relief;
-D. reasonable costs and any attorney fees available by law;
-E. such other relief as the Court deems just and proper.
+A. compensatory damages against all Defendants;
+B. punitive damages against Officer Martinez and Officer Lewis;
+C. court costs allowed by law; and
+D. any other relief the Court finds proper.
+
+JURY DEMAND
+
+Plaintiff demands a trial by jury on all issues that can be tried
+to a jury. Fed. R. Civ. P. 38(b).
+
+Dated: [date]                   Respectfully submitted,
+
+                                ______________________________
+                                [Your Name]
+                                Plaintiff, pro se
+                                [Street address]
+                                [City, State ZIP]
+                                [Telephone]
+                                [Email]
 ```
 
 ## Why the sample is built this way
@@ -171,9 +295,21 @@ Most bad complaints jump back and forth between legal conclusions and facts. Do 
 
 That sequence makes the [probable cause](/terms-and-concepts/probable-cause) problem easy to see.
 
+### Name both officers
+
+The sample names both officers. In most circuits, replacing a placeholder after the filing deadline usually fails, so learn every name first. Read [how to find the names](/articles/how-to-name-defendants-in-a-section-1983-lawsuit#avoid-john-doe-defendants).
+
+### Ask only for relief your facts support
+
+The sample asks for money because the harm is over. A court declaration or an order to stop needs a continuing harm or a real threat that it will happen to you again. If you have those facts, plead them and add the request. Then change the title to match. Read [declaratory judgment](/terms-and-concepts/declaratory-judgment) and [injunctive relief](/terms-and-concepts/injunctive-relief).
+
+### Show the clearly established law
+
+In the Fifth Circuit, the complaint itself has to answer [qualified immunity](/terms-and-concepts/qualified-immunity). The bracketed notes in Counts I and II mark the place. Read [How to Plead Clearly Established Law Inside a Section 1983 Complaint](/articles/how-to-plead-clearly-established-law-in-a-section-1983-complaint).
+
 ### Separate the officer claims from the city claim
 
-The false arrest count and the [First Amendment retaliation](/terms-and-concepts/first-amendment-retaliation) count are about what the officers did. The [Monell](/terms-and-concepts/monell-liability) count is about what the city caused through policy, custom, or deliberate indifference. If you blur those together, the defense will call the complaint conclusory.
+The false arrest count and the [First Amendment retaliation](/terms-and-concepts/first-amendment-retaliation) count are about what the officers did. The [Monell](/terms-and-concepts/monell-liability) counts are about what the city caused. Each theory gets its own count and its own facts. Delete a city count if you cannot fill in its brackets with real incidents, dates, and sources.
 
 ## Facts you should add if they exist
 

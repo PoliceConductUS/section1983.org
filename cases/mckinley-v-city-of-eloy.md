@@ -31,7 +31,7 @@ citedBy:
 
 ## What Happened
 
-B. Michael McKinley was a probationary police officer in Eloy, Arizona. He joined the police union and acted as its representative. In July 1978 he spoke at a city council meeting against the council's decision to deny officers their annual raise, and the next day a Phoenix television station interviewed him about the dispute.
+B. Michael McKinley was a probationary police officer in Eloy, Arizona. He joined the police union and acted as its representative. In July 1978 he spoke at a city council meeting against the council's decision to deny officers their annual raise. The next day, a Phoenix television station interviewed him about the dispute.
 
 The mayor called McKinley a troublemaker and told the police chief, "We should get rid of him." City officials discussed using a citizen's excessive force complaint as the reason. The chief objected that the complaint looked like a pretext.
 
@@ -49,13 +49,17 @@ The Ninth Circuit affirmed.
 
 **Probationary status did not matter.** A government employer cannot fire someone for protected speech, even if it could fire that person for no reason at all. McKinley was entitled to reinstatement.
 
-**The City was liable.** The City argued that the firing was the isolated act of one employee. The court disagreed. The City had given the city manager final responsibility for personnel decisions, and the mayor and city manager both admitted that those decisions were official city policy. That satisfied [_Monell_](/cases/monell-v-dep-t-of-soc-servs). McKinley did not have to prove a policy of firing every officer involved with the union. A policy directed at one person was enough.
+**The City was liable.** The City argued that the firing was the isolated act of one employee. The court disagreed. The City had given the city manager final responsibility for personnel decisions. The mayor and city manager both admitted that those decisions were official city policy. That satisfied [_Monell_](/cases/monell-v-dep-t-of-soc-servs). McKinley did not have to prove a policy of firing every officer involved with the union. A policy directed at one person was enough.
 
 ## What It Means in Practice
 
 _McKinley_ shows how one decision can make a city liable. The key question is who made the decision. If the person had final authority over that subject, the decision can count as city policy under the [final policymaker](/terms-and-concepts/final-policymaker) rule.
 
-The case also shows what strong [retaliation](/terms-and-concepts/first-amendment-retaliation) evidence looks like: officials discussing the speech, searching for a reason to act, and rejecting reasons that would look like a pretext.
+The case also shows what strong [retaliation](/terms-and-concepts/first-amendment-retaliation) evidence looks like:
+
+- officials discussing the speech
+- officials searching for a reason to act
+- officials rejecting reasons that would look like a pretext
 
 ## How You Can Use It
 

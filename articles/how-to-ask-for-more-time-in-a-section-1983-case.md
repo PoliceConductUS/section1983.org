@@ -1,6 +1,6 @@
 ---
 title: "How to Ask for More Time in a Section 1983 Case"
-description: "When and how to file a motion for extension of time in federal court, why filing before the deadline changes everything, and the deadlines that cannot be moved."
+description: "When and how to file a motion for extension of time in federal court. Learn why filing before the deadline changes everything, and which deadlines cannot be moved."
 pubDate: 2026-09-05
 author: "Institute for Police Conduct, Inc."
 tags: ["deadlines", "motions", "procedure", "extension-of-time"]
@@ -25,7 +25,14 @@ Federal Rule of Civil Procedure 6(b)(1) has two parts.
 
 **Part A. Before the deadline runs.** The court may extend the time for good cause. Good cause is a low bar. A first request on ordinary facts is routinely granted.
 
-**Part B. After the deadline runs.** You must also show excusable neglect. Courts weigh four things: the danger of prejudice to the other side, the length of the delay and its effect on the case, the reason for the delay and whether it was within your control, and whether you acted in good faith. The reason for the delay carries the most weight, and "I was busy" or "I did not understand the rule" usually loses.
+**Part B. After the deadline runs.** You must also show excusable neglect. Courts weigh four things:
+
+- the danger of prejudice to the other side
+- the length of the delay and its effect on the case
+- the reason for the delay and whether it was within your control
+- whether you acted in good faith
+
+The reason for the delay carries the most weight. "I was busy" or "I did not understand the rule" usually loses.
 
 The difference between Part A and Part B is the whole game. File before the deadline, even if it is the same day.
 
@@ -65,7 +72,12 @@ Keep it to one or two pages. Courts grant these on the papers.
 
 ## When the deadline already passed
 
-If you missed a deadline that Rule 6(b)(2) does not protect, file the motion for extension and the late document together. Explain the reason for the delay in plain facts. Address each excusable-neglect factor in one sentence. Do not argue that the rule is unfair or that you are a pro se litigant who should be excused. Courts hold pro se parties to deadlines. What helps is showing that the delay was short, the reason was outside your control, the other side is not harmed, and you moved as soon as you could.
+If you missed a deadline that Rule 6(b)(2) does not protect, file the motion for extension and the late document together. Explain the reason for the delay in plain facts. Address each excusable-neglect factor in one sentence. Do not argue that the rule is unfair or that you are a pro se litigant who should be excused. Courts hold pro se parties to deadlines. What helps is showing four things:
+
+- The delay was short.
+- The reason was outside your control.
+- The other side is not harmed.
+- You moved as soon as you could.
 
 ## Check Your Understanding
 

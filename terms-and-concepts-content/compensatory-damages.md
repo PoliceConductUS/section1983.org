@@ -49,9 +49,9 @@ You can recover for emotional distress without physical injury in most circuits 
 - Testimony from family or friends about changes in your behavior
 - Documentation of nightmares, anxiety, avoidance behavior
 
-For prisoners, the [PLRA](/terms-and-concepts/plra) requires a showing of physical injury before recovering for emotional distress, which effectively bars many legitimate claims.
+For prisoners, the [PLRA](/terms-and-concepts/plra) requires a showing of physical injury or a sexual act before recovering for emotional distress, which effectively bars many legitimate claims.
 
 ## Key Cases
 
 - [Memphis Community School District v. Stachura, 477 U.S. 299 (1986)](https://www.courtlistener.com/c/U.S./477/299/) — Compensatory damages based on actual injury, not the abstract "value" of the right violated
-- [Carey v. Piphus, 435 U.S. 247 (1978)](https://www.courtlistener.com/c/U.S./435/247/) — Must prove actual injury for compensatory damages; procedural due process violation without injury yields only nominal damages
+- [Carey v. Piphus, 435 U.S. 247 (1978)](https://www.courtlistener.com/c/U.S./435/247/) — Must prove actual injury for compensatory damages. A procedural due process violation without injury yields only nominal damages

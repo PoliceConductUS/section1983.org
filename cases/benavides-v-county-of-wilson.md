@@ -50,7 +50,7 @@ Benavides died while the appeal was pending.
 
 ## What the Court Decided
 
-**The deputies' conduct – a jury question.** Resolving the facts in Benavides's favor, a jury could conclude that jail employees "either struck Benavides with force sufficient to break his back or later ignored his pleas for medical help." But he "sues Wilson County and Sheriff Baumann, not the three deputies." A county is not automatically liable for what its employees do. That theory is called [respondeat superior](/terms-and-concepts/respondeat-superior), and § 1983 does not allow it.
+**The deputies' conduct – a jury question.** The court resolved the facts in Benavides's favor. On those facts, a jury could conclude that jail employees "either struck Benavides with force sufficient to break his back or later ignored his pleas for medical help." But he "sues Wilson County and Sheriff Baumann, not the three deputies." A county is not automatically liable for what its employees do. That theory is called [respondeat superior](/terms-and-concepts/respondeat-superior), and § 1983 does not allow it.
 
 **The test for a hiring or training claim.** Applying [_City of Canton v. Harris_](/cases/city-of-canton-v-harris), the court required proof of three things:
 
@@ -84,4 +84,4 @@ Benavides died while the appeal was pending.
 
 ## Key Takeaway
 
-Proving that jailers violated your rights does not prove a case against the county or the sheriff. Sue the individuals who did it. If you also sue the county, bring specific evidence that its policymaker knew, or that it was obvious, that its hiring or training would lead to violations like yours.
+Proving that jailers violated your rights does not prove a case against the county or the sheriff. Sue the individuals who did it. If you also sue the county, bring specific evidence about its hiring or training. Show that its policymaker knew, or that it was obvious, that the hiring or training would lead to violations like yours.

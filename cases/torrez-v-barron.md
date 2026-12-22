@@ -26,7 +26,11 @@ _Torrez v. Barron_ is a [§ 1983](/terms-and-concepts/section-1983) civil rights
 
 The Irving Police Department signaled for Bobby Torrez to pull over during a traffic stop. Instead of stopping, Bobby Torrez drove home to a different city. After following Bobby Torrez home, Officer Barron tased Bobby Torrez, then jumped on, handcuffed, and beat him. Dorothy Torrez, Bobby's sister, witnessed the encounter.
 
-Upon arriving at the hospital, Bobby Torrez had several facial fractures, including a broken nose, broken orbital bone, and broken jaw, as well as an injury to his left eye, and scratches and bruises on his face, forehead, mouth, chest, arms, hands, and back.
+When Bobby Torrez arrived at the hospital, he had these injuries:
+
+- several facial fractures, including a broken nose, broken orbital bone, and broken jaw
+- an injury to his left eye
+- scratches and bruises on his face, forehead, mouth, chest, arms, hands, and back
 
 ## What the Court Decided
 
@@ -38,9 +42,9 @@ Officer Barron moved to dismiss for improper service and failure to state a clai
 
 **Rule 12(b)(6) arguments deferred.** Because the court lacked personal jurisdiction over Officer Barron due to improper service, it declined to reach the merits of his Rule 12(b)(6) arguments.
 
-The court also noted that if Dorothy Torrez wished to proceed under Texas common law instead of § 1983, she must file a motion for leave to amend within 21 days.
+The court also gave Dorothy Torrez a deadline. If she wished to proceed under Texas common law instead of § 1983, she must file a motion for leave to amend within 21 days.
 
-**What happened next.** On May 6, 2026, the court dismissed Dorothy Torrez's Texas common-law bystander claim with prejudice, finding Officer Barron immune from it under the Texas Tort Claims Act. Barron had not moved to dismiss Bobby Torrez's § 1983 excessive force claim, so that ruling left it in place.
+**What happened next.** On May 6, 2026, the court dismissed Dorothy Torrez's Texas common-law bystander claim with prejudice. It found Officer Barron immune from it under the Texas Tort Claims Act. Barron had not moved to dismiss Bobby Torrez's § 1983 excessive force claim, so that ruling left it in place.
 
 ## Why This Case Matters for Your § 1983 Case
 

@@ -48,7 +48,7 @@ On September 25, 2010, Officers Paul Bauer and Kevin Randolph turned on their li
 
 The patrol car ran into the motorcycle. Collins dropped to the ground and spread his arms and legs. The video showed Randolph hitting him at least four times with a baton while Bauer punched, kneed, and choked him. Officers kept hurting him after he was handcuffed.
 
-Officer Henry Duetsch arrived and "can be seen and heard whistling" as he moved the dashboard camera on another patrol car so it would not record what the officers were doing. Other officers stood by.
+Officer Henry Duetsch arrived. He "can be seen and heard whistling" as he moved the dashboard camera on another patrol car. He moved it so it would not record what the officers were doing. Other officers stood by.
 
 Collins was charged with resisting arrest, and the charge was dropped. The department fired Bauer, Randolph, and Duetsch, and all three faced felony charges.
 

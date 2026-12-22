@@ -29,15 +29,15 @@ citedBy: []
 
 ## What This Case Is About
 
-Dallas police shot Gerardo Pinedo, Jr. in 2013, and he died the next day. His father sued the City and two officers under [§ 1983](/terms-and-concepts/section-1983). The court dismissed the claims against the City twice: first on January 15, 2015, with permission to amend the federal claims, and then with prejudice on August 25, 2015. This page covers the August ruling, which shows how much detail a [municipal liability](/terms-and-concepts/municipal-liability) claim needs to survive a [motion to dismiss](/terms-and-concepts/motion-to-dismiss).
+Dallas police shot Gerardo Pinedo, Jr. in 2013, and he died the next day. His father sued the City and two officers under [§ 1983](/terms-and-concepts/section-1983). The court dismissed the claims against the City twice. The first dismissal, on January 15, 2015, gave permission to amend the federal claims. The second, on August 25, 2015, was with prejudice. This page covers the August ruling, which shows how much detail a [municipal liability](/terms-and-concepts/municipal-liability) claim needs to survive a [motion to dismiss](/terms-and-concepts/motion-to-dismiss).
 
 ## The Facts
 
 These facts come from the second amended complaint, which the court accepted as true at this stage.
 
-Officers Jamal Robinson and Mark Meltabarger responded to a 911 call from someone who heard noises in an adjacent residence and believed there was an intruder. Robinson was in his first phase of field training under Meltabarger's supervision. Each officer had pepper spray, a taser, a baton, and a firearm.
+Officers Jamal Robinson and Mark Meltabarger responded to a 911 call. The caller heard noises in an adjacent residence and believed there was an intruder. Robinson was in his first phase of field training under Meltabarger's supervision. Each officer had pepper spray, a taser, a baton, and a firearm.
 
-Gerardo Pinedo, Jr. ("Junior") was lawfully inside the residence and unarmed. He came outside, ran in a circle, curled into a ball, and pounded his fists on the ground. The complaint alleged that the officers saw behavior suggesting mental illness or cognitive impairment, and that Dallas police had once taken him to a psychiatric hospital.
+Gerardo Pinedo, Jr. ("Junior") was lawfully inside the residence and unarmed. He came outside, ran in a circle, curled into a ball, and pounded his fists on the ground. The complaint alleged that the officers saw behavior suggesting mental illness or cognitive impairment. It also alleged that Dallas police had once taken him to a psychiatric hospital.
 
 A neighbor heard a gunshot, looked out, and saw Junior lying on the ground. The neighbor saw an officer prod him with an object later identified as a taser. The neighbor saw no one give medical aid during the next 20 minutes. Junior died the next day at a hospital.
 
@@ -69,4 +69,10 @@ The City's motion left the individual-capacity claims against the officers pendi
 
 ## Key Takeaway
 
-To hold a city liable, plead prior incidents with enough detail to show that they involved excessive force, resembled yours, and happened often enough to be a custom. Sue the individual officers in their individual capacities as well, because those claims are decided on their own evidence.
+To hold a city liable, plead prior incidents with enough detail to show three things:
+
+- They involved excessive force.
+- They resembled yours.
+- They happened often enough to be a custom.
+
+Sue the individual officers in their individual capacities as well, because those claims are decided on their own evidence.

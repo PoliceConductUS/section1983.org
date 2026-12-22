@@ -1,13 +1,13 @@
 ---
 title: "Sample Motion for Leave to Amend a Section 1983 Complaint"
-description: "A sample Rule 15(a)(2) motion for leave to file an amended complaint in federal court, with the Foman factors addressed, exhibits listed, and a proposed order."
+description: "A sample Rule 15(a)(2) motion for leave to file an amended complaint in federal court. It addresses the Foman factors, lists exhibits, and includes a proposed order."
 pubDate: 2026-09-05
 author: "Institute for Police Conduct, Inc."
 tags: ["sample", "amended-complaint", "rule-15", "motions", "drafting"]
 draft: false
 ---
 
-This is a sample motion for leave to file an amended complaint in a [Section 1983](/terms-and-concepts/section-1983) case, filed after the 21-day window for amending as a matter of course has closed.
+This is a sample motion for leave to file an amended complaint in a [Section 1983](/terms-and-concepts/section-1983) case. It is filed after the 21-day window for amending as a matter of course has closed.
 
 Read [How and When to Amend](/articles/how-to-amend-a-section-1983-complaint) first. If you are still inside the 21-day window under Rule 15(a)(1), you do not need this motion. File the amended complaint.
 
@@ -45,7 +45,9 @@ I. WHAT THE AMENDMENT DOES
    arrest, drawn from the body-camera recordings produced on [date]. Ex. A
    ¶¶ [__]–[__]. Second, it identifies Officer [Name], previously sued as
    "Officer John Doe," based on the incident report produced on [date]. Ex. A
-   ¶ [__]. Third, it removes Count [__], which Plaintiff no longer pursues.
+   ¶ [__]. [If the deadline to sue has passed, add a section on
+   relation back. See "How to adapt it."] Third, it removes
+   Count [__], which Plaintiff no longer pursues.
 
 2. A redline comparing the proposed pleading to the original Complaint is
    attached as Exhibit B. [Omit if not required by local rule.]
@@ -142,11 +144,11 @@ Dated: ________________               ______________________________
 
 ## How to adapt it
 
-**If you are adding an officer after the limitations period.** Add a section on relation back under Rule 15(c). State the facts showing the officer had notice of the suit within the Rule 4(m) period and knew or should have known the suit was meant for them, citing [_Krupski v. Costa Crociere_](/cases/krupski-v-costa-crociere). If the officer was a Doe placeholder, also address Rule 15(c)(1)(A) and any state tolling rule. See [relation back](/terms-and-concepts/relation-back).
+**If you are adding an officer after the limitations period.** Expect a fight. In most circuits, including the Fifth, replacing a "John Doe" after the deadline usually fails. The reason is that not knowing a name is not a "mistake" under Rule 15(c). Add a section on relation back under Rule 15(c). State the facts showing the officer had notice of the suit within the Rule 4(m) period. Also state the facts showing the officer knew or should have known the suit was meant for them. Cite [_Krupski v. Costa Crociere_](/cases/krupski-v-costa-crociere). If the officer was a Doe placeholder, also address Rule 15(c)(1)(A) and any state tolling rule. See [relation back](/terms-and-concepts/relation-back).
 
 **If the court or the R&R identified a defect.** Quote the defect the court identified and point to the exact paragraphs in Exhibit A that cure it. This is the single most persuasive paragraph you can write in a motion for leave.
 
-**If a motion to dismiss is pending.** Add a sentence asking the court to deny the pending motion as moot, or to allow the defendants to file a new motion directed at the amended pleading.
+**If a motion to dismiss is pending.** Add a sentence that asks the court to deny the pending motion as moot or to allow the defendants to file a new motion directed at the amended pleading.
 
 ## What not to do
 

@@ -13,10 +13,11 @@ tags:
   - "killed-by-police"
   - "police-shooting"
 cites:
-  - "ziglar-v-abbasi"
   - "ashcroft-v-iqbal"
-  - "tennessee-v-garner"
+  - "bivens-v-six-unknown-named-agents"
   - "hartman-v-moore"
+  - "tennessee-v-garner"
+  - "ziglar-v-abbasi"
 citedBy: []
 ---
 
@@ -30,11 +31,11 @@ Because the officer was federal, the family could not use [§ 1983](/terms-and-c
 
 The Supreme Court refused to extend _Bivens_ to this setting.
 
-The Court said the cross-border context raised special concerns involving foreign affairs and national security, and that creating a damages remedy was a job for Congress, not the courts.
+The Court said the cross-border context raised special concerns involving foreign affairs and national security. It also said that creating a damages remedy was a job for Congress, not the courts.
 
 ## What It Means in Practice
 
-_Hernandez v. Mesa_ is a stark example of a case where the alleged facts were serious, but the court still shut the claim down because it refused to recognize a damages remedy in that context.
+_Hernandez v. Mesa_ is a stark example of a case where the alleged facts were serious. The court still rejected the claim because it refused to recognize a damages remedy in that context.
 
 That is why the case matters in articles about how civil-rights cases can fail even when the facts are strong.
 
@@ -46,6 +47,6 @@ It is especially useful when explaining the difference between [§ 1983](/terms-
 
 ## How It Can Be Used Against You
 
-Defendants will use _Hernandez_ to argue that courts should hesitate before recognizing damages remedies in new settings, especially where federal officers, border issues, foreign affairs, or national-security themes are involved.
+Defendants will use _Hernandez_ to argue that courts should hesitate before recognizing damages remedies in new settings. They will press this argument especially where federal officers, border issues, foreign affairs, or national-security themes are involved.
 
 For plaintiffs, the lesson is hard but simple: strong facts do not guarantee a federal damages remedy.

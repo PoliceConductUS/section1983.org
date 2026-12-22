@@ -36,23 +36,23 @@ citedBy:
 
 ## What This Case Is About
 
-A plainclothes Arlington officer followed a suspected drunk driver into a residential neighborhood. The driver ended up in a cul-de-sac, turned around, and drove his pickup straight at the officer, who was on foot. The officer fired one shot and killed him. The family sued under [§ 1983](/terms-and-concepts/section-1983). The Fifth Circuit affirmed judgment for both the officer and the city: the officer had [qualified immunity](/terms-and-concepts/qualified-immunity), and the family had neither pleaded nor shown a city policy that caused the shooting.
+A plainclothes Arlington officer followed a suspected drunk driver into a residential neighborhood. The driver ended up in a cul-de-sac, turned around, and drove his pickup straight at the officer, who was on foot. The officer fired one shot and killed him. The family sued under [§ 1983](/terms-and-concepts/section-1983). The Fifth Circuit affirmed judgment for both the officer and the city. The officer had [qualified immunity](/terms-and-concepts/qualified-immunity). The family had neither pleaded nor shown a city policy that caused the shooting.
 
 ## The Facts
 
-On a Sunday afternoon in 1987, Officer James Lowery, a warrants officer in plain clothes and an unmarked car, saw a pickup make an extremely wide turn out of a convenience store parking lot and nearly hit oncoming traffic. Javier Fraire was driving and Jose Rodriguez was his passenger. Each held an open can of beer. Lowery followed for about half a mile, saw the truck swerve between lanes, and radioed for a marked car to stop it.
+On a Sunday afternoon in 1987, Officer James Lowery, a warrants officer, was in plain clothes and an unmarked car. He saw a pickup make an extremely wide turn out of a convenience store parking lot and nearly hit oncoming traffic. Javier Fraire was driving and Jose Rodriguez was his passenger. Each held an open can of beer. Lowery followed for about half a mile, saw the truck swerve between lanes, and radioed for a marked car to stop it.
 
-Fraire turned onto a side street and pulled into the first driveway. Lowery said he walked up, showed his badge, identified himself as a police officer three times, and told Fraire to park and turn off the truck. Rodriguez denied that this conversation took place. Fraire backed out and sped into the neighborhood.
+Fraire turned onto a side street and pulled into the first driveway. Lowery said he walked up, showed his badge, and identified himself as a police officer three times. He said he told Fraire to park and turn off the truck. Rodriguez denied that this conversation took place. Fraire backed out and sped into the neighborhood.
 
 Lowery followed. Fraire lost control at a turn and skidded onto a lawn, then backed up and nearly rammed Lowery's car. He sped off again and turned into a cul-de-sac, where he hit the curb and the truck died. Lowery parked 25 to 30 feet away and got out on foot.
 
 Fraire restarted the truck, came around the cul-de-sac, and drove at Lowery. Several bystanders said Lowery yelled for him to stop, the truck headed straight at Lowery, and Lowery waited until the last moment to fire. He fired one shot, which hit Fraire in the head.
 
-The department cleared Lowery of excessive force. Its investigation also found "tactical errors," including that Lowery had no need to get out of his car and "invited the truck to aim for him." Three months after the shooting, the city barred officers from intentionally or recklessly placing themselves in front of a moving vehicle when force is a likely outcome.
+The department cleared Lowery of excessive force. Its investigation also found "tactical errors." One was that Lowery had no need to get out of his car. Another was that he "invited the truck to aim for him." Three months after the shooting, the city adopted a new rule. It barred officers from intentionally or recklessly placing themselves in front of a moving vehicle when force is a likely outcome.
 
 ## What the Court Decided
 
-**The officer had qualified immunity.** The court measured the 1987 shooting by the Fifth Circuit's excessive force test at that time, from _Shillingford v. Holmes_, which asked whether the force was "grossly disproportionate to the need for action under the circumstances." The court treated the shooting as self-defense, separate from the drinking-and-driving stop, and found the force proportionate to the danger. It also relied on [_Tennessee v. Garner_](/cases/tennessee-v-garner), which allows [deadly force](/terms-and-concepts/deadly-force) against a suspect who poses a threat of serious physical harm, and noted that a vehicle can be a deadly weapon.
+**The officer had qualified immunity.** The court measured the 1987 shooting by the Fifth Circuit's excessive force test at that time, from _Shillingford v. Holmes_, which asked whether the force was "grossly disproportionate to the need for action under the circumstances." The court treated the shooting as self-defense, separate from the drinking-and-driving stop, and found the force proportionate to the danger. It also relied on [_Tennessee v. Garner_](/cases/tennessee-v-garner), which allows [deadly force](/terms-and-concepts/deadly-force) against a suspect who poses a threat of serious physical harm. The court noted that a vehicle can be a deadly weapon.
 
 **Alleged mistakes before the shooting did not change the result.** The family argued that Lowery created the danger by failing to identify himself properly. The court answered that "even a negligent departure from established police procedure does not necessarily signal violation of constitutional protections."
 
@@ -73,4 +73,10 @@ The department cleared Lowery of excessive force. Its investigation also found "
 
 ## Key Takeaway
 
-If police shot at a moving vehicle, the fight will be over where the officer stood, where the vehicle was headed, and when the shot was fired. Gather video, witness statements, and physical evidence on those three points. For a claim against the city, you need evidence beyond the shooting itself and the city's decision not to discipline the officer.
+If police shot at a moving vehicle, the fight will be over three points:
+
+- where the officer stood
+- where the vehicle was headed
+- when the shot was fired
+
+Gather video, witness statements, and physical evidence on those three points. For a claim against the city, you need evidence beyond the shooting itself and the city's decision not to discipline the officer.

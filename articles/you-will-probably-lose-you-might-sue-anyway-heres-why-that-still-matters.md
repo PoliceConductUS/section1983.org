@@ -10,7 +10,11 @@ draft: false
 
 If you are thinking about filing a [§ 1983](/terms-and-concepts/section-1983) case [pro se](/terms-and-concepts/pro-se), you need a realistic picture of what happens after filing.
 
-This article is here to train you to evaluate the system you are about to enter: where cases usually die, what the defense will attack first, and why many legally real violations still lose in federal court.
+This article is here to train you to evaluate the system you are about to enter. You will learn three things:
+
+- where cases usually die
+- what the defense will attack first
+- why many legally real violations still lose in federal court
 
 After reading this article, you should be able to:
 
@@ -41,7 +45,7 @@ The next barrier is even worse: after [_Pearson v. Callahan_](/terms-and-concept
 
 It took until 2017 — [_Turner v. Driver_](/cases/turner-v-driver), 848 F.3d 678 (5th Cir.) — for the Fifth Circuit to clearly establish that you have a [First Amendment right to film the police](/terms-and-concepts/right-to-record-police). Officers who retaliated against someone for recording before that decision likely had qualified immunity. Not because what they did was legal. Because no court had said it was illegal yet, _because courts kept dismissing without reaching the question_.
 
-The practical lesson is larger than "qualified immunity is unfair." Your case will usually be tested through fact matching. The defense will try to redefine your case at the level of detail that helps them most and then argue there is no prior case close enough.
+The practical lesson is larger than "qualified immunity is unfair." Your case will usually be tested through fact matching. The defense will try to redefine your case at the level of detail that helps them most. Then they will argue there is no prior case close enough.
 
 ### Iqbal and Twombly will test your complaint before anyone reads the facts
 
@@ -49,29 +53,35 @@ Your complaint cannot just say "the officer violated my [Fourth Amendment](/term
 
 **Here's what failing looks like:**
 
-- [_Ashcroft v. Iqbal_](/cases/ashcroft-v-iqbal), 556 U.S. 662 (2009) — the case that created this standard — was itself a § 1983 case. Javaid Iqbal was detained after 9/11, alleged he was abused because of his race and religion, and sued all the way up to the Attorney General. The Supreme Court said his complaint was conclusory — it alleged discriminatory _purpose_ without enough factual detail about what Ashcroft personally did. Dismissed. The allegations of abuse were never tested.
+- [_Ashcroft v. Iqbal_](/cases/ashcroft-v-iqbal), 556 U.S. 662 (2009) — the case that created this standard — was itself a § 1983 case. Javaid Iqbal was detained after 9/11. He alleged he was abused because of his race and religion, and he sued all the way up to the Attorney General. The Supreme Court said his complaint was conclusory — it alleged discriminatory _purpose_ without enough factual detail about what Ashcroft personally did. Dismissed. The allegations of abuse were never tested.
 
-- Pro se complaints routinely die for alleging things like "Officer Smith used [excessive force](/terms-and-concepts/excessive-force) in violation of my constitutional rights" without describing _what the officer actually did_. Did he punch you? Tase you while handcuffed? Kneel on your back for six minutes? The specific physical facts _are_ the complaint. The constitutional label is for the judge to apply.
+- Pro se complaints routinely die for alleging things like "Officer Smith used [excessive force](/terms-and-concepts/excessive-force) in violation of my constitutional rights." They fail to describe _what the officer actually did_. Did he punch you? Tase you while handcuffed? Kneel on your back for six minutes? The specific physical facts _are_ the complaint. The constitutional label is for the judge to apply.
 
-The practical trap is obvious once you see it. The court requires specific facts to get past Iqbal, and those same facts then become the basis for the qualified-immunity fight. The court takes your detailed allegations, compares them to existing case law, and may dismiss the case if your facts do not match a prior case closely enough.
+The practical trap is obvious once you see it. The court requires specific facts to get past Iqbal, and those same facts then become the basis for the qualified-immunity fight. The court takes your detailed allegations and compares them to existing case law. It may dismiss the case if your facts do not match a prior case closely enough.
 
 Your own complaint becomes part of the fight. You cannot be vague or you fail Iqbal. But once you are specific, the defense will use that same detail to argue your facts do not match clearly established law closely enough.
 
 **Here's what surviving looks like:**
 
-- [_Tolan v. Cotton_](/cases/tolan-v-cotton), 572 U.S. 650 (2014) — Robert Tolan, who was unarmed, was shot by a police officer in front of his own home. His case turned on specific testimony: how well lit the scene was, that the officer slammed his mother against the garage door, and that he was on his knees when he was shot. The Supreme Court vacated the Fifth Circuit's ruling because it had credited the officer's version of those facts at summary judgment.
+- [_Tolan v. Cotton_](/cases/tolan-v-cotton), 572 U.S. 650 (2014) — Robert Tolan, who was unarmed, was shot by a police officer in front of his own home. His case turned on specific testimony:
+
+  - how well lit the scene was
+  - that the officer slammed his mother against the garage door
+  - that he was on his knees when he was shot
+
+  The Supreme Court vacated the Fifth Circuit's ruling because it had credited the officer's version of those facts at summary judgment.
 
 - [_Taylor v. Barkes_](/cases/taylor-v-barkes), 575 U.S. 822 (2015) — a detainee's family alleged specific failures in suicide screening and in supervising the contractor that did it. The case got past summary judgment in two courts. The Supreme Court reversed on qualified immunity because the right wasn't [clearly established](/terms-and-concepts/clearly-established-law).
 
 - [_Hernandez v. Mesa_](/cases/hernandez-v-mesa) — a cross-border shooting where a Border Patrol agent killed a 15-year-old. The complaint alleged detailed facts about the shooting, and the district court still dismissed it. After _two_ trips to the Supreme Court, the dismissal stood because the Court declined to extend [_Bivens_](/terms-and-concepts/bivens-action) to the border context. No court ever tested the facts. The law gave the family no claim.
 
-- [_Taylor v. Riojas_](/cases/taylor-v-riojas), 592 U.S. 7 (2020) — the caption changed in lower courts as defendants were substituted, but it is the same case. Trent Taylor, a Texas prisoner filing pro se, alleged he was confined for six days in cells covered in human feces and raw sewage. The district court granted summary judgment to the officers. The Fifth Circuit acknowledged his rights were violated but granted qualified immunity anyway because the officers weren't on "fair warning" that _these specific acts_ were unconstitutional. The Supreme Court vacated that ruling in a per curiam opinion, holding that no reasonable officer could have thought this was permissible. It is one of the unusual cases where QI did not work — and it shows what it can take: a man had to live in human waste for nearly a week, lose at the district court, lose at the Fifth Circuit, and get the Supreme Court to intervene before the system said "okay, that one's obvious." Taylor eventually settled after remand. He filed this case pro se.
+- [_Taylor v. Riojas_](/cases/taylor-v-riojas), 592 U.S. 7 (2020) — the caption changed in lower courts as defendants were substituted, but it is the same case. Trent Taylor, a Texas prisoner filing pro se, alleged he was confined for six days in cells covered in human feces and raw sewage. The district court granted summary judgment to the officers. The Fifth Circuit acknowledged his rights were violated. But it granted qualified immunity anyway because the officers weren't on "fair warning" that _these specific acts_ were unconstitutional. The Supreme Court vacated that ruling in a per curiam opinion, holding that no reasonable officer could have thought this was permissible. It is one of the unusual cases where QI did not work. It also shows what it can take. A man had to live in human waste for nearly a week, lose at the district court, and lose at the Fifth Circuit. Then he had to get the Supreme Court to intervene before the system said "okay, that one's obvious." Taylor eventually settled after remand. He filed this case pro se.
 
-The pattern: writing a good complaint is necessary but nowhere near sufficient. You can do everything right at the pleading stage and still lose to qualified immunity, [_Pearson_ sequencing](/terms-and-concepts/saucier-sequence), or a court deciding your type of case doesn't get a remedy. But a bad complaint guarantees you lose before you start.
+The pattern: writing a good complaint is necessary but nowhere near sufficient. You can do everything right at the pleading stage and still lose. You can lose to qualified immunity, [_Pearson_ sequencing](/terms-and-concepts/saucier-sequence), or a court deciding your type of case doesn't get a remedy. But a bad complaint guarantees you lose before you start.
 
 ### The rest of the federal-court gauntlet
 
-**You have no subpoena power before filing, and limited leverage after.** The government has the [body camera footage](/terms-and-concepts/body-camera-footage), the dispatch records, the use-of-force reports, the internal affairs files. You have your memory and maybe a cell phone video. [Discovery](/terms-and-concepts/discovery) is supposed to level the playing field, but cities routinely delay, redact, claim privilege, and produce thousands of pages of irrelevant documents to bury the relevant ones. You'll spend months fighting for evidence they had on day one.
+**You have no subpoena power before filing, and limited leverage after.** The government has the [body camera footage](/terms-and-concepts/body-camera-footage), the dispatch records, the use-of-force reports, the internal affairs files. You have your memory and maybe a cell phone video. [Discovery](/terms-and-concepts/discovery) is supposed to level the playing field. But cities routinely delay, redact, claim privilege, and produce thousands of pages of irrelevant documents to bury the relevant ones. You'll spend months fighting for evidence they had on day one.
 
 **Cities don't settle small cases.** Municipal defense attorneys bill $200-400/hour and they'll spend $50,000 defending a case rather than settle for $10,000 — because settling encourages the next lawsuit. Their calculus isn't about your case. It's about deterring the next person from filing. That's not paranoia. That's municipal risk management 101.
 
@@ -87,7 +97,9 @@ Most people who get their civil rights violated aren't wealthy. That's not a coi
 
 Filing a federal lawsuit costs $405 (or you can apply to proceed [in forma pauperis](/terms-and-concepts/in-forma-pauperis)). PACER charges 10 cents per page to access your own case documents. Printing, copying, and mailing costs add up. If you need an expert witness — and you might — that's thousands of dollars. If you need to travel for depositions or hearings in a distant court, that's on you.
 
-And you can't find a lawyer because [the math doesn't work for them](/articles/why-no-lawyer-will-take-your-section-1983-case). Your [damages](/terms-and-concepts/compensatory-damages) are too small, the odds are too long, and they can't afford to work for free for three years. So you're doing this pro se, which means you're also the researcher, the writer, the strategist, and the paralegal — while holding down a job and living your life.
+If you lose, the court can order you to pay the defendants' court costs, such as deposition transcripts and copies. That is true even if you were granted a fee waiver. Fed. R. Civ. P. 54(d)(1); 28 U.S.C. § 1915(f).
+
+And you can't find a lawyer because [the math doesn't work for them](/articles/why-no-lawyer-will-take-your-section-1983-case). Your [damages](/terms-and-concepts/compensatory-damages) are too small, the odds are too long, and they can't afford to work for free for three years. So you're doing this pro se. That means you're also the researcher, the writer, the strategist, and the paralegal. And you do it while holding down a job and living your life.
 
 The government, meanwhile, has a fully staffed legal department on salary. They don't pay by the hour. They don't run out of money. They don't have to choose between filing a motion and paying rent.
 
@@ -140,7 +152,7 @@ Each case cited above is a real case. If you want to learn how to write a compla
 | _Ashcroft v. Iqbal_ (underlying district docket)                          | E.D.N.Y.       | 1:04-cv-01809 | 2004  | 2009   | Dismissed (SCOTUS — failed Iqbal plausibility)                                 | [Entry #1](https://www.courtlistener.com/docket/4318769/1/elmaghraby-v-ashcroft/) ✅                                                           |
 | _Tolan v. Cotton_                                                         | S.D. Tex.      | 4:09-cv-01324 | 2009  | 2015   | Lost (QI granted on remand after SCOTUS reversal)                              | [Entry #1](https://www.courtlistener.com/docket/4397345/1/tolan-v-the-city-of-bellaire-texas/) ✅                                              |
 | [_Hernandez v. Mesa_](/cases/hernandez-v-mesa)                            | W.D. Tex.      | 3:11-cv-00331 | 2011  | 2020   | Dismissed (SCOTUS declined to extend _Bivens_)                                 | [Amended (Entry #21)](https://www.courtlistener.com/docket/4534561/21/hernandez-v-unknown-named-agents-of-the-united-states-border-patrol/) ✅ |
-| [_Turner v. Driver_](/cases/turner-v-driver)                              | N.D. Tex.      | 4:15-cv-00824 | 2015  | 2017   | Mixed (1A right established; QI granted to some officers, reversed for others) | [Entry #1](https://www.courtlistener.com/docket/4391638/1/turner-v-driver/) ✅                                                                 |
+| [_Turner v. Driver_](/cases/turner-v-driver)                              | N.D. Tex.      | 4:15-cv-00824 | 2015  | 2017   | Mixed (1A right established. QI granted to some officers, reversed for others) | [Entry #1](https://www.courtlistener.com/docket/4391638/1/turner-v-driver/) ✅                                                                 |
 | [_Taylor v. Barkes_](/cases/taylor-v-barkes) (underlying district docket) | D. Del.        | 1:06-cv-00104 | 2006  | 2015   | Lost (SCOTUS reversed — QI, right not clearly established)                     | [Entry #1](https://www.courtlistener.com/docket/4216800/1/barkes-v-first-correctional-medical-inc/) ✅                                         |
 | _Taylor v. Riojas_ (caption changed in lower courts)                      | N.D. Tex.      | 5:14-cv-00149 | 2014  | 2022   | Settled (after SCOTUS reversed QI)                                             | [Entry #1](https://www.courtlistener.com/docket/5395734/1/taylor-v-stevens/) ✅                                                                |
 
@@ -158,9 +170,14 @@ But you can still make what happened to you matter.
 
 **[Report your experience on policeconduct.org](https://policeconduct.org)** — good or bad. You do not need a lawyer or a court filing to do that. You only need to write down what happened.
 
-If you do decide to file, start with [how to stress-test your case before filing](/articles/how-to-stress-test-your-case-before-filing), [how to write your complaint](/articles/how-to-write-a-section-1983-complaint), [how to write a declaration](/articles/how-to-write-a-declaration-in-a-section-1983-case), and the [sample response to a motion to dismiss in a Section 1983 case](/articles/sample-response-to-a-motion-to-dismiss-in-a-section-1983-case).
+If you do decide to file, start with these:
 
-Think about it the way you'd review any other professional. You review your doctor. Your lawyer. Your mechanic. Your kid's teacher. Each of those reviews helps the next person make a better decision. Police officers are public servants with the power to take your freedom, hurt you, or kill you — and they're the _one_ profession with no public review system.
+- [how to stress-test your case before filing](/articles/how-to-stress-test-your-case-before-filing)
+- [how to write your complaint](/articles/how-to-write-a-section-1983-complaint)
+- [how to write a declaration](/articles/how-to-write-a-declaration-in-a-section-1983-case)
+- the [sample response to a motion to dismiss in a Section 1983 case](/articles/sample-response-to-a-motion-to-dismiss-in-a-section-1983-case)
+
+Think about it the way you'd review any other professional. You review your doctor. Your lawyer. Your mechanic. Your kid's teacher. Each of those reviews helps the next person make a better decision. Police officers are public servants with the power to take your freedom, hurt you, or kill you. And they're the _one_ profession with no public review system.
 
 Your report helps:
 
@@ -182,10 +199,10 @@ You may decide not to sue. But do not let what happened to you disappear.
 2. The defense will try to narrow and reframe your facts in the way that helps them most. In your case, what is the one fact dispute or doctrinal fight they are most likely to build around?
    <details>
      <summary>Show answer</summary>
-     A strong answer names one issue the defense is likely to center, such as probable cause, clearly established law, causation, damages, or a plea-related Heck problem. The point is to identify the fight they are most likely to use to shrink the case.
+     A strong answer names one issue the defense is likely to center. Examples: probable cause, clearly established law, causation, damages, or a plea-related Heck problem. The point is to identify the fight they are most likely to use to shrink the case.
    </details>
 
-3. If you still decide to file, what is the next practical step you should take after reading this article: improve the complaint, gather stronger records, research clearly established law, document the case publicly, or some combination? Write down the first two.
+3. Say you still decide to file. What is the next practical step you should take after reading this article? Choose from improving the complaint, gathering stronger records, researching clearly established law, documenting the case publicly, or some combination. Write down the first two.
    <details>
      <summary>Show answer</summary>
      A strong answer names the next two steps that address the earliest barriers in your case. For many readers, that will be some combination of improving the complaint, gathering records, and researching the doctrine most likely to block the case.

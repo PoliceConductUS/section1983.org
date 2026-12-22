@@ -26,7 +26,7 @@ Ask yourself: **Would success in my § 1983 case contradict my criminal convicti
 - **If yes** — you must first get the conviction reversed, expunged, or otherwise invalidated before your § 1983 claim can proceed.
 - **If no** — you can proceed with the § 1983 case regardless of the criminal case outcome.
 
-For example, if you were convicted of resisting arrest and then sued the officer for excessive force _during that arrest_, some courts will ask whether finding excessive force would necessarily undermine the resisting conviction. If so, Heck bars the claim until the conviction is overturned.
+For example, suppose you were convicted of resisting arrest and then sued the officer for excessive force _during that arrest_. Some courts will ask whether finding excessive force would necessarily undermine the resisting conviction. If so, Heck bars the claim until the conviction is overturned.
 
 ## Fourth Amendment Claims After Thompson
 
@@ -35,7 +35,8 @@ The Supreme Court clarified in [Thompson v. Clark, 596 U.S. 36 (2022)](/cases/th
 ## What Counts as Favorable Termination?
 
 - **Acquittal** at trial ✅
-- **Dismissal** of all charges ✅
+- **Dismissal** of all charges with no conditions ✅
+- **Dismissal after pretrial diversion** ❌ in the Fifth Circuit, under [_Morris v. Mekdessie_](/cases/morris-v-mekdessie)
 - **Nolle prosequi** (prosecutor drops the case) ✅ (in most circuits)
 - **Conviction reversed** on appeal ✅
 - **Guilty plea** to the charge ❌ (not favorable)

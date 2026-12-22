@@ -38,11 +38,11 @@ To establish an Eighth Amendment conditions claim:
 
 ## Excessive Force (Post-Conviction)
 
-For convicted prisoners, the force standard is whether the officer applied force "maliciously and sadistically for the very purpose of causing harm." [Hudson v. McMillian, 503 U.S. 1 (1992)](https://www.courtlistener.com/c/U.S./503/1/). This is more protective than the Fourth Amendment's "objective reasonableness" standard.
+For convicted prisoners, the force standard is whether the officer applied force "maliciously and sadistically for the very purpose of causing harm." [Hudson v. McMillian, 503 U.S. 1 (1992)](https://www.courtlistener.com/c/U.S./503/1/). This is harder for you to meet than the Fourth Amendment's "objective reasonableness" standard, because you must prove what the officer intended.
 
 ## Key Cases
 
-- [Estelle v. Gamble, 429 U.S. 97 (1976)](https://www.courtlistener.com/c/U.S./429/97/) — Deliberate indifference to medical needs
+- [Estelle v. Gamble, 429 U.S. 97 (1976)](/cases/estelle-v-gamble) — Deliberate indifference to medical needs
 - [Farmer v. Brennan, 511 U.S. 825 (1994)](https://www.courtlistener.com/c/U.S./511/825/) — Subjective awareness standard
 - [Hudson v. McMillian, 503 U.S. 1 (1992)](https://www.courtlistener.com/c/U.S./503/1/) — Force standard for convicted prisoners
 - [Wilson v. Seiter, 501 U.S. 294 (1991)](https://www.courtlistener.com/c/U.S./501/294/) — Subjective component required for conditions claims

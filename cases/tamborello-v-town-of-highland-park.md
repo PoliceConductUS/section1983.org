@@ -53,7 +53,7 @@ Sam Tamborello sued the Town of Highland Park, Texas, its current and former cit
 
 ## The Facts
 
-Tamborello lived in Highland Park. He alleged that the defendants treated him differently because he complained to and about the police, and that they knew he had PTSD and other serious health problems. He brought claims under the Americans with Disabilities Act (ADA), the First Amendment, and Texas tort law, along with a false arrest claim. He also alleged that the town failed to supervise its employees.
+Tamborello lived in Highland Park. He alleged that the defendants treated him differently because he complained to and about the police. He also alleged that they knew he had PTSD and other serious health problems. He brought claims under the Americans with Disabilities Act (ADA), the First Amendment, and Texas tort law, along with a false arrest claim. He also alleged that the town failed to supervise its employees.
 
 State criminal charges tied to the same events were still pending when the defendants filed their last brief.
 
@@ -79,4 +79,7 @@ State criminal charges tied to the same events were still pending when the defen
 
 ## Key Takeaway
 
-A pro se complaint needs two things this one lacked: facts beyond your own experience to support a claim against the town, and an answer to the clearly established law question for each officer.
+A pro se complaint needs two things this one lacked:
+
+- facts beyond your own experience to support a claim against the town
+- an answer to the clearly established law question for each officer

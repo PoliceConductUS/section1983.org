@@ -29,9 +29,9 @@ They asked for $245,456.25, about seven times the damages. The district court aw
 
 The Supreme Court upheld the fee award by a 5-to-4 vote. No opinion had a majority.
 
-Justice Brennan wrote for four justices. They rejected the idea that civil-rights attorney's fees must be proportional to the damages recovered. That mattered because Congress used fee shifting to make civil-rights enforcement possible even when the money judgment would not be large enough on its own to justify the work. The size of the damages still counts as one factor among many.
+Justice Brennan wrote for four justices. They rejected the idea that civil-rights attorney's fees must be proportional to the damages recovered. That mattered because of why Congress used fee shifting. Congress wanted civil-rights enforcement to be possible even when the money judgment would not be large enough on its own to justify the work. The size of the damages still counts as one factor among many.
 
-Justice Powell supplied the fifth vote. He agreed that neither the Court's decisions nor the history of the statute supports a proportionality rule. He voted to affirm because the trial judge had made detailed findings that supported the award. He also said that when money damages are the purpose of the case, the judge must give primary consideration to the amount awarded compared with the amount sought.
+Justice Powell supplied the fifth vote. He agreed that neither the Court's decisions nor the history of the statute supports a proportionality rule. He voted to affirm because the trial judge had made detailed findings that supported the award. He also addressed cases where money damages are the purpose. In those cases, he said, the judge must give primary consideration to the amount awarded compared with the amount sought.
 
 ## What It Means in Practice
 
@@ -47,7 +47,7 @@ That matters in civil-rights cases because:
 
 - **Use it to understand why fee shifting exists.** Congress did not expect civil-rights enforcement to depend only on large damages awards.
 - **Use it when the defense acts as if a modest verdict means the fees must also be modest.** _Rivera_ rejects that kind of automatic proportionality rule.
-- **Ask the judge for detailed findings.** The award survived because the judge found that the hours and rates were reasonable, that the successful and unsuccessful claims shared a common core of facts, and that the results were excellent.
+- **Ask the judge for detailed findings.** The award survived because of the judge's findings. The judge found that the hours and rates were reasonable and that the results were excellent. The judge also found that the successful and unsuccessful claims shared a common core of facts.
 
 ## How It Can Be Used Against You
 

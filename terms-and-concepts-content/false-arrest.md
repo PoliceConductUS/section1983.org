@@ -28,7 +28,7 @@ See [State of Mind Requirements](/terms-and-concepts/state-of-mind) for how this
 
 ## When the Claim Accrues
 
-The statute of limitations begins to run when the false imprisonment ends — which is when you're released, bound over by a magistrate, or arraigned. [Wallace v. Kato, 549 U.S. 384 (2007)](/cases/wallace-v-kato).
+The statute of limitations begins to run when the false imprisonment ends. That is when you're released, bound over by a magistrate, or arraigned, whichever comes first. [Wallace v. Kato, 549 U.S. 384 (2007)](/cases/wallace-v-kato). File within the time counted from the arrest itself, because that is the earliest date the defense can argue.
 
 If you're subsequently convicted, the [Heck doctrine](/terms-and-concepts/heck-doctrine) may bar your false arrest claim if success would imply the conviction was invalid.
 
@@ -48,6 +48,6 @@ This means even if the officer's stated reason was bogus, the arrest survives if
 ## Key Cases
 
 - [Wallace v. Kato, 549 U.S. 384 (2007)](/cases/wallace-v-kato) — SOL accrual for false arrest
-- [Devenpeck v. Alford, 543 U.S. 146 (2004)](/cases/devenpeck-v-alford) — Objective probable cause; stated reason doesn't matter
+- [Devenpeck v. Alford, 543 U.S. 146 (2004)](/cases/devenpeck-v-alford) — Probable cause is objective. The officer's stated reason doesn't matter
 - [Atwater v. City of Lago Vista, 532 U.S. 318 (2001)](/cases/atwater-v-city-of-lago-vista) — Custodial arrest for minor offense (seatbelt violation) is constitutional if probable cause exists
 - [Manuel v. City of Joliet, 580 U.S. 357 (2017)](https://www.courtlistener.com/c/U.S./580/357/) — Pretrial detention without probable cause is a Fourth Amendment violation

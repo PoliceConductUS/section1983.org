@@ -44,4 +44,4 @@ If your incident is within the limitations period, **file now**. If you think it
 ## Key Cases
 
 - [Board of Regents v. Tomanio, 446 U.S. 478 (1980)](https://www.courtlistener.com/c/U.S./446/478/) — State tolling rules apply to § 1983
-- [Holland v. Florida, 560 U.S. 631 (2010)](https://www.courtlistener.com/c/U.S./560/631/) — Equitable tolling standard (habeas context, but framework applies broadly)
+- [Holland v. Florida, 560 U.S. 631 (2010)](https://www.courtlistener.com/opinion/6796841/holland-v-florida/) — Equitable tolling standard (habeas context, but framework applies broadly)

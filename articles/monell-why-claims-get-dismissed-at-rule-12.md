@@ -90,7 +90,7 @@ That is the whole point of careful Monell drafting.
 
 ## Check Your Understanding
 
-1. If your complaint describes the arrest in detail but says almost nothing concrete about the city, what Monell problem is the defense most likely to raise first?
+1. Say your complaint describes the arrest in detail but says almost nothing concrete about the city. What Monell problem is the defense most likely to raise first?
    <details>
      <summary>Show answer</summary>
      That the complaint is officer-specific but not city-specific. This is one of the most common reasons Monell counts get dismissed early.

@@ -1,15 +1,15 @@
 ---
 title: "Statute of Limitations and Tolling in a § 1983 Case"
-description: "Learn when the filing clock starts in a Section 1983 case, how tolling can pause it, and how to avoid losing a viable claim by waiting too long."
+description: "Learn when the filing clock starts in a Section 1983 case and how tolling can pause it. Then learn how to avoid losing a viable claim by waiting too long."
 pubDate: 2026-03-14
 author: "Institute for Police Conduct, Inc."
 tags: ["statute-of-limitations", "tolling", "filing", "getting-started"]
 draft: false
 ---
 
-If your incident happened months ago or years ago, one of the first questions you need to answer is whether you still have time to sue.
+Did your incident happen months ago or years ago? Then one of the first questions you need to answer is whether you still have time to sue.
 
-This is not a side issue. A strong case filed too late usually dies before the judge ever reaches the facts.
+This question comes first for a reason. A strong case filed too late usually dies before the judge ever reaches the facts.
 
 After reading this article, you should be able to:
 
@@ -44,7 +44,7 @@ Your job is to test those arguments before they do.
 
 [Section 1983](/terms-and-concepts/section-1983) does not have its own filing deadline.
 
-Federal courts usually borrow the state's personal-injury deadline from the state where the events happened. In many states that deadline is two years, but not everywhere. It is one year in Kentucky and Tennessee and six in Maine and North Dakota. Look up your state on the [statute of limitations by state](/statute-of-limitations/) table, which lists the period and the statute for every state and flags the ones that recently changed.
+Federal courts usually borrow the state's personal-injury deadline from the state where the events happened. In many states that deadline is two years, but not everywhere. It is one year in Kentucky and Tennessee and six in Maine and North Dakota. Look up your state on the [statute of limitations by state](/statute-of-limitations/) table. It lists the period and the statute for every state and flags the ones that recently changed.
 
 That means you need to answer two different questions:
 
@@ -61,7 +61,7 @@ For many police-misconduct claims, that means the day of the event because you w
 
 Examples:
 
-- a [false arrest](/terms-and-concepts/false-arrest) claim usually points to the arrest date
+- a [false arrest](/terms-and-concepts/false-arrest) claim starts when you are released or first held under legal process, such as a first court appearance, whichever comes first. Count from the arrest date to be safe
 - an [excessive force](/terms-and-concepts/excessive-force) claim usually points to the force date
 - an unlawful search claim usually points to the search date
 
@@ -185,7 +185,7 @@ Move quickly, but do not file a reckless complaint. Stop treating research as op
 
 Your next steps should usually be:
 
-- confirm the state limitations period
+- check the state limitations period
 - identify the most conservative possible accrual date
 - test whether any tolling argument is real or only hopeful
 - draft fast enough to file before the safest deadline expires
@@ -205,19 +205,19 @@ If there is any real deadline risk, calculate the earliest reasonable filing dat
 
 ## Check Your Understanding
 
-1. If your arrest happened on one date, but a different claim depends on the criminal case ending in your favor later, should you assume every claim in the case has the same filing deadline?
+1. Say your arrest happened on one date, but a different claim depends on the criminal case ending in your favor later. Should you assume every claim in the case has the same filing deadline?
    <details>
      <summary>Show answer</summary>
      No. Different claims can accrue at different times. You need to analyze the deadline claim by claim.
    </details>
 
-2. If you are hoping tolling saves a late claim, what is the safer assumption before you file: that the court will probably give it to you, or that you need specific facts and a real legal basis for it?
+2. Say you are hoping tolling saves a late claim. What is the safer assumption before you file? Is it that the court will probably give it to you? Or is it that you need specific facts and a real legal basis for it?
    <details>
      <summary>Show answer</summary>
      You need specific facts and a real legal basis. Courts usually treat tolling as a narrow exception, not a routine favor.
    </details>
 
-3. What is the first deadline document you should build for yourself before drafting the complaint: a damages spreadsheet, a list of angry facts, or a claim-by-claim timeline with accrual and tolling notes?
+3. What is the first deadline document you should build for yourself before drafting the complaint? Is it a damages spreadsheet, a list of angry facts, or a claim-by-claim timeline with accrual and tolling notes?
    <details>
      <summary>Show answer</summary>
      A claim-by-claim timeline with accrual and tolling notes. That is how you see whether you still have time to bring each claim.

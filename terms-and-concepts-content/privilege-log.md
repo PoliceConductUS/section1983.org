@@ -12,7 +12,7 @@ related:
 
 ## What It Is
 
-When a party withholds otherwise discoverable material by claiming a privilege or the work-product protection, Rule 26(b)(5)(A) requires the party to expressly make the claim and to describe the nature of the withheld documents "in a manner that, without revealing information itself privileged or protected, will enable other parties to assess the claim." The privilege log is how that is done.
+Sometimes a party withholds otherwise discoverable material by claiming a privilege or the work-product protection. Rule 26(b)(5)(A) then requires the party to expressly make the claim. The party must also describe the nature of the withheld documents "in a manner that, without revealing information itself privileged or protected, will enable other parties to assess the claim." The privilege log is how that is done.
 
 A response that says "objection, privileged" and produces nothing is not a valid withholding. Under Rule 34(b)(2)(C), an objection must state whether any responsive materials are being withheld on the basis of the objection. Under Rule 26(b)(5), the withheld materials must then be logged.
 

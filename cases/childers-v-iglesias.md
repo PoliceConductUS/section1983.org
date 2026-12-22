@@ -70,4 +70,4 @@ Childers v. Iglesias teaches important lessons about false arrest claims:
 
 ## Key Takeaway
 
-In Childers v. Iglesias, the plaintiff's own account ended the case. If your own description of events shows that you did not follow a police instruction to do something physical, like moving a vehicle, a court may find that the officers had probable cause for your arrest. The later dismissal of charges does not change that analysis. Craft your complaint carefully to highlight facts that undermine probable cause, rather than facts that support it.
+In Childers v. Iglesias, the plaintiff's own account ended the case. Suppose your own description of events shows that you did not follow a police instruction to do something physical, like moving a vehicle. Then a court may find that the officers had probable cause for your arrest. The later dismissal of charges does not change that analysis. Craft your complaint carefully to highlight facts that undermine probable cause, rather than facts that support it.

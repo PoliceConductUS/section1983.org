@@ -11,7 +11,7 @@ related:
 
 ## What It Is
 
-Qualified immunity reform is the movement to modify or eliminate the judicially created doctrine that shields government officials from liability. It spans the political spectrum — from progressive civil rights organizations to libertarian think tanks.
+Qualified immunity reform is the movement to change or eliminate the judicially created doctrine that shields government officials from liability. It spans the political spectrum — from progressive civil rights organizations to libertarian think tanks.
 
 ## Why It's Bipartisan
 

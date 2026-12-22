@@ -11,7 +11,7 @@ related:
 
 ## What It Is
 
-Requests for production (RFPs) under Federal Rule 34 demand that the opposing party produce documents, electronically stored information (ESI), or tangible things for inspection and copying.
+Requests for production (RFPs) under Federal Rule 34 demand that the opposing party produce items for inspection and copying. These items can be documents, electronically stored information (ESI), or tangible things.
 
 ## What to Request in § 1983 Cases
 

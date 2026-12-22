@@ -34,7 +34,7 @@ citedBy:
 
 ## What This Case Is About
 
-Webster v. City of Houston is an en banc Fifth Circuit decision that defines when a city is liable under [§ 1983](/terms-and-concepts/section-1983) for what its police officers do. Houston police shot and killed an unarmed 17-year-old and planted a gun beside him. His parents won a jury verdict against the City. The Fifth Circuit adopted a two-part definition of "official policy" for [municipal liability](/terms-and-concepts/municipal-liability), held that the trial did not follow it, and sent the case back for a new trial.
+Webster v. City of Houston is an en banc Fifth Circuit decision that defines when a city is liable under [§ 1983](/terms-and-concepts/section-1983) for what its police officers do. Houston police shot and killed an unarmed 17-year-old and planted a gun beside him. His parents won a jury verdict against the City. The Fifth Circuit adopted a two-part definition of "official policy" for [municipal liability](/terms-and-concepts/municipal-liability). It held that the trial did not follow that definition and sent the case back for a new trial.
 
 ## The Facts
 
@@ -48,7 +48,7 @@ His parents sued the City, the police department, and several officers under § 
 
 The full court vacated the judgment and ordered a new trial. Every judge agreed on this definition of "official policy":
 
-1. **Formal policy**: A policy statement, ordinance, regulation, or decision officially adopted by the city's lawmaking officers, or by an official to whom the lawmakers have delegated policymaking authority.
+1. **Formal policy**: A policy statement, ordinance, regulation, or decision officially adopted by the city's lawmaking officers. An official to whom the lawmakers have delegated policymaking authority can also adopt it.
 
 2. **Custom or practice**: "A persistent, widespread practice of city officials or employees, which, although not authorized by officially adopted and promulgated policy, is so common and well settled as to constitute a custom that fairly represents municipal policy." The governing body, or an official with delegated policymaking authority, must have actual or constructive knowledge of the custom.
 
@@ -57,17 +57,17 @@ The court found two sets of errors at trial:
 - **The jury instructions were too loose.** They let the jury hold the City liable for a custom maintained by "some similarly ranked official" below the police chief. Nothing in the record showed that anyone under the chief could be a city policymaker. The jury should have been asked whether the city council had expressly or impliedly acknowledged that the mayor or police chief could act in its place in setting goals for the police department.
 - **The judge kept out the family's pattern evidence.** The parents tried to prove other instances of excessive force by Houston police, and the judge refused. The Fifth Circuit held that this was a mistake, because those incidents are how a plaintiff shows a custom.
 
-The court quoted its decision in _Bennett v. City of Slidell_, 728 F.2d 762 (5th Cir. 1984), on who counts as a policymaker. A policymaker "takes the place of the governing body in a designated area of city administration." Policymakers "decide the goals for a particular city function and devise the means of achieving those goals," and "they are not supervised except as to the totality of their performance."
+The court quoted its decision in [_Bennett v. City of Slidell_](/cases/bennett-v-city-of-slidell), 728 F.2d 762 (5th Cir. 1984), on who counts as a policymaker. A policymaker "takes the place of the governing body in a designated area of city administration." Policymakers "decide the goals for a particular city function and devise the means of achieving those goals," and "they are not supervised except as to the totality of their performance."
 
-To prove a custom through employees' actions, those actions "must have occurred for so long or so frequently that the course of conduct warrants the attribution to the governing body of knowledge that the objectionable conduct is the expected, accepted practice of city employees." A city has constructive knowledge when it would have known of the violations had it done its job, such as when they were widely discussed or publicized.
+To prove a custom through employees' actions, those actions "must have occurred for so long or so frequently that the course of conduct warrants the attribution to the governing body of knowledge that the objectionable conduct is the expected, accepted practice of city employees." A city has constructive knowledge when it would have known of the violations had it done its job. One example is when the violations were widely discussed or publicized.
 
-Five judges dissented in an opinion by Judge Williams, and Judge Rubin dissented separately. They would have upheld the City's liability. The Williams dissent said the trial evidence proved a custom of carrying and using throw down weapons, including testimony that 75 to 80 percent of officers carried or had access to one.
+Five judges dissented in an opinion by Judge Williams, and Judge Rubin dissented separately. They would have upheld the City's liability. The Williams dissent said the trial evidence proved a custom of carrying and using throw down weapons. That evidence included testimony that 75 to 80 percent of officers carried or had access to one.
 
 ## Why This Case Matters for Your § 1983 Case
 
-**Two paths to city liability.** You can point to (1) a formal policy or decision, or (2) a persistent, widespread practice that the city's policymakers knew about or should have known about.
+**Two paths to city liability.** You can point to a formal policy or decision. Or you can point to a persistent, widespread practice that the city's policymakers knew about or should have known about.
 
-**Offer your pattern evidence and fight for it.** If a judge refuses to let you prove other similar incidents by the same department, _Webster_ is direct authority that the exclusion is an error when you are trying to prove a custom.
+**Offer your pattern evidence and fight for it.** Suppose a judge refuses to let you prove other similar incidents by the same department. If you are trying to prove a custom, _Webster_ is direct authority that the exclusion is an error.
 
 **Name the policymaker.** Rank is not enough. Show that the city's governing body delegated authority over that area of city government to the official you name.
 
@@ -77,4 +77,4 @@ Five judges dissented in an opinion by Judge Williams, and Judge Rubin dissented
 
 ## Key Takeaway
 
-_Webster_ supplies the Fifth Circuit's definition of official policy: a formally adopted policy, or a practice so persistent and widespread that it fairly represents city policy and that city policymakers knew or should have known about. The Webster family lost its verdict, and the case went back for a new trial, because the jury was not instructed on that standard.
+_Webster_ supplies the Fifth Circuit's definition of official policy. Official policy is either a formally adopted policy or a practice so persistent and widespread that it fairly represents city policy. For a practice, city policymakers must also have known or should have known about it. The Webster family lost its verdict, and the case went back for a new trial, because the jury was not instructed on that standard.

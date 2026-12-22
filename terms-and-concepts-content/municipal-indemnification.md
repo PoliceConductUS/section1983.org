@@ -11,11 +11,11 @@ related:
 
 ## What It Is
 
-Municipal indemnification means the city or county pays the judgment or settlement instead of the individual officer — even when the officer is sued in their [individual capacity](/terms-and-concepts/individual-capacity) and even for conduct that was unconstitutional.
+Municipal indemnification means the city or county pays the judgment or settlement instead of the individual officer. That holds even when the officer is sued in their [individual capacity](/terms-and-concepts/individual-capacity) and even for conduct that was unconstitutional.
 
 ## The Reality
 
-Studies (including a landmark UCLA study by Joanna Schwartz) have found that individual officers personally pay approximately **0.02%** of the dollars paid in police misconduct cases. Cities pick up the rest through:
+Studies have found that individual officers personally pay approximately **0.02%** of the dollars paid in police misconduct cases. These studies include a landmark UCLA study by Joanna Schwartz. Cities pay the rest through:
 
 - **Indemnification statutes** — State or local laws requiring the city to pay
 - **Collective bargaining agreements** — Police union contracts mandating indemnification
@@ -24,7 +24,7 @@ Studies (including a landmark UCLA study by Joanna Schwartz) have found that ind
 
 ## Why It Matters
 
-The entire theory of [qualified immunity](/terms-and-concepts/qualified-immunity) rests on the idea that officers need protection from personal financial liability so they can do their jobs without fear. But if officers almost never pay anyway, the justification for QI collapses.
+The entire theory of [qualified immunity](/terms-and-concepts/qualified-immunity) rests on one idea: officers need protection from personal financial liability so they can do their jobs without fear. But if officers almost never pay anyway, the justification for QI collapses.
 
 Officers face no personal financial consequence for violating your rights. The city pays. The taxpayers pay. The officer's paycheck continues.
 

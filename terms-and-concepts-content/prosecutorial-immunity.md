@@ -11,7 +11,7 @@ related:
 
 ## What It Is
 
-Prosecutorial immunity is a form of [absolute immunity](/terms-and-concepts/absolute-immunity) that protects prosecutors from § 1983 liability for actions taken as **advocates** — deciding to prosecute, presenting evidence at trial, arguing before a grand jury, and conducting trials.
+Prosecutorial immunity is a form of [absolute immunity](/terms-and-concepts/absolute-immunity) that protects prosecutors from § 1983 liability for actions taken as **advocates**. These actions include deciding to prosecute, presenting evidence at trial, arguing before a grand jury, and conducting trials.
 
 [Imbler v. Pachtman, 424 U.S. 409 (1976)](/cases/imbler-v-pachtman) established the doctrine. A prosecutor who **knowingly** uses fabricated testimony to convict an innocent person is absolutely immune from your civil suit. Yes, really.
 
@@ -49,7 +49,7 @@ Your only recourse: bar complaints, judicial referral for sanctions, or hoping t
 
 [Connick v. Thompson, 563 U.S. 51 (2011)](/cases/connick-v-thompson) closed another door. Thompson spent 18 years in prison (14 on death row) because prosecutors hid blood evidence. He won a $14 million verdict against the DA's office under [Monell](/terms-and-concepts/monell-liability) — failure to train. The Supreme Court reversed 5-4, holding a single Brady violation can't establish failure to train.
 
-So: the individual prosecutor is absolutely immune. The office can only be liable under Monell if there's a _pattern_ of violations — but since individual violations are immune from suit, it's nearly impossible to build the pattern.
+So: the individual prosecutor is absolutely immune. The office can be liable under Monell for failure to train, but you usually need a _pattern_ of similar violations. Immunity protects the prosecutor, not the office. Past violations still count as pattern evidence, even when no one could sue the prosecutor for them. The hard part is similarity. In _Connick_, four earlier reversals for different kinds of Brady violations could not put the office on notice.
 
 ## Key Cases
 

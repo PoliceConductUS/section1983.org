@@ -1,6 +1,6 @@
 ---
 title: "How to Audit Discovery Responses in a Section 1983 Case"
-description: "A request-by-request method for reading the defendants' discovery responses: what was answered, objected to, produced, or withheld, what each deficiency is, and what cure to demand before you move to compel."
+description: "A request-by-request method for reading the defendants' discovery responses. Sort what was answered, objected to, produced, or withheld. Then name each deficiency and the cure to demand before you move to compel."
 pubDate: 2026-09-05
 author: "Institute for Police Conduct, Inc."
 tags: ["discovery", "motion-to-compel", "procedure", "checklist"]
@@ -9,7 +9,7 @@ draft: false
 
 Thirty days after you served your requests, a thick envelope arrives. Most of it is objections. Some documents are attached. Nothing is labeled. Your first instinct is to write an angry letter about everything.
 
-Do not. Audit first. A request-by-request audit turns a pile of paper into a list of specific deficiencies with specific cures, which is the only thing a court will enforce.
+Do not. Audit first. A request-by-request audit turns a pile of paper into a list of specific deficiencies with specific cures. That list is the only thing a court will enforce.
 
 After reading this article, you should be able to:
 
@@ -41,7 +41,7 @@ Assign each request exactly one:
 
 **Withheld.** The response admits responsive material exists and states it is being withheld, on an objection or a privilege. Rule 34(b)(2)(C) requires an objection to say whether anything is being withheld on its basis. If material is withheld as privileged, a [privilege log](/terms-and-concepts/privilege-log) is required.
 
-**Unclear.** The response objects, or refers you elsewhere, without saying whether anything exists, whether a search was done, whether anything was produced, or whether anything was withheld. Most boilerplate responses land here. "Unclear" is not a finding that the defendants are hiding something. It is a finding that they have not told you, and the cure is to make them say.
+**Unclear.** The response objects, or refers you elsewhere. It does not say whether anything exists, whether a search was done, whether anything was produced, or whether anything was withheld. Most boilerplate responses land here. "Unclear" is not a finding that the defendants are hiding something. It is a finding that they have not told you, and the cure is to make them say.
 
 ## Evaluate the objection and the answer separately
 
@@ -107,11 +107,11 @@ If the defendants cure, update the table. If they do not, the same table becomes
 2. The response to your interrogatory asking for every fact supporting the resistance defense says "See incident report and body-camera video." Is that an answer?
    <details>
      <summary>Show answer</summary>
-     No. An interrogatory must be answered in words. Rule 33(d) allows referring to business records only when the answer can be derived from them and the burden is the same for both sides, and it requires specifying the records in enough detail to locate the answer. Demand a written answer stating the facts.
+     No. An interrogatory must be answered in words. Rule 33(d) allows referring to business records only when the answer can be derived from them and the burden is the same for both sides. It also requires specifying the records in enough detail to locate the answer. Demand a written answer stating the facts.
    </details>
 
 3. The response says "no documents exist" for your request for use-of-force reports. What do you record, and what do you do?
    <details>
      <summary>Show answer</summary>
-     Record the status as "claimed nonexistent" and note whether the response describes any search. Do not record it as a lie or as withholding. The cure is a demand to describe the search performed, and a follow-up interrogatory asking whether department policy required a use-of-force report for this incident and, if so, why none was created.
+     Record the status as "claimed nonexistent" and note whether the response describes any search. Do not record it as a lie or as withholding. The cure has two parts. First, demand a description of the search performed. Second, serve a follow-up interrogatory. Ask whether department policy required a use-of-force report for this incident and, if so, why none was created.
    </details>

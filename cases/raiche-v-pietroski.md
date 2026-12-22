@@ -28,7 +28,7 @@ citedBy: []
 
 ## What Happened
 
-At 2:50 a.m. on August 17, 2002, Boston police officers Jamie Pietroski and James Coyne tried to stop Matthew Raiche, who was riding a motorcycle without a helmet. The officers said he led them on a chase. Raiche said he pulled over as soon as he safely could after seeing the cruiser's lights, shut off the engine, and waited on the bike.
+At 2:50 a.m. on August 17, 2002, Boston police officers Jamie Pietroski and James Coyne tried to stop Matthew Raiche. He was riding a motorcycle without a helmet. The officers said he led them on a chase. Raiche said he saw the cruiser's lights and pulled over as soon as he safely could. He said he shut off the engine and waited on the bike.
 
 Raiche testified that Pietroski then tackled him "football-style" to the ground. His forehead hit the sidewalk and the motorcycle landed on his leg. During handcuffing, his left shoulder was partially dislocated and his head hit the pavement again. The motorcycle was a total loss. He was charged with failing to stop for a police officer.
 
@@ -36,7 +36,7 @@ Raiche sued both officers under § 1983 and Massachusetts law. The jury split it
 
 ## What the Court Said
 
-The First Circuit affirmed. Viewing the evidence in favor of the jury's verdict, the court applied the [_Graham v. Connor_](/cases/graham-v-connor) factors. The offenses were minor, Raiche showed no weapon and made no threats, and he was sitting on a stopped motorcycle. Coyne's testimony also helped Raiche: he said Boston officers were trained to use the least force necessary and to stop using force once a person has pulled over and stopped.
+The First Circuit affirmed. Viewing the evidence in favor of the jury's verdict, the court applied the [_Graham v. Connor_](/cases/graham-v-connor) factors. The offenses were minor, Raiche showed no weapon and made no threats, and he was sitting on a stopped motorcycle. Coyne's testimony also helped Raiche. Coyne said Boston officers were trained to use the least force necessary. Coyne also said they were trained to stop using force once a person has pulled over and stopped.
 
 The court also denied [qualified immunity](/terms-and-concepts/qualified-immunity), the defense that protects officers unless the law was clearly established. It did not require an earlier case with matching facts. It called the tackle "such an obvious violation of the Fourth Amendment's general prohibition on unreasonable force that a reasonable officer would not have required prior case law on point to be on notice that his conduct was unlawful."
 

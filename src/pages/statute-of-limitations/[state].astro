@@ -5,6 +5,7 @@ import Breadcrumbs from "../../components/Breadcrumbs.astro";
 import { STATE_LIMITATIONS, SOL_LAST_REVIEWED } from "../../lib/sol-data";
 import { CIRCUITS, STATE_CIRCUIT } from "../../lib/case-hubs";
 import { buildHubIndex } from "../../lib/case-hub-index";
+import { plural } from "../../lib/plural";
 
 export async function getStaticPaths() {
   const cases = await getCollection("cases");
@@ -33,7 +34,7 @@ const circuitSlug =
   s.slug === "district-of-columbia" ? "dc" : STATE_CIRCUIT[s.slug];
 const circuit = circuitSlug ? CIRCUITS[circuitSlug] : undefined;
 const canonicalUrl = `https://www.section1983.org/statute-of-limitations/${s.slug}/`;
-const period = `${s.years} ${s.years === 1 ? "year" : "years"}`;
+const period = plural(s.years, { one: "# year", other: "# years" });
 const inState =
   s.slug === "district-of-columbia"
     ? "in the District of Columbia"
@@ -154,14 +155,14 @@ const structuredData = {
       period. <em>Wilson v. Garcia</em>, 471 U.S. 261 (1985);{" "}
       <em>Owens v. Okure</em>, 488 U.S. 235 (1989). For a violation that
       happened {inState}, that period is {period} under {s.statute}. It applies
-      to every Section 1983 claim from the incident, whether the theory is
-      excessive force, false arrest, unlawful search, retaliation, or a Monell
-      claim against the city.
+      to every Section 1983 claim from the incident. That includes excessive
+      force, false arrest, unlawful search, retaliation, and a Monell claim
+      against the city.
     </p>
     <p>
-      If {s.name} has a shorter deadline for a specific tort such as assault or
-      false imprisonment, that shorter deadline does not control. Section 1983
-      uses the general period.
+      Section 1983 uses the general period. If {s.name} has a shorter deadline
+      for a specific tort such as assault or false imprisonment, that shorter
+      deadline does not control.
     </p>
 
     <h2>When the clock starts</h2>
@@ -172,16 +173,16 @@ const structuredData = {
     </p>
     <ul>
       <li>
-        <strong>False arrest.</strong> Accrues when you are first held under
-        legal process, usually your first court appearance, not when charges are
-        dismissed.{" "}
+        <strong>False arrest.</strong> Accrues when you are released or first
+        held under legal process, such as a first court appearance, whichever
+        comes first. A later dismissal of the charges does not restart it.{" "}
         <a href="/cases/wallace-v-kato/">
           <em>Wallace v. Kato</em>
         </a>
-        . {inState[0].toUpperCase() + inState.slice(1)}, that means the
-        false-arrest count must be filed within {period} of that first
-        appearance, even if the criminal case is still pending. Ask the court to
-        stay the civil case if it is.
+        . {inState[0].toUpperCase() + inState.slice(1)}, file the false-arrest
+        count within {period} of the arrest itself. That is the earliest date
+        the defense can argue. File on time even if the criminal case is still
+        pending, and ask the court to stay the civil case.
       </li>
       <li>
         <strong>Fabricated evidence and malicious prosecution.</strong> Accrue
@@ -209,23 +210,33 @@ const structuredData = {
     <p>
       Suppose the arrest and the force happened on March 3, and you first
       appeared before a judge on March 4. The excessive-force count accrues
-      March 3. The false-arrest count accrues March 4. Both must be filed within{" "}
-      {period} of those dates. If the charges are dismissed the following year,
-      a malicious-prosecution count accrues on the dismissal date and has its
-      own {period} from there.
+      March 3. The false-arrest count accrues March 4. If you had been released
+      on the night of March 3 without seeing a judge, it would accrue March 3.
+      File both counts within {period} of March 3, the date of the arrest. If
+      the charges are dismissed the following year, a malicious-prosecution
+      count accrues on the dismissal date and has its own {period} from there.
     </p>
 
     <h2>Tolling</h2>
     <p>
       Rules that pause the period also come from {s.name} law, unless they
       conflict with federal policy. The doctrines most often raised in Section
-      1983 cases are tolling for minority, tolling for legal incapacity, and
-      equitable tolling where the defendant concealed facts that prevented you
-      from knowing you had a claim. Some states toll during imprisonment; many
-      do not. If your case depends on tolling, research the {s.name} rule and
-      the {circuit ? circuit.label : "governing circuit"}'s treatment of it
-      before you file. Tolling is fact-specific and is denied more often than it
-      is granted.
+      1983 cases are:
+    </p>
+    <ul>
+      <li>tolling for minority</li>
+      <li>tolling for legal incapacity</li>
+      <li>
+        equitable tolling where the defendant concealed facts that prevented you
+        from knowing you had a claim
+      </li>
+    </ul>
+    <p>
+      Some states toll during imprisonment. Many do not. If your case depends on
+      tolling, research the {s.name} rule and the{" "}
+      {circuit ? circuit.label : "governing circuit"}'s treatment of it before
+      you file. Tolling is fact-specific and is denied more often than it is
+      granted.
     </p>
     <p>
       Filing the complaint stops the clock. A pending records request, a
@@ -240,15 +251,15 @@ const structuredData = {
     <h2>What to do now</h2>
     <ol>
       <li>
-        Write down the incident date and the date of your first court
-        appearance.
+        Write down the date of the arrest or incident, the date you were
+        released, and the date of your first court appearance.
       </li>
       <li>
-        Add {period} to each. If a note above says the period recently changed,
-        use the shorter result.
+        Add {period} to the earliest of those dates and file by then. If a note
+        above says the period recently changed, use the shorter result.
       </li>
       <li>
-        Compare those dates to today. If either is within six months, read{" "}
+        Compare that deadline to today. If it is within six months, read{" "}
         <a href="/articles/what-do-i-file-and-when-section-1983-deadline-map/">
           the deadline map
         </a>{" "}
@@ -268,8 +279,12 @@ const structuredData = {
       <>
         <h2>{s.name} cases in the library</h2>
         <p>
-          The library has {caseCount} Section 1983 decisions from or binding in{" "}
-          {s.name}. See{" "}
+          The library has{" "}
+          {plural(caseCount, {
+            one: "# Section 1983 decision",
+            other: "# Section 1983 decisions",
+          })}{" "}
+          from or binding in {s.name}. See{" "}
           <a href={`/cases/state/${s.slug}/`}>{s.name} Section 1983 cases</a>.
         </p>
       </>

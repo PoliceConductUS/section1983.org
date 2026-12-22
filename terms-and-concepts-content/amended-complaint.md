@@ -15,9 +15,9 @@ An amended complaint is a revised version of your original complaint. Federal Ru
 
 ## When You Can Amend
 
-**As of right (Rule 15(a)(1))**: You can amend once without the court's permission:
+**As of right (Rule 15(a)(1))**: You can amend once without the court's permission within either of these periods:
 
-- Within **21 days** of serving the original complaint, OR
+- Within **21 days** of serving the original complaint
 - Within **21 days** of the defendant's first responsive pleading or motion to dismiss (whichever is earlier)
 
 **By consent or leave of court (Rule 15(a)(2))**: After the as-of-right period, you need either the opposing party's written consent (unlikely) or the court's permission. Courts should "freely give leave when justice so requires."
@@ -25,7 +25,7 @@ An amended complaint is a revised version of your original complaint. Federal Ru
 ## When to Amend
 
 - **After a motion to dismiss** — If the court identifies deficiencies in your complaint, ask for leave to amend before the case is dismissed with prejudice
-- **After discovery reveals new facts** — You learned the name of an officer, discovered a new claim, or found evidence of additional defendants
+- **After discovery reveals new facts** — You discovered a new claim, or found more facts about an officer you already named. Adding a new officer after the deadline to sue is much harder
 - **To add claims** — Discovery may reveal violations you didn't know about when you filed
 - **To fix pleading errors** — Wrong dates, unnamed defendants, missing elements
 
@@ -41,12 +41,14 @@ Leave to amend can be denied for:
 ## Pro Se Strategy
 
 - **Ask for leave to amend** if the court is inclined to dismiss. Many courts grant it, at least once.
-- **Have an amended complaint ready** — Don't just ask for permission; show the court what the amended version would look like
-- **Relate back (Rule 15(c))** — If you're adding new defendants after the statute of limitations has run, the amendment may "relate back" to the original filing date if the new defendant knew about the lawsuit and should have expected to be named
+- **Have an amended complaint ready** — Don't just ask for permission. Show the court what the amended version would look like
+- **Relate back (Rule 15(c))** — You may be adding a new defendant after the statute of limitations has run. If so, the amendment may "relate back" to the original filing date. Within the 90-day service period, the new defendant must have received enough notice of the lawsuit to defend it fairly. That defendant also must have known, or should have known, that you would have sued them but for a mistake about identity
 
 ## The Doe Defendant Problem
 
-Many pro se plaintiffs file against "John Doe" officers because they don't know the officers' names yet. When you learn the names through discovery, you amend the complaint to substitute them. But watch the statute of limitations — the amendment must relate back under Rule 15(c) to avoid being time-barred.
+Find the officers' names before you file. In most circuits, including the Fifth, not knowing a name is not a "mistake" under Rule 15(c). Replacing "John Doe" with a real name after the deadline usually fails, and the claim against that officer is lost.
+
+Before the deadline, you can amend to add the name. After it, check whether your state's own relation back or tolling rules help. Read [how to find the names](/articles/how-to-name-defendants-in-a-section-1983-lawsuit#avoid-john-doe-defendants) and [relation back](/terms-and-concepts/relation-back).
 
 ## Key Cases
 

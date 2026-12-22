@@ -10,13 +10,13 @@ related:
 
 ## What It Is
 
-Requests for admission (RFAs) under Federal Rule 36 ask the opposing party to **admit or deny** specific statements of fact or the application of law to fact. Unlike interrogatories, which ask questions, RFAs make assertions that the other side must respond to.
+Requests for admission (RFAs) are governed by Federal Rule 36. They ask the opposing party to **admit or deny** specific statements of fact or the application of law to fact. RFAs make assertions that the other side must respond to. Interrogatories, by contrast, ask questions.
 
 ## The Nuclear Option
 
 Here's the power move: if a party **fails to respond** within 30 days, each request is **deemed admitted**. Automatically. No court order needed.
 
-This has ended cases. If the defendant doesn't respond and you've crafted your RFAs well — "Admit that Officer Smith did not have probable cause to arrest plaintiff" — you may be able to win on [summary judgment](/terms-and-concepts/summary-judgment) based on deemed admissions alone.
+This has ended cases. Suppose the defendant doesn't respond, and you've crafted your RFAs well: "Admit that Officer Smith did not have probable cause to arrest plaintiff." You may then be able to win on [summary judgment](/terms-and-concepts/summary-judgment) based on deemed admissions alone.
 
 ## What to Request
 

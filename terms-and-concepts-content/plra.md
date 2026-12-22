@@ -16,11 +16,13 @@ The Prison Litigation Reform Act of 1996 (42 U.S.C. § 1997e) imposes special re
 
 **Exhaustion requirement** (§ 1997e(a)): Prisoners must exhaust all available administrative remedies (grievance systems) before filing. [See exhaustion of remedies.](/terms-and-concepts/exhaustion-of-remedies)
 
-**Physical injury requirement** (§ 1997e(e)): No federal civil action can be brought "for mental or emotional injury suffered while in custody without a prior showing of physical injury." The injury must be more than de minimis. This means if guards psychologically torture you but never leave a mark, you may not recover compensatory damages.
+**Physical injury requirement** (§ 1997e(e)): No federal civil action can be brought "for mental or emotional injury suffered while in custody without a prior showing of physical injury or the commission of a sexual act." The physical injury must be more than de minimis. This means if guards psychologically torture you but never leave a mark, you may not recover compensatory damages.
+
+A "sexual act" meets the requirement without a separate physical injury, but 18 U.S.C. § 2246 defines it narrowly. It covers penetration and certain genital, oral, or anal contact. Groping through clothing usually falls outside it, so plead any physical injury too.
 
 **Filing fees**: Prisoners must pay the full filing fee, even if in installments. No waiver of fees for indigent prisoners — just a payment plan deducted from their prison account.
 
-**Three strikes rule** (28 U.S.C. § 1915(g)): If you've had three prior cases dismissed as frivolous, malicious, or for failure to state a claim, you can't proceed in forma pauperis unless you're in "imminent danger of serious physical injury."
+**Three strikes rule** (28 U.S.C. § 1915(g)): This rule applies to prisoners. A strike is a prior federal action or appeal you brought while incarcerated or detained that was dismissed as frivolous, malicious, or for failure to state a claim. After three strikes, you can't proceed in forma pauperis while you are a prisoner unless you're "under imminent danger of serious physical injury."
 
 **Screening**: Courts must screen prisoner complaints and dismiss those that are frivolous, malicious, fail to state a claim, or seek monetary relief from immune defendants.
 
@@ -35,7 +37,7 @@ The PLRA is one of the most effective barriers to civil rights litigation in the
 
 ## The Workaround
 
-After [Uzuegbunam v. Preczewski, 592 U.S. 279 (2021)](https://www.courtlistener.com/c/U.S./592/279/), some courts have held that the physical injury requirement doesn't bar claims for [nominal damages](/terms-and-concepts/nominal-damages) — because nominal damages vindicate the right itself, not the emotional injury.
+After [Uzuegbunam v. Preczewski, 592 U.S. 279 (2021)](https://www.courtlistener.com/c/U.S./592/279/), some courts have held that the physical injury requirement doesn't bar claims for [nominal damages](/terms-and-concepts/nominal-damages). Their reason is that nominal damages vindicate the right itself, not the emotional injury.
 
 ## Key Cases
 

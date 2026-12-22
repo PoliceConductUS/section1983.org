@@ -41,7 +41,7 @@ citedBy: []
 
 ## What This Case Is About
 
-Four Occupy Wall Street protesters sued New York City and nine members of the NYPD over their arrests on November 17, 2011. The defendants moved to dismiss. Judge Analisa Torres granted the motion in part and denied it in part, so the court decided only whether the complaint said enough to go forward.
+Four Occupy Wall Street protesters sued New York City and nine members of the NYPD over their arrests on November 17, 2011. The defendants moved to dismiss. Judge Analisa Torres granted the motion in part and denied it in part. Because this was a motion to dismiss, the court decided only whether the complaint said enough to go forward.
 
 ## The Facts
 
@@ -59,7 +59,7 @@ All four were charged with disorderly conduct, and some faced more charges. Case
 
 **These claims went forward:**
 
-- **False arrest.** Only Kushneir still had this claim, because the other three had withdrawn theirs. The complaint did not establish [probable cause](/terms-and-concepts/probable-cause), since he alleged that the dispersal order was not properly communicated and that he had no chance to obey it. The claim went forward against Officer Maldonado and Chief Esposito.
+- **False arrest.** Only Kushneir still had this claim, because the other three had withdrawn theirs. The complaint did not establish [probable cause](/terms-and-concepts/probable-cause), because he alleged that the dispersal order was not properly communicated and that he had no chance to obey it. The claim went forward against Officer Maldonado and Chief Esposito.
 - **Excessive detention.** Holding someone for less than 48 hours is presumed reasonable. The protesters overcame that at the pleading stage by alleging that police delayed their release to keep them away from another protest that evening.
 - **Right to a fair trial.** The claims that four officers swore to false statements went forward against those officers.
 - **[First Amendment retaliation](/terms-and-concepts/first-amendment-retaliation).** Catlin, Klein, and Kushneir could proceed.
@@ -70,7 +70,7 @@ The court refused to grant [qualified immunity](/terms-and-concepts/qualified-im
 
 **These claims were dismissed:**
 
-- **Excessive force.** The tight-cuff claims failed because the protesters did not allege that they complained, that officers ignored them, and that the cuffs injured them. The court said stepping on Catlin's face was more than the force needed for an arrest, but she did not plead facts showing which defendant did it or was personally involved.
+- **Excessive force.** The tight-cuff claims failed because the protesters did not allege that they complained, that officers ignored them, and that the cuffs injured them. The court said stepping on Catlin's face was more than the force needed for an arrest. But she did not plead facts showing which defendant did it or was personally involved.
 - **Case's retaliation claim.** His guilty plea established probable cause.
 - **Equal protection, due process, and [failure to intervene](/terms-and-concepts/failure-to-intervene).**
 

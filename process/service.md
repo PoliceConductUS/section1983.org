@@ -10,7 +10,7 @@ tags: ["service", "rule-4", "procedure"]
 
 ## What happens at this stage
 
-After filing your complaint and getting summons issued, you must formally deliver (serve) the lawsuit on each defendant. This isn't optional and it isn't a formality — it's a constitutional requirement. A defendant has a [due process](/terms-and-concepts/fourteenth-amendment) right to know they've been sued.
+After filing your complaint and getting summons issued, you must formally deliver (serve) the lawsuit on each defendant. Service is a constitutional requirement. It isn't optional, and it isn't a formality. A defendant has a [due process](/terms-and-concepts/fourteenth-amendment) right to know they've been sued.
 
 Until a defendant is properly served, the court has no power over them.
 
@@ -31,21 +31,23 @@ You **cannot** serve the defendant yourself. A process server, the [U.S. Marshal
 
 ### Municipal defendants (the city)
 
-Under Rule 4(j), you serve a municipality by delivering the summons and complaint to the city's chief executive officer **or** by serving the city in the manner prescribed by state law. In practice, this usually means serving the city attorney or city secretary.
+Under Rule 4(j), you serve a municipality in one of two ways. You can deliver the summons and complaint to the city's chief executive officer. **Or** you can serve the city in the manner prescribed by state law. State law decides whether the city attorney, city secretary, or clerk can accept for the city. Find your state's rule before you serve.
 
 Check your local rules — some municipalities have specific requirements.
 
 ### Waiver of service (save money, gain time)
 
-Rule 4(d) lets you mail a formal request asking each defendant to waive personal service. If they agree:
+Rule 4(d) lets you mail a formal request asking an individual officer to waive personal service. If the officer agrees:
 
 - You save the cost of a process server
 - The defendant gets **60 days** to respond (instead of 21)
 - The defendant avoids paying the costs of service
 
-If they refuse without good cause, the court can order them to pay your service costs. Government defendants almost always accept waiver requests — their lawyers know the rules.
+An officer who refuses without good cause must pay your service costs. Fed. R. Civ. P. 4(d)(2).
 
-**Pro tip:** Send waiver requests to individual officers through the city attorney's office. The city attorney represents them and will coordinate.
+**Serve the city formally.** The duty to waive covers people and companies. A city is served under Rule 4(j), so it can ignore a waiver request and owe you nothing. Budget for formal service on the city from the start.
+
+**Address each request to the officer.** Rule 4(d)(1) requires it. The city attorney can sign for an officer only if the officer has authorized it. Keep proof of the date you sent each request. If the signed waiver has not come back by the date you set, arrange formal service while you still have time under the 90-day limit.
 
 ## The 90-day deadline
 
@@ -64,11 +66,11 @@ If you're proceeding [IFP](/terms-and-concepts/in-forma-pauperis), the court typ
 - They may not prioritize your case
 - You're still responsible for the 90-day deadline
 
-**Follow up.** Call the Marshals office. Confirm service was completed. Get proof of service filed on the docket. Don't assume it happened.
+**Follow up.** Call the Marshals office. Check that service was completed. Get proof of service filed on the docket. Don't assume it happened.
 
 ## Proof of service
 
-After service is complete, you (or whoever served) must file proof of service with the court — typically an affidavit or declaration describing how and when each defendant was served.
+After service is complete, you (or whoever served) must file proof of service with the court. This is typically an affidavit or declaration that describes how and when each defendant was served.
 
 Without proof of service on the docket, the court may treat the defendant as unserved.
 

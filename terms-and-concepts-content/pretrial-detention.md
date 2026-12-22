@@ -12,13 +12,13 @@ related:
 
 ## What It Is
 
-Pretrial detention is being held in custody between arrest and trial (or other resolution of criminal charges). Because pretrial detainees have not been convicted, their rights are protected by the **[Fourteenth Amendment](/terms-and-concepts/fourteenth-amendment)** (due process), not the [Eighth Amendment](/terms-and-concepts/eighth-amendment) (which applies only to convicted prisoners).
+Pretrial detention is being held in custody between arrest and trial (or other resolution of criminal charges). Because pretrial detainees have not been convicted, their rights are protected by the **[Fourteenth Amendment](/terms-and-concepts/fourteenth-amendment)** (due process). The [Eighth Amendment](/terms-and-concepts/eighth-amendment) applies only to convicted prisoners.
 
 ## Why the Distinction Matters
 
 The Fourteenth Amendment standard for pretrial detainees may be **more protective** than the Eighth Amendment standard for convicted prisoners:
 
-- After [Kingsley v. Hendrickson, 576 U.S. 389 (2015)](https://www.courtlistener.com/c/U.S./576/389/), excessive force claims by pretrial detainees use an **objective** standard — whether force was objectively unreasonable — rather than the subjective "maliciously and sadistically" standard for convicted prisoners
+- After [Kingsley v. Hendrickson, 576 U.S. 389 (2015)](https://www.courtlistener.com/c/U.S./576/389/), excessive force claims by pretrial detainees use an **objective** standard: whether force was objectively unreasonable. Convicted prisoners face the subjective "maliciously and sadistically" standard instead
 - Several circuits have extended Kingsley's objective standard to conditions-of-confinement claims, though this is an active circuit split
 
 ## Common Pretrial Detention Claims

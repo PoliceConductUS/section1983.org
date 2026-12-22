@@ -12,7 +12,7 @@ related:
   - "expert-witness"
 ---
 
-Many pro se plaintiffs focus all their energy on proving the constitutional violation and almost none on proving damages. This is a costly mistake. You can win on liability — the jury agrees the officer violated your rights — and still walk away with just **$1 in [nominal damages](/terms-and-concepts/nominal-damages)** because you didn't prove what the violation actually cost you.
+Many pro se plaintiffs focus all their energy on proving the constitutional violation and almost none on proving damages. This is a costly mistake. You can win on liability, meaning the jury agrees the officer violated your rights. You can still walk away with just **$1 in [nominal damages](/terms-and-concepts/nominal-damages)** because you didn't prove what the violation actually cost you.
 
 Damages don't prove themselves. You need evidence.
 
@@ -89,7 +89,7 @@ If you were jailed, even briefly:
 
 ### Not getting medical treatment
 
-Some people don't go to the doctor after a police encounter because they can't afford it, don't think the injuries are bad enough, or are afraid. The defense will argue: "If you were really hurt, why didn't you see a doctor?" Go to the ER or urgent care as soon as possible after the incident. If you can't afford it, go anyway — the medical records are worth more than the bill in the context of your lawsuit.
+Some people don't go to the doctor after a police encounter. They can't afford it, don't think the injuries are bad enough, or are afraid. The defense will argue: "If you were really hurt, why didn't you see a doctor?" Go to the ER or urgent care as soon as possible after the incident. If you can't afford it, go anyway — the medical records are worth more than the bill in the context of your lawsuit.
 
 ### Not seeing a therapist
 
@@ -115,7 +115,7 @@ For larger damages claims, consider whether you need an [expert witness](/terms-
 - **Vocational expert** — to calculate lost future earnings if your ability to work was affected
 - **Mental health expert** — to diagnose PTSD or other conditions and connect them to the incident
 
-Experts cost money, which is a real barrier for pro se plaintiffs. But if your damages are significant, the investment can dramatically increase your recovery. Some experts will work on a deferred-fee basis if they believe in the case.
+Experts cost money, which is a real barrier for pro se plaintiffs. But if your damages are significant, the investment can dramatically increase your recovery. Some experts will agree to be paid later, but you owe the fee whatever the result. An expert's pay cannot depend on whether you win.
 
 ## The Bottom Line
 

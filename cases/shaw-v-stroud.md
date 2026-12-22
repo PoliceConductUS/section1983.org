@@ -4,7 +4,7 @@ citation: "13 F.3d 791 (4th Cir. 1994)"
 court: "United States Court of Appeals for the Fourth Circuit"
 dateDecided: 1994-01-06
 docketNumber: "92-2029, 92-2109, 92-2252, 92-2253"
-courtlistener: "https://www.courtlistener.com/c/F.3d/13/791/"
+courtlistener: "https://www.courtlistener.com/opinion/7027657/shaw-v-stroud/"
 holding: "A sergeant who laughed off reports of a trooper's beatings could face § 1983 supervisory liability for a fatal shooting 15 months after he transferred. The court denied him qualified immunity and affirmed summary judgment for the next supervisor, who had looked into complaints."
 tags:
   - "maryland"
@@ -43,7 +43,7 @@ The decision is a leading Fourth Circuit statement of the test for [supervisory 
 
 ## The Facts
 
-On February 27, 1990, Trooper Alfred Morris stopped Bowen on suspicion of drunk driving. Bowen ran, and Morris caught him. Bowen's wife said that Morris then hit Bowen on the head and shoulders with a flashlight, and that Morris shot him during a struggle over it. Morris fired six shots, and five hit Bowen. Morris gave a different account, saying that Bowen attacked him with the flashlight.
+On February 27, 1990, Trooper Alfred Morris stopped Bowen on suspicion of drunk driving. Bowen ran, and Morris caught him. Bowen's wife said that Morris then hit Bowen on the head and shoulders with a flashlight. Bowen's wife also said that Morris shot him during a struggle over it. Morris fired six shots, and five hit Bowen. Morris gave a different account, saying that Bowen attacked him with the flashlight.
 
 Sergeant C.I. Stroud had supervised Morris from 1983 until late November 1988, about fifteen months before the shooting. The plaintiffs' evidence included:
 
@@ -64,13 +64,13 @@ The court affirmed the district court's rulings across the board.
 
 A pervasive risk requires evidence that the conduct "is widespread, or at least has been used on several different occasions." The test came from earlier Fourth Circuit cases, including _Slakan v. Porter_. Liability rests on the supervisor's own indifference, because § 1983 has no automatic employer liability.
 
-**Stroud could face trial.** A jury could find that he was deliberately indifferent. The fifteen-month gap did not defeat causation on summary judgment, because Bowen's death was "a natural and foreseeable consequence" of Stroud's failure to address the violence. He was denied [qualified immunity](/terms-and-concepts/qualified-immunity): no reasonable officer would think it lawful to laugh at and ignore complaints of excessive force.
+**Stroud could face trial.** A jury could find that he was deliberately indifferent. The fifteen-month gap did not defeat causation on summary judgment. The court reasoned that Bowen's death was "a natural and foreseeable consequence" of Stroud's failure to address the violence. He was denied [qualified immunity](/terms-and-concepts/qualified-immunity): no reasonable officer would think it lawful to laugh at and ignore complaints of excessive force.
 
 **Smith won.** He "might have done more," but his response fell short of deliberate indifference. The court also held that he was entitled to qualified immunity.
 
 **The family's own due process claim failed.** The court declined to recognize a Fourteenth Amendment claim by relatives for losing the love and support of a family member.
 
-Judge Hall dissented in part. He would have sent the claim against Smith to a jury and ruled for Stroud because too much time had passed and a new supervisor had taken over.
+Judge Hall dissented in part. He would have sent the claim against Smith to a jury. Judge Hall would also have ruled for Stroud because too much time had passed and a new supervisor had taken over.
 
 ## Why This Case Matters for Your § 1983 Case
 

@@ -4,7 +4,7 @@ citation: "973 F.2d 1518 (10th Cir. 1992)"
 court: "United States Court of Appeals for the Tenth Circuit"
 dateDecided: 1992-08-17
 docketNumber: "92-1068"
-courtlistener: "https://www.courtlistener.com/c/F.2d/973/1518/"
+courtlistener: "https://www.courtlistener.com/opinion/9009812/northington-v-jackson/"
 holding: "A prisoner's allegations that an officer held a gun to his head and a guard labeled him a snitch to get him beaten may state Eighth Amendment claims. A court may not dismiss a complaint under Rule 12(b)(6) because it disbelieves the plaintiff's facts."
 tags:
   - "colorado"
@@ -38,7 +38,7 @@ citedBy: []
 
 Craig Bryant Northington was serving a community corrections sentence in Denver and leaving the county jail each day for a work assignment. He filed a [pro se](/terms-and-concepts/pro-se) civil rights complaint against the Denver County Sheriff's Department and several of its officers.
 
-He alleged that Captain Carlos Jackson, dressed in street clothes, surprised him on his way to work, put a revolver to his head without identifying himself, and threatened to kill him. He said Jackson and Sergeant Motley then took him back to the jail and forced him, verbally and physically, to make a phone call to entrap Deputy Dee Badley.
+He alleged that Captain Carlos Jackson, dressed in street clothes, surprised him on his way to work. Jackson put a revolver to his head without identifying himself and threatened to kill him. He said Jackson and Sergeant Motley then took him back to the jail. There they forced him, verbally and physically, to make a phone call to entrap Deputy Dee Badley.
 
 He also alleged that Deputy Marin told other inmates he was a "snitch," and that groups of inmates severely beat him twice as a result.
 
@@ -66,7 +66,7 @@ The Tenth Circuit reversed in part and affirmed in part.
 
 - **Hold the court to your allegations.** If a judge rejects your complaint because the officers tell a different story, cite _Northington_. Credibility fights belong at summary judgment or trial.
 - **Ask for notice and time.** If the judge looks at evidence outside your complaint, the motion should be treated as one for [summary judgment](/terms-and-concepts/summary-judgment). You are entitled to notice and a chance to submit your own evidence. See [Rule 12(d) conversion](/terms-and-concepts/rule-12d-conversion).
-- **Serious physical injury is not required.** A credible death threat with a weapon can support an Eighth Amendment claim by a prisoner. The court separated that from idle verbal threats and harassment, which are not enough. A later statute, the [PLRA](/terms-and-concepts/plra), limits damages for mental or emotional injury when a prisoner has no physical injury.
+- **Serious physical injury is not required.** A credible death threat with a weapon can support an Eighth Amendment claim by a prisoner. The court separated that from idle verbal threats and harassment, which are not enough. A later statute, the [PLRA](/terms-and-concepts/plra), limits claims for mental or emotional injury when a prisoner shows neither a physical injury nor a sexual act.
 - **Pro se complaints get a generous reading, with limits.** The court read Northington's complaint liberally and still dismissed the claims that had no specific facts.
 
 ## How It Can Be Used Against You

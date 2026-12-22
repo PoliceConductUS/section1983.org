@@ -77,7 +77,7 @@ Tell the court why it can hear the case and why this district is the right place
 
 List each plaintiff and each defendant. For each defendant, include:
 
-- **Full name**: not "the officers." If you do not know the name yet, use "John Doe #1" and describe the person well enough to identify them later.
+- **Full name**: "Officer Jane Martinez," in place of "the officers." Learn every name before you file. A "John Doe" placeholder usually cannot be replaced after the filing deadline passes. Read [how to find the names](/articles/how-to-name-defendants-in-a-section-1983-lawsuit#avoid-john-doe-defendants).
 - **Role**: badge number, rank, department, or assigned unit if you know it.
 - **Capacity**: [individual capacity](/terms-and-concepts/individual-capacity), [official capacity](/terms-and-concepts/official-capacity), or both.
 
@@ -114,7 +114,12 @@ Do not state a defendant's knowledge, intent, motive, or agreement as a fact unl
 
 ### "On information and belief" is not a shortcut
 
-You may plead a fact you cannot yet confirm if it is within the defendants' control, but only if you state what you already know, what records you expect to establish it, who controls those records, and why the inference is reasonable. "On information and belief, the City failed to train its officers" adds nothing. See [information and belief](/terms-and-concepts/information-and-belief) and [Rule 11](/terms-and-concepts/rule-11), which makes your signature a certification that every factual allegation has support or is specifically identified as one that will likely have support after discovery.
+You may plead a fact you cannot yet check if it is within the defendants' control. But you must state four things:
+
+- what you already know
+- what records you expect to establish it
+- who controls those records
+- why the inference is reasonable "On information and belief, the City failed to train its officers" adds nothing. See [information and belief](/terms-and-concepts/information-and-belief) and [Rule 11](/terms-and-concepts/rule-11). Under Rule 11, your signature certifies that every factual allegation has support. The exception is an allegation specifically identified as one that will likely have support after discovery.
 
 ### Put each claim in its own count
 
@@ -137,11 +142,11 @@ That separation does more than make the complaint look neat. It makes it harder 
 
 Rule 10(b) requires numbered paragraphs, each limited to a single set of circumstances. One event per paragraph. Numbered paragraphs let you, the defense, and the court cite facts precisely, and they let each count point to the exact paragraphs that support it.
 
-Do not begin each count with "Plaintiff incorporates all preceding paragraphs." That forces the court to hunt through the whole complaint for the facts that matter to this count. Instead, name the paragraphs: "Plaintiff incorporates paragraphs 12 through 24 and 31 through 35." When a count uses facts from after the arrest, say what limited job they do and that they were not known to the officer at the time of the arrest.
+Do not begin each count with "Plaintiff incorporates all preceding paragraphs." That forces the court to hunt through the whole complaint for the facts that matter to this count. Instead, name the paragraphs: "Plaintiff incorporates paragraphs 12 through 24 and 31 through 35." When a count uses facts from after the arrest, say what limited job they do. Also say that they were not known to the officer at the time of the arrest.
 
 ### Address qualified immunity inside each count
 
-In the Fifth Circuit, a complaint that will face qualified immunity has to identify the clearly established law and connect it to what each officer did. A brief cannot do this for you later. Read [How to Plead Clearly Established Law Inside a Section 1983 Complaint](/articles/how-to-plead-clearly-established-law-in-a-section-1983-complaint) before you finish the counts.
+In the Fifth Circuit, a complaint that will face qualified immunity has to identify the clearly established law. It also has to connect that law to what each officer did. A brief cannot do this for you later. Read [How to Plead Clearly Established Law Inside a Section 1983 Complaint](/articles/how-to-plead-clearly-established-law-in-a-section-1983-complaint) before you finish the counts.
 
 ### Be clear about capacity
 
@@ -152,13 +157,16 @@ This trips up many pro se litigants.
 
 Most people sue officers in individual capacity and bring a separate Monell claim against the city if the facts support it.
 
-An official-capacity claim against an officer is a claim against the city the officer works for. See [_Kentucky v. Graham_](/cases/kentucky-v-graham). If you already have a Monell count against the city for the same act, an official-capacity count against the officer for that act duplicates it, and courts routinely dismiss the duplicate. Pick one, or say what separate job each does.
+An official-capacity claim against an officer is a claim against the city the officer works for. See [_Kentucky v. Graham_](/cases/kentucky-v-graham). Say you already have a Monell count against the city for the same act. An official-capacity count against the officer for that act duplicates it. Courts routinely dismiss the duplicate. Pick one, or say what separate job each does.
 
 ### Only plead a city claim if you have facts
 
-If you are suing the city or county, you need [municipal liability under _Monell_](/terms-and-concepts/monell-liability). The city is not liable just because its employee violated your rights. You need facts showing that a **policy**, **custom**, or **practice** caused the violation, or that the city was [deliberately indifferent](/terms-and-concepts/deliberate-indifference) to an obvious training or supervision problem.
+If you are suing the city or county, you need [municipal liability under _Monell_](/terms-and-concepts/monell-liability). The city is not liable just because its employee violated your rights. You need facts showing one of two things:
 
-If you do not have those facts yet, the safer move is often to recognize that the city claim needs more work, not to fill the complaint with generic Monell labels. Read the [complete Monell guide](/articles/monell-claims-the-complete-guide-to-suing-a-city) before you write the count.
+- a **policy**, **custom**, or **practice** caused the violation
+- the city was [deliberately indifferent](/terms-and-concepts/deliberate-indifference) to an obvious training or supervision problem
+
+Without those facts, the safer move is often to recognize that the city claim needs more work. Filling the complaint with generic Monell labels is the riskier move. Read the [complete Monell guide](/articles/monell-claims-the-complete-guide-to-suing-a-city) before you write the count.
 
 Common Monell theories:
 
@@ -175,16 +183,20 @@ Each theory needs facts. "The City failed to train its officers" is a conclusion
 Tell the court what you want:
 
 - Compensatory damages (for injuries, medical bills, lost wages, emotional distress)
-- Punitive damages (available against individual-capacity defendants only; a city cannot be made to pay punitive damages under Section 1983, see [_City of Newport v. Fact Concerts_](/cases/city-of-newport-v-fact-concerts-inc))
-- Declaratory relief (a court declaration that your rights were violated)
-- Injunctive relief (an order requiring the department to change a policy or practice)
-- Attorney's fees and costs (under 42 U.S.C. § 1988 — available even to pro se litigants for costs, though fee awards for pro se work are limited)
+- Punitive damages, available against individual-capacity defendants only. A city cannot be made to pay punitive damages under Section 1983. See [_City of Newport v. Fact Concerts_](/cases/city-of-newport-v-fact-concerts-inc).
+- Declaratory relief (a court declaration about your rights), if your facts show a continuing harm or a real threat that it will happen again
+- Injunctive relief (an order requiring the department to change a policy or practice). Ask for it only if your facts show a real and immediate threat that it will happen to you again.
+- Court costs, if you win
+
+Most complaints about one past arrest support money damages only. Leave out the declaration and the order unless you can plead the future harm.
+
+A pro se plaintiff cannot recover attorney's fees for their own time. If a lawyer joins the case later, the lawyer can seek fees under 42 U.S.C. § 1988.
 
 ### Know the accrual date for every count
 
-Different claims from the same arrest start their limitations clocks on different days. A false-arrest claim accrues when you are first held under legal process, usually your first court appearance, not when the charges are dropped. [_Wallace v. Kato_](/cases/wallace-v-kato). A fabricated-evidence due-process claim accrues when the criminal case ends in your favor. [_McDonough v. Smith_](/cases/mcdonough-v-smith). A Fourth Amendment malicious-prosecution claim also requires favorable termination, and any ending without a conviction counts. [_Thompson v. Clark_](/cases/thompson-v-clark). An excessive-force claim accrues on the day of the force.
+Different claims from the same arrest start their limitations clocks on different days. A false-arrest claim accrues when you are released or first held under legal process, such as a first court appearance, whichever comes first. [_Wallace v. Kato_](/cases/wallace-v-kato). File within the period counted from the arrest itself, because that is the earliest date the defense can argue. A fabricated-evidence due-process claim accrues when the criminal case ends in your favor. [_McDonough v. Smith_](/cases/mcdonough-v-smith). A Fourth Amendment malicious-prosecution claim also requires favorable termination, and any ending without a conviction counts. [_Thompson v. Clark_](/cases/thompson-v-clark). An excessive-force claim accrues on the day of the force.
 
-Before you finish the counts, write down the status of every criminal charge that came out of the incident (no charge, pending, dismissed, acquitted, convicted, plea) and the date. Then, for each count, name the accrual event. If a conviction stands and winning the count would necessarily imply it was invalid, [Heck](/terms-and-concepts/heck-doctrine) bars the count until the conviction is set aside. Do the analysis in your notes, and keep any admission of weakness out of the filed complaint.
+Before you finish the counts, write down the status of every criminal charge that came out of the incident and the date. The status is one of these: no charge, pending, dismissed, acquitted, convicted, or plea. Then, for each count, name the accrual event. If a conviction stands and winning the count would necessarily imply it was invalid, [Heck](/terms-and-concepts/heck-doctrine) bars the count until the conviction is set aside. Do the analysis in your notes, and keep any admission of weakness out of the filed complaint.
 
 ### Sign it and redact it
 
@@ -234,7 +246,7 @@ Before [filing](/process/filing), check each item below:
 - [ ] Connected each defendant to specific conduct (no group pleading)
 - [ ] Addressed [qualified immunity](/terms-and-concepts/qualified-immunity) exposure — are there similar cases from your circuit?
 - [ ] Included damages — what harm did you suffer?
-- [ ] Named the accrual event for the count and confirmed the count is timely
+- [ ] Named the accrual event for the count and checked that the count is timely
 - [ ] Every factual sentence is personal knowledge, an attributed record fact, or a labeled inference
 - [ ] Incorporated only the paragraphs this count needs, by number
 
@@ -267,7 +279,7 @@ Before [filing](/process/filing), check each item below:
 2. This article explains that a city claim needs facts, not labels. If you named the city in your draft, what is the strongest concrete fact you have right now for that claim?
    <details>
      <summary>Show answer</summary>
-     A strong answer names one concrete fact such as a written policy, a prior similar lawsuit, a public report, repeated complaints, or a policymaker decision. If all you have is a label like `policy` or `failure to train`, the city claim probably needs more work.
+     A strong answer names one concrete fact. Examples: a written policy, a prior similar lawsuit, a public report, repeated complaints, or a policymaker decision. If all you have is a label like `policy` or `failure to train`, the city claim probably needs more work.
    </details>
 
 3. Before you file, what is the weakest part of your current complaint: the facts section, the defendant list, the separate counts, or the city claim? Start there.

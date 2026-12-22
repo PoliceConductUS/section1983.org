@@ -39,7 +39,7 @@ Frankhouser said Runnels and Fleming took away her cadet training position at th
 
 ## What the Court Decided
 
-**Two First Amendment demotion claims survived.** The court held that the complaints about criminal histories involved matters of public concern, even though the plaintiffs also had personal concerns and used internal grievances. It affirmed the denial of summary judgment and qualified immunity on two claims:
+**Two First Amendment demotion claims survived.** The court held that the complaints about criminal histories involved matters of public concern. That was true even though the plaintiffs also had personal concerns and used internal grievances. It affirmed the denial of summary judgment and qualified immunity on two claims:
 
 - Benningfield's claim that Runnels demoted her during the internal affairs investigation
 - Frankhouser's claim that Runnels and Fleming demoted her by removing her from the cadet training position
@@ -64,4 +64,10 @@ There were factual disputes about whether these were demotions and whether they 
 
 ## Key Takeaway
 
-In this [First Amendment retaliation](/terms-and-concepts/first-amendment-retaliation) case, public employees had to show speech on a matter of public concern, an adverse employment action, and a causal connection between them. Only the two demotion claims survived under § 1983. The court tested each alleged act of retaliation separately, so tie each one to a defendant, a concrete job consequence, and evidence of motive.
+In this [First Amendment retaliation](/terms-and-concepts/first-amendment-retaliation) case, public employees had to show three things:
+
+- speech on a matter of public concern
+- an adverse employment action
+- a causal connection between them
+
+Only the two demotion claims survived under § 1983. The court tested each alleged act of retaliation separately, so tie each one to a defendant, a concrete job consequence, and evidence of motive.

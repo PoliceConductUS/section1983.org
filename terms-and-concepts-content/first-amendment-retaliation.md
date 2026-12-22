@@ -12,15 +12,21 @@ related:
 
 ## What It Is
 
-A First Amendment retaliation claim alleges that a government official took adverse action against you **because** you exercised a constitutionally protected right — speech, press, petition, assembly, or religion.
+A First Amendment retaliation claim alleges that a government official took adverse action against you **because** you exercised a constitutionally protected right. That right can be speech, press, petition, assembly, or religion.
 
-In the § 1983 context, this usually means: you said something (criticized police, filed a complaint, recorded an officer, protested), and they punished you for it (arrested you, charged you, harassed you, retaliated through official channels).
+In the § 1983 context, this usually means you said something and they punished you for it. For example, you criticized police, filed a complaint, recorded an officer, or protested. Then they arrested you, charged you, harassed you, or retaliated through official channels.
 
 ## Mental State Standard: Retaliatory Intent
 
-First Amendment retaliation requires proof of **subjective retaliatory intent** — you must show the officer's protected-activity-punishing motive was a "substantial or motivating factor" in the adverse action. This is harder than the objective reasonableness standard used for [excessive force](/terms-and-concepts/excessive-force) or [false arrest](/terms-and-concepts/false-arrest) because you need to get inside the officer's head.
+First Amendment retaliation requires proof of **subjective retaliatory intent**. You must show the officer's protected-activity-punishing motive was a "substantial or motivating factor" in the adverse action. This is harder than the objective reasonableness standard used for [excessive force](/terms-and-concepts/excessive-force) or [false arrest](/terms-and-concepts/false-arrest) because you need to get inside the officer's head.
 
-Circumstantial evidence of intent includes: timing (arrested minutes after criticizing the officer), the officer's own statements, absence of legitimate justification, departure from normal practice, and evidence that similarly situated people who didn't engage in protected speech weren't arrested.
+Circumstantial evidence of intent includes:
+
+- Timing (arrested minutes after criticizing the officer)
+- The officer's own statements
+- Absence of legitimate justification
+- Departure from normal practice
+- Evidence that similarly situated people who didn't engage in protected speech weren't arrested
 
 See [State of Mind Requirements](/terms-and-concepts/state-of-mind) for how this compares to other § 1983 claims.
 
@@ -36,9 +42,9 @@ The third element — causation — is where most cases are won or lost.
 
 ## The Nieves Problem
 
-[Nieves v. Bartlett, 587 U.S. 391 (2019)](/cases/nieves-v-bartlett) made retaliatory arrest claims significantly harder. The Court held that if the officer had [probable cause](/terms-and-concepts/probable-cause) for the arrest, the retaliation claim generally fails — even if the arrest was _actually motivated_ by retaliation.
+[Nieves v. Bartlett, 587 U.S. 391 (2019)](/cases/nieves-v-bartlett) made retaliatory arrest claims significantly harder. The Court held that if the officer had [probable cause](/terms-and-concepts/probable-cause) for the arrest, the retaliation claim generally fails. This is true even if the arrest was _actually motivated_ by retaliation.
 
-The narrow exception: you can overcome the probable cause bar if you show that "officers have probable cause to make arrests, but typically exercise their discretion not to do so." In other words, if people who did the same thing without the protected speech wouldn't normally be arrested, the claim survives.
+The narrow exception lets you overcome the probable cause bar. You must show that "officers have probable cause to make arrests, but typically exercise their discretion not to do so." In other words, if people who did the same thing without the protected speech wouldn't normally be arrested, the claim survives.
 
 This is the "similarly situated" exception, and it's hard to prove.
 

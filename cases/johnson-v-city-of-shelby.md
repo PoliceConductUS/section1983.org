@@ -4,7 +4,7 @@ citation: "574 U.S. 10 (2014)"
 court: "U.S. Supreme Court"
 dateDecided: 2014-11-10
 docketNumber: "13-1318"
-courtlistener: "https://www.courtlistener.com/c/U.S./574/10/"
+courtlistener: "https://www.courtlistener.com/opinion/2750101/johnson-v-city-of-shelby/"
 holding: "A complaint that adequately states a constitutional claim against a city can proceed despite omitting an express citation to § 1983."
 tags:
   - "national"
@@ -37,9 +37,9 @@ The complaint's factual account gave the city fair notice of the claim. The omis
 
 ## How You Can Use It
 
-If the defense attacks your complaint because it omits the label “§ 1983,” point to the facts explaining the defendant's conduct, the right at issue, and the injury. [Johnson](/cases/johnson-v-city-of-shelby) supports judging that factual account under the ordinary pleading rules.
+If the defense attacks your complaint for omitting the label “§ 1983,” point to your facts. Those facts explain the defendant's conduct, the right at issue, and the injury. [Johnson](/cases/johnson-v-city-of-shelby) supports judging that factual account under the ordinary pleading rules.
 
-For your own draft, state the legal basis clearly and describe each defendant's responsibility. The decision helps with an omitted label; the complaint must still contain facts supporting the claim's requirements.
+For your own draft, state the legal basis clearly and describe each defendant's responsibility. The decision helps with an omitted label. The complaint must still contain facts supporting the claim's requirements.
 
 ## What the Defense Will Say
 

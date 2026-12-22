@@ -28,6 +28,7 @@ cites:
 citedBy:
   - "gentilello-v-rege"
   - "keane-v-fox-tv-stations-inc"
+  - "kinney-v-weaver"
 ---
 
 ## What This Case Is About
@@ -58,7 +59,7 @@ The court also refused to apply the narrower test used for public employees. Tha
 
 **Qualified immunity: no bar to the claim at this stage.** The court held that the complaint alleged a violation "that any reasonable official in Williams' position should have so realized." It left open whether Williams could win at summary judgment.
 
-**City liability: a close call.** The court found that the complaint was "considerably less precise than it should be" but sufficiently alleged a violation, or at least ratification, by city policymakers.
+**City liability: a close call.** The court found that the complaint was "considerably less precise than it should be". But it sufficiently alleged a violation, or at least ratification, by city policymakers.
 
 **Due process: dismissal affirmed for all defendants.** Blackburn pointed to no state law, local ordinance, contract, or other source that entitled him to stay on the list. Williams's comment about his attitude was an opinion, and Blackburn did not allege that it was false, so the damage-to-reputation claim failed too.
 
@@ -68,7 +69,7 @@ The court also revived the state-law claims against Williams and the city.
 
 ## Why This Case Matters for Your § 1983 Case
 
-- **You can sue over a benefit you had no right to keep.** If an official took away a permit, referral, or access because of what you said, the retaliation claim does not depend on proving you were entitled to it.
+- **You can sue over a benefit you had no right to keep.** Suppose an official took away a permit, referral, or access because of what you said. The retaliation claim does not depend on proving you were entitled to it.
 - **You do not need to be a public employee.** If the defense tries to apply the public-employee speech test, compare your relationship with the government to Blackburn's.
 - **Look for the official's own words.** Williams told Blackburn, and then a newspaper, that he acted because of Blackburn's attitude. Statements like that connect the speech to the punishment.
 - **Retaliation and due process are separate claims.** For due process, identify the statute, rule, contract, or other source that gave you a legitimate claim to the benefit.

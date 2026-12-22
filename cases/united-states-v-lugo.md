@@ -59,4 +59,9 @@ The court denied both motions to suppress and found Nambo guilty.
 
 ## Key Takeaway
 
-_Lugo_ held that routine citizenship questions to a jailed person were not interrogation, so no _Miranda_ warnings were required. When you evaluate questioning in your own case, write down who asked, what they already knew, what you said, and exactly when you asked for a lawyer.
+_Lugo_ held that routine citizenship questions to a jailed person were not interrogation, so no _Miranda_ warnings were required. When you evaluate questioning in your own case, write down these facts:
+
+- who asked
+- what they already knew
+- what you said
+- exactly when you asked for a lawyer

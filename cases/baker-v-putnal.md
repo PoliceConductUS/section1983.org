@@ -38,7 +38,7 @@ citedBy:
 
 ## What This Case Is About
 
-During a large spring-break gathering at a Galveston beach, Sergeant Michael Putnal shot and killed Wendell Baker, Jr., who was sitting in the passenger seat of a parked truck. Putnal said Baker loaded a pistol and leveled it at him. Three witnesses swore that Baker did nothing threatening. The Fifth Circuit reversed judgment for Putnal on the [excessive force](/terms-and-concepts/excessive-force) claim and sent it back for trial. It affirmed judgment for the police chiefs and the City.
+During a large spring-break gathering at a Galveston beach, Sergeant Michael Putnal shot and killed Wendell Baker, Jr. Baker was sitting in the passenger seat of a parked truck. Putnal said Baker loaded a pistol and leveled it at him. Three witnesses swore that Baker did nothing threatening. The Fifth Circuit reversed judgment for Putnal on the [excessive force](/terms-and-concepts/excessive-force) claim and sent it back for trial. It affirmed judgment for the police chiefs and the City.
 
 ## The Facts
 
@@ -64,7 +64,7 @@ Baker's parents and his minor son, through a next friend, sued Putnal, the City,
 
 **The chiefs and the City won.** Chief Freddie Poor and Dale Rogers, who was then a captain, kept qualified immunity on the training and supervision claims. The family's main evidence was an expert affidavit that the court called "more aspersion than evidence." It offered unsupported conclusions and no proof of [deliberate indifference](/terms-and-concepts/deliberate-indifference). The [failure-to-train](/terms-and-concepts/failure-to-train) claim against the City rested on the same affidavit and failed for the same reason.
 
-**Family members had standing.** People who may recover under Texas's wrongful death statute, including parents and children, may sue under § 1983 for their own injuries when a relative is killed in violation of the Constitution.
+**Family members had standing.** The people who may recover under Texas's wrongful death statute include parents and children. When a relative is killed in violation of the Constitution, those people may sue under § 1983 for their own injuries.
 
 ## Why This Case Matters for Your § 1983 Case
 
@@ -72,10 +72,10 @@ Baker's parents and his minor son, through a next friend, sued Putnal, the City,
 
 **Use the medical evidence.** The entry points and number of gunshot wounds undercut the officer's claim that Baker was facing him. Get the autopsy report, medical records, and photographs.
 
-**Watch for a judge who credits the officer's affidavit on a motion to dismiss.** On that motion, the judge must accept your well-pleaded facts as true. If the judge relies on evidence outside the pleadings, the order is reviewed as a summary judgment, and the evidence must be viewed in the light most favorable to you.
+**Watch for a judge who credits the officer's affidavit on a motion to dismiss.** On that motion, the judge must accept your well-pleaded facts as true. Sometimes the judge relies on evidence outside the pleadings. If so, the order is reviewed as a summary judgment. The evidence must then be viewed in the light most favorable to you.
 
 **Give your expert facts to work with.** An expert who states only conclusions will not prove a training claim. You need evidence of what the training lacked, what the policymakers knew, and how that caused the injury.
 
 ## Key Takeaway
 
-When an officer says he shot someone who pointed a gun, sworn witness testimony and physical evidence that contradict him can send the case to trial. Claims against supervisors and the city need their own proof.
+Suppose an officer says he shot someone who pointed a gun. Sworn witness testimony and physical evidence that contradict him can send the case to trial. Claims against supervisors and the city need their own proof.

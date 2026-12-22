@@ -32,6 +32,6 @@ The Court reversed Miranda's conviction. It required safeguards before custodial
 
 ## How to Use the Decision
 
-Use [Miranda](/cases/miranda-v-arizona) to organize the sequence of custody, questioning, warnings, and any waiver. Preserve the recording and the exact words used. The judge will examine when the safeguards applied; the opposing side may argue that the statement was volunteered or that a valid waiver occurred.
+Use [Miranda](/cases/miranda-v-arizona) to organize the sequence of custody, questioning, warnings, and any waiver. Preserve the recording and the exact words used. The judge will examine when the safeguards applied. The opposing side may argue that the statement was volunteered or that a valid waiver occurred.
 
 For civil damages, apply [Vega v. Tekoh](/cases/vega-v-tekoh) separately. A violation of Miranda's warning rules alone supplies no § 1983 claim. Read the [Miranda concept guide](/terms-and-concepts/miranda) for that distinction and the recognized exceptions.

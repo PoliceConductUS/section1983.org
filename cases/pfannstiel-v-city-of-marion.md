@@ -38,7 +38,7 @@ The district court denied [qualified immunity](/terms-and-concepts/qualified-imm
 
 ## The Facts
 
-On July 31, 1985, between thirty and sixty people were socializing at a vacant lot owned by a railroad. Police Chief Michael Earl, other officers, Texas Alcoholic Beverage Commission (TABC) representatives, and railroad agents announced that the lot was private property and asked the group to leave. David Vizza, seated in a chair, asked for identification and protested. He was pulled from his chair and arrested for criminal trespass.
+On July 31, 1985, between thirty and sixty people were socializing at a vacant lot owned by a railroad. Several officials announced that the lot was private property and asked the group to leave. They were Police Chief Michael Earl, other officers, Texas Alcoholic Beverage Commission (TABC) representatives, and railroad agents. David Vizza, seated in a chair, asked for identification and protested. He was pulled from his chair and arrested for criminal trespass.
 
 His brother Roy Vizza became upset. Told to leave the lot, he moved to the center of the highway and kept expressing his feelings. He ran when officers moved toward him, and they arrested him in an alley.
 
@@ -64,10 +64,10 @@ The five officers who appealed won on every claim.
 
 - **Malice alone will not defeat qualified immunity**: The judge will ask whether a reasonable officer could have believed the conduct was lawful. Build your complaint around what the officer did and knew.
 - **The date of the incident controls the law**: The court used the 1985 "severe injury" rule even though a 1989 decision had changed the test. Research the law in force on the day you were hurt.
-- **An acquittal does not prove a false arrest**: You still need facts showing that no reasonable officer could have found probable cause for any related offense.
+- **An acquittal does not prove a false arrest**: Your facts must show that no reasonable officer could have found probable cause for any related offense.
 - **A conspiracy claim needs an underlying violation**: If the officers have immunity for each act that harmed you, the conspiracy claim falls with it.
 - **Officers can appeal early**: A denial of qualified immunity can be appealed before trial to the extent it turns on an issue of law.
 
 ## Key Takeaway
 
-An allegation that officers meant to hurt you is not enough to defeat [qualified immunity](/terms-and-concepts/qualified-immunity). The Fifth Circuit looked at each arrest, each use of force, and each refusal of medical care, asked whether it was objectively reasonable under the [clearly established law](/terms-and-concepts/clearly-established-law) of 1985, and dismissed every claim against the five officers.
+An allegation that officers meant to hurt you is not enough to defeat [qualified immunity](/terms-and-concepts/qualified-immunity). The Fifth Circuit looked at each arrest, each use of force, and each refusal of medical care. It asked whether each was objectively reasonable under the [clearly established law](/terms-and-concepts/clearly-established-law) of 1985. It then dismissed every claim against the five officers.

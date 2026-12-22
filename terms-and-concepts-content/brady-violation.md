@@ -21,7 +21,7 @@ A Brady violation occurs when the prosecution suppresses evidence that is **favo
 
 ## Why It Matters for § 1983
 
-Brady violations can form the basis of a § 1983 claim. If police officers or prosecutors fabricated evidence or concealed exculpatory material, and you were prosecuted or convicted as a result, you may have a due process claim under the [Fourteenth Amendment](/terms-and-concepts/fourteenth-amendment).
+Brady violations can form the basis of a § 1983 claim. Suppose police officers or prosecutors fabricated evidence or concealed exculpatory material, and you were prosecuted or convicted as a result. Then you may have a due process claim under the [Fourteenth Amendment](/terms-and-concepts/fourteenth-amendment).
 
 But there's a brutal catch: the prosecutor who suppressed the evidence is likely shielded by [absolute immunity](/terms-and-concepts/absolute-immunity). Your § 1983 claim targets the **officers** who withheld evidence from the prosecution or fabricated it — not the prosecutor who failed to turn it over.
 

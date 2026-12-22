@@ -27,7 +27,7 @@ United States v. Tinkle is a federal criminal case about [probable cause](/terms
 
 ## The Facts
 
-Peter Kalfas was a key witness in an arson-ring investigation. In September 1979, two suspects in that investigation, Raymond Conti and Roland Sarvaunt, told ATF Agent Randy Cunningham that someone had "put a contract" on Kalfas's life. Agents began protecting Kalfas and saw several people, including Conti, watching him. About half of the watchers' cars they checked turned out to be stolen.
+Peter Kalfas was a key witness in an arson-ring investigation. Two suspects in that investigation were Raymond Conti and Roland Sarvaunt. In September 1979, they told ATF Agent Randy Cunningham that someone had "put a contract" on Kalfas's life. Agents began protecting Kalfas and saw several people, including Conti, watching him. About half of the watchers' cars they checked turned out to be stolen.
 
 On March 13, 1980, four days before Conti's trial, agents saw two men in a blue Dodge watching Kalfas at work. The passenger appeared to hide his face. Cunningham told Kalfas to drive to a remote subdivision 18 miles away, and the Dodge followed. While the cars were on the road, Cunningham ordered other agents to arrest the men if they followed Kalfas into the subdivision.
 
@@ -39,7 +39,14 @@ Tinkle, Garrett, and Jerry Nelson were charged with conspiring to obstruct Kalfa
 
 The Fifth Circuit reversed the suppression order and found no constitutional violation in the stop or the arrest.
 
-**Probable cause existed.** It exists when the facts an officer knows from reasonably trustworthy information would lead a person of reasonable caution to believe a crime has been or is being committed. The court looked at everything together, from the viewpoint of an experienced officer: the reported threat, the months of surveillance, the stolen cars, the upcoming trial, the 18-mile pursuit, and the men's behavior in the subdivision.
+**Probable cause existed.** Probable cause is about the facts an officer knows from reasonably trustworthy information. It exists when those facts would lead a person of reasonable caution to believe a crime has been or is being committed. The court looked at everything together, from the viewpoint of an experienced officer:
+
+- the reported threat
+- the months of surveillance
+- the stolen cars
+- the upcoming trial
+- the 18-mile pursuit
+- the men's behavior in the subdivision
 
 **The moment of arrest is what counts.** The defendants argued that Cunningham ordered the arrest too early. The court answered: "The critical time is the moment of arrest, not the moment the officer makes the decision to arrest." Facts learned in between count.
 

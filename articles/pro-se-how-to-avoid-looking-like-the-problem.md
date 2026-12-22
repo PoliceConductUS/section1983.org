@@ -7,9 +7,9 @@ tags: ["pro-se", "strategy", "getting-started", "federal-court"]
 draft: false
 ---
 
-If you file a § 1983 case without a lawyer, one of the first things the court and the defense will notice is whether you seem organized, selective, and reasonable.
+Say you file a § 1983 case without a lawyer. One of the first things the court and the defense will notice is whether you seem organized, selective, and reasonable.
 
-That matters because judges are often looking for ways to narrow weak cases, control their docket, and move problem cases out of the way. Your job is to keep your behavior from giving them an easy reason to treat you as the problem instead of looking at what happened to you.
+That matters because judges are often looking for ways to narrow weak cases, control their docket, and move problem cases out of the way. Your job is to keep your behavior from giving them an easy reason to treat you as the problem. You want them looking at what happened to you.
 
 After reading this article, you should be able to:
 
@@ -187,7 +187,7 @@ If the judge sees you as disciplined and selective, your case has a better chanc
 1. The defense asks for a short extension because one attorney is unavailable for a week. Nothing important changes for your case. Based on this article, is that usually something to fight, or something you should usually let go?
    <details>
      <summary>Show answer</summary>
-     Usually something you should let go. This is the kind of small scheduling dispute that often makes someone filing without a lawyer look harder to work with than the issue is worth.
+     Usually something you should let go. This is the kind of small scheduling dispute that often hurts someone filing without a lawyer. It makes them look harder to work with than the issue is worth.
    </details>
 
 2. The defense files a motion that could dismiss two of your claims. Based on this article, what makes that different from a minor scheduling dispute?

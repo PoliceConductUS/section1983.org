@@ -56,11 +56,11 @@ His family sued the City of Houston under [§ 1983](/terms-and-concepts/section-
 
 ## What the Court Decided
 
-The Fifth Circuit affirmed summary judgment for the City of Houston on the § 1983 claim. It described the entry as unconstitutional. That was not enough to make the city pay, because a city is liable only when its own policy or custom is the "moving force" behind the violation.
+The Fifth Circuit affirmed summary judgment for the City of Houston on the § 1983 claim. It described the entry as unconstitutional. That was not enough to make the city pay. A city is liable only when its own policy or custom is the "moving force" behind the violation.
 
-**The evidence did not show a custom.** The city produced 5,000 offense reports, and the family's lawyers pulled about 500 that involved narcotics. The district court relied on 11 reports of warrantless home entries by the task force. The Fifth Circuit held that 11 incidents "offering equivocal evidence of compliance with the Fourth Amendment cannot support a pattern of illegality in one of the Nation's largest cities and police forces." The reports listed consent or an emergency as the reason for entering, and the lack of a warrant did not prove the searches were illegal.
+**The evidence did not show a custom.** The city produced 5,000 offense reports, and the family's lawyers pulled about 500 that involved narcotics. The district court relied on 11 reports of warrantless home entries by the task force. The Fifth Circuit held that 11 incidents "offering equivocal evidence of compliance with the Fourth Amendment cannot support a pattern of illegality in one of the Nation's largest cities and police forces." The reports listed consent or an emergency as the reason for entering. The lack of a warrant did not prove the searches were illegal.
 
-**The evidence did not show that policymakers knew.** Even if there was a pattern, the family had to show that the [final policymakers](/terms-and-concepts/final-policymaker), the Police Chief and his Assistant Chiefs, knew or should have known about it. The family offered no evidence of public discussion or publicity. Their experts pointed only to unnamed people in "management" or the "chain of command."
+**The evidence did not show that policymakers knew.** Even if there was a pattern, the family had to show that the [final policymakers](/terms-and-concepts/final-policymaker) knew or should have known about it. Those policymakers were the Police Chief and his Assistant Chiefs. The family offered no evidence of public discussion or publicity. Their experts pointed only to unnamed people in "management" or the "chain of command."
 
 **The evidence did not show inadequate training.** The family argued that the officers needed "specialized narcotics training." They never said what that training should have covered or how it would have prevented the shooting. They also offered no evidence about the Fourth Amendment training the officers had already received. The court ended the training claim on inadequacy and causation, so it did not decide [deliberate indifference](/terms-and-concepts/deliberate-indifference).
 
@@ -77,4 +77,9 @@ The Fifth Circuit affirmed summary judgment for the City of Houston on the § 19
 
 ## Key Takeaway
 
-Officers entered a home without a warrant and killed a man inside, and the city still won. To hold a city liable, you need solid evidence of similar, clearly illegal incidents, proof that a policymaker knew or should have known about them, or proof of a specific training failure that caused your injury. This opinion decided only the claims against the city.
+Officers entered a home without a warrant and killed a man inside, and the city still won. To hold a city liable, you need one of two things:
+
+- solid evidence of similar, clearly illegal incidents, plus proof that a policymaker knew or should have known about them
+- proof of a specific training failure that caused your injury
+
+This opinion decided only the claims against the city.

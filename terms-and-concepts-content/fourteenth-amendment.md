@@ -35,7 +35,7 @@ The [mental state standard](/terms-and-concepts/state-of-mind) under the Fourtee
 
 ## Equal Protection
 
-Equal protection claims in § 1983 allege that the government treated you differently from similarly situated people without a rational basis — or, if a protected class is involved (race, religion, national origin), without a compelling interest.
+Equal protection claims in § 1983 allege that the government treated you differently from similarly situated people without a rational basis. If a protected class is involved (race, religion, national origin), the claim is that the government acted without a compelling interest.
 
 **Selective enforcement**: Police arrested you for something they routinely ignore when others do it. If the selective enforcement is based on race or another protected characteristic, it's an equal protection violation.
 
@@ -53,7 +53,7 @@ Use the Fourteenth Amendment when:
 
 ## Key Cases
 
-- [Mathews v. Eldridge, 424 U.S. 319 (1976)](https://www.courtlistener.com/c/U.S./424/319/) — Three-factor test for procedural due process
+- [Mathews v. Eldridge, 424 U.S. 319 (1976)](/cases/mathews-v-eldridge) — Three-factor test for procedural due process
 - [County of Sacramento v. Lewis, 523 U.S. 833 (1998)](/cases/county-of-sacramento-v-lewis) — "Shocks the conscience" standard for substantive due process
 - [Village of Willowbrook v. Olech, 528 U.S. 562 (2000)](https://www.courtlistener.com/c/U.S./528/562/) — Class-of-one equal protection
 - [Bell v. Wolfish, 441 U.S. 520 (1979)](https://www.courtlistener.com/c/U.S./441/520/) — Pretrial detainee conditions analyzed under Fourteenth Amendment

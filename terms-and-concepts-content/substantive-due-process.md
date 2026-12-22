@@ -11,9 +11,9 @@ related:
 
 ## What It Is
 
-Substantive due process protects individuals from government conduct that is so arbitrary, egregious, or conscience-shocking that it violates fundamental fairness — regardless of what procedures were followed.
+Substantive due process protects individuals from government conduct that is so arbitrary, egregious, or conscience-shocking that it violates fundamental fairness. This protection applies regardless of what procedures were followed.
 
-Unlike procedural due process (which asks "did you get a hearing?"), substantive due process asks "was this so outrageous that no hearing could make it okay?"
+Procedural due process asks "did you get a hearing?" Substantive due process asks "was this so outrageous that no hearing could make it okay?"
 
 ## The "Shocks the Conscience" Test
 
@@ -39,7 +39,7 @@ Substantive due process fills the gaps:
 
 ## State-Created Danger
 
-Most circuits recognize a "state-created danger" theory: if a government official's affirmative acts create or substantially increase a danger to you, and they acted with deliberate indifference, there's a substantive due process claim — even though the ultimate harm came from a private actor.
+Most circuits recognize a "state-created danger" theory. It applies if a government official's affirmative acts create or substantially increase a danger to you, and the official acted with deliberate indifference. In that case, there's a substantive due process claim, even though the ultimate harm came from a private actor.
 
 Elements vary by circuit but generally require:
 

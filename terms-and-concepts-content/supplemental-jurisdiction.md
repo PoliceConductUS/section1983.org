@@ -10,7 +10,7 @@ related:
 
 ## What It Is
 
-Supplemental jurisdiction (28 U.S.C. § 1367) allows federal courts to hear state law claims that are part of the same "case or controversy" as a federal claim. If you're suing under § 1983 (federal) and also have state law claims for assault, false imprisonment, or intentional infliction of emotional distress arising from the same incident, you can bring everything in one federal case.
+Supplemental jurisdiction (28 U.S.C. § 1367) lets federal courts hear state law claims that are part of the same "case or controversy" as a federal claim. Suppose you're suing under § 1983 (federal). You also have state law claims for assault, false imprisonment, or intentional infliction of emotional distress arising from the same incident. You can bring everything in one federal case.
 
 ## Why Use It
 
@@ -33,10 +33,22 @@ The most common scenario: Your § 1983 claims get dismissed on [qualified immuni
 
 ## Practical Advice
 
-- Plead state law claims as backup to your § 1983 claims
+- Consider state law claims as a backup to your § 1983 claims, after you check the two rules below
 - Be aware that if federal claims fail, state claims may get kicked
 - Watch the 30-day refiling window if state claims are dismissed
 - Consider filing in state court from the start if your state claims are stronger than your federal claims
+
+## Before You Add a State Claim
+
+**Check the notice deadline.** Many states require written notice to the city or county within months of the incident. That deadline can be far shorter than the deadline to sue, and missing it can end the state claim in federal court too. Your § 1983 claim has no such notice rule.
+
+**Check whom you can sue.** Some states protect the officer, the city, or both from state claims. Texas shows how this can go wrong. Under Tex. Civ. Prac. & Rem. Code § 101.106:
+
+- suing the city and the officer together can end the state claim against the officer
+- suing only the city usually bars a later state claim against the officer
+- suing only the officer for on-duty conduct lets the officer move to be dismissed. You then have until the 30th day after that motion is filed to amend. The amended complaint must drop the state claim against the officer and name the city
+
+Texas cities are usually immune from claims for intentional acts. So a Texas assault or false arrest claim over on-duty conduct often fails against both. The state claims that usually can go forward against a Texas city involve negligence, mainly negligent driving. Your § 1983 claim is unaffected.
 
 ## Key Cases
 

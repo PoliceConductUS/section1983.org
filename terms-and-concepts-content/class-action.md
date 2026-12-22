@@ -11,7 +11,7 @@ related:
 
 ## What It Is
 
-A class action under Federal Rule 23 allows one or more named plaintiffs to sue on behalf of a larger group ("class") of people who suffered similar harm. In § 1983, class actions have been used to challenge systemic police practices affecting entire communities.
+A class action under Federal Rule 23 allows one or more named plaintiffs to sue on behalf of a larger group ("class"). The people in the class suffered similar harm. In § 1983, class actions have been used to challenge systemic police practices affecting entire communities.
 
 ## Requirements for Certification
 

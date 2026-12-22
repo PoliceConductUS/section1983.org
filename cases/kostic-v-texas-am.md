@@ -45,7 +45,7 @@ Kostic became department head in June 2006. In April 2007, department faculty an
 
 The summary-judgment record, viewed in Kostic's favor, showed these later events:
 
-- **January 2009:** Kostic helped a former postdoctoral assistant, Chunki Shi, draft a complaint that Jang had pressured Shi and his wife to take part in religious activities. Kostic filed his own complaint the same day.
+- **January 2009:** Kostic helped a former postdoctoral assistant, Chunki Shi, draft a complaint. The complaint said Jang had pressured Shi and his wife to take part in religious activities. Kostic filed his own complaint the same day.
 - **February 2010:** The university suspended Kostic with pay while a committee investigated student complaints against him.
 - **March and April 2010:** A fire broke out in a chemistry laboratory. The administration told faculty and students not to talk to the media. Kostic did anyway, accusing the university of hazardous practices and a cover-up.
 - **June 2010:** President Dan Jones sent Kostic a notice of dismissal. It listed twelve specific violations and a petition from more than 400 students.
@@ -54,16 +54,16 @@ The summary-judgment record, viewed in Kostic's favor, showed these later events
 
 ## What the Court Decided
 
-**March 2013: the due process claims ended, and the retaliation claims survived.** The court held that Kostic received the process a tenured professor is owed: notice of the reasons, the names of witnesses and what they would say, and a real hearing. A university's failure to follow its own rules "does not in and of itself implicate constitutional due process concerns." His reputation claim failed because he had not shown that he asked for a name-clearing hearing.
+**March 2013: the due process claims ended, and the retaliation claims survived.** The court held that Kostic received the process a tenured professor is owed. He got notice of the reasons, the names of witnesses and what they would say, and a real hearing. A university's failure to follow its own rules "does not in and of itself implicate constitutional due process concerns." His reputation claim failed because he had not shown that he asked for a name-clearing hearing.
 
 The judge let the retaliation claims continue. The magistrate judge had concluded that the appeals committee's independent review broke the link to any retaliation. The district judge disagreed. The chancellor had testified that he relied "heavily on the recommendation of the president," so the committee's independence did not settle the question.
 
 **March 2014: the § 1983 speech claim ended.** Judge Barbara Lynn accepted the magistrate judge's 65-page [report](/terms-and-concepts/report-and-recommendation). It reached these conclusions:
 
-- **Some of the speech was protected.** That covered his statements about religious pressure and discrimination in the department, the promotion of one religion across the university, lab safety, and a cover-up after the fire.
+- **Some of the speech was protected.** That covered his statements about religious pressure and discrimination in the department and the promotion of one religion across the university. It also covered his statements about lab safety and a cover-up after the fire.
 - **Some of it was unprotected.** That covered his complaints about scholarships, nepotism, and errors in the provost's résumé. He made those as part of his job, and they were tied to his own employment dispute.
 - **Two officials got full qualified immunity.** They were Dean Christine Evans and Provost Larry Lemanski.
-- **Three were denied qualified immunity on the firing.** Firing an employee for protected speech violated clearly established law, so Jang, Jones, and McKinney could not use immunity to defeat a claim based on the termination itself. They did get immunity for lesser actions.
+- **Three were denied qualified immunity on the firing.** Firing an employee for protected speech violated clearly established law. So Jang, Jones, and McKinney could not use immunity to defeat a claim based on the termination itself. They did get immunity for lesser actions.
 - **The § 1983 claim still failed on causation.** The university gave reasons for the firing that had nothing to do with speech. Kostic did not point to enough evidence that those reasons were a pretext. The report concluded that the evidence showed he "was terminated for his behavior, not his protected speech."
 
 **The Title VII claim went to trial.** The defendants had not briefed that claim separately, so the court had no basis to grant summary judgment on it.

@@ -30,7 +30,7 @@ citedBy: []
 
 ## What This Case Is About
 
-Leroy Wafer, proceeding pro se and in forma pauperis, sued two Dallas police officers, the Dallas Police Department, the Dallas County Jail, and the jail commander under [§ 1983](/terms-and-concepts/section-1983), alleging he was falsely arrested for family violence, then held in jail for months after the grand jury no-billed the charge. A magistrate judge recommended dismissing all claims with prejudice as frivolous, and the district judge accepted that recommendation on July 15, 2014. The case illustrates several common pitfalls that pro se § 1983 plaintiffs face, including suing the wrong entities and failing to allege a policy or custom.
+Leroy Wafer, proceeding pro se and in forma pauperis, sued under [§ 1983](/terms-and-concepts/section-1983). He sued two Dallas police officers, the Dallas Police Department, the Dallas County Jail, and the jail commander. He alleged he was falsely arrested for family violence. He also alleged he was held in jail for months after the grand jury no-billed the charge. A magistrate judge recommended dismissing all claims with prejudice as frivolous, and the district judge accepted that recommendation on July 15, 2014. The case illustrates several common pitfalls that pro se § 1983 plaintiffs face, including suing the wrong entities and failing to allege a policy or custom.
 
 ## The Facts
 
@@ -40,11 +40,11 @@ Wafer sued the two arresting officers in their official capacities, the Dallas P
 
 ## What the Court Decided
 
-Because Wafer was proceeding in forma pauperis, the court conducted a preliminary screening under 28 U.S.C. § 1915(e)(2), which allows sua sponte dismissal if the complaint is frivolous, fails to state a claim, or seeks monetary relief against an immune defendant.
+Because Wafer was proceeding in forma pauperis, the court conducted a preliminary screening under 28 U.S.C. § 1915(e)(2). That statute allows sua sponte dismissal if the complaint is frivolous, fails to state a claim, or seeks monetary relief against an immune defendant.
 
 The magistrate judge recommended dismissal on these grounds:
 
-**The officer claims were really claims against the city.** Wafer chose to sue the officers only in their official capacities, so the court treated the claims as a suit against their employer, the City of Dallas. A city is liable only when its own policy or custom causes the violation. Wafer alleged no policy or custom. He alleged that the officers arrested him because of their own racial animus, and a single incident does not show a custom.
+**The officer claims were really claims against the city.** Wafer chose to sue the officers only in their official capacities. So the court treated the claims as a suit against their employer, the City of Dallas. A city is liable only when its own policy or custom causes the violation. Wafer alleged no policy or custom. He alleged that the officers arrested him because of their own racial animus, and a single incident does not show a custom.
 
 **Police departments and jails are not suable entities.** The court found that neither the Dallas Police Department nor the Dallas County Jail is a separate legal entity capable of being sued under § 1983. The court had warned Wafer about the police department in a questionnaire and let him name other defendants. He kept the department and added the jail.
 
@@ -62,4 +62,9 @@ The magistrate judge recommended dismissal on these grounds:
 
 ## Key Takeaway
 
-Wafer v. Molina shows how a pro se § 1983 case ends before it starts. To avoid early dismissal, you must: (1) sue the correct legal entities (cities or counties, not departments or jails); (2) sue officers in their individual capacities if you want personal liability; (3) plead facts showing a policy or custom if you sue a city or county; and (4) plead what each supervisor personally did or knew.
+Wafer v. Molina shows how a pro se § 1983 case ends before it starts. To avoid early dismissal, you must:
+
+1. Sue the correct legal entities: cities or counties, not departments or jails.
+2. Sue officers in their individual capacities if you want personal liability.
+3. Plead facts showing a policy or custom if you sue a city or county.
+4. Plead what each supervisor personally did or knew.

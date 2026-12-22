@@ -38,11 +38,11 @@ citedBy: []
 
 ## What This Case Is About
 
-_Ratliff v. Aransas County_ addresses the use of [deadly force](/terms-and-concepts/deadly-force) against an armed suspect during a domestic violence call and demonstrates how [qualified immunity](/terms-and-concepts/qualified-immunity) protects officers who shoot a suspect after repeated commands to disarm — even when the suspect is later acquitted of criminal charges.
+_Ratliff v. Aransas County_ addresses the use of [deadly force](/terms-and-concepts/deadly-force) against an armed suspect during a domestic violence call. It shows how [qualified immunity](/terms-and-concepts/qualified-immunity) protects officers who shoot a suspect after repeated commands to disarm. That protection holds even when the suspect is later acquitted of criminal charges.
 
 ## The Facts
 
-At approximately 3:00 a.m. on March 24, 2015, Aransas County sheriff's deputies Colby Scudder and Raymond Sheffield were dispatched to a residence in Rockport, Texas. Tanya Vannatter, Kenneth Ratliff's fiancée, had called 911 reporting that Ratliff had beaten her — throwing her to the ground, punching her "everywhere," and choking her until she thought she would die. She said Ratliff had been drinking "all day and all night."
+At approximately 3:00 a.m. on March 24, 2015, Aransas County sheriff's deputies Colby Scudder and Raymond Sheffield were dispatched to a residence in Rockport, Texas. Tanya Vannatter, Kenneth Ratliff's fiancée, had called 911 reporting that Ratliff had beaten her. She said he threw her to the ground, punched her "everywhere," and choked her until she thought she would die. She said Ratliff had been drinking "all day and all night."
 
 Vannatter was reluctant to press charges but asked the deputies to get Ratliff to leave voluntarily. As they approached the front porch, Ratliff began shouting, "Get the f\*\*\* off my property." He was holding a loaded, semi-automatic pistol (though he had not chambered a round).
 
@@ -54,7 +54,7 @@ Texas authorities charged Ratliff with aggravated assault on a police officer, b
 
 The Fifth Circuit affirmed summary judgment for the deputies and dismissal of the county.
 
-**Deadly force was reasonable**: The court relied on its recent decision in _Garza v. Briones_. Officers may use deadly force against an armed suspect, whichever way the gun is pointed, when the suspect has ignored orders to drop it and shown erratic or aggressive behavior suggesting an imminent threat. The deputies had been told that Ratliff was drunk and had nearly killed someone that night. He cursed at them, dared them to shoot, and ignored five orders to disarm.
+**Deadly force was reasonable**: The court relied on its recent decision in _Garza v. Briones_. Officers may use deadly force against an armed suspect, whichever way the gun is pointed, when the suspect has ignored orders to drop it and has shown erratic or aggressive behavior suggesting an imminent threat. The deputies had been told that Ratliff was drunk and had nearly killed someone that night. He cursed at them, dared them to shoot, and ignored five orders to disarm.
 
 **The disputed fact did not matter**: The court accepted that the direction of the gun was genuinely disputed. It still ruled for the deputies because, under _Garza_, the answer would not change the result.
 
@@ -68,7 +68,7 @@ The Fifth Circuit affirmed summary judgment for the deputies and dismissal of th
 
 ## Why This Case Matters for Your § 1983 Case
 
-- **Holding a gun and ignoring orders to drop it is very hard to overcome**: The defense will cite _Ratliff_ to argue that the direction of the gun is irrelevant. Look for facts that separate your case, such as no orders, no time to obey, or no aggressive behavior.
+- **A gun plus ignored orders to drop it is very hard to overcome**: The defense will cite _Ratliff_ to argue that gun direction is irrelevant. Look for facts that separate your case, such as no orders, no time to obey, or no aggressive behavior.
 - **A factual dispute must matter to the outcome**: Show the judge how the disputed fact changes the legal result under Fifth Circuit law.
 - **An acquittal does not win the civil case**: A jury acquitted Ratliff of assaulting the deputies, and he still lost his § 1983 suit. The civil question was whether the force was unreasonable from an officer's perspective.
 - **A county claim needs facts beyond your own incident**: Boilerplate about a "persistent, widespread practice" gets dismissed. Plead other incidents, reports, or policies.
@@ -76,4 +76,4 @@ The Fifth Circuit affirmed summary judgment for the deputies and dismissal of th
 
 ## Key Takeaway
 
-In the Fifth Circuit, an officer can get [qualified immunity](/terms-and-concepts/qualified-immunity) for using [deadly force](/terms-and-concepts/deadly-force) against an armed person who ignores repeated orders to drop the weapon and behaves aggressively, even when it is disputed whether the gun was ever pointed at anyone.
+In the Fifth Circuit, an officer can get [qualified immunity](/terms-and-concepts/qualified-immunity) for using [deadly force](/terms-and-concepts/deadly-force) against an armed person who ignores repeated orders to drop the weapon and behaves aggressively. That is true even when it is disputed whether the gun was ever pointed at anyone.

@@ -31,7 +31,7 @@ citedBy: []
 
 ## What This Case Is About
 
-John Roberts was arrested after a speeding stop while he was driving to a National Guard meeting. He sued the officer and the City of Forest Acres, arguing that South Carolina law made him immune from arrest on the way to military duty. The court granted summary judgment to the officer and the city on every claim.
+John Roberts was arrested after a speeding stop while he was driving to a National Guard meeting. He sued the officer and the City of Forest Acres. He argued that South Carolina law made him immune from arrest on the way to military duty. The court granted summary judgment to the officer and the city on every claim.
 
 ## The Facts
 
@@ -43,7 +43,7 @@ Roberts then sued under [§ 1983](/terms-and-concepts/section-1983) for wrongful
 
 ## What the Court Decided
 
-**The officer had [qualified immunity](/terms-and-concepts/qualified-immunity).** South Carolina law protected Guard members from arrest while traveling to duty, except for "treason, felony or breach of the peace." No South Carolina case decided whether speeding was a breach of the peace, and the state attorney general had read similar language to cover all crimes. The court left that state-law question open. Because the law was uncertain, Jacko had violated no clearly established right.
+**The officer had [qualified immunity](/terms-and-concepts/qualified-immunity).** South Carolina law protected Guard members from arrest while traveling to duty, except for "treason, felony or breach of the peace." No South Carolina case decided whether speeding was a breach of the peace. The state attorney general had read similar language to cover all crimes. The court left that state-law question open. Because the law was uncertain, Jacko had violated no clearly established right.
 
 **The city was not liable.** The court explained that a city cannot use the officer's qualified immunity as its own defense. Roberts still lost because he identified no policy or custom that caused the arrest. Saying that the officer "unlawfully arrested Mr. Roberts under city policy" was a "blanket allegation." He also failed to show that a lack of training on military immunity amounted to [deliberate indifference](/terms-and-concepts/deliberate-indifference).
 

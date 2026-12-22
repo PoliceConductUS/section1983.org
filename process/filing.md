@@ -1,6 +1,6 @@
 ---
 title: "Filing Your Case"
-description: "You file the complaint, pay the fee or apply for IFP, and get summons issued. This is where your case begins."
+description: "You file the complaint, pay the fee or apply for IFP, and get summons issued. This is where your case starts."
 order: 3
 movant: "Plaintiff (you)"
 respondent: "No opponent yet"
@@ -34,6 +34,7 @@ Under the pleading standard set by _Ashcroft v. Iqbal_ and _Bell Atlantic v. Two
 ### Common mistakes
 
 - **Conclusory allegations** — stating legal conclusions instead of facts. The court will ignore them.
+- **"John Doe" defendants** — in most circuits, replacing a placeholder after the deadline usually fails. [Find the names before you file](/articles/how-to-name-defendants-in-a-section-1983-lawsuit#avoid-john-doe-defendants).
 - **Missing defendants** — every person who participated in the violation must be named. You can't sue "the police department" under § 1983 — sue the individual officers and the municipality.
 - **Wrong court** — venue matters. Generally, you file where the violation occurred (28 U.S.C. § 1391).
 - **Shotgun pleading** — dumping every fact into every claim instead of organizing by count. Courts hate this.
@@ -58,7 +59,7 @@ After filing, the clerk issues a summons for each defendant. This is the formal 
 ## Timeline
 
 - **[Statute of limitations](/terms-and-concepts/statute-of-limitations)**: varies by state (§ 1983 borrows the state's personal injury statute of limitations). In Texas, it's 2 years. In many states, it's 2-3 years. Miss it and your case is dead.
-- **Accrual**: the clock usually starts when you knew or should have known about the violation — typically the date of the incident.
+- **Accrual**: the clock usually starts when you knew or should have known about the violation — typically the date of the incident. A false arrest claim starts at your release or first court appearance, whichever comes first. Count from the arrest to be safe.
 - **Tolling**: some circumstances pause the clock (minority, mental incapacity, defendant concealment). Don't count on this without research.
 
 ## What to expect
@@ -70,4 +71,5 @@ If the answer is no, rewrite it before you file. You'll likely get one chance to
 ## Cost
 
 - Filing fee: **$405** (or IFP application — no prepayment, but it triggers screening)
-- PACER access: **$0.10/page** (capped at $3.00/document, free if under $30/quarter). Install the <a href="https://free.law/recap" target="_blank" rel="noopener">RECAP browser extension ↗</a> — it automatically saves every PACER document you view to the free <a href="https://www.courtlistener.com/" target="_blank" rel="noopener">CourtListener ↗</a> archive, and lets you access documents others have already saved. You'll save money and help make court records accessible to everyone.
+- If you lose: the court can order you to pay the defendants' **court costs**, such as deposition transcripts and copies. This is true even if you were granted IFP. Fed. R. Civ. P. 54(d)(1); 28 U.S.C. § 1915(f).
+- PACER access: **$0.10/page** (capped at $3.00/document, free if under $30/quarter). Install the <a href="https://free.law/recap" target="_blank" rel="noopener">RECAP browser extension ↗</a>. It automatically saves every PACER document you view to the free <a href="https://www.courtlistener.com/" target="_blank" rel="noopener">CourtListener ↗</a> archive. It also lets you access documents others have already saved. You'll save money and help make court records accessible to everyone.

@@ -7,7 +7,7 @@ tags: ["fifth-amendment", "invocation", "miranda", "questioning", "training"]
 draft: false
 ---
 
-If you tried to stay silent and questioning continued, one of the first questions the judge is going to ask is whether you clearly told them you were invoking your right to remain silent.
+Say you tried to stay silent and questioning continued. One of the first questions the judge is going to ask is whether you clearly told them you were invoking your right to remain silent.
 
 That matters because courts often treat vague, angry, hesitant, or mixed statements as not enough.
 
@@ -26,7 +26,7 @@ Read this with [Miranda: When Police Actually Have to Warn You](/articles/mirand
 
 Courts often treat ambiguous language as not enough.
 
-That is not how normal conversation works. In ordinary life, people often understand what you mean from tone and context. In court, small wording differences can matter much more than they should.
+Normal conversation works differently. In ordinary life, people often understand what you mean from tone and context. In court, small wording differences can matter much more than they should.
 
 That means phrases like these are risky:
 

@@ -13,7 +13,7 @@ related:
 
 Witness immunity protects anyone who testifies in a judicial proceeding from § 1983 liability for that testimony. [Briscoe v. LaHue, 460 U.S. 325 (1983)](https://www.courtlistener.com/c/U.S./460/325/) extended this protection to police officers who testify at trial.
 
-This means: an officer who **lies under oath** at your criminal trial — fabricating events, exaggerating your conduct, denying use of force — is absolutely immune from your civil rights suit based on that testimony.
+Here is what that means. Suppose an officer **lies under oath** at your criminal trial — fabricating events, exaggerating your conduct, denying use of force. That officer is absolutely immune from your civil rights suit based on that testimony.
 
 ## Why It Exists
 

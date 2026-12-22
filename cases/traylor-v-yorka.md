@@ -25,7 +25,7 @@ citedBy: []
 
 ## What This Case Is About
 
-Marcus Traylor was at a Dallas bar when a bouncer grabbed him from behind and brought him to the ground. Off-duty Dallas Police Officer Gideon Yorka, who was working private security in full uniform, then entered the bar, picked Traylor up, and escorted him outside. What happened next is hotly disputed: Traylor says Yorka shoved him into the street and punched him without provocation; Yorka says Traylor became aggressive and combative. Traylor sued under [§ 1983](/terms-and-concepts/section-1983) for [excessive force](/terms-and-concepts/excessive-force), unlawful arrest, and fabrication of evidence. The Fifth Circuit addressed [qualified immunity](/terms-and-concepts/qualified-immunity) on all three claims.
+Marcus Traylor was at a Dallas bar when a bouncer grabbed him from behind and brought him to the ground. Off-duty Dallas Police Officer Gideon Yorka was working private security in full uniform. He entered the bar, picked Traylor up, and escorted him outside. What happened next is hotly disputed. Traylor says Yorka shoved him into the street and punched him without provocation. Yorka says Traylor became aggressive and combative. Traylor sued under [§ 1983](/terms-and-concepts/section-1983) for [excessive force](/terms-and-concepts/excessive-force), unlawful arrest, and fabrication of evidence. The Fifth Circuit addressed [qualified immunity](/terms-and-concepts/qualified-immunity) on all three claims.
 
 ## The Facts
 
@@ -41,7 +41,7 @@ Traylor alleged that Yorka fabricated evidence of assault by falsely stating tha
 
 The Fifth Circuit affirmed in part and reversed in part.
 
-On the **excessive force claim**, the court affirmed qualified immunity at the first step: Yorka's use of force did not violate the Fourth Amendment. The court weighed the [Graham v. Connor](/cases/graham-v-connor) factors.
+On the **excessive force claim**, the court affirmed qualified immunity at the first step. It held that Yorka's use of force did not violate the Fourth Amendment. The court weighed the [Graham v. Connor](/cases/graham-v-connor) factors.
 
 On the **unlawful arrest claim**, the court affirmed immunity because Yorka had probable cause to arrest Traylor for interfering with public duties under Texas Penal Code § 38.15. Uncontested evidence showed that Traylor failed to comply with Yorka's numerous orders to leave.
 
@@ -49,14 +49,14 @@ On the **fabrication-of-evidence claim**, the court reversed the district court'
 
 ## Why This Case Matters for Your § 1983 Case
 
-**Off-duty officers in uniform are still state actors.** When police officers work private security in their official uniforms and exercise police powers—making arrests, using force—they act under color of state law and can be sued under § 1983.
+**Off-duty officers in uniform are still state actors.** Police officers who work private security in their official uniforms and exercise police powers act under color of state law. Making arrests and using force are examples of police powers. These officers can be sued under § 1983.
 
 **Ignoring orders can supply probable cause.** In Texas, refusing an officer's repeated orders can support an arrest for interfering with public duties. Probable cause for that offense defeated the whole unlawful arrest claim.
 
 **One general precedent may not be enough.** The Fifth Circuit recognizes a right to be free from police fabricating evidence to bring false charges. You still need a case with facts close to yours to show that the right was [clearly established](/terms-and-concepts/clearly-established-law).
 
-**Chaotic scenes benefit officers on qualified immunity.** When force is used in a fast-moving, confusing situation—like a bar fight with crowds—courts are more likely to find that an officer's split-second judgment was objectively reasonable.
+**Chaotic scenes benefit officers on qualified immunity.** Suppose force is used in a fast-moving, confusing situation, like a bar fight with crowds. In that setting, courts are more likely to find that an officer's split-second judgment was objectively reasonable.
 
 ## Key Takeaway
 
-When off-duty officers in uniform use force and make arrests during chaotic situations like bar altercations, overcoming qualified immunity is difficult. Even if the plaintiff's account differs significantly from the officer's, courts will consider the totality of circumstances—including the plaintiff's apparent intoxication, prior physical altercation, and the volatile environment—in assessing whether the officer acted reasonably. To bring a fabrication-of-evidence claim, find precedent whose facts closely match yours.
+When off-duty officers in uniform use force and make arrests during chaotic situations like bar altercations, overcoming qualified immunity is difficult. Even when the plaintiff's account differs significantly from the officer's, courts will consider the totality of circumstances in assessing whether the officer acted reasonably. That includes the plaintiff's apparent intoxication, prior physical altercation, and the volatile environment. To bring a fabrication-of-evidence claim, find precedent whose facts closely match yours.

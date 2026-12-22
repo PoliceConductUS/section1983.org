@@ -1,6 +1,6 @@
 ---
 title: "Before You File Anything: Local Rules and Your Judge's Standing Orders"
-description: "The seven questions to answer about your district and your judges before filing a single document in a Section 1983 case, where to find the answers, and a worksheet to keep them."
+description: "The seven questions to answer about your district and your judges before filing a single document in a Section 1983 case. Learn where to find the answers, and use a worksheet to keep them."
 pubDate: 2026-09-05
 author: "Institute for Police Conduct, Inc."
 tags: ["local-rules", "procedure", "filing", "getting-started", "checklist"]
@@ -9,7 +9,15 @@ draft: false
 
 The Federal Rules of Civil Procedure are the same in every district. Almost nothing else is.
 
-How many days you have to respond to a motion, how long your brief can be, whether you must attach a proposed order, whether you must call opposing counsel before filing, and exactly how a summary-judgment response must be formatted are all decided by your district's [local rules](/terms-and-concepts/local-rules) and your judges' [standing orders](/terms-and-concepts/standing-order). Get one of them wrong and a filing you spent a week on can be struck without being read.
+Your district's [local rules](/terms-and-concepts/local-rules) and your judges' [standing orders](/terms-and-concepts/standing-order) decide:
+
+- how many days you have to respond to a motion
+- how long your brief can be
+- whether you must attach a proposed order
+- whether you must call opposing counsel before filing
+- exactly how a summary-judgment response must be formatted
+
+Get one of them wrong and a filing you spent a week on can be struck without being read.
 
 This article gives you the seven questions to answer once, a worksheet to record the answers, and the places to look.
 
@@ -114,7 +122,7 @@ When a local rule and the federal rule differ, the stricter one controls your co
 
 ## An example of why this matters
 
-The Northern District of Texas requires a certificate of conference on most motions, gives 21 days to respond, and requires summary-judgment evidence in a separately paginated appendix with citations to the appendix page. A plaintiff who responds on day 22, or who cites the docket instead of the appendix, has a problem before the judge reads a word of argument.
+The Northern District of Texas requires a certificate of conference on most motions and gives 21 days to respond. It also requires summary-judgment evidence in a separately paginated appendix with citations to the appendix page. Say you respond on day 22, or cite the docket instead of the appendix. You have a problem before the judge reads a word of argument.
 
 Your district has its own version of that list. Find it now, not the night before a deadline.
 

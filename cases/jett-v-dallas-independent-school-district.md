@@ -24,7 +24,7 @@ citedBy:
 
 ## What This Case Is About
 
-Norman Jett, a white teacher and football coach, claimed that his reassignment by Dallas Independent School District resulted from racial discrimination. His case concerned damages for rights protected by § 1981, a statute protecting equal rights in activities including making and enforcing contracts, and the route for enforcing those rights against state actors.
+Norman Jett, a white teacher and football coach, claimed that his reassignment by Dallas Independent School District resulted from racial discrimination. Section 1981 is a statute protecting equal rights in activities including making and enforcing contracts. His case concerned damages for rights protected by § 1981, and the route for enforcing those rights against state actors.
 
 The Supreme Court held that [§ 1983](/terms-and-concepts/section-1983) supplies the exclusive federal damages remedy for the § 1981 violation alleged against the state actors. The district's responsibility therefore had to satisfy [Monell](/cases/monell-v-dep-t-of-soc-servs).
 

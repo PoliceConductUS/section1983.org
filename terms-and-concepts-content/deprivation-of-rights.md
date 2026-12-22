@@ -44,7 +44,7 @@ You can also bring § 1983 claims for violations of certain **federal statutes**
 Not every bad experience with the police or government amounts to a constitutional violation. Courts will dismiss claims where:
 
 - **No constitutional right applies** — Rudeness, verbal abuse, or unprofessionalism, standing alone, typically don't violate the Constitution
-- **The right wasn't clearly established** — Even if the conduct was wrong, [qualified immunity](/terms-and-concepts/qualified-immunity) may shield the officer if the legal standard wasn't clear at the time
+- **The right wasn't clearly established** — [Qualified immunity](/terms-and-concepts/qualified-immunity) may shield the officer if the legal standard wasn't clear at the time. This is true even if the conduct was wrong
 - **The conduct was reasonable** — Many constitutional standards (like the [Fourth Amendment](/terms-and-concepts/fourth-amendment)) balance government interests against individual rights. If the government's conduct was reasonable, there's no deprivation.
 
 ## How to Plead It
@@ -60,5 +60,5 @@ Use the [plausibility pleading](/terms-and-concepts/plausibility-pleading) stand
 ## Key Cases
 
 - [Monroe v. Pape, 365 U.S. 167 (1961)](/cases/monroe-v-pape) — Established that § 1983 provides a federal remedy for constitutional violations by state actors
-- [Baker v. McCollan, 443 U.S. 137 (1979)](/cases/baker-v-mccollan) — § 1983 is not a general tort statute; you must show an actual constitutional deprivation
+- [Baker v. McCollan, 443 U.S. 137 (1979)](/cases/baker-v-mccollan) — § 1983 is not a general tort statute. You must show an actual constitutional deprivation
 - [Daniels v. Williams, 474 U.S. 327 (1986)](https://www.courtlistener.com/c/U.S./474/327/) — Mere negligence does not constitute a "deprivation" under § 1983

@@ -32,7 +32,13 @@ Note: `npm run build` expects Mermaid CLI (`mmdc`) for diagram generation.
 npm run validate
 ```
 
-Runs the format check (`npm run format:validate`), lint, the OpenSpec schema and artifact validation, the type check, the Terraform format and configuration check (`npm run infra:format:validate`), and the unit tests. It needs Terraform installed. The type check (`npm run typecheck`) covers the `.astro` files with `astro check` and the remaining TypeScript and JavaScript with `tsc`. The `Validate` workflow runs it on every pull request.
+Runs the format check (`npm run format:validate`), lint, the OpenSpec schema and artifact validation, the type check, the Terraform format and configuration check (`npm run infra:format:validate`), the unit tests, and the link check (`npm run links:validate`). It needs Terraform and [lychee](https://github.com/lycheeverse/lychee) installed: run `mise install` to get the lychee version pinned in `mise.toml`. The type check (`npm run typecheck`) covers the `.astro` files with `astro check` and the remaining TypeScript and JavaScript with `tsc`. The `Validate` workflow runs it on every pull request.
+
+The link check builds the site and runs lychee over every page in `dist/`. It checks each internal link and its `#section` against the built files, and each external link over the network. `lychee.toml` lists the sites it skips because they refuse automated requests. In CI it also skips the sites in `lychee.ci.toml`, which block GitHub's runners but answer from your machine, so run the check locally to cover them. CourtListener is one of them, so check its links through its API instead:
+
+```sh
+COURTLISTENER_API_TOKEN=<your token> npm run links:courtlistener
+```
 
 ## Agent Workflow
 
@@ -166,3 +172,11 @@ The production deploy first makes live infrastructure match the code on `main`, 
 ## Analytics configuration sync
 
 Use `npm run analytics:pull`, `npm run analytics:compare`, and `npm run analytics:push` to sync this site’s versioned GA settings. See [configuration and authentication](docs/analytics-config.md).
+
+## License
+
+© 2026 Institute for Police Conduct, Inc.
+
+- **Content**: [Creative Commons Attribution 4.0 International (CC BY 4.0)](LICENSE-CONTENT). Copy it, change it and share it, with credit to section1983.org. Content is the articles, case pages, process guides, terms, page text, diagrams, sample documents and downloads.
+- **Code**: [MIT](LICENSE). Code is everything that builds, tests and deploys the site, including `src/`, `scripts/`, `tests/`, `infrastructure/` and the configuration files.
+- **Other people's work**: the bundled tools in `.agents/` keep their own licenses. Court opinions, statutes and quoted material belong to their sources or to the public domain.

@@ -48,11 +48,11 @@ The defendants attached body camera footage and other records to their motion to
 
 ## What the Court Decided
 
-**Graham's own claims and the estate's claims against the officer – dismissed with prejudice.** Texas gives you two years to file a § 1983 claim. An amended complaint can sometimes count as filed on the original date, which is called [relation back](/terms-and-concepts/relation-back). In the Fifth Circuit, replacing "John Doe" with a real name does not qualify, because using a placeholder is not a "mistake" about who the right defendant is.
+**Graham's own claims and the estate's claims against the officer – dismissed with prejudice.** Texas gives you two years to file a § 1983 claim. An amended complaint can sometimes count as filed on the original date, which is called [relation back](/terms-and-concepts/relation-back). In the Fifth Circuit, replacing "John Doe" with a real name does not qualify. Using a placeholder is not a "mistake" about who the right defendant is.
 
 Graham said the City had hidden the officer's name. The court called that a "bare-bones allegation" with no supporting facts. It added that her trouble identifying him came from filing so close to the deadline.
 
-**The child's claims against the officer – dismissed without prejudice.** Texas pauses the deadline for a person under eighteen. That is called [tolling](/terms-and-concepts/tolling). The court said the child's time had not run out, but Graham never raised tolling in the complaint or her response, and she never gave the child's birth date.
+**The child's claims against the officer – dismissed without prejudice.** Texas pauses the deadline for a person under eighteen. That is called [tolling](/terms-and-concepts/tolling). The court said the child's time had not run out. But Graham never raised tolling in the complaint or her response, and she never gave the child's birth date.
 
 **The deadly-force claims against the City – dismissed without prejudice.** These claims depended on the statement that a taser is a deadly weapon. The court treated that as a legal conclusion that conflicts with Fifth Circuit cases, so it did not have to accept it as true.
 
@@ -70,7 +70,12 @@ Graham said the City had hidden the officer's name. The court called that a "bar
 
 **Plead tolling in the complaint.** If you sue for a child, give the child's age or birth year and say that Texas law paused the deadline. The court recognized that the child's deadline had not passed and still dismissed the claim, because the complaint and the response never said so.
 
-**Describe what the taser did.** Calling it a deadly weapon did not help. Use facts instead: how many times it was used, for how long, where it hit, what the person was doing, and what warnings the officer gave.
+**Describe what the taser did.** Calling it a deadly weapon did not help. Use facts instead:
+
+- how many times it was used, and for how long
+- where it hit
+- what the person was doing
+- what warnings the officer gave
 
 **Name the earlier incidents.** For a city claim based on custom, list dates, people, and what happened. If you rely on a report, identify it, quote it, and explain how it connects to your case.
 

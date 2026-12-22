@@ -27,11 +27,11 @@ Trent Michael Taylor was an inmate in a Texas state prison. He alleged that for 
 
 The first cell was covered — nearly floor to ceiling — in "massive amounts" of feces. It was on the floor, the ceiling, the window, the walls, and even packed inside the water faucet. Fearing that his food and water would be contaminated, Taylor didn't eat or drink for nearly four days.
 
-Officers then moved Taylor to a second cell. This one was frigidly cold and equipped with only a clogged drain in the floor to dispose of bodily waste. Taylor held his bladder for over 24 hours, but eventually — involuntarily — relieved himself, causing the drain to overflow and raw sewage to spill across the floor. The cell had no bunk. Taylor had no clothing. He was left to sleep naked in sewage.
+Officers then moved Taylor to a second cell. This one was frigidly cold and equipped with only a clogged drain in the floor to dispose of bodily waste. Taylor held his bladder for over 24 hours. Eventually, Taylor involuntarily relieved himself. That caused the drain to overflow and raw sewage to spill across the floor. The cell had no bunk. Taylor had no clothing. He was left to sleep naked in sewage.
 
 The record included remarks by the officers. One officer, upon placing Taylor in the first cell, remarked to another that Taylor was "going to have a long weekend." Another officer, putting Taylor in the second cell, told him he hoped Taylor would "f\*\*\*ing freeze."
 
-Taylor sued the officers under [§ 1983](/terms-and-concepts/section-1983), alleging violations of the Eighth Amendment. The Fifth Circuit agreed that the conditions violated the Constitution. But it granted the officers [qualified immunity](/terms-and-concepts/qualified-immunity), reasoning that "[t]he law wasn't clearly established" that "prisoners couldn't be housed in cells teeming with human waste" "for only six days." The court cited what it called "ambiguity in the caselaw" about whether such a "short" period violated the Constitution.
+Taylor sued the officers under [§ 1983](/terms-and-concepts/section-1983), alleging violations of the Eighth Amendment. The Fifth Circuit agreed that the conditions violated the Constitution. But it granted the officers [qualified immunity](/terms-and-concepts/qualified-immunity). It reasoned that "[t]he law wasn't clearly established" that "prisoners couldn't be housed in cells teeming with human waste" "for only six days." The court cited what it called "ambiguity in the caselaw" about whether such a "short" period violated the Constitution.
 
 ## What the Court Decided
 
@@ -64,8 +64,8 @@ _Taylor_ is powerful ammunition for any case involving egregious government cond
 
 - **The "obvious case" argument.** When the facts are extreme, argue that this is the kind of "obvious case" where _Taylor_ and _Hope_ apply. No reasonable officer could have thought this conduct was constitutional.
 - **Key quote**: "[N]o reasonable correctional officer could have concluded that, under the extreme circumstances of this case, it was constitutionally permissible to house Taylor in such deplorably unsanitary conditions for such an extended period of time." 592 U.S. at 9.
-- **Pair with _Hope v. Pelzer_.** These two cases work together. _Hope_ established the principle; _Taylor_ applied it to deny immunity in striking fashion.
-- **Push back on "show me an identical case."** When the defense demands a prior case with nearly identical facts, cite _Taylor_: the Supreme Court rejected immunity even though the Fifth Circuit had found the case law unsettled on whether six days in such cells was too long. "[A]ny reasonable officer should have realized" that the conditions were unconstitutional.
+- **Pair with _Hope v. Pelzer_.** These two cases work together. _Hope_ established the principle. _Taylor_ applied it to deny immunity in striking fashion.
+- **Push back on "show me an identical case."** When the defense demands a prior case with nearly identical facts, cite _Taylor_. The Supreme Court rejected immunity there. It did so even though the Fifth Circuit had found the case law unsettled on whether six days in such cells was too long. "[A]ny reasonable officer should have realized" that the conditions were unconstitutional.
 - **Template**: "Under _Taylor v. Riojas_, 592 U.S. 7 (2020), qualified immunity is unavailable when 'no reasonable [officer] could have concluded' that the conduct was constitutionally permissible. As in _Taylor_, the conduct here was so obviously [cruel/unreasonable/unconstitutional] that Defendant needed no prior case to know it was wrong."
 
 ## How It Can Be Used Against You
@@ -76,4 +76,4 @@ Defendants will try to confine _Taylor_ to its extreme facts:
 - **"It was only temporary."** The defense may argue that the conditions, while unpleasant, were brief, were caused by emergency circumstances, or were beyond the officers' control.
 - **"There was a legitimate reason."** Officers will claim security concerns, resource constraints, or institutional exigencies necessitated the conditions.
 
-**How to counter**: Emphasize the _principle_, not just the facts. _Taylor_'s holding isn't that feces-covered cells are unconstitutional (though they obviously are). The holding is that some conduct is so obviously wrong that officers are on notice without case-specific precedent. Document the conditions thoroughly — photographs, medical records, grievances, incident reports. And show that the officers could have improved the conditions or shortened the confinement. The _Taylor_ Court relied on the absence of any evidence of necessity.
+**How to counter**: Emphasize the _principle_, not just the facts. _Taylor_'s holding is that some conduct is so obviously wrong that officers are on notice without case-specific precedent. That holding is broader than a rule that feces-covered cells are unconstitutional (though they obviously are). Document the conditions thoroughly — photographs, medical records, grievances, incident reports. And show that the officers could have improved the conditions or shortened the confinement. The _Taylor_ Court relied on the absence of any evidence of necessity.

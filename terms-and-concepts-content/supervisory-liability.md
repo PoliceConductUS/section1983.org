@@ -12,7 +12,7 @@ related:
 
 ## Mental State Standard: Deliberate Indifference
 
-Supervisory liability typically requires **[deliberate indifference](/terms-and-concepts/deliberate-indifference)** — the supervisor must have known about a substantial risk of constitutional violations by their subordinates and consciously disregarded that risk. Simple negligence or even gross negligence in supervision isn't enough. The supervisor must have been aware of the problem and chosen not to act.
+Supervisory liability typically requires **[deliberate indifference](/terms-and-concepts/deliberate-indifference)**. The supervisor must have known about a substantial risk of constitutional violations by their subordinates and consciously disregarded that risk. Simple negligence or even gross negligence in supervision isn't enough. The supervisor must have been aware of the problem and chosen not to act.
 
 See [State of Mind Requirements](/terms-and-concepts/state-of-mind) for how this compares to other § 1983 claims.
 
@@ -43,6 +43,6 @@ After [Iqbal](/terms-and-concepts/plausibility-pleading), circuits generally req
 
 ## Key Cases
 
-- [Ashcroft v. Iqbal, 556 U.S. 662 (2009)](/cases/ashcroft-v-iqbal) — Narrowed supervisory liability; personal involvement required
+- [Ashcroft v. Iqbal, 556 U.S. 662 (2009)](/cases/ashcroft-v-iqbal) — Narrowed supervisory liability and required personal involvement
 - [Rizzo v. Goode, 423 U.S. 362 (1976)](https://www.courtlistener.com/c/U.S./423/362/) — Supervisors need direct, personal responsibility
-- [Taylor v. List, 880 F.2d 1040 (9th Cir. 1989)](https://www.courtlistener.com/c/F.2d/880/1040/) — Supervisor's knowledge of violations and failure to act can establish liability
+- [Taylor v. List, 880 F.2d 1040 (9th Cir. 1989)](https://www.courtlistener.com/opinion/8980251/taylor-v-list/) — Supervisor's knowledge of violations and failure to act can establish liability

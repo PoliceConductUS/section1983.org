@@ -15,13 +15,17 @@ Spoliation is the destruction, alteration, or failure to preserve evidence that 
 
 ## When the Duty to Preserve Arises
 
-A party has a duty to preserve evidence when litigation is **reasonably anticipated** — not just when the lawsuit is filed. If you send a preservation letter, file a complaint with internal affairs, or the officer knows an incident may lead to a lawsuit, the duty attaches.
+A party has a duty to preserve evidence when litigation is **reasonably anticipated** — not just when the lawsuit is filed. The duty attaches in any of these situations:
+
+- You send a preservation letter.
+- You file a complaint with internal affairs.
+- The officer knows an incident may lead to a lawsuit.
 
 ## Federal Rule 37(e) — ESI Sanctions
 
 For electronically stored information (ESI), Rule 37(e) provides two levels of sanctions:
 
-**If the loss causes prejudice (37(e)(1))**: The court can order measures "no greater than necessary to cure the prejudice" — additional discovery, testimony about the lost evidence, jury instructions.
+**If the loss causes prejudice (37(e)(1))**: The court can order measures "no greater than necessary to cure the prejudice." Examples are additional discovery, evidence at trial about the loss, and an instruction that the jury may consider that evidence with everything else. An instruction that the jury may or must presume the lost information was unfavorable requires intent under 37(e)(2).
 
 **If the loss was intentional (37(e)(2))**: The court can:
 

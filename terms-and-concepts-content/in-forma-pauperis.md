@@ -10,7 +10,7 @@ related:
 
 ## What It Is
 
-In forma pauperis (IFP) literally means "in the manner of a pauper." Under 28 U.S.C. § 1915, a person who cannot afford to pay the filing fee ($405 in federal district court as of 2024) can apply to proceed without prepayment.
+In forma pauperis (IFP) literally means "in the manner of a pauper." Under 28 U.S.C. § 1915, a person who cannot afford to pay the filing fee can apply to proceed without prepayment. The fee is $405 in federal district court as of 2024.
 
 ## How to Apply
 
@@ -29,6 +29,12 @@ The court reviews the affidavit and decides whether you qualify. There's no hard
 - **No service costs** — the U.S. Marshals will serve your complaint on the defendants for free
 - **Appointed counsel** — the court _can_ request an attorney to represent you, but this is discretionary and uncommon in § 1983 cases
 
+## What IFP Does Not Cover
+
+If you lose, the court can order you to pay the defendants' court costs, such as deposition transcripts and copies. IFP status does not protect you from that order. Fed. R. Civ. P. 54(d)(1); 28 U.S.C. § 1915(f). If the clerk taxes costs against you, you have 7 days to serve a motion asking the judge to review them. Fed. R. Civ. P. 54(d)(1).
+
+These costs are separate from the defendants' [attorney's fees](/terms-and-concepts/attorneys-fees), which a losing plaintiff pays only if the case was frivolous, unreasonable, or without foundation.
+
 ## What IFP Triggers
 
 IFP status triggers **judicial screening** under 28 U.S.C. § 1915(e)(2). The court must dismiss the case if it:
@@ -41,7 +47,7 @@ This screening happens _before_ the defendant is even served. Your complaint has
 
 ## The Practical Reality
 
-IFP screening is a double-edged sword. On one hand, free filing is essential for pro se litigants who can't afford $405. On the other hand, the screening requirement means a judge reviews your complaint with a critical eye before the case even starts — and many pro se complaints get dismissed at screening for failure to state a claim.
+IFP screening is a double-edged sword. On one hand, free filing is essential for pro se litigants who can't afford $405. On the other hand, the screening requirement means a judge reviews your complaint with a critical eye before the case even starts. Many pro se complaints get dismissed at screening for failure to state a claim.
 
 Write a strong complaint. The screening judge is your first audience.
 

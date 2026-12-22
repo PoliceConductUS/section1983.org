@@ -28,7 +28,7 @@ citedBy: []
 
 On July 18, 2002, Darrick Lawrence was driving out of a country music concert in Twin Lakes, Wisconsin. Kenosha County Sheriff's Department Captain Louis Vena was directing traffic. He wore plain clothes with a sheriff's department hat, a badge, and an exposed firearm. Lawrence said Vena pounded on the hood of his SUV, and Lawrence called him an "ass."
 
-Vena asked for Lawrence's license to check whether he was impaired. Lawrence refused. With the SUV moving, Vena ordered him to stop, reached in to put it in park, then opened the door and grabbed Lawrence's left arm. Lawrence said he did not know Vena was an officer until a uniformed deputy walked up. He said he then got out voluntarily and cooperated, and that Vena "jerked Lawrence's wrist upward until his wrist was touching his neck," injuring his rotator cuff.
+Vena asked for Lawrence's license to check whether he was impaired. Lawrence refused. With the SUV moving, Vena ordered him to stop, reached in to put it in park, then opened the door and grabbed Lawrence's left arm. Lawrence said he did not know Vena was an officer until a uniformed deputy walked up. He said he then got out voluntarily and cooperated. He said Vena "jerked Lawrence's wrist upward until his wrist was touching his neck," injuring his rotator cuff.
 
 Vena told Lawrence he would receive a citation in the mail. Lawrence sued Vena and the county under § 1983 for an illegal seizure and [excessive force](/terms-and-concepts/excessive-force), and added a state negligence claim. The district court granted [summary judgment](/terms-and-concepts/summary-judgment) to the defendants.
 

@@ -17,17 +17,25 @@ tags:
 cites: []
 citedBy:
   - "baxter-v-bracey"
+  - "bivens-v-six-unknown-named-agents"
+  - "carlson-v-green"
   - "city-of-newport-v-fact-concerts-inc"
   - "malley-v-briggs"
   - "monell-v-dep-t-of-soc-servs"
   - "owen-v-city-of-independence"
   - "pierson-v-ray"
+  - "robertson-v-wegmann"
   - "will-v-michigan-department-of-state-police"
 ---
 
 ## What Happened
 
-Chicago police officers allegedly broke into the Monroe family home before dawn without warrants, forced the family out of bed, ransacked the apartment, and took James Monroe to the station for hours of questioning before releasing him without charges.
+Chicago police officers allegedly:
+
+- broke into the Monroe family home before dawn without warrants
+- forced the family out of bed
+- ransacked the apartment
+- took James Monroe to the station for hours of questioning before releasing him without charges
 
 The family sued the officers and the City of Chicago under what is now [Section 1983](/terms-and-concepts/section-1983).
 
@@ -62,7 +70,7 @@ Without _Monroe_, much of the modern Section 1983 landscape would look very diff
 ## How It Can Be Used Against You
 
 - **The city-liability part did not last.** _Monroe_ originally said cities were not suable under Section 1983. That part was later rejected in _Monell_, so do not quote _Monroe_ on that point without understanding the change.
-- **Defendants may use it narrowly.** The defense may try to cite _Monroe_ for broad background principles while steering the court away from later doctrines that made modern cases much harder to win.
+- **Defendants may use it narrowly.** The defense may try to cite _Monroe_ for broad background principles. At the same time, it may steer the court away from later doctrines that made modern cases much harder to win.
 
 ## Bottom Line
 

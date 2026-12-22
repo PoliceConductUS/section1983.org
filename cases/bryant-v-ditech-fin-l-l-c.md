@@ -37,4 +37,4 @@ For your § 1983 complaint, identify the factual allegations supporting each nec
 
 ## How to Use the Decision
 
-Compare the allegation, the facts supporting it, and the inference you want the judge to draw. [Bryant](/cases/bryant-v-ditech-fin-l-l-c) offers a pleading example from a property dispute; use civil-rights authorities to establish the requirements of your particular § 1983 claim.
+Compare the allegation, the facts supporting it, and the inference you want the judge to draw. [Bryant](/cases/bryant-v-ditech-fin-l-l-c) offers a pleading example from a property dispute. Use civil-rights authorities to establish the requirements of your particular § 1983 claim.

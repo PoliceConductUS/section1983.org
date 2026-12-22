@@ -1,0 +1,47 @@
+# Link check for the built site, run by `npm run links:validate` after
+# `astro build`. lychee reads every page in dist/ and checks each link:
+# internal links (with their #sections) against the files in dist/, and
+# external links over the network. In CI, lychee.ci.toml adds the sites
+# that refuse requests from GitHub's runners.
+
+max_concurrency = 32
+timeout = 20
+max_retries = 2
+retry_wait_time = 2
+accept = ["200..=299"]
+no_progress = true
+include_fragments = "anchor-only"
+# A link to a folder (/cases/x/) opens its index.html; check #sections there.
+index_files = ["index.html"]
+
+# Reuse results for a day so repeated runs stay fast and do not hammer sites.
+cache = true
+max_cache_age = "1d"
+cache_exclude_status = ["429", "500..=599"]
+
+exclude = [
+  # Absolute links to this site (canonical, Open Graph and sitemap URLs) point
+  # at the live site, where a new page does not exist yet. The build checks
+  # them against dist/ (src/lib/check-internal-links.mjs).
+  '^https?://(www\.)?section1983\.org/',
+  # CourtListener blocks automated page requests (HTTP 403) even for valid
+  # links. `npm run links:courtlistener` checks them through its API.
+  '^https://www\.courtlistener\.com/',
+  # Share endpoints that only work in a signed-in browser.
+  '^https://www\.facebook\.com/sharer/',
+  '^https://www\.linkedin\.com/sharing/',
+  # This repository's own files: they exist only after a pull request merges.
+  '^https://github\.com/PoliceConductUS/section1983\.org/blob/',
+  # Sites that refuse automated requests (HTTP 401/403) for pages that load in a browser.
+  '^https://www\.nytimes\.com/',
+  '^https://www\.reuters\.com/',
+  '^https://www\.cato\.org/',
+  '^https://www\.uscourts\.gov/',
+  '^https://ij\.org/',
+  '^https://law\.justia\.com/',
+  '^https://gemini\.google\.com/',
+  '^https://claude\.ai/',
+  # These two block repeated automated runs from a local machine too.
+  '^https://leginfo\.legislature\.ca\.gov/',
+  '^https://www\.nysenate\.gov/',
+]

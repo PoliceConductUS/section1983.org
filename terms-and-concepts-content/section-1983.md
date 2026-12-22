@@ -12,7 +12,7 @@ related:
 
 ## What It Is
 
-42 U.S.C. § 1983 is a federal statute enacted in 1871 as part of the Ku Klux Klan Act. It creates a **cause of action** — a right to sue — against any person who, acting under color of state law, deprives you of rights secured by the Constitution or federal law.
+42 U.S.C. § 1983 is a federal statute enacted as part of the Civil Rights Act of 1871, also called the Ku Klux Klan Act. It creates a **cause of action** — a right to sue. You can use it against any person who, acting under color of state law, deprives you of rights secured by the Constitution or federal law.
 
 The full text:
 

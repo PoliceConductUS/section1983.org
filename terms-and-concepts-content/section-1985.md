@@ -1,7 +1,7 @@
 ---
 title: "42 U.S.C. § 1985 — Civil Rights Conspiracy"
 term: "Section 1985"
-description: "The federal civil rights conspiracy statute — use it when two or more people conspired to violate your rights, but be warned: it requires proof of racial or class-based motivation."
+description: "The federal civil rights conspiracy statute. Use it when two or more people conspired to violate your rights. Be warned: it requires proof of racial or class-based motivation."
 category: "statute"
 related:
   - "section-1983"
@@ -11,7 +11,10 @@ related:
   - "monell-liability"
 ---
 
-42 U.S.C. § 1985 is the federal civil rights conspiracy statute. It has three subsections, but the one most relevant to police misconduct is **§ 1985(3)** — which makes it unlawful for two or more people to conspire to deprive someone of equal protection of the laws or equal privileges and immunities under the laws.
+42 U.S.C. § 1985 is the federal civil rights conspiracy statute. It has three subsections. The one most relevant to police misconduct is **§ 1985(3)**. That subsection makes it unlawful for two or more people to conspire to deprive someone of either of these:
+
+- Equal protection of the laws
+- Equal privileges and immunities under the laws
 
 ## How It's Different from § 1983
 
@@ -40,7 +43,7 @@ This matters in situations like:
 
 To win a § 1985(3) claim, you need to show:
 
-1. **A conspiracy** — two or more people agreed to deprive you of your rights. This doesn't require a formal plan. Circumstantial evidence (coordinated actions, shared motives, parallel behavior) can be enough.
+1. **A conspiracy** — two or more people agreed to deprive you of your rights. The agreement can be informal. Circumstantial evidence (coordinated actions, shared motives, parallel behavior) can be enough.
 
 2. **An act in furtherance** — at least one conspirator did something to carry out the conspiracy.
 
@@ -60,7 +63,7 @@ This requirement is what makes § 1985(3) difficult in practice. Even when race 
 
 ## The Intracorporate Conspiracy Doctrine
 
-There's a significant legal obstacle: many circuits hold that employees of a single entity (like officers in the same police department) cannot "conspire" with each other for purposes of § 1985(3). This is called the **[intracorporate conspiracy doctrine](/terms-and-concepts/intracorporate-conspiracy-doctrine)**. The theory is that a corporation can't conspire with itself.
+There's a significant legal obstacle. Many circuits hold that employees of a single entity (like officers in the same police department) cannot "conspire" with each other for purposes of § 1985(3). This is called the **[intracorporate conspiracy doctrine](/terms-and-concepts/intracorporate-conspiracy-doctrine)**. The theory is that a corporation can't conspire with itself.
 
 Some circuits have carved out exceptions — particularly when officers acted outside the scope of their employment or had independent personal stakes. But this doctrine can be a barrier if all the conspirators work for the same department.
 

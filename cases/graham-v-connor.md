@@ -47,6 +47,7 @@ citedBy:
   - "harmon-v-city-of-arlington"
   - "hodge-v-engleman"
   - "huong-v-city-of-port-arthur"
+  - "kuha-v-city-of-minnetonka"
   - "lago-planas-v-crocker"
   - "mendenhall-v-riser"
   - "mullenix-v-luna"
@@ -80,7 +81,7 @@ citedBy:
 
 Dethorne Graham was a diabetic having an insulin reaction. He asked his friend William Berry to drive him to a convenience store so he could buy some orange juice. When Graham got inside and saw a long line, he hurried back out and asked Berry to drive him to a friend's house instead.
 
-Officer M.S. Connor of the Charlotte, North Carolina police saw Graham rush in and out of the store and thought it looked suspicious. He pulled Berry's car over about half a mile away. Even though Berry explained that Graham was just having a "sugar reaction," Connor ordered both men to wait while he checked on what happened at the store.
+Officer M.S. Connor of the Charlotte, North Carolina police saw Graham rush in and out of the store and thought it looked suspicious. He pulled Berry's car over about half a mile away. Berry explained that Graham was just having a "sugar reaction." Even so, Connor ordered both men to wait while he checked on what happened at the store.
 
 What followed was a nightmare. Graham, in the grip of his insulin reaction, got out of the car, ran around it twice, and passed out on the curb. When backup officers arrived, one rolled Graham over and handcuffed his hands tightly behind his back, ignoring Berry's pleas to get him sugar. Another officer said: "I've seen a lot of people with sugar diabetes that never acted like this. Ain't nothing wrong with the M.F. but drunk. Lock the S.B. up." An officer shoved his face against the hood of the car. Four officers threw him headfirst into the police car, and officers refused to let him have orange juice a friend brought. Connor then learned that nothing had happened at the store, and officers drove Graham home. He had a broken foot, cuts on his wrists, a bruised forehead, and an injured shoulder. He also said he developed a ringing in his right ear that continued years later.
 
@@ -88,13 +89,13 @@ Graham sued the officers under [§ 1983](/terms-and-concepts/section-1983). The 
 
 ## What the Court Decided
 
-All nine justices agreed to vacate the lower court's decision. Chief Justice Rehnquist wrote for the Court. The Court held that all excessive force claims arising from arrests, investigatory stops, or other seizures of free citizens must be analyzed under the Fourth Amendment's "objective reasonableness" standard — not under substantive due process. Justice Blackmun, joined by Justices Brennan and Marshall, agreed with the Fourth Amendment standard but would not have ruled out substantive due process claims.
+All nine justices agreed to vacate the lower court's decision. Chief Justice Rehnquist wrote for the Court. The Court held that all excessive force claims arising from arrests, investigatory stops, or other seizures of free citizens fall under the Fourth Amendment. Courts must analyze them under its "objective reasonableness" standard, not under substantive due process. Justice Blackmun, joined by Justices Brennan and Marshall, agreed with the Fourth Amendment standard but would not have ruled out substantive due process claims.
 
 The Court sent the case back to be reconsidered under the correct standard. It did not decide whether the force used on Graham was excessive.
 
 The Court rejected the idea of a single "generic standard" for all excessive force claims. Instead, courts must first identify which constitutional right was infringed, then apply the standard that governs that specific right. For seizures of free citizens, that's the Fourth Amendment. For convicted prisoners, it's the Eighth Amendment.
 
-Under the Fourth Amendment, the question is whether the officer's actions were "objectively reasonable" considering the totality of the circumstances — "without regard to their underlying intent or motivation." 490 U.S. at 397. Relevant factors include "the severity of the crime at issue, whether the suspect poses an immediate threat to the safety of the officers or others, and whether he is actively resisting arrest or attempting to evade arrest by flight." 490 U.S. at 396.
+Under the Fourth Amendment, the question is whether the officer's actions were "objectively reasonable" considering the totality of the circumstances. The test applies "without regard to their underlying intent or motivation." 490 U.S. at 397. Relevant factors include "the severity of the crime at issue, whether the suspect poses an immediate threat to the safety of the officers or others, and whether he is actively resisting arrest or attempting to evade arrest by flight." 490 U.S. at 396.
 
 Critically, the Court held that reasonableness "must be judged from the perspective of a reasonable officer on the scene, rather than with the 20/20 vision of hindsight." 490 U.S. at 396. The analysis must also account for the reality that "police officers are often forced to make split-second judgments — in circumstances that are tense, uncertain, and rapidly evolving — about the amount of force that is necessary in a particular situation." 490 U.S. at 396–397.
 
@@ -102,7 +103,7 @@ Critically, the Court held that reasonableness "must be judged from the perspect
 
 _Graham_ is the single most important case for excessive force claims under § 1983. It establishes the framework that every federal court uses to evaluate whether a police officer used too much force. If you're bringing an excessive force claim arising from an arrest or stop, you're litigating under _Graham_.
 
-The "objective reasonableness" standard is a double-edged sword. On one hand, it eliminated the nearly impossible burden of proving an officer acted with "malice" or "sadism." You no longer need to get inside the officer's head. On the other hand, the "reasonable officer on the scene" perspective gives officers significant latitude. Courts must account for the stress, danger, and split-second nature of police encounters — which can make it difficult for plaintiffs to second-guess an officer's use of force.
+The "objective reasonableness" standard is a double-edged sword. On one hand, it eliminated the nearly impossible burden of proving an officer acted with "malice" or "sadism." You no longer need to get inside the officer's head. On the other hand, the "reasonable officer on the scene" perspective gives officers significant latitude. Courts must account for the stress, danger, and split-second nature of police encounters. That can make it difficult for plaintiffs to second-guess an officer's use of force.
 
 The _Graham_ factors — severity of the crime, immediate threat, and active resistance — are not an exhaustive checklist. Courts consider the "totality of the circumstances." But these three factors dominate the analysis in practice and should anchor your complaint and summary judgment briefing.
 
@@ -124,4 +125,4 @@ _Graham_'s deference to officers is a powerful defense tool:
 - **"Not every push or shove."** The Court quoted _Johnson v. Glick_ approvingly for the proposition that "[n]ot every push or shove, even if it may later seem unnecessary in the peace of a judge's chambers," violates the Fourth Amendment. 490 U.S. at 396. Officers will use this to minimize the severity of the force.
 - **Reframing the threat level.** Officers will characterize your behavior as threatening or resistant, even if you were compliant. Every flinch, every step backward, every verbal protest can be recast as "resistance."
 
-**How to counter**: Use objective evidence to tell the real story. Body camera and dashcam footage, witness testimony, medical records, and the timeline of events can all rebut the officer's version. Emphasize the disparity between the severity of the alleged crime and the level of force used. If you were stopped for a minor infraction, posed no threat, and weren't resisting, say so clearly and repeatedly. And remember: _Graham_'s factors include what the officer _knew_ at the time — if the officer had no reason to believe you were dangerous, the force was unreasonable no matter how "tense" the situation felt.
+**How to counter**: Use objective evidence to tell the real story. Body camera and dashcam footage, witness testimony, medical records, and the timeline of events can all rebut the officer's version. Emphasize the disparity between the severity of the alleged crime and the level of force used. If you were stopped for a minor infraction, posed no threat, and weren't resisting, say so clearly and repeatedly. And remember: _Graham_ judges the force by what a reasonable officer on the scene knew at the time. Its factors are how serious the crime was, whether you posed an immediate threat, and whether you were actively resisting or trying to flee. Tie every fact to those factors. The officer's claim that the scene was "tense" has to rest on facts that fit them.

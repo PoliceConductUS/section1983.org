@@ -21,6 +21,7 @@ cites:
   - "imbler-v-pachtman"
 citedBy:
   - "babb-v-dorman"
+  - "carlson-v-green"
   - "city-of-newport-v-fact-concerts-inc"
   - "city-of-st-louis-v-praprotnik"
   - "johnson-v-city-of-shelby"
@@ -37,7 +38,7 @@ citedBy:
 
 George Owen was the Chief of Police in Independence, Missouri. In 1972, a handgun that police property room records listed as destroyed turned up in the possession of a felon in Kansas City. City Manager Lyle Alberg ordered an investigation of the property room. The City Counselor found no evidence of any crime.
 
-Alberg asked Owen to resign as chief and take another job in the department. Owen refused, and demanded written charges and a public hearing. On April 17, 1972, a City Council member read a statement at a council meeting accusing Owen of taking police department property for his own use, and claiming that narcotics and money had "mysteriously disappeared." The Council voted to release the investigative reports to the news media and refer them to the prosecutor for a grand jury.
+Alberg asked Owen to resign as chief and take another job in the department. Owen refused, and demanded written charges and a public hearing. On April 17, 1972, a City Council member read a statement at a council meeting. The statement accused Owen of taking police department property for his own use. It also claimed that narcotics and money had "mysteriously disappeared." The Council voted to release the investigative reports to the news media and refer them to the prosecutor for a grand jury.
 
 The City Manager fired Owen the next day without giving a reason. The city ignored his demand for charges and a hearing, and then told his lawyer there was no appeal. The local press tied the firing to the investigation. The grand jury later declined to indict anyone.
 
@@ -45,21 +46,21 @@ Owen sued the City under [§ 1983](/terms-and-concepts/section-1983), alleging t
 
 ## What the Court Decided
 
-In a 5-4 decision by Justice Brennan, the Supreme Court reversed and held that **municipalities have no qualified immunity defense in § 1983 actions**. When a city's official policy or custom causes a constitutional violation, the city cannot escape liability by arguing that its officials reasonably believed the policy was lawful.
+The Supreme Court reversed in a 5-4 decision by Justice Brennan. It held that **municipalities have no qualified immunity defense in § 1983 actions**. Suppose a city's official policy or custom causes a constitutional violation. The city cannot escape liability by arguing that its officials reasonably believed the policy was lawful.
 
 The Court reasoned from three sources:
 
 1. **History**: At common law in 1871 (when § 1983 was enacted), there was "no tradition of immunity for municipal corporations." Courts of that era that considered a good-faith defense for cities rejected it.
 
-2. **Policy**: The purposes of § 1983 — deterrence and compensation — are served when cities bear liability. Because most individual officials have qualified immunity, "many victims of municipal malfeasance would be left remediless if the city were also allowed to assert a good-faith defense."
+2. **Policy**: The purposes of § 1983 — deterrence and compensation — are served when cities bear liability. Most individual officials have qualified immunity. Because of that, "many victims of municipal malfeasance would be left remediless if the city were also allowed to assert a good-faith defense."
 
 3. **Fairness**: The Court rejected the argument that innocent taxpayers shouldn't bear the burden of official misconduct. "[I]t is the public at large which enjoys the benefits of the government's activities, and it is the public at large which is ultimately responsible for its administration."
 
-The decision meant that the City of Independence could not defend by arguing that its officials sincerely believed they could fire Owen without a hearing, or that the Supreme Court had not yet recognized that right.
+The decision meant that the City of Independence could not use two defenses. It could not argue that its officials sincerely believed they could fire Owen without a hearing. It also could not argue that the Supreme Court had not yet recognized that right.
 
 ## What It Means in Practice
 
-_Owen_ is one of the most plaintiff-friendly decisions in all of § 1983 law. It means that once you establish [_Monell_ liability](/terms-and-concepts/monell-liability) — that a municipal policy or custom caused the constitutional violation — the municipality **cannot escape liability through qualified immunity**. This is an enormous advantage over suing individual officers, who can invoke QI.
+_Owen_ is one of the most plaintiff-friendly decisions in all of § 1983 law. It means that once you establish [_Monell_ liability](/terms-and-concepts/monell-liability), the municipality **cannot escape liability through qualified immunity**. _Monell_ liability means that a municipal policy or custom caused the constitutional violation. This is an enormous advantage over suing individual officers, who can invoke QI.
 
 Combined with [_Monell_](/terms-and-concepts/monell-liability), the framework works like this:
 
@@ -67,7 +68,7 @@ Combined with [_Monell_](/terms-and-concepts/monell-liability), the framework wo
 - The municipality cannot raise good faith, reasonableness, or "we didn't know it was unconstitutional" as defenses
 - Expect the city to argue instead that: (1) no constitutional violation occurred, (2) the _Monell_ requirements aren't met, or (3) the plaintiff's evidence is insufficient
 
-This is why savvy § 1983 plaintiffs always pursue _Monell_ claims alongside individual-capacity claims — even though _Monell_ is harder to prove, the payoff is no QI defense and a deep-pocketed defendant.
+Add a _Monell_ claim alongside your individual-capacity claims when you have facts showing that a city policy, custom, or final policymaker caused the violation. Rule 11 requires that factual support. _Monell_ is harder to prove, but the payoff is no QI defense and a deep-pocketed defendant.
 
 ## How You Can Use It
 
@@ -82,4 +83,4 @@ This is why savvy § 1983 plaintiffs always pursue _Monell_ claims alongside ind
 - **You still must prove Monell**: _Owen_ removes an affirmative defense — it doesn't relax the _Monell_ requirements. You still need to prove an official policy, widespread custom, or final policymaker's decision. That's the harder part.
 - **"No constitutional violation"**: If the municipality can show that no constitutional violation occurred at all, _Owen_ doesn't help you. It only applies once a violation is established.
 
-**How to counter**: Invest in proving the _Monell_ elements thoroughly. Once you clear that hurdle, _Owen_ ensures the city can't hide behind good-faith arguments. Use discovery to obtain policies, training records, complaint histories, and policymaker decisions.
+**How to counter**: Invest in proving the _Monell_ elements thoroughly. Once you clear that hurdle, _Owen_ ensures the city can't hide behind good-faith arguments. Use discovery to get policies, training records, complaint histories, and policymaker decisions.

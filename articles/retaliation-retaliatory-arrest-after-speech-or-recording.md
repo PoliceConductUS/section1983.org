@@ -17,7 +17,7 @@ If the officer arrested you right after you criticized police, questioned them, 
 
 Sometimes that is exactly right. But retaliatory-arrest claims are harder than they look because [probable cause](/terms-and-concepts/probable-cause) often becomes the central fight.
 
-This guide is about the core retaliatory-arrest claim itself: what the claim is, what facts matter most, and how timing, officer statements, and comparator evidence can help.
+This guide is about the core retaliatory-arrest claim itself. It covers what the claim is, what facts matter most, and how timing, officer statements, and comparator evidence can help.
 
 Read this with [false arrest claim elements and defenses](/articles/false-arrest-claim-elements-and-defenses-in-a-section-1983-case), [how to research clearly established law](/articles/how-to-research-clearly-established-law-in-a-section-1983-case), and [Retaliation: Probable Cause, Arguable Probable Cause, and Nieves](/articles/retaliation-probable-cause-arguable-probable-cause-and-nieves).
 

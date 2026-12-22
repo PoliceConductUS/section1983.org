@@ -36,11 +36,11 @@ Turn each factual question into a request for an existing record. For example, t
 
 A police department, jail, dispatch center, and prosecutor may hold different records from the same event. Check each agency's records page for its submission method and custodian. Save a copy of the instructions you used.
 
-For a [Monell claim](/terms-and-concepts/monell-liability), which seeks to hold a city or county responsible for its own policy or practice, connect the broader records to a specific theory. Read [how to plead a Monell claim](/articles/monell-what-a-monell-claim-is-and-how-to-plead-it) before requesting years of unrelated material.
+A [Monell claim](/terms-and-concepts/monell-liability) seeks to hold a city or county responsible for its own policy or practice. For that claim, connect the broader records to a specific theory. Read [how to plead a Monell claim](/articles/monell-what-a-monell-claim-is-and-how-to-plead-it) before requesting years of unrelated material.
 
 ## Write a request the agency can search
 
-Include the date, location, incident number if known, record types, and a useful time range. Ask for electronic copies in an available format. Include enough identifying information to locate the incident; agencies may require identity verification for access to certain personal records.
+Include the date, location, incident number if known, record types, and a useful time range. Ask for electronic copies in an available format. Include enough identifying information to locate the incident. Agencies may require identity verification for access to certain personal records.
 
 For example:
 
@@ -52,13 +52,20 @@ Keep your description factual. If a form asks for a purpose, check whether the l
 
 ## Preserve evidence and track deadlines from the start
 
-Send requests promptly. Footage and electronic logs may be subject to retention schedules, so seek preservation while you pursue access. A preservation request asks the custodian to retain evidence; a public-records request asks the agency to disclose it. Keep a record of both.
+Send requests promptly. Footage and electronic logs may be subject to retention schedules, so seek preservation while you pursue access. A preservation request asks the custodian to retain evidence. A public-records request asks the agency to disclose it. Keep a record of both.
 
 A preservation letter should identify the incident, the anticipated dispute, and the specific footage, audio, logs, reports, and communications to retain. Send it to the appropriate custodian and agency legal office using a method that gives you proof of delivery. Ask for confirmation and keep the response.
 
-The letter can help establish notice. A later [spoliation](/terms-and-concepts/spoliation) dispute—whether evidence was lost in breach of a preservation duty—requires additional proof. For electronic evidence, Federal Rule of Civil Procedure 37(e) addresses the duty to preserve, reasonable preservation steps, loss, and whether the information can be restored or replaced. The most severe measures, including an instruction that the jury may infer the evidence was unfavorable, require intent to deprive another party of its use. [Read Rule 37(e)](https://www.uscourts.gov/forms-rules/current-rules-practice-procedure/federal-rules-civil-procedure).
+The letter can help establish notice. A later [spoliation](/terms-and-concepts/spoliation) dispute—whether evidence was lost in breach of a preservation duty—requires additional proof. For electronic evidence, Federal Rule of Civil Procedure 37(e) addresses four things:
 
-Record your civil-rights filing deadline, records-response deadlines, and appeal deadlines separately. Assume the civil-rights deadline keeps running unless you have identified a rule that pauses it in your circumstances. Use the [state filing-period guide](/statute-of-limitations/) as a starting point and verify the rule that applies to your claim.
+- the duty to preserve
+- reasonable preservation steps
+- loss
+- whether the information can be restored or replaced
+
+The most severe measures, including an instruction that the jury may infer the evidence was unfavorable, require intent to deprive another party of its use. [Read Rule 37(e)](https://www.uscourts.gov/forms-rules/current-rules-practice-procedure/federal-rules-civil-procedure).
+
+Record your civil-rights filing deadline, records-response deadlines, and appeal deadlines separately. Assume the civil-rights deadline keeps running unless you have identified a rule that pauses it in your circumstances. Use the [state filing-period guide](/statute-of-limitations/) as a starting point and check the rule that applies to your claim.
 
 ## Check costs before authorizing the work
 
@@ -66,7 +73,7 @@ Ask for the agency's fee schedule and an itemized estimate. Check which charges 
 
 If the estimate is too high, ask which part of the request creates the expense. A narrower date range or a specific record type may reduce the cost. You can set a spending limit and ask the agency to contact you before exceeding it. Check any deadline for accepting an estimate or paying a required deposit.
 
-Federal FOIA fee categories depend on the requester and intended use. Commercial-use requesters may be charged search, review, and duplication fees; other categories receive different treatment. A public-interest fee waiver requires an explanation of how disclosure would significantly inform the public about government activity and why the request is not primarily commercial. A personal need for the records or inability to pay, by itself, does not satisfy that standard. [DOJ's reference guide explains federal fees and waivers](https://www.justice.gov/oip/department-justice-freedom-information-act-reference-guide).
+Federal FOIA fee categories depend on the requester and intended use. Commercial-use requesters may be charged search, review, and duplication fees. Other categories receive different treatment. A public-interest fee waiver requires an explanation of two things. Explain how disclosure would significantly inform the public about government activity. Also explain why the request is not primarily commercial. A personal need for the records or inability to pay, by itself, does not satisfy that standard. [DOJ's reference guide explains federal fees and waivers](https://www.justice.gov/oip/department-justice-freedom-information-act-reference-guide).
 
 For state requests, check the state statute and the agency's authorized fee schedule before relying on federal rules.
 
@@ -84,7 +91,7 @@ A dismissed charge may help you challenge a particular rationale. Compare that f
 
 Look for the exact state or federal rule covering the record. Footage can contain medical information, minors, witnesses, or private locations. Complaint and discipline records may have their own disclosure rules.
 
-Ask whether the agency can release portions after removing protected information. Under federal FOIA, reasonably segregable nonexempt material must be released; that means material that can be separated from what the law protects. [See 5 U.S.C. § 552(b)](https://www.govinfo.gov/content/pkg/USCODE-2024-title5/pdf/USCODE-2024-title5-partI-chap5-subchapII-sec552.pdf).
+Ask whether the agency can release portions after removing protected information. Under federal FOIA, reasonably segregable nonexempt material must be released. That means material that can be separated from what the law protects. [See 5 U.S.C. § 552(b)](https://www.govinfo.gov/content/pkg/USCODE-2024-title5/pdf/USCODE-2024-title5-partI-chap5-subchapII-sec552.pdf).
 
 ### The agency claims attorney-client privilege
 
@@ -98,9 +105,15 @@ In federal FOIA litigation, an agency may justify withholding through a **Vaughn
 
 ### The response is delayed or says no records were found
 
-Save the acknowledgment and tracking number. Check whether the applicable deadline concerns an acknowledgment, a determination, or production. Federal FOIA ordinarily provides 20 working days for a determination, subject to statutory provisions affecting that period; that is different from a promise to deliver every record within 20 days. [DOJ explains request timing](https://www.justice.gov/oip/department-justice-freedom-information-act-reference-guide).
+Save the acknowledgment and tracking number. Check whether the applicable deadline concerns an acknowledgment, a determination, or production. Federal FOIA ordinarily provides 20 working days for a determination, subject to statutory provisions affecting that period. That is different from a promise to deliver every record within 20 days. [DOJ explains request timing](https://www.justice.gov/oip/department-justice-freedom-information-act-reference-guide).
 
-For a no-records response, identify a concrete reason to question the search: another report references a recording, a dispatch log lists another unit, or the request went to an office that may lack custody. Ask which locations or systems were searched and request any applicable retention policy or existing deletion record. A recording policy shows what should have happened; it does not by itself prove a recording was made or retained.
+For a no-records response, identify a concrete reason to question the search. For example:
+
+- another report references a recording
+- a dispatch log lists another unit
+- the request went to an office that may lack custody
+
+Ask which locations or systems were searched and request any applicable retention policy or existing deletion record. A recording policy shows what should have happened. It does not by itself prove a recording was made or retained.
 
 ## How to appeal a denied records request
 
@@ -121,7 +134,7 @@ A disclosure lawsuit asks a court to enforce the applicable records law. It is s
 
 The judge may need to decide whether the agency searched adequately, whether exemptions cover the withheld material, and whether additional portions can be released. The agency will defend its search and exemption explanations. Your request history and specific objections give the judge something concrete to evaluate.
 
-Federal FOIA permits a court to examine disputed records privately, called **in camera review**, and authorizes certain fee and cost awards when the statutory conditions are met. The court decides whether those measures are appropriate. A fee-shifting provision is not a promise of free litigation or recovery of the value of your own work as a [pro se](/terms-and-concepts/pro-se) requester. [See 5 U.S.C. § 552(a)(4)(B), (E)](https://www.govinfo.gov/content/pkg/USCODE-2024-title5/pdf/USCODE-2024-title5-partI-chap5-subchapII-sec552.pdf).
+Federal FOIA permits a court to examine disputed records privately. This is called **in camera review**. FOIA also authorizes certain fee and cost awards when the statutory conditions are met. The court decides whether those measures are appropriate. A fee-shifting provision is not a promise of free litigation or recovery of the value of your own work as a [pro se](/terms-and-concepts/pro-se) requester. [See 5 U.S.C. § 552(a)(4)(B), (E)](https://www.govinfo.gov/content/pkg/USCODE-2024-title5/pdf/USCODE-2024-title5-partI-chap5-subchapII-sec552.pdf).
 
 Weigh the records' likely value against the cost and time of this separate case. Continue tracking the civil-rights filing deadline while pursuing disclosure.
 
@@ -156,7 +169,7 @@ You sent a preservation letter and are waiting for an appeal decision. What date
 <details>
 <summary>Check your answer</summary>
 
-A strong answer would list the request and delivery records, responses, appeal deadline, retention concerns, and the separate civil-rights filing deadline. The preservation letter helps document notice; later sanctions depend on the applicable rule and evidence of loss.
+A strong answer would list the request and delivery records, responses, appeal deadline, retention concerns, and the separate civil-rights filing deadline. The preservation letter helps document notice. Later sanctions depend on the applicable rule and evidence of loss.
 
 </details>
 

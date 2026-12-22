@@ -31,19 +31,19 @@ The court split the case in two. It threw out the claim that particular jail off
 
 Frank was booked in 2004 on charges of driving with a suspended license and failure to leave identification. The University of Texas Medical Branch at Galveston (UTMB), a state agency, provided medical care at the jail under a contract with the county.
 
-At intake, Frank told a UTMB nurse that he had a history of Crohn's disease, congestive heart disease, and congestive heart failure, and that he had taken Lasix, a diuretic, about three days earlier. His vital signs were normal. The nurse decided he had no problem needing immediate attention, referred him to a physician for a later appointment, and he was assigned to a general population tank.
+At intake, Frank told a UTMB nurse that he had a history of Crohn's disease, congestive heart disease, and congestive heart failure. He also said he had taken Lasix, a diuretic, about three days earlier. His vital signs were normal. The nurse decided he had no problem needing immediate attention and referred him to a physician for a later appointment. He was assigned to a general population tank.
 
 Frank called Kathy Palo, crying, and told her he was not getting his medicine. She called the jail several times and spoke to two sergeants and the chaplain. She was never allowed to speak to medical staff.
 
 Five days after intake, officers found Frank unresponsive on his bunk. He was taken to a hospital and pronounced dead. He was 51. An autopsy found that he died of hypertensive heart disease.
 
-Kathy Palo, as administratrix of his estate, and Chree Palo, his widow, sued Dallas County and Sheriff Lupe Valdez in her [official capacity](/terms-and-concepts/official-capacity) under [§ 1983](/terms-and-concepts/section-1983) and Texas law.
+Two people sued: Kathy Palo, as administratrix of his estate, and Chree Palo, his widow. They sued Dallas County and Sheriff Lupe Valdez in her [official capacity](/terms-and-concepts/official-capacity) under [§ 1983](/terms-and-concepts/section-1983) and Texas law.
 
 ## What the Court Decided
 
 The court granted [summary judgment](/terms-and-concepts/summary-judgment) in part and denied it in part on December 15, 2006.
 
-**Claim about individual officials: dismissed.** Courts call this an "episodic act or omission" claim. It requires proof of [deliberate indifference](/terms-and-concepts/deliberate-indifference) by a particular official. There was no evidence that any official responsible for the general population tank knew about Frank's heart condition or his need for medication, or that the intake nurse passed that information along. There was also no evidence that any official intended harm.
+**Claim about individual officials: dismissed.** Courts call this an "episodic act or omission" claim. It requires proof of [deliberate indifference](/terms-and-concepts/deliberate-indifference) by a particular official. There was no evidence that any official responsible for the general population tank knew about Frank's heart condition or his need for medication. There was also no evidence that the intake nurse passed that information along. Nor was there evidence that any official intended harm.
 
 **Claim about jail conditions: survived.** A "condition of confinement" claim attacks the jail's general practices, such as staffing, training, and how medication is given out. Under _Bell v. Wolfish_, the court asks whether the condition is reasonably related to a legitimate government purpose, and intent is presumed. The county's motion addressed only the other claim, so the court refused to grant summary judgment on this one. The court had not yet decided whether the jail's care was adequate.
 

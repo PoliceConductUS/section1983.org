@@ -1,7 +1,7 @@
 ---
 title: "Incorporation by Reference"
 term: "Incorporation by Reference"
-description: "The doctrine that lets a court consider a document outside the complaint at the motion-to-dismiss stage because the complaint attached it, quoted it, or relies on it. It cuts both ways."
+description: "The doctrine that lets a court consider a document outside the complaint at the motion-to-dismiss stage. It applies when the complaint attached the document, quoted it, or relies on it. It cuts both ways."
 category: "procedure"
 related:
   - "motion-to-dismiss"
@@ -12,7 +12,7 @@ related:
 
 ## What It Is
 
-On a Rule 12(b)(6) motion, the court is normally limited to the four corners of the complaint. Incorporation by reference is the exception. Under Rule 10(c), a written instrument attached to a pleading is part of the pleading for all purposes. Courts extend the same treatment to documents the complaint refers to that are central to the claim, and to matters subject to judicial notice such as court records.
+On a Rule 12(b)(6) motion, the court is normally limited to the four corners of the complaint. Incorporation by reference is the exception. Under Rule 10(c), a written instrument attached to a pleading is part of the pleading for all purposes. Courts extend the same treatment to documents the complaint refers to that are central to the claim. They also extend it to matters subject to judicial notice, such as court records.
 
 In a Section 1983 case, the documents most often incorporated are the arrest report, the probable-cause affidavit, the charging document, and, increasingly, body-camera video.
 
@@ -41,7 +41,7 @@ Read [Should You Attach the Video to Your Complaint?](/articles/video-evidence-a
 
 ## Related Doctrine
 
-If the court considers material that is not incorporated and not subject to judicial notice, the motion must be converted to summary judgment under Rule 12(d), and you must be given a chance to present evidence. See [Rule 12(d) conversion](/terms-and-concepts/rule-12d-conversion).
+Sometimes the court considers material that is not incorporated and not subject to judicial notice. Then the motion must be converted to summary judgment under Rule 12(d), and you must be given a chance to present evidence. See [Rule 12(d) conversion](/terms-and-concepts/rule-12d-conversion).
 
 ## Key Authority
 

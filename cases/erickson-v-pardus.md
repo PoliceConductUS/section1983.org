@@ -21,15 +21,21 @@ citedBy:
 
 ## What Happened
 
-William Erickson was a Colorado state prisoner with hepatitis C. He was receiving a year-long course of treatment when a medical syringe went missing. Prison officials found it in a shared trash can, altered in a way that suggested use for illegal drugs. They disbelieved Erickson's denial that he took it, inferred that he intended to use drugs, and removed him from treatment. Under the prison's protocol, he could wait about 18 months to restart.
+William Erickson was a Colorado state prisoner with hepatitis C. He was receiving a year-long course of treatment when a medical syringe went missing. Prison officials found it in a shared trash can, changed in a way that suggested use for illegal drugs. They disbelieved Erickson's denial that he took it, inferred that he intended to use drugs, and removed him from treatment. Under the prison's protocol, he could wait about 18 months to restart.
 
-Erickson filed a § 1983 complaint without a lawyer. He alleged that the officials had ended his treatment in violation of the Eighth Amendment, that removing him was "endangering [his] life," and that he still needed treatment. In attached grievance forms, he said he was suffering "continued damage to [his] liver."
+Erickson filed a § 1983 complaint without a lawyer. He alleged that:
+
+- the officials had ended his treatment in violation of the Eighth Amendment
+- removing him was "endangering [his] life"
+- he still needed treatment
+
+In attached grievance forms, he said he was suffering "continued damage to [his] liver."
 
 The district court dismissed. The Tenth Circuit affirmed, holding that Erickson's allegations of harm were "conclusory." In its view, he had not alleged that stopping treatment caused him any harm beyond what the hepatitis C itself already threatened.
 
 ## What the Court Decided
 
-The Supreme Court vacated the Tenth Circuit's judgment and sent the case back in a short per curiam opinion, issued two weeks after [_Bell Atlantic Corp. v. Twombly_](/cases/bell-atlantic-corp-v-twombly).
+The Supreme Court vacated the Tenth Circuit's judgment and sent the case back. It did so in a short per curiam opinion, issued two weeks after [_Bell Atlantic Corp. v. Twombly_](/cases/bell-atlantic-corp-v-twombly).
 
 The Court held that the Tenth Circuit departed from the pleading standard when it called these allegations too conclusory. Rule 8(a)(2) requires "a short and plain statement of the claim showing that the pleader is entitled to relief." Specific facts are not necessary. The statement need only give the defendant fair notice of what the claim is and the grounds upon which it rests.
 
@@ -37,7 +43,7 @@ Erickson alleged that his medication was withheld shortly after a year-long prog
 
 The ruling covered only the allegations of harm. The Court left open whether the complaint was "sufficient in all respects," because the defendants had raised other arguments for dismissal.
 
-The Court added that a document filed pro se is "to be liberally construed" and that "a pro se complaint, however inartfully pleaded, must be held to less stringent standards than formal pleadings drafted by lawyers."
+The Court added that a document filed pro se is "to be liberally construed." It also said that "a pro se complaint, however inartfully pleaded, must be held to less stringent standards than formal pleadings drafted by lawyers."
 
 ## What It Means in Practice
 
@@ -50,7 +56,7 @@ Two cautions. First, liberal construction is about reading the complaint generou
 ## How You Can Use It
 
 - **In the standard of review.** "A document filed pro se is 'to be liberally construed,' and 'a pro se complaint, however inartfully pleaded, must be held to less stringent standards than formal pleadings drafted by lawyers.'" 551 U.S. at 94 (citations omitted).
-- **Against a demand for evidence at the pleading stage.** If the defense argues you have not "proved" causation or injury, cite _Erickson_ for the rule that Rule 8 does not require specific facts or proof.
+- **Against a demand for evidence at the pleading stage.** Does the defense argue you have not "proved" causation or injury? Cite _Erickson_ for the rule that Rule 8 does not require specific facts or proof.
 - **For a medical-care claim.** _Erickson_ held that alleging the end of prescribed treatment and the danger to his life was enough to plead harm. You must still plead that the official acted with deliberate indifference, a question the Court did not decide.
 
 ## How It Can Be Used Against You

@@ -27,9 +27,9 @@ The Sixth Circuit affirmed without reaching the merits. It applied its own rule:
 
 The Supreme Court upheld the Sixth Circuit's rule, 6-3.
 
-The Court held that a court of appeals may, in the exercise of its supervisory power, condition appellate review on the filing of timely objections in the district court. Nothing in 28 U.S.C. § 636 or in the Federal Rules forbids such a rule. The statute requires the district judge to make a de novo determination of the portions of the report to which objection is made. It says nothing about review of portions to which no one objected.
+The Court held that a court of appeals may use its supervisory power to set a rule. The rule can condition appellate review on the filing of timely objections in the district court. Nothing in 28 U.S.C. § 636 or in the Federal Rules forbids such a rule. The statute requires the district judge to make a de novo determination of the portions of the report to which objection is made. It says nothing about review of portions to which no one objected.
 
-The Court also held that the rule does not violate the Constitution. Article III is satisfied because it is the district court, not the court of appeals, that supervises the magistrate judge, and the district court retains full authority to review the report. Due process is satisfied because the statutory right of appeal was not denied. In the Court's words, it was "merely conditioned upon the filing of a piece of paper," and the party had notice of that condition.
+The Court also held that the rule does not violate the Constitution. Article III is satisfied because the district court, not the court of appeals, supervises the magistrate judge. The district court also retains full authority to review the report. Due process is satisfied because the statutory right of appeal was not denied. In the Court's words, it was "merely conditioned upon the filing of a piece of paper," and the party had notice of that condition.
 
 The Court noted that the rule serves real purposes. It focuses the district judge's attention on the disputed issues. It prevents a party from sitting silent in the district court and then raising every issue for the first time on appeal. And it lets the magistrate judge system do the work Congress designed it to do.
 
@@ -41,12 +41,12 @@ The details vary by circuit, so check the rule where you filed. The Sixth Circui
 
 The report and recommendation will contain a warning paragraph, usually at the end, stating the deadline and the consequence of silence. That warning is what makes the waiver enforceable. Read it and write down the deadline.
 
-For a Section 1983 plaintiff without a lawyer, this case explains why the [objection](/process/report-and-recommendation) to a [report and recommendation](/terms-and-concepts/report-and-recommendation) is the most important filing after the complaint. In districts that refer all pro se cases to magistrate judges, the R&R on the motion to dismiss is where the case is decided. If you do not object, the district judge can adopt it without a fresh review, and you may lose your right to appeal it.
+This case matters to a Section 1983 plaintiff without a lawyer. It explains why the [objection](/process/report-and-recommendation) to a [report and recommendation](/terms-and-concepts/report-and-recommendation) is the most important filing after the complaint. In districts that refer all pro se cases to magistrate judges, the R&R on the motion to dismiss is where the case is decided. If you do not object, the district judge can adopt it without a fresh review, and you may lose your right to appeal it.
 
 ## How You Can Use It
 
 - **Object to everything that matters, specifically.** _Thomas_ enforces waiver against the party who stays silent. A specific, timely objection to each finding you dispute preserves de novo review by the district judge and full review on appeal.
-- **Use the waiver rule against the defense.** If the R&R favors you and the defendants file only general objections, point out in your response that general objections do not trigger de novo review and do not preserve the issues for appeal.
+- **Use the waiver rule against the defense.** The R&R may favor you, and the defendants may file only general objections. If so, point out in your response that general objections do not trigger de novo review. They also do not preserve the issues for appeal.
 - **Ask for more time before the deadline runs.** The 14-day period under Rule 72(b)(2) can be extended for good cause if you ask before it expires.
 
 ## How It Can Be Used Against You

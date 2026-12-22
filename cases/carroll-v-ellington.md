@@ -69,7 +69,7 @@ His family sued the deputies under [§ 1983](/terms-and-concepts/section-1983). 
 
 **Force used to get Barnes down and handcuffed:** Deputies Juan Celestial and George Ellington had qualified immunity. The court said they used "measured and ascending" force that matched Barnes's resistance.
 
-**Force after Barnes was restrained:** The law was clearly established that "once a suspect has been handcuffed and subdued, and is no longer resisting, an officer's subsequent use of force is excessive." That includes repeated Taser use. The deputies said they stopped when Barnes stopped resisting, but the evidence conflicted. The court had no power to resolve that factual dispute on an early appeal, so it dismissed this part of the appeal by Celestial, Ellington, Carter, Rex Evans, and Andy Hulsey.
+**Force after Barnes was restrained:** The law was clearly established that "once a suspect has been handcuffed and subdued, and is no longer resisting, an officer's subsequent use of force is excessive." That includes repeated Taser use. The deputies said they stopped when Barnes stopped resisting, but the evidence conflicted. The court had no power to resolve that factual dispute on an early appeal. So it dismissed this part of the appeal by Celestial, Ellington, Carter, Rex Evans, and Andy Hulsey.
 
 **Failure to intervene:** Deputy Kevin Sims said he was out of the house when the later force was used. The record was unclear, so the court dismissed his appeal too.
 
@@ -87,4 +87,4 @@ The case went back to the district court on the remaining claims.
 
 ## Key Takeaway
 
-Force must stop when resistance stops. By 2006, the law was clearly established in the Fifth Circuit that force against a person who is handcuffed, subdued, and no longer resisting is excessive.
+Force must stop when resistance stops. By 2006, one rule was clearly established in the Fifth Circuit. Force against a person who is handcuffed, subdued, and no longer resisting is excessive.

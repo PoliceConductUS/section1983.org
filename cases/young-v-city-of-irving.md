@@ -53,17 +53,26 @@ citedBy:
 
 ## What This Case Is About
 
-Deronnius Young, a JD/MBA student, was pulled over by Irving Police Sergeant Adam Landry for allegedly honking his car horn in a non-emergency situation as he exited a parking garage at a concert venue. When Young questioned the legality of the stop and called 911 for a supervisor, additional officers arrived and used tasers and physical force to arrest him. Young sued the City of Irving, its former Police Chief, and individual officers under [§ 1983](/terms-and-concepts/section-1983). The court granted all motions to dismiss but allowed Young to replead, finding that video evidence contradicted his allegations and that his municipal liability claims were insufficiently pled. After Young amended, the court ruled on March 21, 2025 that his Fourth Amendment claims over allegedly false warrant and probable cause affidavits could go forward against Landry and Officer Hammett.
+Irving Police Sergeant Adam Landry pulled over Deronnius Young, a JD/MBA student, as Young left a parking garage at a concert venue. Landry said Young honked his car horn when there was no emergency. Young questioned whether the stop was legal and called 911 for a supervisor. More officers arrived and used tasers and physical force to arrest him. Young sued the City of Irving, its former Police Chief, and individual officers under [§ 1983](/terms-and-concepts/section-1983). The court granted all motions to dismiss but allowed Young to replead. It found that video evidence contradicted his allegations and that he did not plead enough facts for his municipal liability claims. After Young amended, the court ruled on March 21, 2025 on his Fourth Amendment claims over allegedly false warrant and probable cause affidavits. Those claims could go forward against Landry and Officer Hammett.
 
 ## The Facts
 
-On June 25, 2021, Sergeant Landry engaged his patrol vehicle lights as Young drove past him while exiting a parking garage at a concert venue in Irving, Texas. Young pulled over and approached Landry to learn why he was stopped. Landry informed Young that he had heard him honking his horn at the vehicle in front of him and that it was "against the law to sound a car horn when there was not an emergency."
+On June 25, 2021, Young was leaving a parking garage at a concert venue in Irving, Texas. As he drove past Sergeant Landry, Landry turned on his patrol vehicle lights. Young pulled over and approached Landry to learn why he was stopped. Landry told Young that he heard him honk his horn at the vehicle in front of him. Landry said it was "against the law to sound a car horn when there was not an emergency."
 
 Young, who had recently researched the Texas Transportation Code, told Landry his interpretation was wrong and asked him to identify the specific statute. Landry refused to explain further and requested Young's license and insurance. Young said he would comply after Landry communicated a valid violation. Young then called 911 requesting a supervisor.
 
-According to Young, a "mob" of officers arrived and "immediately attacked" him, shooting him repeatedly with stun guns and beating him to the ground. Officers allegedly told him, "you'll find out why you're going to jail when we want you to know" and "it's gonna get real bad for ya."
+According to Young, a "mob" of officers arrived and "immediately attacked" him. He said they shot him repeatedly with stun guns and beat him to the ground. Officers allegedly told him, "you'll find out why you're going to jail when we want you to know" and "it's gonna get real bad for ya."
 
-However, the dashcam video told a different story. It showed Young refusing to provide identification, giving a false name ("John Doe"), claiming to have no date of birth, refusing to put his hands behind his back when told he was under arrest, pulling away from officers as they tried to handcuff him, and breaking free after the first taser deployment. Officers warned Young before each taser use, and only deployed tasers while he was actively resisting.
+However, the dashcam video told a different story. It showed Young:
+
+- refusing to provide identification
+- giving a false name ("John Doe")
+- claiming to have no date of birth
+- refusing to put his hands behind his back when told he was under arrest
+- pulling away from officers as they tried to handcuff him
+- breaking free after the first taser deployment
+
+Officers warned Young before each taser use, and only deployed tasers while he was actively resisting.
 
 Young was detained for four days. On April 30, 2023, all charges were dismissed for "Failure to establish Prima Facie."
 
@@ -71,13 +80,13 @@ Young was detained for four days. On April 30, 2023, all charges were dismissed 
 
 The court granted all three motions to dismiss:
 
-**Qualified immunity for officers.** On the traffic stop, the court found Landry had reasonable suspicion based on Texas Transportation Code § 547.501(c), which limits horn use to situations "necessary to insure safe operation." Even if Landry's legal interpretation was wrong, officers are entitled to make reasonable mistakes of law under Heien v. North Carolina. On the arrest, the video clearly showed Young committed failure to identify (giving a false name) and resisting arrest (pulling away from officers)—both Texas criminal offenses providing probable cause. On excessive force, the video showed Young actively resisting arrest and repeatedly refusing commands; officers warned before each taser use and only deployed force during active resistance.
+**Qualified immunity for officers.** On the traffic stop, the court found Landry had reasonable suspicion based on Texas Transportation Code § 547.501(c). That statute limits horn use to situations "necessary to insure safe operation." Even if Landry's legal interpretation was wrong, officers are entitled to make reasonable mistakes of law under Heien v. North Carolina. On the arrest, the video clearly showed Young committed two Texas crimes. Each one gave probable cause: failure to identify (giving a false name) and resisting arrest (pulling away from officers). On excessive force, the video showed Young actively resisting arrest and repeatedly refusing commands. Officers warned before each taser use and only used force during active resistance.
 
 **Official-capacity claims dismissed.** Claims against officers in their official capacity were duplicative of claims against the City.
 
 **Chief Spivey dismissed.** Young failed to allege that the former chief was personally involved in any constitutional violation. Conclusory allegations about failure to train and supervise did not state a claim.
 
-**Municipal liability dismissed.** The court applied the [Valle v. City of Houston](/cases/valle-v-city-of-houston) three-element test. Young's claims based on a "statutory warning policy," video manipulation policy, failure to train, and customary practices of officer violence all failed for lack of factual specificity. He identified no pattern of similar violations as required by [Zarnow v. City of Wichita Falls](/cases/zarnow-v-city-of-wichita-falls) and [Peterson v. City of Fort Worth](/cases/peterson-v-city-of-fort-worth).
+**Municipal liability dismissed.** The court applied the [Valle v. City of Houston](/cases/valle-v-city-of-houston) three-element test. Young based these claims on a "statutory warning policy," a video manipulation policy, failure to train, and customary practices of officer violence. All of them failed because he did not plead specific facts. He identified no pattern of similar violations as required by [Zarnow v. City of Wichita Falls](/cases/zarnow-v-city-of-wichita-falls) and [Peterson v. City of Fort Worth](/cases/peterson-v-city-of-fort-worth).
 
 **Conspiracy claims dismissed.** Under [Bevill v. Fletcher](/cases/bevill-v-fletcher), conspiracy claims require both an agreement and an actual constitutional violation. Since the officers were entitled to qualified immunity on the underlying claims, the conspiracy claim failed.
 
@@ -89,7 +98,7 @@ The court granted leave to replead within 28 days.
 
 Young filed an amended complaint. On March 21, 2025, the same judge granted the City's motion and granted in part and denied in part the officers' motion.
 
-**The false-affidavit claims survived.** Young alleged that Landry and Hammett put false statements in the affidavits used to get a blood-draw warrant and to support a driving-while-intoxicated charge, including that he drove on the wrong side of the road, smelled of alcohol, and refused field sobriety tests. The court accepted those allegations as true at this stage and removed the challenged statements. What was left did not establish probable cause for intoxicated driving. The court denied the motion to dismiss these Fourth Amendment claims, which rest on [_Franks v. Delaware_](/cases/franks-v-delaware). It warned that Young would need actual proof of deliberate or reckless falsehood at summary judgment or trial.
+**The false-affidavit claims survived.** Young alleged that Landry and Hammett put false statements in the affidavits used to get a blood-draw warrant and to support a driving-while-intoxicated charge. The statements included that he drove on the wrong side of the road, smelled of alcohol, and refused field sobriety tests. The court accepted those allegations as true at this stage and removed the challenged statements. What was left did not establish probable cause for intoxicated driving. The court denied the motion to dismiss these Fourth Amendment claims, which rest on [_Franks v. Delaware_](/cases/franks-v-delaware). It warned that Young would need actual proof of deliberate or reckless falsehood at summary judgment or trial.
 
 **The other claims ended.** The court dismissed the remaining claims, including those over the traffic stop, the arrest at the scene, First Amendment retaliation, conspiracy, and failure to intervene. It entered final judgment for the City and Sergeant Phillips.
 
@@ -109,4 +118,4 @@ Young filed an amended complaint. On March 21, 2025, the same judge granted the 
 
 ## Key Takeaway
 
-Young v. City of Irving demonstrates the power of video evidence to override a plaintiff's allegations and the multiple ways a traffic stop encounter can generate independent probable cause for arrest—even if the original stop is questionable. For § 1983 plaintiffs, the case is a reminder that your conduct during a police encounter matters enormously: giving a false name and physically resisting arrest create legal justifications for the officers' actions that are extremely difficult to overcome. His amended complaint shows a second lesson: probable cause for the arrest at the scene did not protect the officers from claims that they later lied in sworn affidavits.
+Young v. City of Irving shows that video evidence can override a plaintiff's allegations. It also shows that a traffic stop can create independent probable cause for arrest in several ways, even if the original stop is questionable. For your § 1983 case, remember that your conduct during a police encounter matters a great deal. Giving a false name and physically resisting arrest give the officers legal justifications that are extremely difficult to overcome. Young's amended complaint shows a second lesson. Probable cause for the arrest at the scene did not protect the officers from claims that they later lied in sworn affidavits.

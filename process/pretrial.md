@@ -83,7 +83,7 @@ This is when settlement pressure reaches its peak. The court wants to clear its 
 - **Evaluate your risk** — a guaranteed $X is sometimes worth more than a 50% chance of $2X and a 50% chance of $0.
 - **Don't settle just because you're tired** — that's what the delay was designed to achieve.
 - **Non-monetary terms matter** — policy changes, training requirements, admissions. Sometimes these matter more than money.
-- **Get it in writing** — any settlement must be a written agreement. Verbal agreements are unenforceable for most purposes.
+- **Say yes only to written terms** — a spoken agreement can bind you, especially one stated in front of the judge or mediator. Read every term in writing before you agree.
 
 ## What to expect
 

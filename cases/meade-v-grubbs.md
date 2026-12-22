@@ -38,7 +38,7 @@ citedBy: []
 
 ## What This Case Is About
 
-Kenneth Ray Meade alleged that Oklahoma County deputies beat him during jail booking and refused him medical care. He wrote his own complaint. A federal judge dismissed it with prejudice, meaning he could not refile, because it failed to state a claim and because he missed a deadline to respond to motions to dismiss. The Tenth Circuit reversed in part and sent the case back.
+Kenneth Ray Meade alleged that Oklahoma County deputies beat him during jail booking and refused him medical care. He wrote his own complaint. A federal judge dismissed it with prejudice, meaning he could not refile. The judge gave two reasons: it failed to state a claim, and he missed a deadline to respond to motions to dismiss. The Tenth Circuit reversed in part and sent the case back.
 
 ## The Facts
 

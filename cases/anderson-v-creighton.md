@@ -29,6 +29,8 @@ citedBy:
   - "hale-v-townley"
   - "hope-v-pelzer"
   - "kelson-v-clark"
+  - "kennedy-v-city-of-cincinnati"
+  - "kinney-v-weaver"
   - "kostic-v-texas-am"
   - "mendenhall-v-riser"
   - "mullenix-v-luna"
@@ -57,11 +59,11 @@ The trial court granted the agent summary judgment, holding that the search was 
 
 ## What the Court Decided
 
-The Supreme Court vacated the Eighth Circuit's ruling and sent the case back so the agent could argue that a reasonable officer could have believed this search was lawful. The Court left that question for the lower courts to answer.
+The Supreme Court vacated the Eighth Circuit's ruling and sent the case back. The purpose was to let the agent argue that a reasonable officer could have believed this search was lawful. The Court left that question for the lower courts to answer.
 
 The Court said qualified immunity must be judged at a fairly specific level.
 
-The question is whether, in light of clearly established law and the particular facts the officer faced, a reasonable officer could have believed the search was lawful. Pointing to the broad rule against unreasonable searches falls short.
+The question is whether a reasonable officer could have believed the search was lawful. The court answers it in light of clearly established law and the particular facts the officer faced. Pointing to the broad rule against unreasonable searches falls short.
 
 That made it easier for defendants to argue that broad constitutional principles were not enough.
 

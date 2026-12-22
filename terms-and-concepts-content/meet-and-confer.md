@@ -11,7 +11,7 @@ related:
 
 ## What It Is
 
-Before you file a motion to compel discovery, Rule 37(a)(1) requires that you have "in good faith conferred or attempted to confer" with the other side in an effort to obtain the discovery without court action, and that your motion include a certification saying so. Most districts add their own conference requirements for other motions too, often with a required certificate of conference. Some judges require a phone or video conference, not just letters, and some require a call to chambers before any discovery motion is filed.
+Before you file a motion to compel discovery, Rule 37(a)(1) requires two things. First, you must have "in good faith conferred or attempted to confer" with the other side to try to obtain the discovery without court action. Second, your motion must include a certification saying so. Most districts add their own conference requirements for other motions too, often with a required certificate of conference. Some judges require a phone or video conference, not just letters, and some require a call to chambers before any discovery motion is filed.
 
 ## What Counts
 
@@ -22,7 +22,7 @@ A good-faith conference means a real attempt to narrow or resolve the dispute, n
 - an actual exchange, by phone, video, or in writing, in which each side states its position
 - a record of what was agreed and what remains disputed
 
-Sending one email and filing the next day is usually not enough. Refusing to confer at all can get your motion denied without reaching the merits.
+Sending one email and filing the next day is usually not enough. Refusing to confer at all can lead the court to deny your motion without reaching the merits.
 
 ## What to Document
 

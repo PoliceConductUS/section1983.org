@@ -31,11 +31,11 @@ This subjective component is what makes deliberate indifference claims hard. You
 
 ## The Practical Problem
 
-Defendants typically argue they didn't know. Your job is to show the risk was so obvious they had to know, or to find evidence (emails, reports, grievances, prior incidents) proving actual knowledge.
+Defendants typically argue they didn't know. Your job is to show the risk was so obvious they had to know. Or you can find evidence (emails, reports, grievances, prior incidents) proving actual knowledge.
 
 ## Key Cases
 
 - [Farmer v. Brennan, 511 U.S. 825 (1994)](https://www.courtlistener.com/c/U.S./511/825/) — Defined the subjective standard
-- [Estelle v. Gamble, 429 U.S. 97 (1976)](https://www.courtlistener.com/c/U.S./429/97/) — Established deliberate indifference for medical care claims
+- [Estelle v. Gamble, 429 U.S. 97 (1976)](/cases/estelle-v-gamble) — Established deliberate indifference for medical care claims
 - [City of Canton v. Harris, 489 U.S. 378 (1989)](/cases/city-of-canton-v-harris) — Failure to train requires deliberate indifference
 - [Kingsley v. Hendrickson, 576 U.S. 389 (2015)](https://www.courtlistener.com/c/U.S./576/389/) — Objective standard for pretrial detainee excessive force (circuit split on whether this extends to conditions claims)

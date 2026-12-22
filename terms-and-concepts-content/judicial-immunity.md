@@ -12,14 +12,14 @@ related:
 
 Judicial immunity is a form of [absolute immunity](/terms-and-concepts/absolute-immunity) that protects judges from § 1983 liability for acts performed in their judicial capacity. It applies even if the judge acted erroneously, corruptly, or maliciously.
 
-[Stump v. Sparkman, 435 U.S. 349 (1978)](https://www.courtlistener.com/c/U.S./435/349/) is the extreme example: a judge who approved a petition to sterilize a 15-year-old girl — without her knowledge — was absolutely immune because the act was "judicial" in nature and he had jurisdiction over the subject matter.
+[Stump v. Sparkman, 435 U.S. 349 (1978)](https://www.courtlistener.com/c/U.S./435/349/) is the extreme example. A judge approved a petition to sterilize a 15-year-old girl without her knowledge. The judge was absolutely immune because the act was "judicial" in nature and he had jurisdiction over the subject matter.
 
 ## The Two Exceptions
 
 Judicial immunity does not apply when:
 
 1. **The act was not judicial** — Administrative or executive acts (hiring, firing, budget decisions) don't get absolute immunity
-2. **The judge acted in the complete absence of jurisdiction** — Not just an error in jurisdiction, but truly no jurisdiction at all (e.g., a traffic court judge ordering someone imprisoned for a felony)
+2. **The judge acted in the complete absence of jurisdiction** — This means truly no jurisdiction at all, not just an error in jurisdiction. An example is a traffic court judge ordering someone imprisoned for a felony
 
 These exceptions are extremely narrow. In practice, judicial immunity is nearly impenetrable.
 
