@@ -44,7 +44,7 @@ A circuit decision SHALL be precedential when it is not superseded and either `p
 
 ### Requirement: Decision labels
 
-Each decision SHALL show a court-level label from the design's label table, ending with the court's short name, and linking to "How this site labels courts" in `terms-and-concepts-content/binding-precedent.md`. A state decision SHALL show "(publication not confirmed)" only when `published` is unset on a court with no `published` rule, or on an unconfirmed decision of a court without a `published: "always"` rule.
+Each decision SHALL show a court-level label from the design's court-level label table (Decision 4), including the court's short name (none for the U.S. Supreme Court), and linking to "How this site labels courts" in `terms-and-concepts-content/binding-precedent.md`. A state decision SHALL show "(publication not confirmed)" only when `published` is unset on a court with no `published` rule, or on an unconfirmed decision of a court without a `published: "always"` rule.
 
 #### Scenario: Unpublished circuit opinion label
 

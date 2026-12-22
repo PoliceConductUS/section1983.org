@@ -44,7 +44,7 @@ Classifications SHALL be read from the decision's own public opinion or order, o
 #### Scenario: No public source
 
 - **WHEN** no public opinion or order describes a ruling
-- **THEN** the decision is unconfirmed with `sourceKind: unknown` and the page is kept
+- **THEN** the decision is unconfirmed with `sourceKind` `unknown` or `docket-entry`, and the page is kept
 
 ### Requirement: Later history and owner hold
 

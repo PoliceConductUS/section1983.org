@@ -150,7 +150,7 @@ An outcome SHALL be undone when a `supersedes` entry names its decision whole or
 
 ### Requirement: Later treatment
 
-`laterTreatment` SHALL be a list of `{ kind, note, case?, decision?, outcomes? }` with `kind` one of `reversed`, `later-ruling`, `overruled`, or `limited`. `reversed` and `later-ruling` MUST name `case`. `later-ruling` MUST NOT list outcomes. `limited` SHALL undo nothing. Every entry that names a page MUST name an existing page and, when set, an existing decision id there, dated on or after the decision it treats.
+`laterTreatment` SHALL be a list of `{ kind, note, case?, decision?, outcomes? }` with `kind` one of `reversed`, `overruled`, or `limited`. `reversed` MUST name `case`. `limited` SHALL undo nothing. Every entry that names a page MUST name an existing page and, when set, an existing decision id there, dated on or after the decision it treats.
 
 #### Scenario: Limited treatment undoes nothing
 
@@ -178,7 +178,7 @@ The headline decision SHALL be the decision with `headline: true`, or the last d
 
 ### Requirement: Later-ruling notes
 
-A decision with an in-force plaintiff-side outcome SHALL show "A later ruling in this case went for the defense" when a later decision that is not superseded has an in-force defense-side outcome and no in-force plaintiff-side outcome, or a `later-ruling` entry applies. It SHALL show "A later ruling in this case has an unknown outcome" when a later unconfirmed decision that is not superseded exists. Neither note SHALL change a hub, the grouping, a title, or the filter.
+A decision with an in-force plaintiff-side outcome SHALL show "A later ruling in this case went for the defense" when a later decision on the same page that is not superseded has an in-force defense-side outcome and no in-force plaintiff-side outcome. It SHALL show "A later ruling in this case has an unknown outcome" when a later unconfirmed decision that is not superseded exists. Neither note SHALL change a hub, the grouping, a title, or the filter.
 
 #### Scenario: Defense verdict after a QI denial
 
@@ -188,4 +188,9 @@ A decision with an in-force plaintiff-side outcome SHALL show "A later ruling in
 #### Scenario: Mixed later ruling adds no note
 
 - **WHEN** a later ruling has both plaintiff-side and defense-side in-force outcomes
+- **THEN** the earlier decision shows no defense note
+
+#### Scenario: Defense ruling on another page adds no note
+
+- **WHEN** the only later defense ruling is recorded on another case page
 - **THEN** the earlier decision shows no defense note

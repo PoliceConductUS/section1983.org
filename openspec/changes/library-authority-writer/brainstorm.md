@@ -139,3 +139,7 @@ The folder holds the latest decision's opinion. Earlier decisions rely on their 
 | Texas Court of Appeals, Thirteenth District (Corpus Christi–Edinburg) | `state-intermediate` | Tex. App. (Corpus Christi–Edinburg) | none | `texas-thirteenth-court-of-appeals` | `texas` | `tex-app-13th` |
 | Texas Court of Appeals, Fourteenth District, Houston | `state-intermediate` | Tex. App. (Houston [14th Dist.]) | none | `texas-fourteenth-court-of-appeals` | `texas` | `tex-app-14th` |
 | Texas Court of Appeals | `state-intermediate` | Tex. App. | none | `texas-court-of-appeals` | `texas` | `tex-app` |
+
+## Scope moved here from improve-legal-authority-verification (2026-12-21)
+
+The owner cut the site-wide library comparison out of `improve-legal-authority-verification`, which keeps only the `--fields <slug>` lookup. This change now also owns: per-decision status (Verified, Candidate, No folder), the citation comparison table, suggested folders by slug prefix, a committed folder map (`folder`, `sameDecision`), the related findings, `--out`, and reconciling non-matching decisions.

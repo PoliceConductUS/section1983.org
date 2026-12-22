@@ -40,7 +40,7 @@ The dismissed-cases hub SHALL be labeled "Claims Dismissed or Lost". The QI-deni
 #### Scenario: QI-denied intro states the clearly-established standard
 
 - **WHEN** the QI-denied hub is built
-- **THEN** its intro says the defense protects an officer unless the law, usually through earlier cases, had already made clear the conduct was illegal
+- **THEN** its intro says the defense protects an officer unless the law, usually through earlier cases, had already made clear the conduct violated the plaintiff's constitutional rights, and that a strong consensus of other circuits or an obvious violation can be enough
 
 ### Requirement: Outcome chips and related-hub links
 
