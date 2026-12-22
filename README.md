@@ -18,6 +18,16 @@ npm ci
 npm run dev
 ```
 
+### Git hooks
+
+Enable the privacy hooks once per clone:
+
+```sh
+git config core.hooksPath .githooks
+```
+
+They refuse a commit, merge, or commit message that holds the home folder, the library location, the cloud-sync folder prefix, or the CourtListener token. They need `node` on `PATH` (activate mise) and read `.env` from the worktree being committed. `npm run privacy:check -- --all` checks every tracked file.
+
 ## Build
 
 ```bash
