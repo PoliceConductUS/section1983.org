@@ -537,6 +537,18 @@ test("schema accepts a dateDecided Date or YYYY-MM-DD string", () => {
   }
 });
 
+test("schema rejects an updatedDate that is not a date or YYYY-MM-DD", () => {
+  for (const updatedDate of ["", 0, true, "2024", "March 1, 2024"]) {
+    bothReject(validCase({ updatedDate }));
+  }
+});
+
+test("schema accepts an updatedDate Date, YYYY-MM-DD string, or null", () => {
+  for (const updatedDate of [new Date("2024-03-01"), "2024-03-01", null]) {
+    bothAccept(validCase({ updatedDate }));
+  }
+});
+
 test("schema rejects empty and whitespace-only text fields", () => {
   const treatment = (overrides) =>
     oneDecision({

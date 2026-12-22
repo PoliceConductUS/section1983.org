@@ -77,7 +77,7 @@ type DecisionInput = z.infer<typeof decisionShape>;
 
 const caseShape = z.object({
   title: nonEmptyString,
-  updatedDate: z.coerce.date().nullable().optional(),
+  updatedDate: calendarDate.nullable().optional(),
   officers: z
     .array(
       z.object({
