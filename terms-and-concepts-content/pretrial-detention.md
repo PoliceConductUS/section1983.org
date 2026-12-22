@@ -18,8 +18,8 @@ Pretrial detention is being held in custody between arrest and trial (or other r
 
 The Fourteenth Amendment standard for pretrial detainees may be **more protective** than the Eighth Amendment standard for convicted prisoners:
 
-- After [Kingsley v. Hendrickson, 576 U.S. 389 (2015)](https://www.courtlistener.com/c/U.S./576/389/), excessive force claims by pretrial detainees use an **objective** standard: whether force was objectively unreasonable. Convicted prisoners face the subjective "maliciously and sadistically" standard instead
-- Several circuits have extended Kingsley's objective standard to conditions-of-confinement claims, though this is an active circuit split
+- After [Kingsley v. Hendrickson, 576 U.S. 389 (2015)](/cases/kingsley-v-hendrickson), excessive force claims by pretrial detainees use an **objective** standard: whether force was objectively unreasonable. Convicted prisoners face the subjective "maliciously and sadistically" standard instead
+- The Second, Fourth, Sixth, Seventh, and Ninth Circuits have extended Kingsley's objective standard to medical-care and conditions claims. The Fifth, Eighth, Tenth, and Eleventh Circuits have not. See [the circuit split](/terms-and-concepts/deliberate-indifference#the-circuit-split-for-pretrial-detainees)
 
 ## Common Pretrial Detention Claims
 
@@ -31,10 +31,10 @@ The Fourteenth Amendment standard for pretrial detainees may be **more protectiv
 
 ## The Bell v. Wolfish Framework
 
-[Bell v. Wolfish, 441 U.S. 520 (1979)](https://www.courtlistener.com/c/U.S./441/520/) established that pretrial detainees cannot be **punished** — any restriction must serve a legitimate governmental purpose (security, order, efficient operation). If a condition or restriction is imposed for the purpose of punishment, it violates due process. If it's not reasonably related to a legitimate purpose, a court may infer punishment.
+[_Bell v. Wolfish_](/cases/bell-v-wolfish), 441 U.S. 520 (1979) established that pretrial detainees cannot be **punished** — any restriction must serve a legitimate governmental purpose (security, order, efficient operation). If a condition or restriction is imposed for the purpose of punishment, it violates due process. If it's not reasonably related to a legitimate purpose, a court may infer punishment.
 
 ## Key Cases
 
-- [Bell v. Wolfish, 441 U.S. 520 (1979)](https://www.courtlistener.com/c/U.S./441/520/) — No punishment of pretrial detainees
-- [Kingsley v. Hendrickson, 576 U.S. 389 (2015)](https://www.courtlistener.com/c/U.S./576/389/) — Objective standard for pretrial detainee force claims
+- [_Bell v. Wolfish_](/cases/bell-v-wolfish), 441 U.S. 520 (1979) — No punishment of pretrial detainees
+- [Kingsley v. Hendrickson, 576 U.S. 389 (2015)](/cases/kingsley-v-hendrickson) — Objective standard for pretrial detainee force claims
 - [Florence v. Board of Chosen Freeholders, 566 U.S. 318 (2012)](https://www.courtlistener.com/c/U.S./566/318/) — Strip searches of minor offenders upheld

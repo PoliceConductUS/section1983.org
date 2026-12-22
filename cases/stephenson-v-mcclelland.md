@@ -1,29 +1,33 @@
 ---
-title: "Stephenson v. McClelland"
-citation: "632 F. App'x 177 (5th Cir. 2015)"
-court: "United States Court of Appeals for the Fifth Circuit"
-dateDecided: 2015-12-04
-docketNumber: "15-20182"
-holding: "The Fifth Circuit affirmed summary judgment on the parents' claims concerning their detention, handcuffing, the shooting of their dog, and municipal liability. Their son's claims were outside the appeal."
+title: Stephenson v. McClelland
+decisions:
+  - id: decision-1
+    citation: 632 F. App'x 177 (5th Cir. 2015)
+    court: United States Court of Appeals for the Fifth Circuit
+    dateDecided: 2015-12-04
+    docketNumber: 15-20182
+    outcomes:
+      - dismissed
+      - qi-granted
+    published: false
+    holding: The Fifth Circuit affirmed summary judgment on the parents' claims concerning their detention, handcuffing, the shooting of their dog, and municipal liability. Their son's claims were outside the appeal.
 officers:
-  - name: "Officer Duncan"
-  - name: "Sergeant McCray"
-  - name: "Chief Charles McClelland"
+  - name: Officer Duncan
+  - name: Sergeant McCray
+  - name: Chief Charles McClelland
 tags:
-  - "retaliation"
-  - "first-amendment"
-  - "case-dismissed"
-  - "fourth-amendment"
-  - "qualified-immunity"
-  - "texas"
-  - "wrongful-arrest"
-  - "qi-granted"
+  - retaliation
+  - first-amendment
+  - fourth-amendment
+  - qualified-immunity
+  - texas
+  - wrongful-arrest
 cites:
-  - "graham-v-connor"
-  - "monell-v-dep-t-of-soc-servs"
-  - "harlow-v-fitzgerald"
-  - "mesa-v-prejean"
-  - "freeman-v-gore"
+  - graham-v-connor
+  - monell-v-dep-t-of-soc-servs
+  - harlow-v-fitzgerald
+  - mesa-v-prejean
+  - freeman-v-gore
 citedBy: []
 ---
 

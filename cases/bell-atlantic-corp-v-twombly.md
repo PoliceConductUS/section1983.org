@@ -1,54 +1,60 @@
 ---
-title: "Bell Atlantic Corp. v. Twombly"
-citation: "550 U.S. 544 (2007)"
-court: "U.S. Supreme Court"
-dateDecided: 2007-05-21
-docketNumber: "05-1126"
-courtlistener: "https://www.courtlistener.com/c/U.S./550/544/"
-holding: "A complaint must plead enough facts to state a claim that is plausible on its face — bare assertions and conclusory allegations are not enough to survive a motion to dismiss."
+title: Bell Atlantic Corp. v. Twombly
+decisions:
+  - id: decision-1
+    citation: 550 U.S. 544 (2007)
+    court: U.S. Supreme Court
+    dateDecided: 2007-05-21
+    docketNumber: 05-1126
+    outcomes:
+      - dismissed
+    holding: A complaint must plead enough facts to state a claim that is plausible on its face — bare assertions and conclusory allegations are not enough to survive a motion to dismiss.
+    opinionUrl: https://www.courtlistener.com/c/U.S./550/544/
+    sourceKind: opinion
 tags:
-  - "national"
-  - "case-dismissed"
-  - "how-to-plead"
-  - "landmark"
+  - national
+  - how-to-plead
+  - landmark
 cites: []
 citedBy:
-  - "alexander-v-city-of-round-rock"
-  - "ashcroft-v-iqbal"
-  - "bevill-v-fletcher"
-  - "brown-v-tarrant-county"
-  - "bryant-v-ditech-fin-l-l-c"
-  - "case-v-city-of-new-york"
-  - "childers-v-iglesias"
-  - "club-retro-v-hilton"
-  - "collins-v-bauer"
-  - "culbertson-v-lykos"
-  - "davenport-v-city-of-garland-tex"
-  - "degenhardt-v-bintliff"
-  - "erickson-v-pardus"
-  - "escalante-v-hammel"
-  - "esquivel-v-eastburn"
-  - "gentilello-v-rege"
-  - "gonzalez-v-kay"
-  - "graham-v-city-of-irving"
-  - "hicks-v-stahl"
-  - "hodge-v-engleman"
-  - "in-re-katrina-canal-breaches-litig"
-  - "jabary-v-city-of-allen"
-  - "johnson-v-city-of-shelby"
-  - "kelson-v-clark"
-  - "kostic-v-texas-am"
-  - "maxwell-v-mesquite-isd"
-  - "pe-a-v-city-of-rio-grande"
-  - "pinedo-v-city-of-dallas"
-  - "ratliff-v-aransas-county"
-  - "tamborello-v-town-of-highland-park"
-  - "wafer-v-molina"
-  - "walters-v-mcmahen"
-  - "westfall-v-luna"
-  - "winegarner-v-city-of-irving"
-  - "young-v-city-of-irving"
-  - "ziglar-v-abbasi"
+  - alexander-v-city-of-round-rock
+  - arnold-v-williams
+  - ashcroft-v-iqbal
+  - bevill-v-fletcher
+  - brown-v-tarrant-county
+  - bryant-v-ditech-fin-l-l-c
+  - case-v-city-of-new-york
+  - childers-v-iglesias
+  - club-retro-v-hilton
+  - collins-v-bauer
+  - culbertson-v-lykos
+  - davenport-v-city-of-garland-tex
+  - degenhardt-v-bintliff
+  - erickson-v-pardus
+  - escalante-v-hammel
+  - esquivel-v-eastburn
+  - gentilello-v-rege
+  - gonzalez-v-kay
+  - graham-v-city-of-irving
+  - hicks-v-stahl
+  - hodge-v-engleman
+  - in-re-katrina-canal-breaches-litig
+  - jabary-v-city-of-allen
+  - johnson-v-city-of-shelby
+  - kelson-v-clark
+  - kostic-v-texas-am
+  - maxwell-v-mesquite-isd
+  - pe-a-v-city-of-rio-grande
+  - pinedo-v-city-of-dallas
+  - ratliff-v-aransas-county
+  - santander-v-salazar
+  - tamborello-v-town-of-highland-park
+  - wafer-v-molina
+  - walters-v-mcmahen
+  - westfall-v-luna
+  - winegarner-v-city-of-irving
+  - young-v-city-of-irving
+  - ziglar-v-abbasi
 ---
 
 ## What Happened

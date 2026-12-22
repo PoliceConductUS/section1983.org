@@ -1,15 +1,18 @@
 ---
-title: "New York Times Co. v. Sullivan"
-citation: "376 U.S. 254 (1964)"
-court: "U.S. Supreme Court"
-dateDecided: 1964-03-09
-docketNumber: "39"
-courtlistener: "https://www.courtlistener.com/c/U.S./376/254/"
-holding: "A public official cannot recover damages for defamatory falsehood relating to official conduct unless the statement was made with 'actual malice' — knowledge that it was false or reckless disregard of whether it was false or not."
+title: New York Times Co. v. Sullivan
+decisions:
+  - id: decision-1
+    citation: 376 U.S. 254 (1964)
+    court: U.S. Supreme Court
+    dateDecided: 1964-03-09
+    docketNumber: "39"
+    holding: A public official cannot recover damages for defamatory falsehood relating to official conduct unless the statement was made with 'actual malice' — knowledge that it was false or reckless disregard of whether it was false or not.
+    opinionUrl: https://www.courtlistener.com/c/U.S./376/254/
+    sourceKind: opinion
 tags:
-  - "national"
-  - "first-amendment"
-  - "landmark"
+  - national
+  - first-amendment
+  - landmark
 cites: []
 citedBy: []
 ---

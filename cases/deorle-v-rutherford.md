@@ -1,31 +1,35 @@
 ---
-title: "Deorle v. Rutherford"
-citation: "272 F.3d 1272 (9th Cir. 2001)"
-court: "United States Court of Appeals for the Ninth Circuit"
-dateDecided: 2001-11-19
-docketNumber: "99-17188"
-courtlistener: "https://www.courtlistener.com/c/F.3d/272/1272/"
-holding: "Shooting an unarmed, emotionally disturbed man with a beanbag round without warning was excessive force, and the deputy had no qualified immunity. Taking the facts in the plaintiff's favor, the Ninth Circuit reversed summary judgment because the man had committed no serious offense, had generally obeyed police commands, and posed no objectively reasonable threat."
+title: Deorle v. Rutherford
+decisions:
+  - id: decision-1
+    citation: 272 F.3d 1272 (9th Cir. 2001)
+    court: United States Court of Appeals for the Ninth Circuit
+    dateDecided: 2001-11-19
+    docketNumber: 99-17188
+    outcomes:
+      - qi-denied
+    published: true
+    holding: Shooting an unarmed, emotionally disturbed man with a beanbag round without warning was excessive force, and the deputy had no qualified immunity. Taking the facts in the plaintiff's favor, the Ninth Circuit reversed summary judgment because the man had committed no serious offense, had generally obeyed police commands, and posed no objectively reasonable threat.
+    opinionUrl: https://www.courtlistener.com/c/F.3d/272/1272/
+    sourceKind: opinion
 tags:
-  - "alaska"
-  - "arizona"
-  - "california"
-  - "hawaii"
-  - "idaho"
-  - "montana"
-  - "nevada"
-  - "oregon"
-  - "washington"
-  - "excessive-force"
-  - "police-shooting"
-  - "qi-defeated"
-  - "fourth-amendment"
-  - "section-1983"
-  - "landmark"
-  - "plaintiff-won"
-  - "qualified-immunity"
+  - alaska
+  - arizona
+  - california
+  - hawaii
+  - idaho
+  - montana
+  - nevada
+  - oregon
+  - washington
+  - excessive-force
+  - police-shooting
+  - fourth-amendment
+  - section-1983
+  - landmark
+  - qualified-immunity
 officers:
-  - name: "Deputy Greg Rutherford"
+  - name: Deputy Greg Rutherford
 citedBy: []
 ---
 

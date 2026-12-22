@@ -1,35 +1,39 @@
 ---
-title: "Baxter v. Bracey"
-citation: "751 F. App'x 869 (6th Cir. 2018)"
-court: "United States Court of Appeals for the Sixth Circuit"
-dateDecided: 2018-11-08
-docketNumber: "18-5102"
-holding: "Two Nashville officers got qualified immunity for releasing a police dog on a burglary suspect who said he had his hands raised. The Supreme Court declined to hear the case in 2020, and Justice Thomas dissented because he doubts the immunity doctrine fits § 1983's text."
+title: Baxter v. Bracey
+decisions:
+  - id: decision-1
+    citation: 751 F. App'x 869 (6th Cir. 2018)
+    court: United States Court of Appeals for the Sixth Circuit
+    dateDecided: 2018-11-08
+    docketNumber: 18-5102
+    outcomes:
+      - qi-granted
+    published: false
+    holding: Two Nashville officers got qualified immunity for releasing a police dog on a burglary suspect who said he had his hands raised. The Supreme Court declined to hear the case in 2020, and Justice Thomas dissented because he doubts the immunity doctrine fits § 1983's text.
 tags:
-  - "kentucky"
-  - "michigan"
-  - "ohio"
-  - "tennessee"
-  - "excessive-force"
-  - "failure-to-intervene"
-  - "fourth-amendment"
-  - "pro-se"
-  - "qi-granted"
-  - "qualified-immunity"
-  - "summary-judgment"
+  - kentucky
+  - michigan
+  - ohio
+  - tennessee
+  - excessive-force
+  - failure-to-intervene
+  - fourth-amendment
+  - pro-se
+  - qualified-immunity
+  - summary-judgment
 officers:
-  - name: "Officer Spencer R. Harris"
-  - name: "Officer Brad Bracey"
+  - name: Officer Spencer R. Harris
+  - name: Officer Brad Bracey
 cites:
-  - "ashcroft-v-al-kidd"
-  - "graham-v-connor"
-  - "harlow-v-fitzgerald"
-  - "imbler-v-pachtman"
-  - "malley-v-briggs"
-  - "monroe-v-pape"
-  - "pearson-v-callahan"
-  - "pierson-v-ray"
-  - "ziglar-v-abbasi"
+  - ashcroft-v-al-kidd
+  - graham-v-connor
+  - harlow-v-fitzgerald
+  - imbler-v-pachtman
+  - malley-v-briggs
+  - monroe-v-pape
+  - pearson-v-callahan
+  - pierson-v-ray
+  - ziglar-v-abbasi
 citedBy: []
 ---
 

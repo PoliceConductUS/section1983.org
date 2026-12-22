@@ -1,15 +1,17 @@
 ---
-title: "MacCloskey v. City of Dallas"
-citation: "1998 WL 119535 (N.D. Tex. Mar. 9, 1998)"
-court: "United States District Court for the Northern District of Texas"
-dateDecided: 1998-03-09
-docketNumber: "97-cv-587"
-holding: "Officers' own observations gave them probable cause to believe the plaintiffs were committing the offense of public intoxication."
+title: MacCloskey v. City of Dallas
+decisions:
+  - id: decision-1
+    citation: 1998 WL 119535 (N.D. Tex. Mar. 9, 1998)
+    court: United States District Court for the Northern District of Texas
+    dateDecided: 1998-03-09
+    docketNumber: 97-cv-587
+    holding: Officers' own observations gave them probable cause to believe the plaintiffs were committing the offense of public intoxication.
 tags:
-  - "fourth-amendment"
-  - "probable-cause"
-  - "texas"
-  - "wrongful-arrest"
+  - fourth-amendment
+  - probable-cause
+  - texas
+  - wrongful-arrest
 cites: []
 citedBy: []
 ---

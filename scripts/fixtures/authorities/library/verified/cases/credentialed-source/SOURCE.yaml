@@ -1,0 +1,14 @@
+apiVersion: ralph.lit/v1alpha1
+kind: Authority
+metadata:
+  name: credentialed-source
+  labels:
+    tier: verified
+spec:
+  citation: 1 F.4th 1
+  caseRecord:
+    docket:
+      docketNumber: 1:00-cv-00001
+  source:
+    storage:
+      uri: https://opinions.example.org/opinion.pdf?signature=synthetic

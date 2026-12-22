@@ -1,28 +1,32 @@
 ---
-title: "Salas v. Carpenter"
-citation: "980 F.2d 299 (5th Cir. 1992)"
-court: "United States Court of Appeals for the Fifth Circuit"
-dateDecided: 1992-12-16
-docketNumber: "91-1807"
-holding: "A sheriff who sent away city SWAT and negotiation teams before a hostage was killed violated no constitutional right and had qualified immunity. He replaced one rescue effort with another, and the Constitution did not require him to protect her from a private killer."
+title: Salas v. Carpenter
+decisions:
+  - id: decision-1
+    citation: 980 F.2d 299 (5th Cir. 1992)
+    court: United States Court of Appeals for the Fifth Circuit
+    dateDecided: 1992-12-16
+    docketNumber: 91-1807
+    outcomes:
+      - dismissed
+      - qi-granted
+    published: true
+    holding: A sheriff who sent away city SWAT and negotiation teams before a hostage was killed violated no constitutional right and had qualified immunity. He replaced one rescue effort with another, and the Constitution did not require him to protect her from a private killer.
 officers:
-  - name: "Sheriff Don Carpenter"
+  - name: Sheriff Don Carpenter
 tags:
-  - "louisiana"
-  - "mississippi"
-  - "texas"
-  - "case-dismissed"
-  - "due-process"
-  - "fourteenth-amendment"
-  - "qi-granted"
-  - "qualified-immunity"
+  - louisiana
+  - mississippi
+  - texas
+  - due-process
+  - fourteenth-amendment
+  - qualified-immunity
 cites:
-  - "harlow-v-fitzgerald"
-  - "anderson-v-creighton"
-  - "city-of-canton-v-harris"
+  - harlow-v-fitzgerald
+  - anderson-v-creighton
+  - city-of-canton-v-harris
 citedBy:
-  - "hilliard-v-ferguson"
-  - "thompson-v-city-of-galveston"
+  - hilliard-v-ferguson
+  - thompson-v-city-of-galveston
 ---
 
 ## What This Case Is About

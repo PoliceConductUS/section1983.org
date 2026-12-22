@@ -2,7 +2,7 @@
 import Base from "../layouts/Base.astro";
 import { getCollection } from "astro:content";
 import ArticleCard from "../components/ArticleCard.astro";
-import { buildHubIndex } from "../lib/case-hub-index";
+import { buildHubIndex, hubCaseFromEntry } from "../lib/case-hub-index";
 import { STATE_LIMITATIONS } from "../lib/sol-data";
 
 const allArticles = await getCollection("articles");
@@ -37,13 +37,7 @@ const staticPages = [
 
 const contentPages =
   articles.length + cases.length + termsAndConcepts.length + process.length;
-const hubIndex = buildHubIndex(
-  cases.map((c) => ({
-    id: c.id,
-    tags: c.data.tags ?? [],
-    court: c.data.court,
-  })),
-);
+const hubIndex = buildHubIndex(cases.map(hubCaseFromEntry));
 const hubPages =
   hubIndex.states.size + hubIndex.circuits.size + hubIndex.topics.size;
 const generatedPages = hubPages + STATE_LIMITATIONS.length;
@@ -58,7 +52,9 @@ const totalChars = allContent.reduce(
 const totalWords = Math.round(totalChars / 5);
 const readingHours = Math.round(totalWords / 250 / 60);
 
-const uniqueCourts = new Set(cases.map((c) => c.data.court)).size;
+const uniqueCourts = new Set(
+  cases.flatMap((c) => c.data.decisions.map((d) => d.court)),
+).size;
 const canonicalUrl = "https://www.section1983.org/";
 const introductionVideoId = "VCTOkLyn6Pg";
 const introductionVideo = {

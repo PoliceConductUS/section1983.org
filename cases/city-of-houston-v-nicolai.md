@@ -1,16 +1,18 @@
 ---
-title: "City of Houston v. Nicolai"
-citation: "No. 01-20-00327-CV (Tex. App.—Houston [1st Dist.] 2023)"
-court: "Texas Court of Appeals, First District, Houston"
-dateDecided: 2023-04-06
-docketNumber: "01-20-00327-CV"
-holding: "Houston must face a suit over a death in a patrol car because it did not prove its officer had official immunity for ordinary, nonemergency driving. The Texas Tort Claims Act waiver of governmental immunity for motor-vehicle claims therefore still applied."
+title: City of Houston v. Nicolai
+decisions:
+  - id: decision-1
+    citation: No. 01-20-00327-CV (Tex. App.—Houston [1st Dist.] 2023)
+    court: Texas Court of Appeals, First District, Houston
+    dateDecided: 2023-04-06
+    docketNumber: 01-20-00327-CV
+    holding: Houston must face a suit over a death in a patrol car because it did not prove its officer had official immunity for ordinary, nonemergency driving. The Texas Tort Claims Act waiver of governmental immunity for motor-vehicle claims therefore still applied.
 officers:
-  - name: "Officer Gonzales"
+  - name: Officer Gonzales
 tags:
-  - "texas"
-  - "sovereign-immunity"
-  - "texas-state"
+  - texas
+  - sovereign-immunity
+  - texas-state
 cites: []
 citedBy: []
 ---

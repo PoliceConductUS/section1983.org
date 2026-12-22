@@ -1,41 +1,43 @@
 ---
-title: "Tolan v. Cotton"
-citation: "572 U.S. 650 (2014)"
-court: "U.S. Supreme Court"
-dateDecided: 2014-05-05
-docketNumber: "13-551"
-courtlistener: "https://www.courtlistener.com/c/U.S./572/650/"
-holding: "The Supreme Court vacated a qualified immunity win because the Fifth Circuit credited the officer's version of disputed facts at summary judgment. Courts must believe the nonmoving party's evidence and draw reasonable inferences in that party's favor."
+title: Tolan v. Cotton
+decisions:
+  - id: decision-1
+    citation: 572 U.S. 650 (2014)
+    court: U.S. Supreme Court
+    dateDecided: 2014-05-05
+    docketNumber: 13-551
+    holding: The Supreme Court vacated a qualified immunity win because the Fifth Circuit credited the officer's version of disputed facts at summary judgment. Courts must believe the nonmoving party's evidence and draw reasonable inferences in that party's favor.
+    opinionUrl: https://www.courtlistener.com/c/U.S./572/650/
+    sourceKind: opinion
 officers:
-  - name: "Sergeant Jeffrey Cotton"
-  - name: "Officer John Edwards"
+  - name: Sergeant Jeffrey Cotton
+  - name: Officer John Edwards
 tags:
-  - "national"
-  - "beaten-by-police"
-  - "fourth-amendment"
-  - "landmark"
-  - "plaintiff-won"
-  - "police-shooting"
-  - "qualified-immunity"
-  - "summary-judgment"
+  - national
+  - beaten-by-police
+  - fourth-amendment
+  - landmark
+  - police-shooting
+  - qualified-immunity
+  - summary-judgment
 cites:
-  - "anderson-v-creighton"
-  - "brosseau-v-haugen"
-  - "deville-v-marcantel"
-  - "graham-v-connor"
-  - "hope-v-pelzer"
-  - "pearson-v-callahan"
-  - "tennessee-v-garner"
+  - anderson-v-creighton
+  - brosseau-v-haugen
+  - deville-v-marcantel
+  - graham-v-connor
+  - hope-v-pelzer
+  - pearson-v-callahan
+  - tennessee-v-garner
 citedBy:
-  - "chacon-v-copeland"
-  - "cole-v-carson"
-  - "curran-v-aleshire"
-  - "degenhardt-v-bintliff"
-  - "morris-v-mekdessie"
-  - "ratliff-v-aransas-county"
-  - "roque-v-harvel"
-  - "westfall-v-luna"
-  - "winfrey-v-rogers"
+  - chacon-v-copeland
+  - cole-v-carson
+  - curran-v-aleshire
+  - degenhardt-v-bintliff
+  - morris-v-mekdessie
+  - ratliff-v-aransas-county
+  - roque-v-harvel
+  - westfall-v-luna
+  - winfrey-v-rogers
 ---
 
 ## What Happened

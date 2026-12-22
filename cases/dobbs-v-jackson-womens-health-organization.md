@@ -1,16 +1,18 @@
 ---
-title: "Dobbs v. Jackson Women's Health Organization"
-citation: "597 U.S. 215 (2022)"
-court: "U.S. Supreme Court"
-dateDecided: 2022-06-24
-docketNumber: "19-1392"
-holding: "The Supreme Court overruled Roe and Casey, showing again that long-standing precedent can be reversed when a majority decides it was wrongly decided."
+title: Dobbs v. Jackson Women's Health Organization
+decisions:
+  - id: decision-1
+    citation: 597 U.S. 215 (2022)
+    court: U.S. Supreme Court
+    dateDecided: 2022-06-24
+    docketNumber: 19-1392
+    holding: The Supreme Court overruled Roe and Casey, showing again that long-standing precedent can be reversed when a majority decides it was wrongly decided.
 tags:
-  - "national"
-  - "overruled-precedent"
-  - "substantive-due-process"
+  - national
+  - overruled-precedent
+  - substantive-due-process
 cites:
-  - "roe-v-wade"
+  - roe-v-wade
 citedBy: []
 ---
 

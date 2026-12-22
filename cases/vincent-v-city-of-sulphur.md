@@ -1,31 +1,34 @@
 ---
-title: "Vincent v. City of Sulphur"
-citation: "No. 15-30182 (5th Cir. 2015)"
-court: "United States Court of Appeals for the Fifth Circuit"
-dateDecided: 2015-10-28
-docketNumber: "15-30182"
-holding: "Officers had qualified immunity for banning a man from city buildings without notice or a hearing while police investigated alleged death threats. The Fifth Circuit held the claimed due process right was not clearly established and did not decide whether the ban violated it."
+title: Vincent v. City of Sulphur
+decisions:
+  - id: decision-1
+    citation: No. 15-30182 (5th Cir. 2015)
+    court: United States Court of Appeals for the Fifth Circuit
+    dateDecided: 2015-10-28
+    docketNumber: 15-30182
+    outcomes:
+      - qi-granted
+    holding: Officers had qualified immunity for banning a man from city buildings without notice or a hearing while police investigated alleged death threats. The Fifth Circuit held the claimed due process right was not clearly established and did not decide whether the ban violated it.
 officers:
-  - name: "Chief Lewis Coats"
-  - name: "Officer Chester Gremillion"
-  - name: "Officer Glenn Martin"
+  - name: Chief Lewis Coats
+  - name: Officer Chester Gremillion
+  - name: Officer Glenn Martin
 tags:
-  - "louisiana"
-  - "mississippi"
-  - "texas"
-  - "due-process"
-  - "first-amendment"
-  - "qi-granted"
-  - "qualified-immunity"
-  - "suing-the-city"
+  - louisiana
+  - mississippi
+  - texas
+  - due-process
+  - first-amendment
+  - qualified-immunity
+  - suing-the-city
 cites:
-  - "ashcroft-v-al-kidd"
-  - "brosseau-v-haugen"
-  - "harlow-v-fitzgerald"
-  - "kennedy-v-city-of-cincinnati"
-  - "malley-v-briggs"
-  - "mathews-v-eldridge"
-  - "morgan-v-swanson"
+  - ashcroft-v-al-kidd
+  - brosseau-v-haugen
+  - harlow-v-fitzgerald
+  - kennedy-v-city-of-cincinnati
+  - malley-v-briggs
+  - mathews-v-eldridge
+  - morgan-v-swanson
 citedBy: []
 ---
 

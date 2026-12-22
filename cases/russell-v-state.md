@@ -1,18 +1,20 @@
 ---
-title: "Russell v. State"
-citation: "717 S.W.2d 7 (Tex. Crim. App. 1986)"
-court: "Texas Court of Criminal Appeals"
-dateDecided: 1986-05-28
-docketNumber: "705-84"
-holding: "Russell lost her suppression argument because she offered no evidence that police seized her before she consented to a search. The court sent the case back to decide whether her consent was voluntary."
+title: Russell v. State
+decisions:
+  - id: decision-1
+    citation: 717 S.W.2d 7 (Tex. Crim. App. 1986)
+    court: Texas Court of Criminal Appeals
+    dateDecided: 1986-05-28
+    docketNumber: 705-84
+    holding: Russell lost her suppression argument because she offered no evidence that police seized her before she consented to a search. The court sent the case back to decide whether her consent was voluntary.
 officers:
-  - name: "Officer King"
-  - name: "Officer Graves"
-  - name: "Sergeant Sherman"
+  - name: Officer King
+  - name: Officer Graves
+  - name: Sergeant Sherman
 tags:
-  - "fourth-amendment"
-  - "texas"
-  - "wrongful-arrest"
+  - fourth-amendment
+  - texas
+  - wrongful-arrest
 cites: []
 citedBy: []
 ---

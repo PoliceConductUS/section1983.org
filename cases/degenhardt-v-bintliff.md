@@ -1,46 +1,48 @@
 ---
-title: "Degenhardt v. Bintliff"
-citation: "No. 24-40034 (5th Cir. 2024)"
-court: "United States Court of Appeals for the Fifth Circuit"
-dateDecided: 2024-09-24
-docketNumber: "24-40034"
-holding: "Two brothers stated a claim that a traffic stop lacked reasonable suspicion, but officers had qualified immunity for impounding their car. The search was lawful, and the retaliation claims failed."
+title: Degenhardt v. Bintliff
+decisions:
+  - id: decision-1
+    citation: No. 24-40034 (5th Cir. 2024)
+    court: United States Court of Appeals for the Fifth Circuit
+    dateDecided: 2024-09-24
+    docketNumber: 24-40034
+    outcomes:
+      - qi-granted
+      - survived-dismissal
+    holding: Two brothers stated a claim that a traffic stop lacked reasonable suspicion, but officers had qualified immunity for impounding their car. The search was lawful, and the retaliation claims failed.
 officers:
-  - name: "Lieutenant Phillip Bintliff"
-  - name: "Officer Armando Cisneros"
+  - name: Lieutenant Phillip Bintliff
+  - name: Officer Armando Cisneros
 tags:
-  - "plaintiff-won"
-  - "louisiana"
-  - "mississippi"
-  - "texas"
-  - "arrested-for-speech"
-  - "first-amendment"
-  - "fourth-amendment"
-  - "how-to-plead"
-  - "qi-granted"
-  - "qualified-immunity"
-  - "reasonable-suspicion"
-  - "retaliation"
-  - "survived-mtd"
-  - "traffic-stop"
+  - louisiana
+  - mississippi
+  - texas
+  - arrested-for-speech
+  - first-amendment
+  - fourth-amendment
+  - how-to-plead
+  - qualified-immunity
+  - reasonable-suspicion
+  - retaliation
+  - traffic-stop
 cites:
-  - "ashcroft-v-iqbal"
-  - "bell-atlantic-corp-v-twombly"
-  - "tolan-v-cotton"
-  - "terry-v-ohio"
-  - "nieves-v-bartlett"
-  - "gonzalez-v-trevino"
-  - "allen-v-cisneros"
-  - "alexander-v-city-of-round-rock"
-  - "city-of-houston-v-hill"
-  - "hartman-v-moore"
-  - "ashcroft-v-al-kidd"
-  - "united-states-v-lopez-moreno"
-  - "turner-v-driver"
-  - "hope-v-pelzer"
-  - "morgan-v-swanson"
-  - "mullenix-v-luna"
-  - "taylor-v-riojas"
+  - ashcroft-v-iqbal
+  - bell-atlantic-corp-v-twombly
+  - tolan-v-cotton
+  - terry-v-ohio
+  - nieves-v-bartlett
+  - gonzalez-v-trevino
+  - allen-v-cisneros
+  - alexander-v-city-of-round-rock
+  - city-of-houston-v-hill
+  - hartman-v-moore
+  - ashcroft-v-al-kidd
+  - united-states-v-lopez-moreno
+  - turner-v-driver
+  - hope-v-pelzer
+  - morgan-v-swanson
+  - mullenix-v-luna
+  - taylor-v-riojas
 citedBy: []
 ---
 

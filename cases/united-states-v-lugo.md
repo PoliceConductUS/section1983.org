@@ -1,23 +1,25 @@
 ---
-title: "United States v. Lugo"
-citation: "289 F. Supp. 2d 790 (S.D. Tex. 2003)"
-court: "United States District Court for the Southern District of Texas"
-dateDecided: 2003-10-23
-docketNumber: "B-03-M-2677-1"
-holding: "Border Patrol agents did not need to give Miranda warnings before asking a county jail inmate routine questions about his citizenship."
+title: United States v. Lugo
+decisions:
+  - id: decision-1
+    citation: 289 F. Supp. 2d 790 (S.D. Tex. 2003)
+    court: United States District Court for the Southern District of Texas
+    dateDecided: 2003-10-23
+    docketNumber: B-03-M-2677-1
+    holding: Border Patrol agents did not need to give Miranda warnings before asking a county jail inmate routine questions about his citizenship.
 officers:
-  - name: "Agent Brown"
-  - name: "Agent Montalvo"
+  - name: Agent Brown
+  - name: Agent Montalvo
 tags:
-  - "federal-agents"
-  - "fifth-amendment"
-  - "miranda"
-  - "prisoner-case"
-  - "texas"
+  - federal-agents
+  - fifth-amendment
+  - miranda
+  - prisoner-case
+  - texas
 cites:
-  - "berkemer-v-mccarty"
-  - "miranda-v-arizona"
-  - "pennsylvania-v-muniz"
+  - berkemer-v-mccarty
+  - miranda-v-arizona
+  - pennsylvania-v-muniz
 citedBy: []
 ---
 

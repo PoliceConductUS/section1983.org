@@ -1,54 +1,57 @@
 ---
-title: "Young v. City of Irving"
-citation: "No. 3:23-CV-1423-D (N.D. Tex. 2024)"
-court: "United States District Court for the Northern District of Texas"
-dateDecided: 2024-09-12
-docketNumber: "3:23-CV-1423-D"
-holding: "Granted motions to dismiss pro se plaintiff's § 1983 claims against the City of Irving and police officers but granted leave to replead; held that video evidence contradicting the plaintiff's allegations of unlawful arrest and excessive force entitled officers to qualified immunity, and that municipal liability claims based on conclusory allegations of policy or custom failed."
+title: Young v. City of Irving
+decisions:
+  - id: decision-1
+    citation: No. 3:23-CV-1423-D (N.D. Tex. 2024)
+    court: United States District Court for the Northern District of Texas
+    dateDecided: 2024-09-12
+    docketNumber: 3:23-CV-1423-D
+    outcomes:
+      - dismissed
+      - qi-denied
+      - qi-granted
+    holding: Granted motions to dismiss pro se plaintiff's § 1983 claims against the City of Irving and police officers but granted leave to replead; held that video evidence contradicting the plaintiff's allegations of unlawful arrest and excessive force entitled officers to qualified immunity, and that municipal liability claims based on conclusory allegations of policy or custom failed.
 officers:
-  - name: "Officer Adam Landry"
-  - name: "Officer Andrew Hammett"
-  - name: "Officer John Phillips"
-  - name: "Chief Jeff Spivey"
+  - name: Officer Adam Landry
+  - name: Officer Andrew Hammett
+  - name: Officer John Phillips
+  - name: Chief Jeff Spivey
 tags:
-  - "beaten-by-police"
-  - "case-dismissed"
-  - "conspiracy"
-  - "held-too-long"
-  - "malicious-prosecution"
-  - "pro-se"
-  - "qualified-immunity"
-  - "suing-the-city"
-  - "tased"
-  - "texas"
-  - "traffic-stop"
-  - "video-evidence"
-  - "wrongful-arrest"
-  - "qi-defeated"
-  - "qi-granted"
+  - beaten-by-police
+  - conspiracy
+  - held-too-long
+  - malicious-prosecution
+  - pro-se
+  - qualified-immunity
+  - suing-the-city
+  - tased
+  - texas
+  - traffic-stop
+  - video-evidence
+  - wrongful-arrest
 cites:
-  - "graham-v-connor"
-  - "ashcroft-v-iqbal"
-  - "bell-atlantic-corp-v-twombly"
-  - "ashcroft-v-al-kidd"
-  - "monell-v-dep-t-of-soc-servs"
-  - "valle-v-city-of-houston"
-  - "webster-v-city-of-houston"
-  - "bennett-v-city-of-slidell"
-  - "zarnow-v-city-of-wichita-falls"
-  - "united-states-v-lopez-moreno"
-  - "piotrowski-v-city-of-houston"
-  - "in-re-katrina-canal-breaches-litig"
-  - "peterson-v-city-of-fort-worth"
-  - "bevill-v-fletcher"
-  - "kentucky-v-graham"
-  - "city-of-canton-v-harris"
-  - "hanks-v-rogers"
-  - "carroll-v-ellington"
-  - "pearson-v-callahan"
-  - "pineda-v-city-of-houston"
+  - graham-v-connor
+  - ashcroft-v-iqbal
+  - bell-atlantic-corp-v-twombly
+  - ashcroft-v-al-kidd
+  - monell-v-dep-t-of-soc-servs
+  - valle-v-city-of-houston
+  - webster-v-city-of-houston
+  - bennett-v-city-of-slidell
+  - zarnow-v-city-of-wichita-falls
+  - united-states-v-lopez-moreno
+  - piotrowski-v-city-of-houston
+  - in-re-katrina-canal-breaches-litig
+  - peterson-v-city-of-fort-worth
+  - bevill-v-fletcher
+  - kentucky-v-graham
+  - city-of-canton-v-harris
+  - hanks-v-rogers
+  - carroll-v-ellington
+  - pearson-v-callahan
+  - pineda-v-city-of-houston
 citedBy:
-  - "winegarner-v-city-of-irving"
+  - winegarner-v-city-of-irving
 ---
 
 ## What This Case Is About
@@ -80,7 +83,7 @@ Young was detained for four days. On April 30, 2023, all charges were dismissed 
 
 The court granted all three motions to dismiss:
 
-**Qualified immunity for officers.** On the traffic stop, the court found Landry had reasonable suspicion based on Texas Transportation Code § 547.501(c). That statute limits horn use to situations "necessary to insure safe operation." Even if Landry's legal interpretation was wrong, officers are entitled to make reasonable mistakes of law under Heien v. North Carolina. On the arrest, the video clearly showed Young committed two Texas crimes. Each one gave probable cause: failure to identify (giving a false name) and resisting arrest (pulling away from officers). On excessive force, the video showed Young actively resisting arrest and repeatedly refusing commands. Officers warned before each taser use and only used force during active resistance.
+**Qualified immunity for officers.** On the traffic stop, the court found Landry had reasonable suspicion based on Texas Transportation Code § 547.501(c). That statute limits horn use to situations "necessary to insure safe operation." Even if Landry's legal interpretation was wrong, officers are entitled to make reasonable mistakes of law under Heien v. North Carolina. On the arrest, the court relied on two Texas offenses shown on the video. First, Young gave a false name and said he had no date of birth during a lawful stop. That is failure to identify under Texas Penal Code § 38.02(b), and it happened before the officers told him he was under arrest. Second, after the officers told him he was under arrest, the video showed him resisting their attempts to handcuff him and pulling away. Texas Penal Code § 38.03(a) makes it a crime to use force against an officer to prevent an arrest. The court quoted Fifth Circuit precedent that "the great weight of Texas authority indicates that pulling out of an officer's grasp is sufficient to constitute resisting arrest." On excessive force, the video showed Young actively resisting arrest and repeatedly refusing commands. Officers warned before each taser use and only used force during active resistance.
 
 **Official-capacity claims dismissed.** Claims against officers in their official capacity were duplicative of claims against the City.
 
@@ -90,7 +93,7 @@ The court granted all three motions to dismiss:
 
 **Conspiracy claims dismissed.** Under [Bevill v. Fletcher](/cases/bevill-v-fletcher), conspiracy claims require both an agreement and an actual constitutional violation. Since the officers were entitled to qualified immunity on the underlying claims, the conspiracy claim failed.
 
-**Malicious prosecution dismissed.** Young failed to allege facts showing malice—that officers filed charges knowing them to be false or with reckless disregard for the truth.
+**Malicious prosecution dismissed.** Young failed to allege facts showing malice—that officers filed charges knowing them to be false or with reckless disregard for the truth. The court also quoted a Fifth Circuit rule that probable cause on at least one charge defeats a malicious-prosecution claim. Three months earlier, in [_Chiaverini v. City of Napoleon_](/cases/chiaverini-v-city-of-napoleon), the Supreme Court had rejected that one-good-charge rule. Courts now look at each charge separately.
 
 The court granted leave to replead within 28 days.
 
@@ -108,7 +111,13 @@ Young filed an amended complaint. On March 21, 2025, the same judge granted the 
 
 **Giving a false name creates probable cause.** Under Texas law, giving a false name to an officer who has lawfully detained you is a criminal offense. That offense supplies probable cause for an arrest even if you are never charged with the traffic violation.
 
-**Resisting arrest provides independent probable cause.** Pulling away from officers attempting to handcuff you constitutes resisting arrest under Texas law, providing additional probable cause for the arrest itself.
+**Keep the timeline straight.** Probable cause is measured at the moment of each seizure. Here the false name came first and supported the decision to arrest. The resisting came after the officers announced the arrest. Conduct after the arrest decision cannot supply probable cause for that earlier decision. It can support a separate resisting-arrest charge and justify keeping you in custody from that point on. When you analyze your own case, separate three questions:
+
+- Was there probable cause when the officer decided to arrest you?
+- Did anything you did afterward give probable cause for a new offense?
+- Was holding you justified, and for how long?
+
+**Whether pulling away counts as resisting depends on the facts.** Texas resisting arrest requires using force against the officer. The Fifth Circuit has said the "great weight" of Texas authority treats pulling out of an officer's grasp as enough, which also means some Texas decisions disagree. The outcome turns on what the video shows: a reflexive flinch, a hard yank, or a struggle. In this case the court relied on video showing Young refusing to put his hands behind his back, pulling away, and breaking free after the first taser use.
 
 **Officers can make reasonable mistakes of law.** Even if an officer's interpretation of the law is incorrect, the stop is valid if the mistake was reasonable. This is a significant barrier for plaintiffs challenging traffic stops.
 
@@ -118,4 +127,4 @@ Young filed an amended complaint. On March 21, 2025, the same judge granted the 
 
 ## Key Takeaway
 
-Young v. City of Irving shows that video evidence can override a plaintiff's allegations. It also shows that a traffic stop can create independent probable cause for arrest in several ways, even if the original stop is questionable. For your § 1983 case, remember that your conduct during a police encounter matters a great deal. Giving a false name and physically resisting arrest give the officers legal justifications that are extremely difficult to overcome. Young's amended complaint shows a second lesson. Probable cause for the arrest at the scene did not protect the officers from claims that they later lied in sworn affidavits.
+Young v. City of Irving shows that video evidence can override a plaintiff's allegations. It also shows that a traffic stop can create independent probable cause for arrest in several ways, even if the original stop is questionable. For your § 1983 case, your conduct during the encounter is part of the record the judge will weigh. A false name during a lawful stop supplied probable cause before the arrest. The struggle afterward supported a resisting charge and the force the officers used. Line up each fact with the moment it happened before you plead. Young's amended complaint shows a second lesson. Probable cause for the arrest at the scene did not protect the officers from claims that they later lied in sworn affidavits.

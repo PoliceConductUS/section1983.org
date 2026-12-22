@@ -1,31 +1,34 @@
 ---
-title: "City of St. Louis v. Praprotnik"
-citation: "485 U.S. 112 (1988)"
-court: "U.S. Supreme Court"
-dateDecided: 1988-03-02
-docketNumber: "86-772"
-courtlistener: "https://www.courtlistener.com/c/U.S./485/112/"
-holding: "The Court reversed a retaliation verdict against St. Louis because the supervisors who acted were not shown to be final city policymakers. A four-Justice plurality wrote that state law identifies a city's final policymakers, that a jury may not decide who they are, and that going along with a subordinate's decision does not delegate policymaking authority."
+title: City of St. Louis v. Praprotnik
+decisions:
+  - id: decision-1
+    citation: 485 U.S. 112 (1988)
+    court: U.S. Supreme Court
+    dateDecided: 1988-03-02
+    docketNumber: 86-772
+    holding: The Court reversed a retaliation verdict against St. Louis because the supervisors who acted were not shown to be final city policymakers. A four-Justice plurality wrote that state law identifies a city's final policymakers, that a jury may not decide who they are, and that going along with a subordinate's decision does not delegate policymaking authority.
+    opinionUrl: https://www.courtlistener.com/c/U.S./485/112/
+    sourceKind: opinion
 tags:
-  - "national"
-  - "landmark"
-  - "suing-the-city"
+  - national
+  - landmark
+  - suing-the-city
 cites:
-  - "monell-v-dep-t-of-soc-servs"
-  - "owen-v-city-of-independence"
-  - "city-of-newport-v-fact-concerts-inc"
+  - monell-v-dep-t-of-soc-servs
+  - owen-v-city-of-independence
+  - city-of-newport-v-fact-concerts-inc
 citedBy:
-  - "amnesty-america-v-town-of-west-hartford"
-  - "blackburn-v-city-of-marshall"
-  - "brown-v-tarrant-county"
-  - "city-of-canton-v-harris"
-  - "culbertson-v-lykos"
-  - "davenport-v-city-of-garland-tex"
-  - "eugene-v-alief-ind-sch-dist"
-  - "jett-v-dallas-independent-school-district"
-  - "peterson-v-city-of-fort-worth"
-  - "piotrowski-v-city-of-houston"
-  - "valle-v-city-of-houston"
+  - amnesty-america-v-town-of-west-hartford
+  - blackburn-v-city-of-marshall
+  - brown-v-tarrant-county
+  - city-of-canton-v-harris
+  - culbertson-v-lykos
+  - davenport-v-city-of-garland-tex
+  - eugene-v-alief-ind-sch-dist
+  - jett-v-dallas-independent-school-district
+  - peterson-v-city-of-fort-worth
+  - piotrowski-v-city-of-houston
+  - valle-v-city-of-houston
 ---
 
 ## What Happened

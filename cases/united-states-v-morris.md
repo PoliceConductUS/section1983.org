@@ -1,18 +1,21 @@
 ---
-title: "United States v. Morris"
-citation: "477 F.2d 657 (5th Cir. 1973)"
-court: "United States Court of Appeals for the Fifth Circuit"
-dateDecided: 1973-04-17
-docketNumber: "72-2224"
-holding: "Invalid arrest warrants did not make a police entry unlawful because officers had independent probable cause to arrest the occupants for trespass. The court upheld the seizure of an automatic rifle and rejected a Fifth Amendment challenge to the National Firearms Act."
+title: United States v. Morris
+decisions:
+  - id: decision-1
+    citation: 477 F.2d 657 (5th Cir. 1973)
+    court: United States Court of Appeals for the Fifth Circuit
+    dateDecided: 1973-04-17
+    docketNumber: 72-2224
+    published: true
+    holding: Invalid arrest warrants did not make a police entry unlawful because officers had independent probable cause to arrest the occupants for trespass. The court upheld the seizure of an automatic rifle and rejected a Fifth Amendment challenge to the National Firearms Act.
 tags:
-  - "louisiana"
-  - "mississippi"
-  - "texas"
-  - "fifth-amendment"
-  - "fourth-amendment"
-  - "probable-cause"
-  - "wrongful-arrest"
+  - louisiana
+  - mississippi
+  - texas
+  - fifth-amendment
+  - fourth-amendment
+  - probable-cause
+  - wrongful-arrest
 cites: []
 citedBy: []
 ---

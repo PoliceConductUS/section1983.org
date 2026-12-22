@@ -1,39 +1,43 @@
 ---
-title: "Allen v. Cisneros"
-citation: "815 F.3d 239 (5th Cir. 2016)"
-court: "United States Court of Appeals for the Fifth Circuit"
-dateDecided: 2016-03-09
-docketNumber: "15-20264"
-holding: "Houston officers who detained and arrested a street preacher got qualified immunity because his shofar violated a city demonstration ordinance. That gave them a lawful, non-retaliatory ground, so the Fifth Circuit found no First or Fourth Amendment violation."
+title: Allen v. Cisneros
+decisions:
+  - id: decision-1
+    citation: 815 F.3d 239 (5th Cir. 2016)
+    court: United States Court of Appeals for the Fifth Circuit
+    dateDecided: 2016-03-09
+    docketNumber: 15-20264
+    outcomes:
+      - dismissed
+      - qi-granted
+    published: true
+    holding: Houston officers who detained and arrested a street preacher got qualified immunity because his shofar violated a city demonstration ordinance. That gave them a lawful, non-retaliatory ground, so the Fifth Circuit found no First or Fourth Amendment violation.
 officers:
-  - name: "Sergeant Aaron Cisneros"
-  - name: "Officer Juan Montelongo"
+  - name: Sergeant Aaron Cisneros
+  - name: Officer Juan Montelongo
 tags:
-  - "louisiana"
-  - "mississippi"
-  - "texas"
-  - "arrested-for-speech"
-  - "case-dismissed"
-  - "first-amendment"
-  - "fourth-amendment"
-  - "probable-cause"
-  - "qi-granted"
-  - "qualified-immunity"
-  - "reasonable-suspicion"
-  - "retaliation"
-  - "wrongful-arrest"
+  - louisiana
+  - mississippi
+  - texas
+  - arrested-for-speech
+  - first-amendment
+  - fourth-amendment
+  - probable-cause
+  - qualified-immunity
+  - reasonable-suspicion
+  - retaliation
+  - wrongful-arrest
 cites:
-  - "ashcroft-v-al-kidd"
-  - "atwater-v-city-of-lago-vista"
-  - "devenpeck-v-alford"
-  - "harlow-v-fitzgerald"
-  - "hartman-v-moore"
-  - "malley-v-briggs"
-  - "mullenix-v-luna"
-  - "pearson-v-callahan"
-  - "terry-v-ohio"
+  - ashcroft-v-al-kidd
+  - atwater-v-city-of-lago-vista
+  - devenpeck-v-alford
+  - harlow-v-fitzgerald
+  - hartman-v-moore
+  - malley-v-briggs
+  - mullenix-v-luna
+  - pearson-v-callahan
+  - terry-v-ohio
 citedBy:
-  - "degenhardt-v-bintliff"
+  - degenhardt-v-bintliff
 ---
 
 ## What This Case Is About

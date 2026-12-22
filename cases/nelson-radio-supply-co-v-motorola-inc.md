@@ -1,20 +1,24 @@
 ---
-title: "Nelson Radio & Supply Co. v. Motorola, Inc."
-citation: "200 F.2d 911 (5th Cir. 1952)"
-court: "United States Court of Appeals for the Fifth Circuit"
-dateDecided: 1952-12-17
-docketNumber: "14012"
-holding: "A corporation cannot conspire with its own officers and agents under Section 1 of the Sherman Act. Discussions among those managing a single corporation about its business policies do not constitute a conspiracy in restraint of trade."
+title: Nelson Radio & Supply Co. v. Motorola, Inc.
+decisions:
+  - id: decision-1
+    citation: 200 F.2d 911 (5th Cir. 1952)
+    court: United States Court of Appeals for the Fifth Circuit
+    dateDecided: 1952-12-17
+    docketNumber: "14012"
+    outcomes:
+      - dismissed
+    published: true
+    holding: A corporation cannot conspire with its own officers and agents under Section 1 of the Sherman Act. Discussions among those managing a single corporation about its business policies do not constitute a conspiracy in restraint of trade.
 tags:
-  - "louisiana"
-  - "mississippi"
-  - "texas"
-  - "case-dismissed"
-  - "conspiracy"
+  - louisiana
+  - mississippi
+  - texas
+  - conspiracy
 cites: []
 citedBy:
-  - "collins-v-bauer"
-  - "hilliard-v-ferguson"
+  - collins-v-bauer
+  - hilliard-v-ferguson
 ---
 
 ## What This Case Is About

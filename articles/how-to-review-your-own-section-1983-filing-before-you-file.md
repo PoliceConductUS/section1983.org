@@ -65,7 +65,7 @@ Run the universal checklist, then exactly one of these.
   Attack every "Defendants" that should be a name and every "incorporates all preceding paragraphs."
 
 - Does every information-and-belief allegation state what you know, what records will show, and who controls them?
-- For each officer who can raise qualified immunity: both prongs, in the complaint, with a pre-incident binding case, the similarities, and the differences. See [How to Plead Clearly Established Law Inside a Section 1983 Complaint](/articles/how-to-plead-clearly-established-law-in-a-section-1983-complaint).
+- For each officer who can raise qualified immunity: the specific facts for both prongs. The law requires those facts. The recommended practice adds a pre-incident binding case, the similarities, and the differences. See [How to Set Up Clearly Established Law in a Section 1983 Complaint](/articles/how-to-plead-clearly-established-law-in-a-section-1983-complaint).
 - For each Monell path: the path, the facts, the municipal inference, attribution and notice, the particular injury, the moving force. Attack any theory list that defers the whole basis to discovery.
 - For false arrest, check for:
   - the seizure point

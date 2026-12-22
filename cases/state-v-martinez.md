@@ -1,19 +1,21 @@
 ---
-title: "State v. Martinez"
-citation: "569 S.W.3d 621 (Tex. Crim. App. 2019)"
-court: "Texas Court of Criminal Appeals"
-dateDecided: 2019-01-09
-docketNumber: "PD-0324-17"
-holding: "Cooperating officers' combined knowledge can supply probable cause for an arrest, even without proof that they communicated with the arresting officer. The Texas Court of Criminal Appeals reversed the suppression of evidence from a public-intoxication arrest."
+title: State v. Martinez
+decisions:
+  - id: decision-1
+    citation: 569 S.W.3d 621 (Tex. Crim. App. 2019)
+    court: Texas Court of Criminal Appeals
+    dateDecided: 2019-01-09
+    docketNumber: PD-0324-17
+    holding: Cooperating officers' combined knowledge can supply probable cause for an arrest, even without proof that they communicated with the arresting officer. The Texas Court of Criminal Appeals reversed the suppression of evidence from a public-intoxication arrest.
 officers:
-  - name: "Officer Quinn"
-  - name: "Officer Guerrero"
-  - name: "Officer Ramirez"
+  - name: Officer Quinn
+  - name: Officer Guerrero
+  - name: Officer Ramirez
 tags:
-  - "fourth-amendment"
-  - "probable-cause"
-  - "texas"
-  - "wrongful-arrest"
+  - fourth-amendment
+  - probable-cause
+  - texas
+  - wrongful-arrest
 cites: []
 citedBy: []
 ---

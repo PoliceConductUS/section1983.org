@@ -1,39 +1,42 @@
 ---
-title: "Alexander v. City of Round Rock"
-citation: "854 F.3d 298 (5th Cir. 2017)"
-court: "United States Court of Appeals for the Fifth Circuit"
-dateDecided: 2017-04-18
-docketNumber: "16-50839"
-holding: "Officers were not entitled to qualified immunity on excessive force claims where plaintiff alleged he was forcibly removed from his vehicle, pinned face-down, and had a knee pressed on his neck during a traffic stop despite offering no physical resistance."
+title: Alexander v. City of Round Rock
+decisions:
+  - id: decision-1
+    citation: 854 F.3d 298 (5th Cir. 2017)
+    court: United States Court of Appeals for the Fifth Circuit
+    dateDecided: 2017-04-18
+    docketNumber: 16-50839
+    outcomes:
+      - qi-denied
+      - qi-granted
+    published: true
+    holding: Officers were not entitled to qualified immunity on excessive force claims where plaintiff alleged he was forcibly removed from his vehicle, pinned face-down, and had a knee pressed on his neck during a traffic stop despite offering no physical resistance.
 officers:
-  - name: "Officer Marciano Garza"
-  - name: "Sergeant Greg Brunson"
-  - name: "Sergeant Sampson Connell"
-  - name: "Officer Tracy Staggs"
+  - name: Officer Marciano Garza
+  - name: Sergeant Greg Brunson
+  - name: Sergeant Sampson Connell
+  - name: Officer Tracy Staggs
 tags:
-  - "louisiana"
-  - "mississippi"
-  - "texas"
-  - "beaten-by-police"
-  - "first-amendment"
-  - "fourth-amendment"
-  - "not-resisting"
-  - "plaintiff-won"
-  - "qualified-immunity"
-  - "qi-defeated"
-  - "qi-granted"
-  - "stopped-for-no-reason"
-  - "traffic-stop"
-  - "wrongful-arrest"
+  - louisiana
+  - mississippi
+  - texas
+  - beaten-by-police
+  - first-amendment
+  - fourth-amendment
+  - not-resisting
+  - qualified-immunity
+  - stopped-for-no-reason
+  - traffic-stop
+  - wrongful-arrest
 cites:
-  - "bell-atlantic-corp-v-twombly"
-  - "club-retro-v-hilton"
-  - "devenpeck-v-alford"
-  - "hope-v-pelzer"
-  - "pearson-v-callahan"
-  - "terry-v-ohio"
+  - bell-atlantic-corp-v-twombly
+  - club-retro-v-hilton
+  - devenpeck-v-alford
+  - hope-v-pelzer
+  - pearson-v-callahan
+  - terry-v-ohio
 citedBy:
-  - "degenhardt-v-bintliff"
+  - degenhardt-v-bintliff
 ---
 
 ## What This Case Is About

@@ -1,22 +1,26 @@
 ---
-title: "Burns-Toole v. Byrne"
-citation: "11 F.3d 1270 (5th Cir. 1994)"
-court: "United States Court of Appeals for the Fifth Circuit"
-dateDecided: 1994-01-19
-docketNumber: "93-2202"
-holding: "A dental license applicant's claims of religious discrimination during the state licensing examination were properly dismissed where no evidence supported the allegation that examiners knew of or discriminated based on the applicant's religious beliefs."
+title: Burns-Toole v. Byrne
+decisions:
+  - id: decision-1
+    citation: 11 F.3d 1270 (5th Cir. 1994)
+    court: United States Court of Appeals for the Fifth Circuit
+    dateDecided: 1994-01-19
+    docketNumber: 93-2202
+    outcomes:
+      - dismissed
+    published: true
+    holding: A dental license applicant's claims of religious discrimination during the state licensing examination were properly dismissed where no evidence supported the allegation that examiners knew of or discriminated based on the applicant's religious beliefs.
 tags:
-  - "louisiana"
-  - "mississippi"
-  - "texas"
-  - "case-dismissed"
-  - "section-1983"
-  - "summary-judgment"
+  - louisiana
+  - mississippi
+  - texas
+  - section-1983
+  - summary-judgment
 cites:
-  - "harlow-v-fitzgerald"
-  - "leatherman-v-tarrant-cnty"
+  - harlow-v-fitzgerald
+  - leatherman-v-tarrant-cnty
 citedBy:
-  - "hilliard-v-ferguson"
+  - hilliard-v-ferguson
 ---
 
 ## What This Case Is About

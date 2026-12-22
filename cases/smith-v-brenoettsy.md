@@ -1,26 +1,29 @@
 ---
-title: "Smith v. Brenoettsy"
-citation: "158 F.3d 908 (5th Cir. 1998)"
-court: "United States Court of Appeals for the Fifth Circuit"
-dateDecided: 1998-11-05
-docketNumber: "97-30587"
-holding: "A warden's appeal from the denial of qualified immunity was dismissed because fact disputes remained over his deliberate indifference. A prisoner had written to him about a guard's threats and abuse before the guard allegedly stabbed him."
+title: Smith v. Brenoettsy
+decisions:
+  - id: decision-1
+    citation: 158 F.3d 908 (5th Cir. 1998)
+    court: United States Court of Appeals for the Fifth Circuit
+    dateDecided: 1998-11-05
+    docketNumber: 97-30587
+    outcomes:
+      - qi-denied
+    published: true
+    holding: A warden's appeal from the denial of qualified immunity was dismissed because fact disputes remained over his deliberate indifference. A prisoner had written to him about a guard's threats and abuse before the guard allegedly stabbed him.
 officers:
-  - name: "Lieutenant Steve Brengettsy"
-  - name: "Lieutenant Stanley Griffin"
-  - name: "Major Foster Andrews"
-  - name: "Warden John P. Whitley"
+  - name: Lieutenant Steve Brengettsy
+  - name: Lieutenant Stanley Griffin
+  - name: Major Foster Andrews
+  - name: Warden John P. Whitley
 tags:
-  - "louisiana"
-  - "mississippi"
-  - "texas"
-  - "eighth-amendment"
-  - "prisoner-case"
-  - "qualified-immunity"
-  - "plaintiff-won"
-  - "qi-defeated"
+  - louisiana
+  - mississippi
+  - texas
+  - eighth-amendment
+  - prisoner-case
+  - qualified-immunity
 cites:
-  - "hale-v-townley"
+  - hale-v-townley
 citedBy: []
 ---
 

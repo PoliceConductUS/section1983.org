@@ -1,17 +1,19 @@
 ---
-title: "Brown v. Board of Education"
-citation: "347 U.S. 483 (1954)"
-court: "U.S. Supreme Court"
-dateDecided: 1954-05-17
-docketNumber: "1"
-holding: "Racial segregation in public schools violates the Equal Protection Clause and the doctrine of 'separate but equal' has no place in public education."
+title: Brown v. Board of Education
+decisions:
+  - id: decision-1
+    citation: 347 U.S. 483 (1954)
+    court: U.S. Supreme Court
+    dateDecided: 1954-05-17
+    docketNumber: "1"
+    holding: Racial segregation in public schools violates the Equal Protection Clause and the doctrine of 'separate but equal' has no place in public education.
 tags:
-  - "national"
-  - "landmark"
-  - "equal-protection"
-  - "overruled-precedent"
+  - national
+  - landmark
+  - equal-protection
+  - overruled-precedent
 cites:
-  - "plessy-v-ferguson"
+  - plessy-v-ferguson
 citedBy: []
 ---
 

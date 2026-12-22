@@ -1,30 +1,33 @@
 ---
-title: "Padilla v. Mason"
-citation: "169 S.W.3d 493 (Tex. App. 2005)"
-court: "Texas Court of Appeals"
-dateDecided: 2005-07-28
-docketNumber: "08-03-00123-CV"
-holding: "Two Texas troopers won immunity after one broke a woman's arm while forcing her arm behind her back during an attempted pat-down at a traffic stop. The court held that no clearly established rule prohibited the force used after she pulled away."
+title: Padilla v. Mason
+decisions:
+  - id: decision-1
+    citation: 169 S.W.3d 493 (Tex. App. 2005)
+    court: Texas Court of Appeals
+    dateDecided: 2005-07-28
+    docketNumber: 08-03-00123-CV
+    outcomes:
+      - dismissed
+      - qi-granted
+    holding: Two Texas troopers won immunity after one broke a woman's arm while forcing her arm behind her back during an attempted pat-down at a traffic stop. The court held that no clearly established rule prohibited the force used after she pulled away.
 officers:
-  - name: "Trooper Peter Mason"
-  - name: "Trooper Jaeson Jones"
+  - name: Trooper Peter Mason
+  - name: Trooper Jaeson Jones
 tags:
-  - "beaten-by-police"
-  - "case-dismissed"
-  - "qi-granted"
-  - "qualified-immunity"
-  - "sovereign-immunity"
-  - "texas"
-  - "traffic-stop"
+  - beaten-by-police
+  - qualified-immunity
+  - sovereign-immunity
+  - texas
+  - traffic-stop
 cites:
-  - "anderson-v-creighton"
-  - "graham-v-connor"
-  - "harlow-v-fitzgerald"
-  - "malley-v-briggs"
-  - "terry-v-ohio"
+  - anderson-v-creighton
+  - graham-v-connor
+  - harlow-v-fitzgerald
+  - malley-v-briggs
+  - terry-v-ohio
 citedBy:
-  - "ramirez-v-martinez"
-  - "spencer-v-rau"
+  - ramirez-v-martinez
+  - spencer-v-rau
 ---
 
 ## What This Case Is About

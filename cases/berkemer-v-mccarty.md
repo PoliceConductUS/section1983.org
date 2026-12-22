@@ -1,18 +1,20 @@
 ---
-title: "Berkemer v. McCarty"
-citation: "468 U.S. 420 (1984)"
-court: "U.S. Supreme Court"
-dateDecided: 1984-07-02
-docketNumber: "83-710"
-holding: "Miranda safeguards apply to custodial interrogation regardless of an offense's classification, while ordinary traffic stops generally involve less restraint than Miranda custody."
+title: Berkemer v. McCarty
+decisions:
+  - id: decision-1
+    citation: 468 U.S. 420 (1984)
+    court: U.S. Supreme Court
+    dateDecided: 1984-07-02
+    docketNumber: 83-710
+    holding: Miranda safeguards apply to custodial interrogation regardless of an offense's classification, while ordinary traffic stops generally involve less restraint than Miranda custody.
 tags:
-  - "national"
-  - "miranda"
-  - "fifth-amendment"
+  - national
+  - miranda
+  - fifth-amendment
 cites:
-  - "miranda-v-arizona"
+  - miranda-v-arizona
 citedBy:
-  - "united-states-v-lugo"
+  - united-states-v-lugo
 ---
 
 ## What Happened

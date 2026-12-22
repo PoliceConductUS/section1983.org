@@ -1,6 +1,6 @@
 ---
 title: "Interlocutory Appeal"
-description: "When a court denies qualified immunity, defendants can appeal immediately — freezing your case for 6-18 months. This is the single most effective delay weapon in § 1983 litigation."
+description: "When a court denies qualified immunity, defendants can appeal immediately. The appeal usually stops your case against them for 6-18 months, and it can happen twice."
 order: 9
 movant: "Defendant"
 respondent: "Plaintiff (you defend in the circuit court)"
@@ -12,45 +12,45 @@ tags: ["interlocutory-appeal", "qualified-immunity", "delay", "critical"]
 
 An interlocutory appeal is an appeal filed in the middle of a case — before final judgment. Normally, you can't appeal until the case is over (the "final judgment rule," 28 U.S.C. § 1291). But [qualified immunity](/terms-and-concepts/qualified-immunity) denials are one of the narrow exceptions.
 
-When a district court denies a defendant's qualified immunity defense, the defendant can immediately appeal to the circuit court of appeals. The [collateral order doctrine](/terms-and-concepts/collateral-order-doctrine) allows this appeal (_Mitchell v. Forsyth_, 1985). The theory: qualified immunity isn't just a defense to liability — it's a right not to stand trial at all. If you have to wait until after trial to appeal, the right is destroyed.
+When a district court denies a defendant's qualified immunity defense, the defendant can immediately appeal to the circuit court of appeals. The [collateral order doctrine](/terms-and-concepts/collateral-order-doctrine) allows this appeal ([_Mitchell v. Forsyth_](/cases/mitchell-v-forsyth), 1985). The theory: qualified immunity isn't just a defense to liability — it's a right not to stand trial at all. If you have to wait until after trial to appeal, the right is destroyed.
 
-In practice, this means defendants get two bites at the QI apple: one at Rule 12 and one at summary judgment. Each bite freezes your case for 6-18 months.
+In practice, this means defendants get two chances to appeal a QI denial: one at Rule 12 and one at summary judgment. Each appeal usually stops your case against them for 6-18 months.
 
 ## How it works
 
 1. Defendant's QI motion is denied by the district court
-2. Defendant files a notice of appeal in the circuit court (typically within 30 days)
+2. Defendant files a notice of appeal with the district court clerk within 30 days after the order is entered. Fed. R. App. P. 3(a)(1), 4(a)(1)(A). The district clerk sends it to the circuit court.
 3. The district court case is **automatically stayed** for the appealing defendants in the circuits that have decided the question
 4. Briefing in the circuit court: defendant's brief → your brief → defendant's reply
 5. The circuit court decides (sometimes with oral argument, often on the briefs)
 6. If QI is granted: case dismissed (or claim dismissed). If affirmed: case resumes in district court.
 
-## How it's abused
+## How the delay adds up
 
-Interlocutory QI appeals are the single most effective delay weapon in § 1983 litigation. Here's how:
+An interlocutory QI appeal is often the longest delay in a § 1983 case. Here is where the time goes.
 
-### Double-dip delay
+### Two appeals in one case
 
 Defendants can raise QI at Rule 12 and again at summary judgment. If denied both times, they appeal both times. That's potentially **two interlocutory appeals** in a single case — 12-36 months of delay before you ever get to trial.
 
-The briefing in each appeal essentially rehashes the same legal arguments. You're forced to write the same brief twice in two different courts. They have a team of government lawyers. You have yourself.
+The briefing in each appeal often covers the same legal arguments. You may have to write much the same brief twice, once in each court. The defendants usually have government lawyers who do this work every week. You do it alone.
 
 ### Disguised fact disputes
 
-Under _Johnson v. Jones_ (1995), the circuit court lacks jurisdiction over interlocutory appeals that turn on disputes of fact rather than questions of law. The distinction matters:
+Under [_Johnson v. Jones_](/cases/johnson-v-jones) (1995), the circuit court lacks jurisdiction over interlocutory appeals that turn on disputes of fact rather than questions of law. The distinction matters:
 
 - **Legal question** (appealable): "Even accepting plaintiff's version of events, was the right clearly established?" ✓
 - **Factual question** (not appealable): "Did the officer actually use force, as plaintiff claims?" ✗
 
-But defendants routinely file interlocutory appeals that are really factual disputes dressed up as legal questions. They know the circuit court _should_ dismiss for lack of jurisdiction — but the filing itself causes delay. Even a jurisdictional dismissal takes months.
+Some interlocutory appeals are really factual disputes framed as legal questions. The circuit court should dismiss those for lack of jurisdiction. The filing still causes delay, because even a jurisdictional dismissal takes months.
 
-### Strategic timing
+### Timing
 
-Defendants often time their QI motions to maximize disruption. A QI interlocutory appeal filed right before trial — after you've spent years and thousands of dollars preparing — freezes everything. Some defendants file QI motions at summary judgment that they know are weak, specifically to trigger the interlocutory appeal mechanism and delay trial.
+A QI denial at summary judgment often comes close to trial. An appeal from that denial can stop the case after you have spent years and thousands of dollars preparing. A weak appeal causes the same delay as a strong one until the circuit court rules on it.
 
 ### Resource drain
 
-Each interlocutory appeal requires a full appellate brief — different format, different rules, different court. Federal appellate briefing is the most demanding legal writing there is. For a [pro se](/terms-and-concepts/pro-se) litigant, writing one circuit court brief is a massive undertaking. Writing two is designed to break you.
+Each interlocutory appeal requires a full appellate brief — different format, different rules, different court. Federal appellate briefing is the most demanding legal writing there is. For a [pro se](/terms-and-concepts/pro-se) litigant, writing one circuit court brief is a massive undertaking. Writing two can take most of a year of your time.
 
 ## What the circuit court decides
 
@@ -79,29 +79,33 @@ File a motion in the circuit court requesting an expedited briefing schedule. Ar
 
 In the circuits that have decided the question, an interlocutory QI appeal automatically stays the district court proceedings. Those include the Sixth, Seventh, Ninth, and Tenth Circuits. The stay may be limited to the claims and defendants covered by the appeal. If you have claims that aren't affected, you may be able to continue discovery and proceedings on those claims. An example is [Monell](/terms-and-concepts/monell-liability) claims against the city, because QI doesn't apply to municipalities.
 
-### 4. Continue preparation
+### 4. Ask the district court to certify the appeal as frivolous
+
+In several circuits, the district court can certify in writing that a QI appeal is frivolous or forfeited, and then keep the case moving. The Supreme Court noted this practice in [_Behrens v. Pelletier_](/cases/behrens-v-pelletier), 516 U.S. 299, 310–11 (1996). Check whether your circuit allows it. Ask the district court, not the circuit court. Explain why the appeal turns on disputed facts or repeats a question already decided.
+
+### 5. Continue preparation
 
 Even if the case is stayed, you can continue preparing. Organize your evidence, research case law, draft future briefs. The stay prevents formal proceedings, not your own work.
 
-### 5. Document the delay for fees
+### 6. Document the delay for fees
 
 If you ultimately prevail, the delay caused by interlocutory appeals is relevant to your fee petition under § 1988. Courts can consider the defendant's litigation conduct — including serial QI appeals — when determining reasonable [attorney's fees](/terms-and-concepts/attorneys-fees) (or, for pro se litigants, litigation costs where recoverable).
 
-### 6. Argue frivolousness
+### 7. Argue frivolousness
 
-If the interlocutory appeal is clearly frivolous, you can ask the court to impose penalties under Federal Rule of Appellate Procedure 38. For example, an appeal may be frivolous if it blatantly raises fact disputes or re-argues issues the circuit court already decided. Penalties can include requiring the other side to pay your costs. This is a high bar. Courts rarely penalize government defendants for frivolous appeals. But the request signals to the court that you recognize the delay tactic.
+If the interlocutory appeal is clearly frivolous, you can ask the court to impose penalties under Federal Rule of Appellate Procedure 38. For example, an appeal may be frivolous if it blatantly raises fact disputes or re-argues issues the circuit court already decided. Penalties can include requiring the other side to pay your costs. This is a high bar. Courts rarely penalize government defendants for frivolous appeals. Ask only when the appeal plainly turns on disputed facts or a question the court already decided.
 
-## The honest truth
+## Why the rule exists and what it costs you
 
-Interlocutory appeals exist for a legitimate reason: officers shouldn't have to endure a full trial if they're legally entitled to immunity. But the mechanism has been weaponized into a delay strategy. That strategy disproportionately harms pro se litigants who can't afford the time or resources to fight the same battle twice in two different courts.
+Interlocutory appeals exist because the Supreme Court treats qualified immunity as a right to avoid trial, not just a defense to paying damages. An officer who is entitled to immunity would lose that right by going through trial first.
 
-The system knows this. It hasn't fixed it. _Behrens v. Pelletier_ (1996) explicitly held that defendants can file a second interlocutory appeal at summary judgment even if they already appealed at Rule 12. The Court acknowledged the burden but said the right to immunity outweighed it.
+The cost falls hardest on pro se plaintiffs. The same appeal that protects an officer from trial can stop your case for a year or more, and it can happen twice. _Behrens v. Pelletier_ (1996) held that a defendant who appealed at Rule 12 can appeal again at summary judgment.
 
-Budget for it. Plan for 6-18 months of delay per appeal. Don't let it surprise you, and don't let it break you.
+Budget for it. Plan for 6-18 months of delay per appeal, and keep working on your case while it is pending.
 
 ## Timeline
 
-- **Notice of appeal**: typically within 30 days of QI denial
+- **Notice of appeal**: within 30 days after the QI denial is entered, filed with the district clerk
 - **Briefing**: 2-4 months (varies by circuit)
 - **Decision**: 2-12 months after briefing complete
 - **Total delay**: 6-18 months per interlocutory appeal

@@ -1,35 +1,39 @@
 ---
-title: "Tarver v. City of Edna"
-citation: "410 F.3d 745 (5th Cir. 2005)"
-court: "United States Court of Appeals for the Fifth Circuit"
-dateDecided: 2005-05-25
-docketNumber: "04-40734"
-holding: "Officers were entitled to qualified immunity on unlawful arrest and handcuffing claims during a custody dispute, but genuine issues of material fact precluded qualified immunity on excessive force claims where an officer allegedly slammed a police car door on a handcuffed detainee's foot and head."
+title: Tarver v. City of Edna
+decisions:
+  - id: decision-1
+    citation: 410 F.3d 745 (5th Cir. 2005)
+    court: United States Court of Appeals for the Fifth Circuit
+    dateDecided: 2005-05-25
+    docketNumber: 04-40734
+    outcomes:
+      - qi-denied
+      - qi-granted
+    published: true
+    holding: Officers were entitled to qualified immunity on unlawful arrest and handcuffing claims during a custody dispute, but genuine issues of material fact precluded qualified immunity on excessive force claims where an officer allegedly slammed a police car door on a handcuffed detainee's foot and head.
 officers:
-  - name: "Chief Randy Crider"
-  - name: "Officer Kent Bubela"
+  - name: Chief Randy Crider
+  - name: Officer Kent Bubela
 tags:
-  - "louisiana"
-  - "mississippi"
-  - "texas"
-  - "beaten-by-police"
-  - "fourth-amendment"
-  - "ignored-medical-needs"
-  - "not-resisting"
-  - "qualified-immunity"
-  - "wrongful-arrest"
-  - "qi-defeated"
-  - "qi-granted"
+  - louisiana
+  - mississippi
+  - texas
+  - beaten-by-police
+  - fourth-amendment
+  - ignored-medical-needs
+  - not-resisting
+  - qualified-immunity
+  - wrongful-arrest
 cites:
-  - "graham-v-connor"
-  - "terry-v-ohio"
-  - "malley-v-briggs"
-  - "anderson-v-creighton"
-  - "harlow-v-fitzgerald"
-  - "glenn-v-city-of-tyler"
+  - graham-v-connor
+  - terry-v-ohio
+  - malley-v-briggs
+  - anderson-v-creighton
+  - harlow-v-fitzgerald
+  - glenn-v-city-of-tyler
 citedBy:
-  - "club-retro-v-hilton"
-  - "hanks-v-rogers"
+  - club-retro-v-hilton
+  - hanks-v-rogers
 ---
 
 ## What This Case Is About

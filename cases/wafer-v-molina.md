@@ -1,30 +1,33 @@
 ---
-title: "Wafer v. Molina"
-citation: "No. 3:14-CV-0976-M-BH (N.D. Tex. 2014)"
-court: "United States District Court for the Northern District of Texas"
-dateDecided: 2014-06-13
-docketNumber: "3:14-CV-0976-M-BH"
-holding: "A pro se false arrest and detention suit was dismissed as frivolous because it named entities that cannot be sued and alleged no city policy or custom."
+title: Wafer v. Molina
+decisions:
+  - id: decision-1
+    citation: No. 3:14-CV-0976-M-BH (N.D. Tex. 2014)
+    court: United States District Court for the Northern District of Texas
+    dateDecided: 2014-06-13
+    docketNumber: 3:14-CV-0976-M-BH
+    outcomes:
+      - dismissed
+    holding: A pro se false arrest and detention suit was dismissed as frivolous because it named entities that cannot be sued and alleged no city policy or custom.
 tags:
-  - "case-dismissed"
-  - "how-to-plead"
-  - "official-capacity"
-  - "prisoner-case"
-  - "section-1983"
-  - "suing-the-city"
-  - "texas"
-  - "wrongful-arrest"
+  - how-to-plead
+  - official-capacity
+  - prisoner-case
+  - section-1983
+  - suing-the-city
+  - texas
+  - wrongful-arrest
 cites:
-  - "ashcroft-v-iqbal"
-  - "bell-atlantic-corp-v-twombly"
-  - "heck-v-humphrey"
-  - "monell-v-dep-t-of-soc-servs"
-  - "kentucky-v-graham"
-  - "bd-of-comm-rs-of-bryan-cnty-v-brown-brown"
-  - "piotrowski-v-city-of-houston"
-  - "estate-of-davis-ex-rel-mccully-v-city-of-n-richland-hills"
-  - "mesa-v-prejean"
-  - "piazza-v-mayne"
+  - ashcroft-v-iqbal
+  - bell-atlantic-corp-v-twombly
+  - heck-v-humphrey
+  - monell-v-dep-t-of-soc-servs
+  - kentucky-v-graham
+  - bd-of-comm-rs-of-bryan-cnty-v-brown-brown
+  - piotrowski-v-city-of-houston
+  - estate-of-davis-ex-rel-mccully-v-city-of-n-richland-hills
+  - mesa-v-prejean
+  - piazza-v-mayne
 citedBy: []
 ---
 

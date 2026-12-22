@@ -1,47 +1,50 @@
 ---
-title: "Westfall v. Luna"
-citation: "903 F.3d 534 (5th Cir. 2018)"
-court: "United States Court of Appeals for the Fifth Circuit"
-dateDecided: 2018-09-13
-docketNumber: "16-11234"
-holding: "Officers lost qualified immunity on false arrest, and one lost it for body-slamming a woman at her front door, because key facts were disputed. The court affirmed for the defendants on the assisting officer's force, First Amendment retaliation, medical care, and failure to train."
+title: Westfall v. Luna
+decisions:
+  - id: decision-1
+    citation: 903 F.3d 534 (5th Cir. 2018)
+    court: United States Court of Appeals for the Fifth Circuit
+    dateDecided: 2018-09-13
+    docketNumber: 16-11234
+    outcomes:
+      - qi-denied
+      - qi-granted
+    published: true
+    holding: Officers lost qualified immunity on false arrest, and one lost it for body-slamming a woman at her front door, because key facts were disputed. The court affirmed for the defendants on the assisting officer's force, First Amendment retaliation, medical care, and failure to train.
 officers:
-  - name: "Officer Jose Luna"
-  - name: "Officer Nathaniel Anderson"
-  - name: "Officer Venessa Trevino"
-  - name: "Officer Chris Melton"
-  - name: "Officer Thomas Roberson"
+  - name: Officer Jose Luna
+  - name: Officer Nathaniel Anderson
+  - name: Officer Venessa Trevino
+  - name: Officer Chris Melton
+  - name: Officer Thomas Roberson
 tags:
-  - "louisiana"
-  - "mississippi"
-  - "texas"
-  - "arrested-for-speech"
-  - "beaten-by-police"
-  - "fourth-amendment"
-  - "ignored-medical-needs"
-  - "plaintiff-won"
-  - "qualified-immunity"
-  - "qi-defeated"
-  - "qi-granted"
-  - "retaliation"
-  - "suing-the-city"
-  - "wrongful-arrest"
+  - louisiana
+  - mississippi
+  - texas
+  - arrested-for-speech
+  - beaten-by-police
+  - fourth-amendment
+  - ignored-medical-needs
+  - qualified-immunity
+  - retaliation
+  - suing-the-city
+  - wrongful-arrest
 cites:
-  - "graham-v-connor"
-  - "zarnow-v-city-of-wichita-falls"
-  - "keenan-v-tejeda"
-  - "ashcroft-v-iqbal"
-  - "bell-atlantic-corp-v-twombly"
-  - "burge-v-st-tammany-parish"
-  - "childers-v-iglesias"
-  - "deville-v-marcantel"
-  - "freeman-v-gore"
-  - "scott-v-harris"
-  - "tolan-v-cotton"
-  - "whitley-v-hanna"
+  - graham-v-connor
+  - zarnow-v-city-of-wichita-falls
+  - keenan-v-tejeda
+  - ashcroft-v-iqbal
+  - bell-atlantic-corp-v-twombly
+  - burge-v-st-tammany-parish
+  - childers-v-iglesias
+  - deville-v-marcantel
+  - freeman-v-gore
+  - scott-v-harris
+  - tolan-v-cotton
+  - whitley-v-hanna
 citedBy:
-  - "spiller-v-harris-county"
-  - "tamborello-v-town-of-highland-park"
+  - spiller-v-harris-county
+  - tamborello-v-town-of-highland-park
 ---
 
 ## What This Case Is About

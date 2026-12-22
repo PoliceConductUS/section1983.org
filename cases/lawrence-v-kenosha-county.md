@@ -1,26 +1,31 @@
 ---
-title: "Lawrence v. Kenosha County"
-citation: "391 F.3d 837 (7th Cir. 2004)"
-court: "United States Court of Appeals for the Seventh Circuit"
-dateDecided: 2004-12-02
-docketNumber: "04-1472"
-courtlistener: "https://www.courtlistener.com/c/F.3d/391/837/"
-holding: "A police captain had probable cause to seize a driver who refused to show his license, and grabbing his arm and pulling his wrist up behind him was reasonable force. The Seventh Circuit affirmed summary judgment for the captain and Kenosha County on all claims."
+title: Lawrence v. Kenosha County
+decisions:
+  - id: decision-1
+    citation: 391 F.3d 837 (7th Cir. 2004)
+    court: United States Court of Appeals for the Seventh Circuit
+    dateDecided: 2004-12-02
+    docketNumber: 04-1472
+    outcomes:
+      - dismissed
+    published: true
+    holding: A police captain had probable cause to seize a driver who refused to show his license, and grabbing his arm and pulling his wrist up behind him was reasonable force. The Seventh Circuit affirmed summary judgment for the captain and Kenosha County on all claims.
+    opinionUrl: https://www.courtlistener.com/c/F.3d/391/837/
+    sourceKind: opinion
 tags:
-  - "illinois"
-  - "indiana"
-  - "wisconsin"
-  - "excessive-force"
-  - "fourth-amendment"
-  - "section-1983"
-  - "landmark"
-  - "beaten-by-police"
-  - "case-dismissed"
-  - "probable-cause"
-  - "suing-the-city"
-  - "wrongful-arrest"
+  - illinois
+  - indiana
+  - wisconsin
+  - excessive-force
+  - fourth-amendment
+  - section-1983
+  - landmark
+  - beaten-by-police
+  - probable-cause
+  - suing-the-city
+  - wrongful-arrest
 officers:
-  - name: "Captain Louis Vena"
+  - name: Captain Louis Vena
 citedBy: []
 ---
 

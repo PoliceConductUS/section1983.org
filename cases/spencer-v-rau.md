@@ -1,35 +1,38 @@
 ---
-title: "Spencer v. Rau"
-citation: "542 F. Supp. 2d 583 (W.D. Tex. 2007)"
-court: "United States District Court for the Western District of Texas"
-dateDecided: 2007-10-11
-docketNumber: "SA-06-CA-760-RF"
-holding: "Officers were entitled to qualified and official immunity where they arrested a Good Samaritan nurse who refused to leave an accident scene, shoved an officer, and broke free of the officer's grip, because probable cause existed for interfering with public duties and the force used to handcuff the plaintiff was not excessive."
+title: Spencer v. Rau
+decisions:
+  - id: decision-1
+    citation: 542 F. Supp. 2d 583 (W.D. Tex. 2007)
+    court: United States District Court for the Western District of Texas
+    dateDecided: 2007-10-11
+    docketNumber: SA-06-CA-760-RF
+    outcomes:
+      - dismissed
+      - qi-granted
+    holding: Officers were entitled to qualified and official immunity where they arrested a Good Samaritan nurse who refused to leave an accident scene, shoved an officer, and broke free of the officer's grip, because probable cause existed for interfering with public duties and the force used to handcuff the plaintiff was not excessive.
 officers:
-  - name: "Officer Thomas Rau"
-  - name: "Officer Michael Muniz"
+  - name: Officer Thomas Rau
+  - name: Officer Michael Muniz
 tags:
-  - "beaten-by-police"
-  - "case-dismissed"
-  - "failure-to-intervene"
-  - "fourth-amendment"
-  - "malicious-prosecution"
-  - "probable-cause"
-  - "qualified-immunity"
-  - "texas"
-  - "wrongful-arrest"
-  - "qi-granted"
+  - beaten-by-police
+  - failure-to-intervene
+  - fourth-amendment
+  - malicious-prosecution
+  - probable-cause
+  - qualified-immunity
+  - texas
+  - wrongful-arrest
 cites:
-  - "spiller-v-city-of-tex-city-police-dep-t"
-  - "graham-v-connor"
-  - "mendenhall-v-riser"
-  - "hale-v-townley"
-  - "pfannstiel-v-city-of-marion"
-  - "devenpeck-v-alford"
-  - "glenn-v-city-of-tyler"
-  - "texas-dps-v-petta"
-  - "padilla-v-mason"
-  - "atwater-v-city-of-lago-vista"
+  - spiller-v-city-of-tex-city-police-dep-t
+  - graham-v-connor
+  - mendenhall-v-riser
+  - hale-v-townley
+  - pfannstiel-v-city-of-marion
+  - devenpeck-v-alford
+  - glenn-v-city-of-tyler
+  - texas-dps-v-petta
+  - padilla-v-mason
+  - atwater-v-city-of-lago-vista
 citedBy: []
 ---
 

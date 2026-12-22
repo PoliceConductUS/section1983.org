@@ -1,39 +1,42 @@
 ---
-title: "Baker v. Putnal"
-citation: "75 F.3d 190 (5th Cir. 1996)"
-court: "United States Court of Appeals for the Fifth Circuit"
-dateDecided: 1996-02-15
-docketNumber: "94-60790"
-holding: "A fatal police shooting claim must go to trial because witnesses disputed whether the man held a gun or made any threat before the officer fired. The Fifth Circuit affirmed judgment for the police chiefs and the City of Galveston."
+title: Baker v. Putnal
+decisions:
+  - id: decision-1
+    citation: 75 F.3d 190 (5th Cir. 1996)
+    court: United States Court of Appeals for the Fifth Circuit
+    dateDecided: 1996-02-15
+    docketNumber: 94-60790
+    outcomes:
+      - qi-denied
+      - qi-granted
+    published: true
+    holding: A fatal police shooting claim must go to trial because witnesses disputed whether the man held a gun or made any threat before the officer fired. The Fifth Circuit affirmed judgment for the police chiefs and the City of Galveston.
 officers:
-  - name: "Sergeant Michael Putnal"
-  - name: "Chief Freddie Poor"
-  - name: "Chief Dale P. Rogers"
+  - name: Sergeant Michael Putnal
+  - name: Chief Freddie Poor
+  - name: Chief Dale P. Rogers
 tags:
-  - "louisiana"
-  - "mississippi"
-  - "texas"
-  - "beaten-by-police"
-  - "fourth-amendment"
-  - "killed-by-police"
-  - "plaintiff-won"
-  - "police-shooting"
-  - "qualified-immunity"
-  - "qi-defeated"
-  - "qi-granted"
-  - "suing-the-city"
-  - "summary-judgment"
+  - louisiana
+  - mississippi
+  - texas
+  - beaten-by-police
+  - fourth-amendment
+  - killed-by-police
+  - police-shooting
+  - qualified-immunity
+  - suing-the-city
+  - summary-judgment
 cites:
-  - "anderson-v-creighton"
-  - "malley-v-briggs"
-  - "leatherman-v-tarrant-cnty"
-  - "monell-v-dep-t-of-soc-servs"
-  - "city-of-canton-v-harris"
-  - "benavides-v-county-of-wilson"
+  - anderson-v-creighton
+  - malley-v-briggs
+  - leatherman-v-tarrant-cnty
+  - monell-v-dep-t-of-soc-servs
+  - city-of-canton-v-harris
+  - benavides-v-county-of-wilson
 citedBy:
-  - "cole-v-carson"
-  - "collins-v-bauer"
-  - "huong-v-city-of-port-arthur"
+  - cole-v-carson
+  - collins-v-bauer
+  - huong-v-city-of-port-arthur
 ---
 
 ## What This Case Is About

@@ -1,22 +1,24 @@
 ---
-title: "Townsend v. State"
-citation: "813 S.W.2d 181 (Tex. App.—Houston [14th Dist.] 1991)"
-court: "Texas Court of Appeals, Fourteenth District, Houston"
-dateDecided: 1991-06-27
-docketNumber: "C14-90-00585-CR"
-holding: "Affirmed DWI conviction, holding that the trial court did not abuse its discretion in finding the defendant's consent to a breath test was voluntary, and that an officer's observation of weaving between lanes provided reasonable suspicion for a traffic stop."
+title: Townsend v. State
+decisions:
+  - id: decision-1
+    citation: 813 S.W.2d 181 (Tex. App.—Houston [14th Dist.] 1991)
+    court: Texas Court of Appeals, Fourteenth District, Houston
+    dateDecided: 1991-06-27
+    docketNumber: C14-90-00585-CR
+    holding: Affirmed DWI conviction, holding that the trial court did not abuse its discretion in finding the defendant's consent to a breath test was voluntary, and that an officer's observation of weaving between lanes provided reasonable suspicion for a traffic stop.
 officers:
-  - name: "Officer Miles Scott"
-  - name: "Officer Lindsey"
-  - name: "Officer Sealy"
+  - name: Officer Miles Scott
+  - name: Officer Lindsey
+  - name: Officer Sealy
 tags:
-  - "fourth-amendment"
-  - "reasonable-suspicion"
-  - "texas"
-  - "traffic-stop"
+  - fourth-amendment
+  - reasonable-suspicion
+  - texas
+  - traffic-stop
 cites:
-  - "terry-v-ohio"
-  - "miranda-v-arizona"
+  - terry-v-ohio
+  - miranda-v-arizona
 citedBy: []
 ---
 

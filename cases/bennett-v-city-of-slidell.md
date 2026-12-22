@@ -1,28 +1,31 @@
 ---
-title: "Bennett v. City of Slidell"
-citation: "735 F.2d 861 (5th Cir. 1984)"
-court: "United States Court of Appeals for the Fifth Circuit"
-dateDecided: 1984-07-09
-docketNumber: "81-3236"
-holding: "A municipality is liable under § 1983 only for deprivations inflicted pursuant to official policy—either an officially adopted policy or a persistent, widespread practice so common as to constitute a custom with actual or constructive knowledge attributable to the governing body or a delegated policymaker."
+title: Bennett v. City of Slidell
+decisions:
+  - id: decision-1
+    citation: 735 F.2d 861 (5th Cir. 1984)
+    court: United States Court of Appeals for the Fifth Circuit
+    dateDecided: 1984-07-09
+    docketNumber: 81-3236
+    published: true
+    holding: A municipality is liable under § 1983 only for deprivations inflicted pursuant to official policy—either an officially adopted policy or a persistent, widespread practice so common as to constitute a custom with actual or constructive knowledge attributable to the governing body or a delegated policymaker.
 tags:
-  - "louisiana"
-  - "mississippi"
-  - "texas"
-  - "section-1983"
-  - "suing-the-city"
+  - louisiana
+  - mississippi
+  - texas
+  - section-1983
+  - suing-the-city
 cites:
-  - "monell-v-dep-t-of-soc-servs"
+  - monell-v-dep-t-of-soc-servs
 citedBy:
-  - "brown-v-bryan-county-bryan-county"
-  - "burge-v-st-tammany-parish"
-  - "hicks-v-stahl"
-  - "pineda-v-city-of-houston"
-  - "piotrowski-v-city-of-houston"
-  - "sligh-v-city-of-conroe"
-  - "webster-v-city-of-houston"
-  - "young-v-city-of-irving"
-  - "zarnow-v-city-of-wichita-falls"
+  - brown-v-bryan-county-bryan-county
+  - burge-v-st-tammany-parish
+  - hicks-v-stahl
+  - pineda-v-city-of-houston
+  - piotrowski-v-city-of-houston
+  - sligh-v-city-of-conroe
+  - webster-v-city-of-houston
+  - young-v-city-of-irving
+  - zarnow-v-city-of-wichita-falls
 ---
 
 ## What This Case Is About

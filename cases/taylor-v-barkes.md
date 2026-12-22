@@ -1,18 +1,21 @@
 ---
-title: "Taylor v. Barkes"
-citation: "575 U.S. 822 (2015)"
-court: "U.S. Supreme Court"
-dateDecided: 2015-06-01
-docketNumber: "14-939"
-holding: "Officials were entitled to qualified immunity because no clearly established law required the specific suicide-screening procedures the plaintiff claimed the Constitution demanded."
+title: Taylor v. Barkes
+decisions:
+  - id: decision-1
+    citation: 575 U.S. 822 (2015)
+    court: U.S. Supreme Court
+    dateDecided: 2015-06-01
+    docketNumber: 14-939
+    outcomes:
+      - qi-granted
+    holding: Officials were entitled to qualified immunity because no clearly established law required the specific suicide-screening procedures the plaintiff claimed the Constitution demanded.
 tags:
-  - "national"
-  - "qualified-immunity"
-  - "jail-suicide"
-  - "section-1983"
-  - "qi-granted"
+  - national
+  - qualified-immunity
+  - jail-suicide
+  - section-1983
 cites:
-  - "ashcroft-v-al-kidd"
+  - ashcroft-v-al-kidd
 citedBy: []
 ---
 

@@ -1,88 +1,91 @@
 ---
-title: "Monell v. Department of Social Services"
-citation: "436 U.S. 658 (1978)"
-court: "U.S. Supreme Court"
-dateDecided: 1978-06-06
-docketNumber: "75-1914"
-courtlistener: "https://www.courtlistener.com/c/U.S./436/658/"
-holding: "Local governments are 'persons' that can be sued under § 1983 when an official policy or custom causes a constitutional violation — but a city cannot be held liable solely because it employs a wrongdoer."
+title: Monell v. Department of Social Services
+decisions:
+  - id: decision-1
+    citation: 436 U.S. 658 (1978)
+    court: U.S. Supreme Court
+    dateDecided: 1978-06-06
+    docketNumber: 75-1914
+    holding: Local governments are 'persons' that can be sued under § 1983 when an official policy or custom causes a constitutional violation — but a city cannot be held liable solely because it employs a wrongdoer.
+    opinionUrl: https://www.courtlistener.com/c/U.S./436/658/
+    sourceKind: opinion
 tags:
-  - "national"
-  - "landmark"
-  - "plaintiff-won"
-  - "respondeat-superior"
-  - "school-case"
-  - "suing-the-city"
+  - national
+  - landmark
+  - respondeat-superior
+  - school-case
+  - suing-the-city
 cites:
-  - "monroe-v-pape"
+  - monroe-v-pape
 citedBy:
-  - "amnesty-america-v-town-of-west-hartford"
-  - "ashcroft-v-iqbal"
-  - "baker-v-putnal"
-  - "barrios-barrios-v-clipps"
-  - "bd-of-comm-rs-of-bryan-cnty-v-brown-brown"
-  - "benavides-v-county-of-wilson"
-  - "bennett-v-city-of-slidell"
-  - "brown-v-bryan-county-bryan-county"
-  - "brown-v-tarrant-county"
-  - "case-v-city-of-new-york"
-  - "city-of-canton-v-harris"
-  - "city-of-newport-v-fact-concerts-inc"
-  - "city-of-st-louis-v-praprotnik"
-  - "connick-v-thompson"
-  - "culbertson-v-lykos"
-  - "davenport-v-city-of-garland-tex"
-  - "deville-v-marcantel"
-  - "estate-of-davis-ex-rel-mccully-v-city-of-n-richland-hills"
-  - "eugene-v-alief-ind-sch-dist"
-  - "fraire-v-city-of-arlington"
-  - "fuentes-v-nueces-county"
-  - "gonzales-v-westbrook"
-  - "goodman-v-harris-cnty"
-  - "harmon-v-city-of-arlington"
-  - "hicks-v-stahl"
-  - "hilliard-v-ferguson"
-  - "hutcheson-v-dallas-county"
-  - "jackson-v-procunier"
-  - "james-v-harris-county"
-  - "jett-v-dallas-independent-school-district"
-  - "keenan-v-tejeda"
-  - "kennedy-v-city-of-cincinnati"
-  - "kentucky-v-graham"
-  - "kuha-v-city-of-minnetonka"
-  - "leatherman-v-tarrant-cnty"
-  - "littell-v-hous-indep-sch-dist"
-  - "livingston-v-desoto-indep-sch-dist"
-  - "lynch-v-cannatella"
-  - "maxwell-v-mesquite-isd"
-  - "mckinley-v-city-of-eloy"
-  - "meade-v-grubbs"
-  - "miranda-v-county-of-lake"
-  - "owen-v-city-of-independence"
-  - "pagan-negron-v-seguin-indep-sch-dist"
-  - "palo-ex-rel-estate-of-palo-v-dallas-cnty"
-  - "peterson-v-city-of-fort-worth"
-  - "pineda-v-city-of-houston"
-  - "pinedo-v-city-of-dallas"
-  - "piotrowski-v-city-of-houston"
-  - "poole-v-city-of-shreveport"
-  - "ratliff-v-aransas-county"
-  - "roberts-v-city-of-forest-acres"
-  - "sanchez-v-young-county"
-  - "skyy-v-city-of-arlington"
-  - "snyder-v-trepagnier"
-  - "spiller-v-harris-county"
-  - "stephenson-v-mcclelland"
-  - "tamborello-v-town-of-highland-park"
-  - "tennessee-v-garner"
-  - "valle-v-city-of-houston"
-  - "wafer-v-molina"
-  - "webster-v-city-of-houston"
-  - "will-v-michigan-department-of-state-police"
-  - "winegarner-v-city-of-irving"
-  - "young-v-city-of-irving"
-  - "zarnow-v-city-of-wichita-falls"
-  - "zavala-v-harris-county"
+  - amnesty-america-v-town-of-west-hartford
+  - ashcroft-v-iqbal
+  - baker-v-putnal
+  - barrios-barrios-v-clipps
+  - bd-of-comm-rs-of-bryan-cnty-v-brown-brown
+  - benavides-v-county-of-wilson
+  - bennett-v-city-of-slidell
+  - brown-v-bryan-county-bryan-county
+  - brown-v-tarrant-county
+  - case-v-city-of-new-york
+  - city-of-canton-v-harris
+  - city-of-newport-v-fact-concerts-inc
+  - city-of-st-louis-v-praprotnik
+  - connick-v-thompson
+  - culbertson-v-lykos
+  - davenport-v-city-of-garland-tex
+  - deville-v-marcantel
+  - estate-of-davis-ex-rel-mccully-v-city-of-n-richland-hills
+  - eugene-v-alief-ind-sch-dist
+  - fraire-v-city-of-arlington
+  - fuentes-v-nueces-county
+  - gonzales-v-westbrook
+  - goodman-v-harris-cnty
+  - harmon-v-city-of-arlington
+  - hicks-v-stahl
+  - hilliard-v-ferguson
+  - hutcheson-v-dallas-county
+  - jackson-v-procunier
+  - james-v-harris-county
+  - jett-v-dallas-independent-school-district
+  - keenan-v-tejeda
+  - kennedy-v-city-of-cincinnati
+  - kentucky-v-graham
+  - kuha-v-city-of-minnetonka
+  - leatherman-v-tarrant-cnty
+  - littell-v-hous-indep-sch-dist
+  - livingston-v-desoto-indep-sch-dist
+  - lozman-v-city-of-riviera-beach
+  - lynch-v-cannatella
+  - maxwell-v-mesquite-isd
+  - mckinley-v-city-of-eloy
+  - meade-v-grubbs
+  - miranda-v-county-of-lake
+  - owen-v-city-of-independence
+  - pagan-negron-v-seguin-indep-sch-dist
+  - palo-ex-rel-estate-of-palo-v-dallas-cnty
+  - peterson-v-city-of-fort-worth
+  - pineda-v-city-of-houston
+  - pinedo-v-city-of-dallas
+  - piotrowski-v-city-of-houston
+  - poole-v-city-of-shreveport
+  - ratliff-v-aransas-county
+  - roberts-v-city-of-forest-acres
+  - sanchez-v-young-county
+  - skyy-v-city-of-arlington
+  - snyder-v-trepagnier
+  - spiller-v-harris-county
+  - stephenson-v-mcclelland
+  - tamborello-v-town-of-highland-park
+  - tennessee-v-garner
+  - valle-v-city-of-houston
+  - wafer-v-molina
+  - webster-v-city-of-houston
+  - will-v-michigan-department-of-state-police
+  - winegarner-v-city-of-irving
+  - young-v-city-of-irving
+  - zarnow-v-city-of-wichita-falls
+  - zavala-v-harris-county
 ---
 
 ## What Happened

@@ -27,7 +27,7 @@ Eighth Amendment claims require a higher [mental state](/terms-and-concepts/stat
 - **Pretrial detainees** → [Fourteenth Amendment](/terms-and-concepts/fourteenth-amendment) (due process)
 - **People being arrested** → [Fourth Amendment](/terms-and-concepts/fourth-amendment)
 
-The distinction matters because the standards are different. The Eighth Amendment requires a **subjective** showing — the official must have actually known of and disregarded a substantial risk. After [Kingsley v. Hendrickson, 576 U.S. 389 (2015)](https://www.courtlistener.com/c/U.S./576/389/), the Fourteenth Amendment standard for pretrial detainees may be **objective** (at least for force claims).
+The distinction matters because the standards are different. The Eighth Amendment requires a **subjective** showing — the official must have actually known of and disregarded a substantial risk. After [Kingsley v. Hendrickson, 576 U.S. 389 (2015)](/cases/kingsley-v-hendrickson), the Fourteenth Amendment standard for pretrial detainees is **objective** for force claims. The circuits split on whether it is objective for medical-care and conditions claims. See [the circuit split](/terms-and-concepts/deliberate-indifference#the-circuit-split-for-pretrial-detainees).
 
 ## Conditions of Confinement
 
@@ -43,6 +43,6 @@ For convicted prisoners, the force standard is whether the officer applied force
 ## Key Cases
 
 - [Estelle v. Gamble, 429 U.S. 97 (1976)](/cases/estelle-v-gamble) — Deliberate indifference to medical needs
-- [Farmer v. Brennan, 511 U.S. 825 (1994)](https://www.courtlistener.com/c/U.S./511/825/) — Subjective awareness standard
+- [Farmer v. Brennan, 511 U.S. 825 (1994)](/cases/farmer-v-brennan) — Subjective awareness standard
 - [Hudson v. McMillian, 503 U.S. 1 (1992)](https://www.courtlistener.com/c/U.S./503/1/) — Force standard for convicted prisoners
 - [Wilson v. Seiter, 501 U.S. 294 (1991)](https://www.courtlistener.com/c/U.S./501/294/) — Subjective component required for conditions claims

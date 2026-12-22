@@ -1,26 +1,29 @@
 ---
-title: "Davenport v. City of Garland, Texas"
-citation: "No. 3:09-CV-798-B (N.D. Tex. 2010)"
-court: "United States District Court for the Northern District of Texas"
-dateDecided: 2010-04-09
-docketNumber: "3:09-CV-798-B"
-holding: "A prisoner's § 1983 excessive force claims against a city were dismissed for failure to plead any facts identifying the final policymaker, showing a pattern of similar violations, or establishing a direct causal link between a municipal policy or custom and the constitutional violation."
+title: Davenport v. City of Garland, Texas
+decisions:
+  - id: decision-1
+    citation: No. 3:09-CV-798-B (N.D. Tex. 2010)
+    court: United States District Court for the Northern District of Texas
+    dateDecided: 2010-04-09
+    docketNumber: 3:09-CV-798-B
+    outcomes:
+      - dismissed
+    holding: A prisoner's § 1983 excessive force claims against a city were dismissed for failure to plead any facts identifying the final policymaker, showing a pattern of similar violations, or establishing a direct causal link between a municipal policy or custom and the constitutional violation.
 tags:
-  - "suing-the-city"
-  - "case-dismissed"
-  - "how-to-plead"
-  - "prisoner-case"
-  - "pro-se"
+  - suing-the-city
+  - how-to-plead
+  - prisoner-case
+  - pro-se
 cites:
-  - "monell-v-dep-t-of-soc-servs"
-  - "piotrowski-v-city-of-houston"
-  - "bell-atlantic-corp-v-twombly"
-  - "ashcroft-v-iqbal"
-  - "city-of-st-louis-v-praprotnik"
-  - "jett-v-dallas-independent-school-district"
-  - "webster-v-city-of-houston"
-  - "fraire-v-city-of-arlington"
-  - "thomas-v-arn"
+  - monell-v-dep-t-of-soc-servs
+  - piotrowski-v-city-of-houston
+  - bell-atlantic-corp-v-twombly
+  - ashcroft-v-iqbal
+  - city-of-st-louis-v-praprotnik
+  - jett-v-dallas-independent-school-district
+  - webster-v-city-of-houston
+  - fraire-v-city-of-arlington
+  - thomas-v-arn
 citedBy: []
 ---
 

@@ -1,47 +1,51 @@
 ---
-title: "Spiller v. Harris County"
-citation: "113 F.4th 573 (5th Cir. 2024)"
-court: "United States Court of Appeals for the Fifth Circuit"
-dateDecided: 2024-08-30
-docketNumber: "22-20028"
-holding: "A sergeant who grabbed a man by the neck and slammed him onto a car must face an excessive force claim; his false arrest and Monell claims failed. Disputed bodycam footage and clearly established law defeated qualified immunity on force. Probable cause for interference with public duties defeated the false arrest and First Amendment retaliation claims."
+title: Spiller v. Harris County
+decisions:
+  - id: decision-1
+    citation: 113 F.4th 573 (5th Cir. 2024)
+    court: United States Court of Appeals for the Fifth Circuit
+    dateDecided: 2024-08-30
+    docketNumber: 22-20028
+    outcomes:
+      - qi-denied
+      - qi-granted
+    published: true
+    holding: A sergeant who grabbed a man by the neck and slammed him onto a car must face an excessive force claim; his false arrest and Monell claims failed. Disputed bodycam footage and clearly established law defeated qualified immunity on force. Probable cause for interference with public duties defeated the false arrest and First Amendment retaliation claims.
 officers:
-  - name: "Sergeant Jared Lindsay"
-  - name: "Deputy Lane"
-  - name: "Chief Constable May Walker"
+  - name: Sergeant Jared Lindsay
+  - name: Deputy Lane
+  - name: Chief Constable May Walker
 tags:
-  - "louisiana"
-  - "mississippi"
-  - "texas"
-  - "beaten-by-police"
-  - "body-camera"
-  - "excessive-force"
-  - "not-resisting"
-  - "plaintiff-won"
-  - "probable-cause"
-  - "qi-defeated"
-  - "qi-granted"
-  - "qualified-immunity"
-  - "retaliation"
-  - "section-1983"
-  - "suing-the-city"
-  - "summary-judgment"
-  - "tased"
-  - "video-evidence"
-  - "wrongful-arrest"
+  - louisiana
+  - mississippi
+  - texas
+  - beaten-by-police
+  - body-camera
+  - excessive-force
+  - not-resisting
+  - probable-cause
+  - qualified-immunity
+  - retaliation
+  - section-1983
+  - suing-the-city
+  - summary-judgment
+  - tased
+  - video-evidence
+  - wrongful-arrest
 cites:
-  - "ashcroft-v-iqbal"
-  - "childers-v-iglesias"
-  - "gonzalez-v-trevino"
-  - "graham-v-connor"
-  - "mesa-v-prejean"
-  - "monell-v-dep-t-of-soc-servs"
-  - "nieves-v-bartlett"
-  - "poole-v-city-of-shreveport"
-  - "ramirez-v-martinez"
-  - "scott-v-harris"
-  - "westfall-v-luna"
-citedBy: []
+  - ashcroft-v-iqbal
+  - childers-v-iglesias
+  - gonzalez-v-trevino
+  - graham-v-connor
+  - mesa-v-prejean
+  - monell-v-dep-t-of-soc-servs
+  - nieves-v-bartlett
+  - poole-v-city-of-shreveport
+  - ramirez-v-martinez
+  - scott-v-harris
+  - westfall-v-luna
+citedBy:
+  - santander-v-salazar
 ---
 
 ## What This Case Is About

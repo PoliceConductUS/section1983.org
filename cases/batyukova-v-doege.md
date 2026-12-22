@@ -1,34 +1,38 @@
 ---
-title: "Batyukova v. Doege"
-citation: "994 F.3d 717 (5th Cir. 2021)"
-court: "United States Court of Appeals for the Fifth Circuit"
-dateDecided: 2021-04-21
-docketNumber: "20-50425"
-holding: "An off-duty sheriff's deputy was entitled to qualified immunity for using deadly force against a woman who ignored commands and appeared to reach for a weapon during a late-night highway encounter, and for allegedly failing to provide timely medical assistance."
+title: Batyukova v. Doege
+decisions:
+  - id: decision-1
+    citation: 994 F.3d 717 (5th Cir. 2021)
+    court: United States Court of Appeals for the Fifth Circuit
+    dateDecided: 2021-04-21
+    docketNumber: 20-50425
+    outcomes:
+      - dismissed
+      - qi-granted
+    published: true
+    holding: An off-duty sheriff's deputy was entitled to qualified immunity for using deadly force against a woman who ignored commands and appeared to reach for a weapon during a late-night highway encounter, and for allegedly failing to provide timely medical assistance.
 officers:
-  - name: "Deputy Brandon Doege"
+  - name: Deputy Brandon Doege
 tags:
-  - "louisiana"
-  - "mississippi"
-  - "texas"
-  - "beaten-by-police"
-  - "case-dismissed"
-  - "fourth-amendment"
-  - "ignored-medical-needs"
-  - "police-shooting"
-  - "qi-granted"
-  - "qualified-immunity"
-  - "retaliation"
+  - louisiana
+  - mississippi
+  - texas
+  - beaten-by-police
+  - fourth-amendment
+  - ignored-medical-needs
+  - police-shooting
+  - qualified-immunity
+  - retaliation
 cites:
-  - "graham-v-connor"
-  - "tennessee-v-garner"
-  - "nieves-v-bartlett"
-  - "mullenix-v-luna"
-  - "cole-v-carson"
-  - "hanks-v-rogers"
-  - "deville-v-marcantel"
+  - graham-v-connor
+  - tennessee-v-garner
+  - nieves-v-bartlett
+  - mullenix-v-luna
+  - cole-v-carson
+  - hanks-v-rogers
+  - deville-v-marcantel
 citedBy:
-  - "tamborello-v-town-of-highland-park"
+  - tamborello-v-town-of-highland-park
 ---
 
 ## What This Case Is About

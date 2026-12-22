@@ -13,7 +13,12 @@ import {
   CASE_TAG_TO_ARTICLE_TAGS,
   CASE_TAG_TO_TERMS,
 } from "../../lib/case-hubs";
-import { buildHubIndex, hubLinksForCase } from "../../lib/case-hub-index";
+import {
+  buildHubIndex,
+  hubCaseFromEntry,
+  hubLinksForCase,
+} from "../../lib/case-hub-index";
+import { headlineDecision } from "../../lib/case-decisions";
 
 export async function getStaticPaths() {
   const cases = await getCollection("cases");
@@ -54,7 +59,8 @@ const nextLink = next
 // ---- Related content -------------------------------------------------------
 
 const caseTags = entry.data.tags ?? [];
-const caseText = [entry.data.title, entry.data.holding, entry.body || ""]
+const headline = headlineDecision(entry.data.decisions);
+const caseText = [entry.data.title, headline.holding, entry.body || ""]
   .join("\n")
   .toLowerCase();
 
@@ -62,21 +68,15 @@ const allCases = await getCollection("cases");
 const caseTitles = Object.fromEntries(
   allCases.map((c) => [c.id, c.data.title]),
 );
-const hubIndex = buildHubIndex(
-  allCases.map((c) => ({
-    id: c.id,
-    tags: c.data.tags ?? [],
-    court: c.data.court,
-  })),
-);
-const hubLinks = hubLinksForCase(
-  { id: entry.id, tags: caseTags, court: entry.data.court },
-  hubIndex,
-);
+const hubIndex = buildHubIndex(allCases.map(hubCaseFromEntry));
+const hubCase = hubCaseFromEntry(entry);
+const hubLinks = hubLinksForCase(hubCase, hubIndex);
+// Tags and in-force outcomes are both lookup keys for the maps below.
+const lookupKeys = [...caseTags, ...hubCase.outcomes];
 
 // Terms: explicit links in the case body, tag mapping, and term names that appear in the text.
 const mappedTermSlugs = new Set(
-  caseTags.flatMap((tag) => CASE_TAG_TO_TERMS[tag] ?? []),
+  lookupKeys.flatMap((key) => CASE_TAG_TO_TERMS[key] ?? []),
 );
 const termEntries = await getCollection("termsAndConcepts");
 const relatedTermsAndConcepts = selectRelatedEntries(
@@ -102,9 +102,11 @@ const relatedTermsAndConcepts = selectRelatedEntries(
 }));
 
 // Articles: articles that cite this case, articles that mention it, and shared topics.
-const articleTagsForCase = new Set(
-  caseTags.flatMap((tag) => [tag, ...(CASE_TAG_TO_ARTICLE_TAGS[tag] ?? [])]),
-);
+// An outcome is not itself an article tag; only the article tags it maps to count.
+const articleTagsForCase = new Set([
+  ...caseTags.flatMap((tag) => [tag, ...(CASE_TAG_TO_ARTICLE_TAGS[tag] ?? [])]),
+  ...hubCase.outcomes.flatMap((o) => CASE_TAG_TO_ARTICLE_TAGS[o] ?? []),
+]);
 const articleEntries = await getCollection(
   "articles",
   ({ data }) => !data.draft,

@@ -1,30 +1,33 @@
 ---
-title: "Graham v. City of Irving"
-citation: "No. 3:26-CV-0298-X (N.D. Tex. Dec. 16, 2026)"
-court: "United States District Court for the Northern District of Texas"
-dateDecided: 2026-12-16
-docketNumber: "3:26-cv-00298-X"
-holding: "The court dismissed § 1983 claims over a death after police used a taser: the officer was named too late, and no city policy was alleged."
+title: Graham v. City of Irving
+decisions:
+  - id: decision-1
+    citation: No. 3:26-CV-0298-X (N.D. Tex. Dec. 16, 2026)
+    court: United States District Court for the Northern District of Texas
+    dateDecided: 2026-12-16
+    docketNumber: 3:26-cv-00298-X
+    outcomes:
+      - dismissed
+    holding: "The court dismissed § 1983 claims over a death after police used a taser: the officer was named too late, and no city policy was alleged."
 officers:
-  - name: "Officer Peter Provenzano"
+  - name: Officer Peter Provenzano
 tags:
-  - "texas"
-  - "body-camera"
-  - "case-dismissed"
-  - "excessive-force"
-  - "fourteenth-amendment"
-  - "fourth-amendment"
-  - "how-to-plead"
-  - "killed-by-police"
-  - "section-1983"
-  - "suing-the-city"
-  - "tased"
+  - texas
+  - body-camera
+  - excessive-force
+  - fourteenth-amendment
+  - fourth-amendment
+  - how-to-plead
+  - killed-by-police
+  - section-1983
+  - suing-the-city
+  - tased
 cites:
-  - "ashcroft-v-iqbal"
-  - "bell-atlantic-corp-v-twombly"
-  - "pe-a-v-city-of-rio-grande"
-  - "zarnow-v-city-of-wichita-falls"
-  - "hodge-v-engleman"
+  - ashcroft-v-iqbal
+  - bell-atlantic-corp-v-twombly
+  - pe-a-v-city-of-rio-grande
+  - zarnow-v-city-of-wichita-falls
+  - hodge-v-engleman
 citedBy: []
 ---
 

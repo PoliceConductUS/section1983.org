@@ -37,4 +37,4 @@ But deference has limits. In [Tolan v. Cotton, 572 U.S. 650 (2014)](/cases/tolan
 
 - [Graham v. Connor, 490 U.S. 386 (1989)](/cases/graham-v-connor) — The three-factor test
 - [Tolan v. Cotton, 572 U.S. 650 (2014)](/cases/tolan-v-cotton) — Must view disputed facts in plaintiff's favor
-- [Kingsley v. Hendrickson, 576 U.S. 389 (2015)](https://www.courtlistener.com/c/U.S./576/389/) — Objective standard for pretrial detainee force
+- [Kingsley v. Hendrickson, 576 U.S. 389 (2015)](/cases/kingsley-v-hendrickson) — Objective standard for pretrial detainee force

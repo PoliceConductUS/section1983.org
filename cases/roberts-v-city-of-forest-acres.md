@@ -1,31 +1,35 @@
 ---
-title: "Roberts v. City of Forest Acres"
-citation: "902 F. Supp. 662 (D.S.C. 1995)"
-court: "United States District Court for the District of South Carolina"
-dateDecided: 1995-08-21
-docketNumber: "3:94-1815-17"
-courtlistener: "https://www.courtlistener.com/c/F.%20Supp./902/662/"
-holding: "An officer who arrested a National Guard member for speeding had qualified immunity because state military immunity from arrest was unclear. The city also won summary judgment because no policy, custom, or deliberately indifferent training was shown."
+title: Roberts v. City of Forest Acres
+decisions:
+  - id: decision-1
+    citation: 902 F. Supp. 662 (D.S.C. 1995)
+    court: United States District Court for the District of South Carolina
+    dateDecided: 1995-08-21
+    docketNumber: 3:94-1815-17
+    outcomes:
+      - dismissed
+      - qi-granted
+    holding: An officer who arrested a National Guard member for speeding had qualified immunity because state military immunity from arrest was unclear. The city also won summary judgment because no policy, custom, or deliberately indifferent training was shown.
+    opinionUrl: https://www.courtlistener.com/c/F.%20Supp./902/662/
+    sourceKind: opinion
 tags:
-  - "south-carolina"
-  - "case-dismissed"
-  - "malicious-prosecution"
-  - "probable-cause"
-  - "qi-granted"
-  - "qualified-immunity"
-  - "section-1983"
-  - "suing-the-city"
-  - "summary-judgment"
-  - "traffic-stop"
-  - "wrongful-arrest"
+  - south-carolina
+  - malicious-prosecution
+  - probable-cause
+  - qualified-immunity
+  - section-1983
+  - suing-the-city
+  - summary-judgment
+  - traffic-stop
+  - wrongful-arrest
 officers:
-  - name: "Officer Daniel Jacko"
+  - name: Officer Daniel Jacko
 cites:
-  - "harlow-v-fitzgerald"
-  - "anderson-v-creighton"
-  - "monell-v-dep-t-of-soc-servs"
-  - "city-of-canton-v-harris"
-  - "owen-v-city-of-independence"
+  - harlow-v-fitzgerald
+  - anderson-v-creighton
+  - monell-v-dep-t-of-soc-servs
+  - city-of-canton-v-harris
+  - owen-v-city-of-independence
 citedBy: []
 ---
 

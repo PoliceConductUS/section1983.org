@@ -1,33 +1,38 @@
 ---
-title: "Kennedy v. City of Cincinnati"
-citation: "595 F.3d 327 (6th Cir. 2010)"
-court: "United States Court of Appeals for the Sixth Circuit"
-dateDecided: 2010-02-16
-docketNumber: "09-3089"
-courtlistener: "https://www.courtlistener.com/opinion/2978906/robert-kennedy-v-city-of-cincinnati/"
-holding: "A $10 city pool token is too small an interest to trigger due process protection. But a person has a clearly established liberty interest in using public property, so an officer who banned a man from all city recreational property without due process was denied qualified immunity at summary judgment."
+title: Kennedy v. City of Cincinnati
+decisions:
+  - id: decision-1
+    citation: 595 F.3d 327 (6th Cir. 2010)
+    court: United States Court of Appeals for the Sixth Circuit
+    dateDecided: 2010-02-16
+    docketNumber: 09-3089
+    outcomes:
+      - qi-denied
+      - qi-granted
+    published: true
+    holding: A $10 city pool token is too small an interest to trigger due process protection. But a person has a clearly established liberty interest in using public property, so an officer who banned a man from all city recreational property without due process was denied qualified immunity at summary judgment.
+    opinionUrl: https://www.courtlistener.com/opinion/2978906/robert-kennedy-v-city-of-cincinnati/
+    sourceKind: opinion
 officers:
-  - name: "Officer Jeffrey Zucker"
-  - name: "Pool Supervisor David Hudepohl"
+  - name: Officer Jeffrey Zucker
+  - name: Pool Supervisor David Hudepohl
 tags:
-  - "kentucky"
-  - "michigan"
-  - "ohio"
-  - "tennessee"
-  - "due-process"
-  - "fourteenth-amendment"
-  - "qualified-immunity"
-  - "qi-defeated"
-  - "qi-granted"
-  - "summary-judgment"
-  - "anderson-v-creighton"
-  - "pearson-v-callahan"
+  - kentucky
+  - michigan
+  - ohio
+  - tennessee
+  - due-process
+  - fourteenth-amendment
+  - qualified-immunity
+  - summary-judgment
+  - anderson-v-creighton
+  - pearson-v-callahan
 cites:
-  - "anderson-v-creighton"
-  - "monell-v-dep-t-of-soc-servs"
-  - "pearson-v-callahan"
+  - anderson-v-creighton
+  - monell-v-dep-t-of-soc-servs
+  - pearson-v-callahan
 citedBy:
-  - "vincent-v-city-of-sulphur"
+  - vincent-v-city-of-sulphur
 ---
 
 ## What Happened

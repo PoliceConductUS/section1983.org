@@ -1,14 +1,17 @@
 ---
-title: "Meals v. Hale County Sheriff's Office"
-citation: "No. 12-10881 (5th Cir. Mar. 15, 2013)"
-court: "United States Court of Appeals for the Fifth Circuit"
-dateDecided: 2013-03-15
-docketNumber: "12-10881"
-holding: "The Fifth Circuit dismissed a prisoner's appeal as frivolous because he failed to challenge the grounds for denying his Rule 60(b)(2) motion."
+title: Meals v. Hale County Sheriff's Office
+decisions:
+  - id: decision-1
+    citation: No. 12-10881 (5th Cir. Mar. 15, 2013)
+    court: United States Court of Appeals for the Fifth Circuit
+    dateDecided: 2013-03-15
+    docketNumber: 12-10881
+    outcomes:
+      - dismissed
+    holding: The Fifth Circuit dismissed a prisoner's appeal as frivolous because he failed to challenge the grounds for denying his Rule 60(b)(2) motion.
 tags:
-  - "texas"
-  - "case-dismissed"
-  - "pro-se"
+  - texas
+  - pro-se
 cites: []
 citedBy: []
 ---

@@ -1,24 +1,27 @@
 ---
-title: "Chandler v. United States"
-citation: "378 F.2d 906 (9th Cir. 1967)"
-court: "United States Court of Appeals for the Ninth Circuit"
-dateDecided: 1967-06-09
-docketNumber: "21475, 21475A"
-holding: "The Ninth Circuit affirmed two prison camp escape convictions. Evidence that the men were driving a stolen truck was admissible to show intent to escape, and the trial court could take judicial notice of its own conviction record."
+title: Chandler v. United States
+decisions:
+  - id: decision-1
+    citation: 378 F.2d 906 (9th Cir. 1967)
+    court: United States Court of Appeals for the Ninth Circuit
+    dateDecided: 1967-06-09
+    docketNumber: 21475, 21475A
+    published: true
+    holding: The Ninth Circuit affirmed two prison camp escape convictions. Evidence that the men were driving a stolen truck was admissible to show intent to escape, and the trial court could take judicial notice of its own conviction record.
 officers:
-  - name: "Patrolman Kenneth F. Chlarson"
+  - name: Patrolman Kenneth F. Chlarson
 tags:
-  - "alaska"
-  - "arizona"
-  - "california"
-  - "hawaii"
-  - "idaho"
-  - "montana"
-  - "nevada"
-  - "oregon"
-  - "washington"
-  - "criminal-procedure"
-  - "evidence"
+  - alaska
+  - arizona
+  - california
+  - hawaii
+  - idaho
+  - montana
+  - nevada
+  - oregon
+  - washington
+  - criminal-procedure
+  - evidence
 cites: []
 citedBy: []
 ---

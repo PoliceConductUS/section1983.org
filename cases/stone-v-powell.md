@@ -1,18 +1,20 @@
 ---
-title: "Stone v. Powell"
-citation: "428 U.S. 465 (1976)"
-court: "U.S. Supreme Court"
-dateDecided: 1976-07-06
-docketNumber: "74-1055"
-holding: "Where a state has provided an opportunity for full and fair litigation of a Fourth Amendment claim, a state prisoner may not obtain federal habeas corpus relief on the ground that evidence obtained in an unconstitutional search or seizure was introduced at trial."
+title: Stone v. Powell
+decisions:
+  - id: decision-1
+    citation: 428 U.S. 465 (1976)
+    court: U.S. Supreme Court
+    dateDecided: 1976-07-06
+    docketNumber: 74-1055
+    holding: Where a state has provided an opportunity for full and fair litigation of a Fourth Amendment claim, a state prisoner may not obtain federal habeas corpus relief on the ground that evidence obtained in an unconstitutional search or seizure was introduced at trial.
 tags:
-  - "national"
-  - "fourth-amendment"
-  - "landmark"
-  - "prisoner-case"
+  - national
+  - fourth-amendment
+  - landmark
+  - prisoner-case
 cites: []
 citedBy:
-  - "vega-v-tekoh"
+  - vega-v-tekoh
 ---
 
 ## What This Case Is About

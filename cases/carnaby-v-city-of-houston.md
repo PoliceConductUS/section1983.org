@@ -1,36 +1,40 @@
 ---
-title: "Carnaby v. City of Houston"
-citation: "636 F.3d 183 (5th Cir. 2011)"
-court: "United States Court of Appeals for the Fifth Circuit"
-dateDecided: 2011-03-22
-docketNumber: "09-20825"
-holding: "Officers who killed a driver after a chase acted reasonably in believing he was about to point a gun, and the city was not liable for its training."
+title: Carnaby v. City of Houston
+decisions:
+  - id: decision-1
+    citation: 636 F.3d 183 (5th Cir. 2011)
+    court: United States Court of Appeals for the Fifth Circuit
+    dateDecided: 2011-03-22
+    docketNumber: 09-20825
+    outcomes:
+      - dismissed
+      - qi-granted
+    published: true
+    holding: Officers who killed a driver after a chase acted reasonably in believing he was about to point a gun, and the city was not liable for its training.
 officers:
-  - name: "Officer Charles Foster"
-  - name: "Officer Andrew Washington"
+  - name: Officer Charles Foster
+  - name: Officer Andrew Washington
 tags:
-  - "louisiana"
-  - "mississippi"
-  - "texas"
-  - "beaten-by-police"
-  - "case-dismissed"
-  - "fourth-amendment"
-  - "killed-by-police"
-  - "police-chase"
-  - "police-shooting"
-  - "qi-granted"
-  - "qualified-immunity"
-  - "suing-the-city"
+  - louisiana
+  - mississippi
+  - texas
+  - beaten-by-police
+  - fourth-amendment
+  - killed-by-police
+  - police-chase
+  - police-shooting
+  - qualified-immunity
+  - suing-the-city
 cites:
-  - "graham-v-connor"
-  - "scott-v-harris"
-  - "tennessee-v-garner"
-  - "ashcroft-v-iqbal"
-  - "city-of-canton-v-harris"
-  - "fraire-v-city-of-arlington"
+  - graham-v-connor
+  - scott-v-harris
+  - tennessee-v-garner
+  - ashcroft-v-iqbal
+  - city-of-canton-v-harris
+  - fraire-v-city-of-arlington
 citedBy:
-  - "pinedo-v-city-of-dallas"
-  - "poole-v-city-of-shreveport"
+  - pinedo-v-city-of-dallas
+  - poole-v-city-of-shreveport
 ---
 
 ## What This Case Is About

@@ -1,21 +1,24 @@
 ---
-title: "Giglio v. United States"
-citation: "405 U.S. 150 (1972)"
-court: "U.S. Supreme Court"
-dateDecided: 1972-02-24
-docketNumber: "70-29"
-courtlistener: "https://www.courtlistener.com/c/U.S./405/150/"
-holding: "The prosecution violates due process when it fails to disclose a material promise of leniency made to a key witness. Impeachment evidence falls within Brady. The government's disclosure duty is not avoided because one prosecutor did not know what another prosecutor promised."
+title: Giglio v. United States
+decisions:
+  - id: decision-1
+    citation: 405 U.S. 150 (1972)
+    court: U.S. Supreme Court
+    dateDecided: 1972-02-24
+    docketNumber: 70-29
+    holding: The prosecution violates due process when it fails to disclose a material promise of leniency made to a key witness. Impeachment evidence falls within Brady. The government's disclosure duty is not avoided because one prosecutor did not know what another prosecutor promised.
+    opinionUrl: https://www.courtlistener.com/c/U.S./405/150/
+    sourceKind: opinion
 tags:
-  - "national"
-  - "brady-violation"
-  - "due-process"
-  - "landmark"
-  - "section-1983"
+  - national
+  - brady-violation
+  - due-process
+  - landmark
+  - section-1983
 cites:
-  - "brady-v-maryland"
+  - brady-v-maryland
 citedBy:
-  - "kyles-v-whitley"
+  - kyles-v-whitley
 ---
 
 ## What Happened

@@ -1,45 +1,50 @@
 ---
-title: "Scott v. Harris"
-citation: "550 U.S. 372 (2007)"
-court: "U.S. Supreme Court"
-dateDecided: 2007-04-30
-docketNumber: "05-1631"
-courtlistener: "https://www.courtlistener.com/c/U.S./550/372/"
-holding: "A deputy who rammed a fleeing driver's car to end a dangerous high-speed chase did not violate the Fourth Amendment. At summary judgment, a court should not adopt a version of events that the record, here a video, blatantly contradicts."
+title: Scott v. Harris
+decisions:
+  - id: decision-1
+    citation: 550 U.S. 372 (2007)
+    court: U.S. Supreme Court
+    dateDecided: 2007-04-30
+    docketNumber: 05-1631
+    outcomes:
+      - qi-granted
+    holding: A deputy who rammed a fleeing driver's car to end a dangerous high-speed chase did not violate the Fourth Amendment. At summary judgment, a court should not adopt a version of events that the record, here a video, blatantly contradicts.
+    opinionUrl: https://www.courtlistener.com/c/U.S./550/372/
+    sourceKind: opinion
 officers:
-  - name: "Deputy Timothy Scott"
+  - name: Deputy Timothy Scott
 tags:
-  - "national"
-  - "beaten-by-police"
-  - "fourth-amendment"
-  - "landmark"
-  - "police-chase"
-  - "summary-judgment"
-  - "qi-granted"
-  - "video-evidence"
-  - "qualified-immunity"
+  - national
+  - beaten-by-police
+  - fourth-amendment
+  - landmark
+  - police-chase
+  - summary-judgment
+  - video-evidence
+  - qualified-immunity
 cites:
-  - "tennessee-v-garner"
-  - "graham-v-connor"
+  - tennessee-v-garner
+  - graham-v-connor
 citedBy:
-  - "bailey-v-ramos"
-  - "barnes-v-felix"
-  - "carnaby-v-city-of-houston"
-  - "chacon-v-copeland"
-  - "curran-v-aleshire"
-  - "escalante-v-hammel"
-  - "hanks-v-rogers"
-  - "harmon-v-city-of-arlington"
-  - "hodge-v-engleman"
-  - "mullenix-v-luna"
-  - "pe-a-v-city-of-rio-grande"
-  - "pearson-v-callahan"
-  - "poole-v-city-of-shreveport"
-  - "ramirez-v-martinez"
-  - "rich-v-palko"
-  - "spiller-v-harris-county"
-  - "terrell-v-town-of-woodworth"
-  - "westfall-v-luna"
+  - bailey-v-ramos
+  - barnes-v-felix
+  - carnaby-v-city-of-houston
+  - chacon-v-copeland
+  - curran-v-aleshire
+  - escalante-v-hammel
+  - hanks-v-rogers
+  - harmon-v-city-of-arlington
+  - hodge-v-engleman
+  - mullenix-v-luna
+  - pe-a-v-city-of-rio-grande
+  - pearson-v-callahan
+  - plumhoff-v-rickard
+  - poole-v-city-of-shreveport
+  - ramirez-v-martinez
+  - rich-v-palko
+  - spiller-v-harris-county
+  - terrell-v-town-of-woodworth
+  - westfall-v-luna
 ---
 
 ## What Happened

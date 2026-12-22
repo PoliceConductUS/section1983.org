@@ -1,27 +1,30 @@
 ---
-title: "Thompson v. Clark"
-citation: "596 U.S. 36 (2022)"
-court: "U.S. Supreme Court"
-dateDecided: 2022-04-04
-docketNumber: "20-659"
-holding: "To bring a Fourth Amendment malicious-prosecution claim under Section 1983, a plaintiff need only show that the criminal prosecution ended without a conviction; the plaintiff does not have to show that the termination affirmatively indicated innocence."
+title: Thompson v. Clark
+decisions:
+  - id: decision-1
+    citation: 596 U.S. 36 (2022)
+    court: U.S. Supreme Court
+    dateDecided: 2022-04-04
+    docketNumber: 20-659
+    holding: To bring a Fourth Amendment malicious-prosecution claim under Section 1983, a plaintiff need only show that the criminal prosecution ended without a conviction; the plaintiff does not have to show that the termination affirmatively indicated innocence.
 officers:
-  - name: "Officer Pagiel Clark"
+  - name: Officer Pagiel Clark
 tags:
-  - "national"
-  - "landmark"
-  - "malicious-prosecution"
-  - "fourth-amendment"
-  - "wrongful-arrest"
-  - "plaintiff-won"
+  - national
+  - landmark
+  - malicious-prosecution
+  - fourth-amendment
+  - wrongful-arrest
 cites:
-  - "heck-v-humphrey"
-  - "mcdonough-v-smith"
-  - "nieves-v-bartlett"
+  - heck-v-humphrey
+  - mcdonough-v-smith
+  - nieves-v-bartlett
 citedBy:
-  - "escalante-v-hammel"
-  - "hughes-v-garcia"
-  - "winegarner-v-city-of-irving"
+  - chiaverini-v-city-of-napoleon
+  - escalante-v-hammel
+  - hughes-v-garcia
+  - santander-v-salazar
+  - winegarner-v-city-of-irving
 ---
 
 ## What Happened

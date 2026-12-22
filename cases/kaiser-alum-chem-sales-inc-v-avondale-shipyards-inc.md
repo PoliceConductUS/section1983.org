@@ -1,10 +1,13 @@
 ---
-title: "Kaiser Aluminum & Chemical Sales, Inc. v. Avondale Shipyards, Inc."
-citation: "677 F.2d 1045 (5th Cir. 1982)"
-court: "United States Court of Appeals for the Fifth Circuit"
-dateDecided: 1982-06-07
-docketNumber: "81-3162"
-holding: "The Fifth Circuit upheld dismissal of a time-barred antitrust counterclaim and the striking of a legally insufficient antitrust defense. A complaint that shows on its face that the statute of limitations has run may be dismissed under Rule 12(b)(6)."
+title: Kaiser Aluminum & Chemical Sales, Inc. v. Avondale Shipyards, Inc.
+decisions:
+  - id: decision-1
+    citation: 677 F.2d 1045 (5th Cir. 1982)
+    court: United States Court of Appeals for the Fifth Circuit
+    dateDecided: 1982-06-07
+    docketNumber: 81-3162
+    published: true
+    holding: The Fifth Circuit upheld dismissal of a time-barred antitrust counterclaim and the striking of a legally insufficient antitrust defense. A complaint that shows on its face that the statute of limitations has run may be dismissed under Rule 12(b)(6).
 tags: []
 cites: []
 citedBy: []

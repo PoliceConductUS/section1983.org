@@ -1,35 +1,38 @@
 ---
-title: "Webster v. City of Houston"
-citation: "735 F.2d 838 (5th Cir. 1984) (en banc)"
-court: "United States Court of Appeals for the Fifth Circuit"
-dateDecided: 1984-07-09
-docketNumber: "81-2007"
-holding: "The en banc Fifth Circuit set the policy-or-custom test for city liability, then threw out the family's verdict against Houston and ordered a new trial."
+title: Webster v. City of Houston
+decisions:
+  - id: decision-1
+    citation: 735 F.2d 838 (5th Cir. 1984) (en banc)
+    court: United States Court of Appeals for the Fifth Circuit
+    dateDecided: 1984-07-09
+    docketNumber: 81-2007
+    published: true
+    holding: The en banc Fifth Circuit set the policy-or-custom test for city liability, then threw out the family's verdict against Houston and ordered a new trial.
 officers:
-  - name: "Officer Mays"
+  - name: Officer Mays
 tags:
-  - "beaten-by-police"
-  - "excessive-force"
-  - "killed-by-police"
-  - "police-shooting"
-  - "section-1983"
-  - "suing-the-city"
+  - beaten-by-police
+  - excessive-force
+  - killed-by-police
+  - police-shooting
+  - section-1983
+  - suing-the-city
 cites:
-  - "monell-v-dep-t-of-soc-servs"
-  - "bennett-v-city-of-slidell"
+  - monell-v-dep-t-of-soc-servs
+  - bennett-v-city-of-slidell
 citedBy:
-  - "campbell-v-city-of-san-antonio"
-  - "davenport-v-city-of-garland-tex"
-  - "fuentes-v-nueces-county"
-  - "livingston-v-desoto-indep-sch-dist"
-  - "maxwell-v-mesquite-isd"
-  - "peterson-v-city-of-fort-worth"
-  - "pineda-v-city-of-houston"
-  - "pinedo-v-city-of-dallas"
-  - "piotrowski-v-city-of-houston"
-  - "valle-v-city-of-houston"
-  - "young-v-city-of-irving"
-  - "zarnow-v-city-of-wichita-falls"
+  - campbell-v-city-of-san-antonio
+  - davenport-v-city-of-garland-tex
+  - fuentes-v-nueces-county
+  - livingston-v-desoto-indep-sch-dist
+  - maxwell-v-mesquite-isd
+  - peterson-v-city-of-fort-worth
+  - pineda-v-city-of-houston
+  - pinedo-v-city-of-dallas
+  - piotrowski-v-city-of-houston
+  - valle-v-city-of-houston
+  - young-v-city-of-irving
+  - zarnow-v-city-of-wichita-falls
 ---
 
 ## What This Case Is About

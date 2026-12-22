@@ -1,21 +1,23 @@
 ---
-title: "Gonzales v. Westbrook"
-citation: "118 F. Supp. 2d 728 (W.D. Tex. 2000)"
-court: "United States District Court for the Western District of Texas"
-dateDecided: 2000-08-02
-docketNumber: "SA-99-CA-1042-FB"
-holding: "A county was not liable under § 1983 for a deputy's alleged excessive force against a 12-year-old boy where the plaintiffs failed to show that the county's customs and policies regarding training and supervision were inadequate and directly caused the constitutional injury."
+title: Gonzales v. Westbrook
+decisions:
+  - id: decision-1
+    citation: 118 F. Supp. 2d 728 (W.D. Tex. 2000)
+    court: United States District Court for the Western District of Texas
+    dateDecided: 2000-08-02
+    docketNumber: SA-99-CA-1042-FB
+    holding: A county was not liable under § 1983 for a deputy's alleged excessive force against a 12-year-old boy where the plaintiffs failed to show that the county's customs and policies regarding training and supervision were inadequate and directly caused the constitutional injury.
 officers:
-  - name: "Deputy Chris Westbrook"
+  - name: Deputy Chris Westbrook
 tags:
-  - "beaten-by-police"
-  - "suing-the-city"
-  - "summary-judgment"
+  - beaten-by-police
+  - suing-the-city
+  - summary-judgment
 cites:
-  - "city-of-canton-v-harris"
-  - "monell-v-dep-t-of-soc-servs"
-  - "bd-of-comm-rs-of-bryan-cnty-v-brown-brown"
-  - "fraire-v-city-of-arlington"
+  - city-of-canton-v-harris
+  - monell-v-dep-t-of-soc-servs
+  - bd-of-comm-rs-of-bryan-cnty-v-brown-brown
+  - fraire-v-city-of-arlington
 citedBy: []
 ---
 

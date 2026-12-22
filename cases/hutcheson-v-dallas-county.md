@@ -1,30 +1,33 @@
 ---
-title: "Hutcheson v. Dallas County"
-citation: "No. 20-10383 (5th Cir. 2021)"
-court: "United States Court of Appeals for the Fifth Circuit"
-dateDecided: 2021-04-12
-docketNumber: "20-10383"
-holding: "Four jail officers kept qualified immunity because video showed they used only the force needed to restrain a man who was resisting and later died. The failure-to-train claim against Dallas County was dismissed because the complaint never alleged facts showing a lack of training."
+title: Hutcheson v. Dallas County
+decisions:
+  - id: decision-1
+    citation: No. 20-10383 (5th Cir. 2021)
+    court: United States Court of Appeals for the Fifth Circuit
+    dateDecided: 2021-04-12
+    docketNumber: 20-10383
+    outcomes:
+      - dismissed
+      - qi-granted
+    holding: Four jail officers kept qualified immunity because video showed they used only the force needed to restrain a man who was resisting and later died. The failure-to-train claim against Dallas County was dismissed because the complaint never alleged facts showing a lack of training.
 officers:
-  - name: "Officer Elvin Hayes"
-  - name: "Deputy Fernando Reyes"
+  - name: Officer Elvin Hayes
+  - name: Deputy Fernando Reyes
 tags:
-  - "louisiana"
-  - "mississippi"
-  - "texas"
-  - "beaten-by-police"
-  - "case-dismissed"
-  - "killed-by-police"
-  - "qi-granted"
-  - "qualified-immunity"
-  - "suing-the-city"
+  - louisiana
+  - mississippi
+  - texas
+  - beaten-by-police
+  - killed-by-police
+  - qualified-immunity
+  - suing-the-city
 cites:
-  - "ashcroft-v-iqbal"
-  - "connick-v-thompson"
-  - "monell-v-dep-t-of-soc-servs"
-  - "peterson-v-city-of-fort-worth"
-  - "pineda-v-city-of-houston"
-  - "valle-v-city-of-houston"
+  - ashcroft-v-iqbal
+  - connick-v-thompson
+  - monell-v-dep-t-of-soc-servs
+  - peterson-v-city-of-fort-worth
+  - pineda-v-city-of-houston
+  - valle-v-city-of-houston
 citedBy: []
 ---
 

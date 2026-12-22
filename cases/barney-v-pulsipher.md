@@ -1,31 +1,36 @@
 ---
-title: "Barney v. Pulsipher"
-citation: "143 F.3d 1299 (10th Cir. 1998)"
-court: "United States Court of Appeals for the Tenth Circuit"
-dateDecided: 1998-05-01
-docketNumber: "96-4192"
-courtlistener: "https://www.courtlistener.com/opinion/156293/barney-v-pulsipher/"
-holding: "The Tenth Circuit ruled for a Utah county, its sheriff, and its commissioners in a suit by two women sexually assaulted by a jailer. The women had no evidence of deliberate indifference, and their jail-conditions and equal protection claims also failed. The jailer was not part of the appeal."
+title: Barney v. Pulsipher
+decisions:
+  - id: decision-1
+    citation: 143 F.3d 1299 (10th Cir. 1998)
+    court: United States Court of Appeals for the Tenth Circuit
+    dateDecided: 1998-05-01
+    docketNumber: 96-4192
+    outcomes:
+      - qi-granted
+    published: true
+    holding: The Tenth Circuit ruled for a Utah county, its sheriff, and its commissioners in a suit by two women sexually assaulted by a jailer. The women had no evidence of deliberate indifference, and their jail-conditions and equal protection claims also failed. The jailer was not part of the appeal.
+    opinionUrl: https://www.courtlistener.com/opinion/156293/barney-v-pulsipher/
+    sourceKind: opinion
 tags:
-  - "colorado"
-  - "kansas"
-  - "new-mexico"
-  - "oklahoma"
-  - "utah"
-  - "wyoming"
-  - "section-1983"
-  - "suing-the-city"
-  - "landmark"
-  - "fourteenth-amendment"
-  - "qualified-immunity"
-  - "qi-granted"
-  - "prisoner-case"
-  - "sexual-assault"
-  - "eighth-amendment"
-  - "jail-conditions"
+  - colorado
+  - kansas
+  - new-mexico
+  - oklahoma
+  - utah
+  - wyoming
+  - section-1983
+  - suing-the-city
+  - landmark
+  - fourteenth-amendment
+  - qualified-immunity
+  - prisoner-case
+  - sexual-assault
+  - eighth-amendment
+  - jail-conditions
 officers:
-  - name: "Jailer Gerald R. Pulsipher"
-  - name: "Sheriff Robert E. Limb"
+  - name: Jailer Gerald R. Pulsipher
+  - name: Sheriff Robert E. Limb
 citedBy: []
 ---
 

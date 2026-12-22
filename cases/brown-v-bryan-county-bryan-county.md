@@ -1,30 +1,32 @@
 ---
-title: "Brown v. Bryan County (On Remand)"
-citation: "219 F.3d 450 (5th Cir. 2000)"
-court: "United States Court of Appeals for the Fifth Circuit"
-dateDecided: 2000-07-18
-docketNumber: "98-40877"
-holding: "A county was liable for excessive force because its sheriff's decision not to train one inexperienced reserve deputy was deliberate indifference."
+title: Brown v. Bryan County (On Remand)
+decisions:
+  - id: decision-1
+    citation: 219 F.3d 450 (5th Cir. 2000)
+    court: United States Court of Appeals for the Fifth Circuit
+    dateDecided: 2000-07-18
+    docketNumber: 98-40877
+    published: true
+    holding: A county was liable for excessive force because its sheriff's decision not to train one inexperienced reserve deputy was deliberate indifference.
 tags:
-  - "louisiana"
-  - "mississippi"
-  - "texas"
-  - "beaten-by-police"
-  - "plaintiff-won"
-  - "section-1983"
-  - "suing-the-city"
+  - louisiana
+  - mississippi
+  - texas
+  - beaten-by-police
+  - section-1983
+  - suing-the-city
 cites:
-  - "monell-v-dep-t-of-soc-servs"
-  - "city-of-canton-v-harris"
-  - "bd-of-comm-rs-of-bryan-cnty-v-brown-brown"
-  - "bennett-v-city-of-slidell"
-  - "fraire-v-city-of-arlington"
-  - "snyder-v-trepagnier"
+  - monell-v-dep-t-of-soc-servs
+  - city-of-canton-v-harris
+  - bd-of-comm-rs-of-bryan-cnty-v-brown-brown
+  - bennett-v-city-of-slidell
+  - fraire-v-city-of-arlington
+  - snyder-v-trepagnier
 citedBy:
-  - "burge-v-st-tammany-parish"
-  - "estate-of-davis-ex-rel-mccully-v-city-of-n-richland-hills"
-  - "peterson-v-city-of-fort-worth"
-  - "pineda-v-city-of-houston"
+  - burge-v-st-tammany-parish
+  - estate-of-davis-ex-rel-mccully-v-city-of-n-richland-hills
+  - peterson-v-city-of-fort-worth
+  - pineda-v-city-of-houston
 ---
 
 ## What This Case Is About

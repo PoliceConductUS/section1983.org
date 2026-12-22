@@ -1,43 +1,46 @@
 ---
-title: "Board of the County Commissioners of Bryan County v. Brown"
-citation: "520 U.S. 397 (1997)"
-court: "U.S. Supreme Court"
-dateDecided: 1997-04-28
-docketNumber: "95-1100"
-courtlistener: "https://www.courtlistener.com/c/U.S./520/397/"
-holding: "A county was not liable under § 1983 for hiring a deputy because his use of excessive force was not a plainly obvious consequence of hiring him. Liability based on inadequate screening requires deliberate indifference to the risk of the particular constitutional violation the plaintiff suffered."
+title: Board of the County Commissioners of Bryan County v. Brown
+decisions:
+  - id: decision-1
+    citation: 520 U.S. 397 (1997)
+    court: U.S. Supreme Court
+    dateDecided: 1997-04-28
+    docketNumber: 95-1100
+    holding: A county was not liable under § 1983 for hiring a deputy because his use of excessive force was not a plainly obvious consequence of hiring him. Liability based on inadequate screening requires deliberate indifference to the risk of the particular constitutional violation the plaintiff suffered.
+    opinionUrl: https://www.courtlistener.com/c/U.S./520/397/
+    sourceKind: opinion
 officers:
-  - name: "Reserve Deputy Stacy Burns"
-  - name: "Sheriff Moore"
+  - name: Reserve Deputy Stacy Burns
+  - name: Sheriff Moore
 tags:
-  - "national"
-  - "beaten-by-police"
-  - "landmark"
-  - "section-1983"
-  - "suing-the-city"
+  - national
+  - beaten-by-police
+  - landmark
+  - section-1983
+  - suing-the-city
 cites:
-  - "monell-v-dep-t-of-soc-servs"
-  - "city-of-canton-v-harris"
+  - monell-v-dep-t-of-soc-servs
+  - city-of-canton-v-harris
 citedBy:
-  - "aguillard-v-mcgowen"
-  - "amnesty-america-v-town-of-west-hartford"
-  - "brown-v-bryan-county-bryan-county"
-  - "connick-v-thompson"
-  - "deville-v-marcantel"
-  - "escalante-v-hammel"
-  - "estate-of-davis-ex-rel-mccully-v-city-of-n-richland-hills"
-  - "gonzales-v-westbrook"
-  - "gros-v-city-of-grand-prairie"
-  - "hicks-v-stahl"
-  - "keenan-v-tejeda"
-  - "kuha-v-city-of-minnetonka"
-  - "littell-v-hous-indep-sch-dist"
-  - "pagan-negron-v-seguin-indep-sch-dist"
-  - "pineda-v-city-of-houston"
-  - "piotrowski-v-city-of-houston"
-  - "snyder-v-trepagnier"
-  - "tamborello-v-town-of-highland-park"
-  - "wafer-v-molina"
+  - aguillard-v-mcgowen
+  - amnesty-america-v-town-of-west-hartford
+  - brown-v-bryan-county-bryan-county
+  - connick-v-thompson
+  - deville-v-marcantel
+  - escalante-v-hammel
+  - estate-of-davis-ex-rel-mccully-v-city-of-n-richland-hills
+  - gonzales-v-westbrook
+  - gros-v-city-of-grand-prairie
+  - hicks-v-stahl
+  - keenan-v-tejeda
+  - kuha-v-city-of-minnetonka
+  - littell-v-hous-indep-sch-dist
+  - pagan-negron-v-seguin-indep-sch-dist
+  - pineda-v-city-of-houston
+  - piotrowski-v-city-of-houston
+  - snyder-v-trepagnier
+  - tamborello-v-town-of-highland-park
+  - wafer-v-molina
 ---
 
 ## What This Case Is About

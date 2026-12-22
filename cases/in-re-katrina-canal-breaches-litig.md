@@ -1,19 +1,22 @@
 ---
-title: "In re Katrina Canal Breaches Litigation"
-citation: "495 F.3d 191 (5th Cir. 2007)"
-court: "United States Court of Appeals for the Fifth Circuit"
-dateDecided: 2007-08-02
-docketNumber: "07-30119"
-holding: "Flood exclusions barred insurance recovery for New Orleans levee-breach damage, even if negligence caused the breaches. The court also applied the Twombly pleading standard: a complaint must state enough facts for a claim that is plausible on its face."
+title: In re Katrina Canal Breaches Litigation
+decisions:
+  - id: decision-1
+    citation: 495 F.3d 191 (5th Cir. 2007)
+    court: United States Court of Appeals for the Fifth Circuit
+    dateDecided: 2007-08-02
+    docketNumber: 07-30119
+    published: true
+    holding: "Flood exclusions barred insurance recovery for New Orleans levee-breach damage, even if negligence caused the breaches. The court also applied the Twombly pleading standard: a complaint must state enough facts for a claim that is plausible on its face."
 tags:
-  - "how-to-plead"
+  - how-to-plead
 cites:
-  - "bell-atlantic-corp-v-twombly"
+  - bell-atlantic-corp-v-twombly
 citedBy:
-  - "escalante-v-hammel"
-  - "lone-star-fund-v-u-s-l-p-v-barclays-bank-plc"
-  - "tamborello-v-town-of-highland-park"
-  - "young-v-city-of-irving"
+  - escalante-v-hammel
+  - lone-star-fund-v-u-s-l-p-v-barclays-bank-plc
+  - tamborello-v-town-of-highland-park
+  - young-v-city-of-irving
 ---
 
 ## What This Case Is About

@@ -1,34 +1,39 @@
 ---
-title: "White v. Jackson"
-citation: "865 F.3d 1064 (8th Cir. 2017)"
-court: "United States Court of Appeals for the Eighth Circuit"
-dateDecided: 2017-08-01
-docketNumber: "16-3897"
-courtlistener: "https://www.courtlistener.com/c/F.3d/865/1064/"
-holding: "Four officers lost qualified immunity on claims they beat, pepper-sprayed, and held a man's head underwater during the 2014 Ferguson unrest. The Eighth Circuit revived his related failure-to-train claim but upheld immunity on the plaintiffs' arrest claims and on nonlethal projectiles fired at him."
+title: White v. Jackson
+decisions:
+  - id: decision-1
+    citation: 865 F.3d 1064 (8th Cir. 2017)
+    court: United States Court of Appeals for the Eighth Circuit
+    dateDecided: 2017-08-01
+    docketNumber: 16-3897
+    outcomes:
+      - qi-denied
+      - qi-granted
+    published: true
+    holding: Four officers lost qualified immunity on claims they beat, pepper-sprayed, and held a man's head underwater during the 2014 Ferguson unrest. The Eighth Circuit revived his related failure-to-train claim but upheld immunity on the plaintiffs' arrest claims and on nonlethal projectiles fired at him.
+    opinionUrl: https://www.courtlistener.com/c/F.3d/865/1064/
+    sourceKind: opinion
 tags:
-  - "arkansas"
-  - "iowa"
-  - "minnesota"
-  - "missouri"
-  - "nebraska"
-  - "north-dakota"
-  - "south-dakota"
-  - "excessive-force"
-  - "fourth-amendment"
-  - "section-1983"
-  - "landmark"
-  - "beaten-by-police"
-  - "not-resisting"
-  - "suing-the-city"
-  - "summary-judgment"
-  - "wrongful-arrest"
-  - "qualified-immunity"
-  - "qi-defeated"
-  - "qi-granted"
+  - arkansas
+  - iowa
+  - minnesota
+  - missouri
+  - nebraska
+  - north-dakota
+  - south-dakota
+  - excessive-force
+  - fourth-amendment
+  - section-1983
+  - landmark
+  - beaten-by-police
+  - not-resisting
+  - suing-the-city
+  - summary-judgment
+  - wrongful-arrest
+  - qualified-immunity
 officers:
-  - name: "Chief Thomas Jackson"
-  - name: "Officer Justin Cosma"
+  - name: Chief Thomas Jackson
+  - name: Officer Justin Cosma
 citedBy: []
 ---
 

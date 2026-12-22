@@ -1,15 +1,17 @@
 ---
-title: "Jama v. Immigration and Customs Enforcement"
-citation: "543 U.S. 335 (2005)"
-court: "U.S. Supreme Court"
-dateDecided: 2005-01-12
-docketNumber: "03-674"
-holding: "The government may remove a noncitizen to his birth country without its advance consent, because the statute does not require consent there. Courts do not lightly assume that Congress left out a requirement it still meant to apply."
+title: Jama v. Immigration and Customs Enforcement
+decisions:
+  - id: decision-1
+    citation: 543 U.S. 335 (2005)
+    court: U.S. Supreme Court
+    dateDecided: 2005-01-12
+    docketNumber: 03-674
+    holding: The government may remove a noncitizen to his birth country without its advance consent, because the statute does not require consent there. Courts do not lightly assume that Congress left out a requirement it still meant to apply.
 tags:
-  - "national"
-  - "landmark"
-  - "statutory-interpretation"
-  - "court-made-rules"
+  - national
+  - landmark
+  - statutory-interpretation
+  - court-made-rules
 cites: []
 citedBy: []
 ---

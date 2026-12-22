@@ -1,20 +1,21 @@
 ---
-title: "City of Riverside v. Rivera"
-citation: "477 U.S. 561 (1986)"
-court: "U.S. Supreme Court"
-dateDecided: 1986-06-27
-docketNumber: "85-224"
-holding: "The Supreme Court upheld $245,456.25 in attorney's fees on a $33,350 recovery. Fees under Section 1988 do not have to be proportional to the damages recovered in a civil-rights case."
+title: City of Riverside v. Rivera
+decisions:
+  - id: decision-1
+    citation: 477 U.S. 561 (1986)
+    court: U.S. Supreme Court
+    dateDecided: 1986-06-27
+    docketNumber: 85-224
+    holding: The Supreme Court upheld $245,456.25 in attorney's fees on a $33,350 recovery. Fees under Section 1988 do not have to be proportional to the damages recovered in a civil-rights case.
 tags:
-  - "national"
-  - "landmark"
-  - "attorneys-fees"
-  - "section-1988"
-  - "economics"
-  - "plaintiff-won"
+  - national
+  - landmark
+  - attorneys-fees
+  - section-1988
+  - economics
 cites: []
 citedBy:
-  - "farrar-v-hobby"
+  - farrar-v-hobby
 ---
 
 ## What Happened

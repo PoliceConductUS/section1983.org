@@ -1,36 +1,41 @@
 ---
-title: "Brosseau v. Haugen"
-citation: "543 U.S. 194 (2004)"
-court: "U.S. Supreme Court"
-dateDecided: 2004-12-13
-docketNumber: "03-1261"
-courtlistener: "https://www.courtlistener.com/c/U.S./543/194/"
-holding: "A police officer who shot a fleeing suspect in the back as he attempted to drive away was entitled to qualified immunity because the relevant case law placed her conduct in the 'hazy border between excessive and acceptable force,' and existing precedent did not clearly establish that her actions violated the Fourth Amendment."
+title: Brosseau v. Haugen
+decisions:
+  - id: decision-1
+    citation: 543 U.S. 194 (2004)
+    court: U.S. Supreme Court
+    dateDecided: 2004-12-13
+    docketNumber: 03-1261
+    outcomes:
+      - qi-granted
+    holding: A police officer who shot a fleeing suspect in the back as he attempted to drive away was entitled to qualified immunity because the relevant case law placed her conduct in the 'hazy border between excessive and acceptable force,' and existing precedent did not clearly establish that her actions violated the Fourth Amendment.
+    opinionUrl: https://www.courtlistener.com/c/U.S./543/194/
+    sourceKind: opinion
 officers:
-  - name: "Officer Rochelle Brosseau"
+  - name: Officer Rochelle Brosseau
 tags:
-  - "national"
-  - "beaten-by-police"
-  - "fourth-amendment"
-  - "landmark"
-  - "police-shooting"
-  - "qi-granted"
-  - "qualified-immunity"
+  - national
+  - beaten-by-police
+  - fourth-amendment
+  - landmark
+  - police-shooting
+  - qualified-immunity
 cites:
-  - "graham-v-connor"
-  - "tennessee-v-garner"
-  - "hope-v-pelzer"
-  - "anderson-v-creighton"
+  - graham-v-connor
+  - tennessee-v-garner
+  - hope-v-pelzer
+  - anderson-v-creighton
 citedBy:
-  - "chacon-v-copeland"
-  - "curran-v-aleshire"
-  - "mullenix-v-luna"
-  - "ramirez-v-martinez"
-  - "roque-v-harvel"
-  - "tamborello-v-town-of-highland-park"
-  - "tolan-v-cotton"
-  - "vincent-v-city-of-sulphur"
-  - "zavala-v-harris-county"
+  - chacon-v-copeland
+  - curran-v-aleshire
+  - mullenix-v-luna
+  - plumhoff-v-rickard
+  - ramirez-v-martinez
+  - roque-v-harvel
+  - tamborello-v-town-of-highland-park
+  - tolan-v-cotton
+  - vincent-v-city-of-sulphur
+  - zavala-v-harris-county
 ---
 
 ## What This Case Is About

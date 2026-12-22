@@ -1,26 +1,29 @@
 ---
-title: "Wallace v. Kato"
-citation: "549 U.S. 384 (2007)"
-court: "U.S. Supreme Court"
-dateDecided: 2007-02-21
-docketNumber: "05-1240"
-holding: "A Section 1983 false-arrest or false-imprisonment claim accrues when the detention without legal process ends, because the plaintiff is released or is held under legal process such as arraignment. A later dismissal of the charges does not delay accrual, and Heck v. Humphrey does not delay accrual based on a conviction that has not yet occurred."
+title: Wallace v. Kato
+decisions:
+  - id: decision-1
+    citation: 549 U.S. 384 (2007)
+    court: U.S. Supreme Court
+    dateDecided: 2007-02-21
+    docketNumber: 05-1240
+    outcomes:
+      - dismissed
+    holding: A Section 1983 false-arrest or false-imprisonment claim accrues when the detention without legal process ends, because the plaintiff is released or is held under legal process such as arraignment. A later dismissal of the charges does not delay accrual, and Heck v. Humphrey does not delay accrual based on a conviction that has not yet occurred.
 officers:
-  - name: "Detective Kato"
+  - name: Detective Kato
 tags:
-  - "national"
-  - "landmark"
-  - "wrongful-arrest"
-  - "heck-v-humphrey"
-  - "case-dismissed"
+  - national
+  - landmark
+  - wrongful-arrest
+  - heck-v-humphrey
 cites:
-  - "heck-v-humphrey"
+  - heck-v-humphrey
 citedBy:
-  - "deleon-v-city-of-corpus-christi"
-  - "kleinman-v-city-of-cedar-park"
-  - "mcdonough-v-smith"
-  - "nieves-v-bartlett"
-  - "winfrey-v-rogers"
+  - deleon-v-city-of-corpus-christi
+  - kleinman-v-city-of-cedar-park
+  - mcdonough-v-smith
+  - nieves-v-bartlett
+  - winfrey-v-rogers
 ---
 
 ## What Happened

@@ -1,43 +1,47 @@
 ---
-title: "Valle v. City of Houston"
-citation: "613 F.3d 536 (5th Cir. 2010)"
-court: "United States Court of Appeals for the Fifth Circuit"
-dateDecided: 2010-07-30
-docketNumber: "09-20624"
-holding: "Houston was not liable for a fatal police shooting in a mental health crisis. The captain who ordered the entry was not a final policymaker, and the family could not show deliberate indifference in training without a pattern of similar violations."
+title: Valle v. City of Houston
+decisions:
+  - id: decision-1
+    citation: 613 F.3d 536 (5th Cir. 2010)
+    court: United States Court of Appeals for the Fifth Circuit
+    dateDecided: 2010-07-30
+    docketNumber: 09-20624
+    outcomes:
+      - dismissed
+    published: true
+    holding: Houston was not liable for a fatal police shooting in a mental health crisis. The captain who ordered the entry was not a final policymaker, and the family could not show deliberate indifference in training without a pattern of similar violations.
 officers:
-  - name: "Officer Duarte"
-  - name: "Sergeant Bryant"
-  - name: "Captain Williams"
-  - name: "CIT Officer Broussard"
-  - name: "Officer Chaisson"
-  - name: "Officer Walsh"
+  - name: Officer Duarte
+  - name: Sergeant Bryant
+  - name: Captain Williams
+  - name: CIT Officer Broussard
+  - name: Officer Chaisson
+  - name: Officer Walsh
 tags:
-  - "texas"
-  - "case-dismissed"
-  - "fourth-amendment"
-  - "killed-by-police"
-  - "mental-health-crisis"
-  - "police-shooting"
-  - "section-1983"
-  - "suing-the-city"
-  - "summary-judgment"
+  - texas
+  - fourth-amendment
+  - killed-by-police
+  - mental-health-crisis
+  - police-shooting
+  - section-1983
+  - suing-the-city
+  - summary-judgment
 cites:
-  - "webster-v-city-of-houston"
-  - "monell-v-dep-t-of-soc-servs"
-  - "piotrowski-v-city-of-houston"
-  - "pineda-v-city-of-houston"
-  - "city-of-canton-v-harris"
-  - "city-of-st-louis-v-praprotnik"
-  - "jett-v-dallas-independent-school-district"
+  - webster-v-city-of-houston
+  - monell-v-dep-t-of-soc-servs
+  - piotrowski-v-city-of-houston
+  - pineda-v-city-of-houston
+  - city-of-canton-v-harris
+  - city-of-st-louis-v-praprotnik
+  - jett-v-dallas-independent-school-district
 citedBy:
-  - "barrios-barrios-v-clipps"
-  - "fuentes-v-nueces-county"
-  - "hutcheson-v-dallas-county"
-  - "pinedo-v-city-of-dallas"
-  - "sligh-v-city-of-conroe"
-  - "winegarner-v-city-of-irving"
-  - "young-v-city-of-irving"
+  - barrios-barrios-v-clipps
+  - fuentes-v-nueces-county
+  - hutcheson-v-dallas-county
+  - pinedo-v-city-of-dallas
+  - sligh-v-city-of-conroe
+  - winegarner-v-city-of-irving
+  - young-v-city-of-irving
 ---
 
 ## What This Case Is About

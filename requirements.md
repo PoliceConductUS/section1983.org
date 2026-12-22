@@ -173,7 +173,7 @@ Explain why the second version works better. The goal is to carry the meaning ov
 
 ## Using the Site
 
-**US-100, US-129: search.** Search the full text of every page, including the state deadline pages and the downloads page. The sample articles already hold the text of the download files. Add a circuit filter to the case library, and split "plaintiff won" into a trial win, an appeal and a reversal.
+**US-100, US-129: search.** Search the full text of every page, including the state deadline pages and the downloads page. The sample articles already hold the text of the download files. Add a circuit filter to `/cases/`. (The outcome split is done: the Outcome filter and outcome hubs.)
 
 **US-101: templates.** Link the official court form first, including the Pro Se 14 complaint form for prisoners, Pro Se 15 for everyone else, Pro Se 1, the fee waiver application, the civil cover sheet and the summons. The filing walkthrough links to the same list. Offer a sample download where no official form exists or where the sample teaches something the form does not, as the sample complaint does. Add the discovery requests.
 

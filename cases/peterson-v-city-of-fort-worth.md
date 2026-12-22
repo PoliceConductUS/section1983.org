@@ -1,42 +1,46 @@
 ---
-title: "Peterson v. City of Fort Worth"
-citation: "588 F.3d 838 (5th Cir. 2009)"
-court: "United States Court of Appeals for the Fifth Circuit"
-dateDecided: 2009-11-17
-docketNumber: "08-10258"
-holding: "Fort Worth was not liable for an officer's knee strike on a handcuffed man because no city policy or custom caused it. A jury could have found the strike excessive, but the plaintiff sued only the city, and 27 excessive force complaints over four years did not prove a custom."
+title: Peterson v. City of Fort Worth
+decisions:
+  - id: decision-1
+    citation: 588 F.3d 838 (5th Cir. 2009)
+    court: United States Court of Appeals for the Fifth Circuit
+    dateDecided: 2009-11-17
+    docketNumber: 08-10258
+    outcomes:
+      - dismissed
+    published: true
+    holding: Fort Worth was not liable for an officer's knee strike on a handcuffed man because no city policy or custom caused it. A jury could have found the strike excessive, but the plaintiff sued only the city, and 27 excessive force complaints over four years did not prove a custom.
 officers:
-  - name: "Officer Samantha Horner"
-  - name: "Officer Roger Ballard"
+  - name: Officer Samantha Horner
+  - name: Officer Roger Ballard
 tags:
-  - "louisiana"
-  - "mississippi"
-  - "texas"
-  - "beaten-by-police"
-  - "case-dismissed"
-  - "fourth-amendment"
-  - "suing-the-city"
+  - louisiana
+  - mississippi
+  - texas
+  - beaten-by-police
+  - fourth-amendment
+  - suing-the-city
 cites:
-  - "monell-v-dep-t-of-soc-servs"
-  - "piotrowski-v-city-of-houston"
-  - "city-of-st-louis-v-praprotnik"
-  - "city-of-canton-v-harris"
-  - "brown-v-bryan-county-bryan-county"
-  - "snyder-v-trepagnier"
-  - "webster-v-city-of-houston"
-  - "pineda-v-city-of-houston"
-  - "jett-v-dallas-independent-school-district"
-  - "fraire-v-city-of-arlington"
-  - "graham-v-connor"
+  - monell-v-dep-t-of-soc-servs
+  - piotrowski-v-city-of-houston
+  - city-of-st-louis-v-praprotnik
+  - city-of-canton-v-harris
+  - brown-v-bryan-county-bryan-county
+  - snyder-v-trepagnier
+  - webster-v-city-of-houston
+  - pineda-v-city-of-houston
+  - jett-v-dallas-independent-school-district
+  - fraire-v-city-of-arlington
+  - graham-v-connor
 citedBy:
-  - "fuentes-v-nueces-county"
-  - "hutcheson-v-dallas-county"
-  - "skyy-v-city-of-arlington"
-  - "tamborello-v-town-of-highland-park"
-  - "winegarner-v-city-of-irving"
-  - "young-v-city-of-irving"
-  - "zarnow-v-city-of-wichita-falls"
-  - "zavala-v-harris-county"
+  - fuentes-v-nueces-county
+  - hutcheson-v-dallas-county
+  - skyy-v-city-of-arlington
+  - tamborello-v-town-of-highland-park
+  - winegarner-v-city-of-irving
+  - young-v-city-of-irving
+  - zarnow-v-city-of-wichita-falls
+  - zavala-v-harris-county
 ---
 
 ## What This Case Is About

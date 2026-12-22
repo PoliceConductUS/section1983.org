@@ -31,7 +31,7 @@ In § 1983 cases, substantive due process claims arise when:
 - Officials engage in conduct that "shocks the conscience"
 - Government action is arbitrary and irrational
 
-The [mental state standard](/terms-and-concepts/state-of-mind) under the Fourteenth Amendment varies by claim. Excessive force against pretrial detainees uses **objective reasonableness** (after _Kingsley v. Hendrickson_, 576 U.S. 389 (2015)). Conditions of confinement and medical care claims require **[deliberate indifference](/terms-and-concepts/deliberate-indifference)**. Substantive due process claims require conduct that **shocks the conscience** — the highest bar in § 1983. Equal protection claims require proof of **intentional discrimination**.
+The [mental state standard](/terms-and-concepts/state-of-mind) under the Fourteenth Amendment varies by claim. Excessive force against pretrial detainees uses **objective reasonableness** (after _Kingsley v. Hendrickson_, 576 U.S. 389 (2015)). Conditions of confinement and medical care claims require **[deliberate indifference](/terms-and-concepts/deliberate-indifference)**. Some circuits judge that by an objective test for pretrial detainees, and others require proof the official actually knew of the risk. Substantive due process claims require conduct that **shocks the conscience** — the highest bar in § 1983. Equal protection claims require proof of **intentional discrimination**.
 
 ## Equal Protection
 
@@ -56,4 +56,4 @@ Use the Fourteenth Amendment when:
 - [Mathews v. Eldridge, 424 U.S. 319 (1976)](/cases/mathews-v-eldridge) — Three-factor test for procedural due process
 - [County of Sacramento v. Lewis, 523 U.S. 833 (1998)](/cases/county-of-sacramento-v-lewis) — "Shocks the conscience" standard for substantive due process
 - [Village of Willowbrook v. Olech, 528 U.S. 562 (2000)](https://www.courtlistener.com/c/U.S./528/562/) — Class-of-one equal protection
-- [Bell v. Wolfish, 441 U.S. 520 (1979)](https://www.courtlistener.com/c/U.S./441/520/) — Pretrial detainee conditions analyzed under Fourteenth Amendment
+- [_Bell v. Wolfish_](/cases/bell-v-wolfish), 441 U.S. 520 (1979) — Pretrial detainees may not be punished. It was a federal case decided under the Fifth Amendment. The same test applies to state detainees through the Fourteenth Amendment.

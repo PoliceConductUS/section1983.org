@@ -1,18 +1,21 @@
 ---
-title: "Kaley v. United States"
-citation: "571 U.S. 320 (2014)"
-court: "U.S. Supreme Court"
-dateDecided: 2014-02-25
-docketNumber: "12-464"
-courtlistener: "https://www.courtlistener.com/c/U.S./571/320/"
-holding: "A criminal defendant who has been indicted by a grand jury is not constitutionally entitled to challenge the grand jury's probable cause finding when seeking to vacate a pre-trial asset restraining order under 21 U.S.C. § 853(e)(1)."
+title: Kaley v. United States
+decisions:
+  - id: decision-1
+    citation: 571 U.S. 320 (2014)
+    court: U.S. Supreme Court
+    dateDecided: 2014-02-25
+    docketNumber: 12-464
+    holding: A criminal defendant who has been indicted by a grand jury is not constitutionally entitled to challenge the grand jury's probable cause finding when seeking to vacate a pre-trial asset restraining order under 21 U.S.C. § 853(e)(1).
+    opinionUrl: https://www.courtlistener.com/c/U.S./571/320/
+    sourceKind: opinion
 tags:
-  - "national"
-  - "due-process"
-  - "probable-cause"
+  - national
+  - due-process
+  - probable-cause
 cites:
-  - "illinois-v-gates"
-  - "mathews-v-eldridge"
+  - illinois-v-gates
+  - mathews-v-eldridge
 citedBy: []
 ---
 

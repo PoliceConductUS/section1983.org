@@ -1,15 +1,96 @@
 import {
   CIRCUITS,
+  STATE_CIRCUIT,
   STATE_LABELS,
   TOPICS,
   circuitForCourt,
   type TopicMeta,
 } from "./case-hubs.ts";
+import {
+  caseInForceOutcomes,
+  headlineDecision,
+  type Decision,
+  type OutcomeValue,
+} from "./case-decisions.ts";
+import { courtInfo } from "./courts.ts";
 
 export interface HubCase {
   id: string;
+  /** Stored tags plus the derived states (and `national`) of design Decision 4. */
   tags: string[];
+  /** The case's in-force outcomes. */
+  outcomes: OutcomeValue[];
+  /** The headline decision's court. */
   court: string;
+}
+
+export interface HubCaseSummary {
+  id: string;
+  title: string;
+  citation: string;
+  court: string;
+  dateDecided: Date;
+  holding: string;
+  tags: string[];
+}
+
+/** The structural shape of a case collection entry. */
+export interface HubEntry {
+  id: string;
+  data: { title: string; tags?: string[]; decisions: Decision[] };
+}
+
+/**
+ * States a case reaches through its headline court: every state of the
+ * circuit for a circuit decision, `national` for the Supreme Court.
+ */
+function derivedStates(court: string): string[] {
+  const info = courtInfo(court);
+  if (info?.level === "supreme-court") return ["national"];
+  if (info?.level !== "circuit") return [];
+  return Object.keys(STATE_CIRCUIT).filter(
+    (state) => STATE_CIRCUIT[state] === info.circuit,
+  );
+}
+
+export function hubCaseFromEntry(entry: HubEntry): HubCase {
+  const { court } = headlineDecision(entry.data.decisions);
+  const tags = [
+    ...new Set([...(entry.data.tags ?? []), ...derivedStates(court)]),
+  ];
+  return {
+    id: entry.id,
+    tags,
+    outcomes: caseInForceOutcomes(entry.data.decisions),
+    court,
+  };
+}
+
+function utcDate(date: Date | string): Date {
+  return date instanceof Date
+    ? date
+    : new Date(`${date.slice(0, 10)}T00:00:00Z`);
+}
+
+export function hubSummaryFromEntry(entry: HubEntry): HubCaseSummary {
+  const headline = headlineDecision(entry.data.decisions);
+  return {
+    id: entry.id,
+    title: entry.data.title,
+    tags: entry.data.tags ?? [],
+    citation: headline.citation,
+    court: headline.court,
+    dateDecided: utcDate(headline.dateDecided),
+    holding: headline.holding,
+  };
+}
+
+/** A case joins a topic hub through a tag or an in-force outcome. */
+function joinsTopic(c: HubCase, topic: TopicMeta): boolean {
+  return (
+    topic.tags.some((t) => c.tags.includes(t)) ||
+    (topic.outcomes ?? []).some((o) => c.outcomes.includes(o))
+  );
 }
 
 export interface HubIndex {
@@ -47,9 +128,8 @@ export function buildHubIndex(cases: HubCase[]): HubIndex {
     if (circuit && circuit in CIRCUITS) {
       circuits.set(circuit, [...(circuits.get(circuit) ?? []), c.id]);
     }
-    const tagSet = new Set(c.tags);
     for (const topic of TOPICS) {
-      if (topic.tags.some((t) => tagSet.has(t))) {
+      if (joinsTopic(c, topic)) {
         topics.set(topic.slug, [...(topics.get(topic.slug) ?? []), c.id]);
       }
     }
@@ -71,14 +151,18 @@ export interface HubLink {
   href: string;
   label: string;
   count: number;
-  kind: "state" | "circuit" | "topic";
+  kind: "state" | "circuit" | "topic" | "outcome";
 }
 
-/** Hub links for one case: its states, its circuit, and its topics, only where a hub exists. */
+/**
+ * Hub links for one case: its states (stored and derived), its circuit, and
+ * its topics, only where a hub exists. Links to hubs built on outcomes have
+ * kind "outcome".
+ */
 export function hubLinksForCase(c: HubCase, index: HubIndex): HubLink[] {
   const links: HubLink[] = [];
-  for (const tag of c.tags) {
-    if (index.states.has(tag)) {
+  for (const tag of Object.keys(STATE_LABELS)) {
+    if (c.tags.includes(tag) && index.states.has(tag)) {
       links.push({
         href: `/cases/state/${tag}/`,
         label: STATE_LABELS[tag],
@@ -96,14 +180,13 @@ export function hubLinksForCase(c: HubCase, index: HubIndex): HubLink[] {
       kind: "circuit",
     });
   }
-  const tagSet = new Set(c.tags);
   for (const topic of TOPICS) {
-    if (topic.tags.some((t) => tagSet.has(t)) && index.topics.has(topic.slug)) {
+    if (joinsTopic(c, topic) && index.topics.has(topic.slug)) {
       links.push({
         href: `/cases/topic/${topic.slug}/`,
         label: topic.label,
         count: index.topics.get(topic.slug)!.length,
-        kind: "topic",
+        kind: topic.outcomes ? "outcome" : "topic",
       });
     }
   }

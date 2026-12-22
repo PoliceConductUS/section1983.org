@@ -1,35 +1,38 @@
 ---
-title: "Kentucky v. Graham"
-citation: "473 U.S. 159 (1985)"
-court: "U.S. Supreme Court"
-dateDecided: 1985-06-28
-docketNumber: "84-849"
-courtlistener: "https://www.courtlistener.com/c/U.S./473/159/"
-holding: "Winning a § 1983 suit against officials personally does not entitle you to attorney's fees from the government that employs them. A personal-capacity suit targets the official, while an official-capacity suit is treated as one against the government entity."
+title: Kentucky v. Graham
+decisions:
+  - id: decision-1
+    citation: 473 U.S. 159 (1985)
+    court: U.S. Supreme Court
+    dateDecided: 1985-06-28
+    docketNumber: 84-849
+    holding: Winning a § 1983 suit against officials personally does not entitle you to attorney's fees from the government that employs them. A personal-capacity suit targets the official, while an official-capacity suit is treated as one against the government entity.
+    opinionUrl: https://www.courtlistener.com/c/U.S./473/159/
+    sourceKind: opinion
 tags:
-  - "national"
-  - "attorneys-fees"
-  - "beaten-by-police"
-  - "individual-capacity"
-  - "landmark"
-  - "official-capacity"
-  - "section-1983"
-  - "sovereign-immunity"
-  - "suing-the-city"
+  - national
+  - attorneys-fees
+  - beaten-by-police
+  - individual-capacity
+  - landmark
+  - official-capacity
+  - section-1983
+  - sovereign-immunity
+  - suing-the-city
 cites:
   - harlow-v-fitzgerald
   - imbler-v-pachtman
   - monell-v-dep-t-of-soc-servs
   - owen-v-city-of-independence
 citedBy:
-  - "culbertson-v-lykos"
-  - "farrar-v-hobby"
-  - "goodman-v-harris-cnty"
-  - "meade-v-grubbs"
-  - "palo-ex-rel-estate-of-palo-v-dallas-cnty"
-  - "wafer-v-molina"
-  - "will-v-michigan-department-of-state-police"
-  - "young-v-city-of-irving"
+  - culbertson-v-lykos
+  - farrar-v-hobby
+  - goodman-v-harris-cnty
+  - meade-v-grubbs
+  - palo-ex-rel-estate-of-palo-v-dallas-cnty
+  - wafer-v-molina
+  - will-v-michigan-department-of-state-police
+  - young-v-city-of-irving
 ---
 
 ## What Happened

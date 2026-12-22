@@ -42,6 +42,8 @@ That is why a good complaint should do two things:
 1. Say why the stated charge was unsupported.
 2. Plead facts showing there was no fallback offense that the facts actually raised.
 
+That fallback rule is for the arrest. Charges filed afterward work differently. If officers filed one valid charge and one baseless charge, a malicious-prosecution claim about the baseless charge can still go forward. Courts test each charge separately under [_Chiaverini v. City of Napoleon_](/cases/chiaverini-v-city-of-napoleon). You still have to show the baseless charge caused your detention or made it longer.
+
 Address an alternative offense when the defense, a court ruling, or the obvious facts put it in play. Do not inventory every offense you can imagine. A complaint that negates twelve hypothetical charges reads like a brief and invites the court to find one you missed.
 
 ## Fix the moment of seizure

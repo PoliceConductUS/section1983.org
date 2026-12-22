@@ -1,20 +1,23 @@
 ---
-title: "Lewis v. City of New Orleans"
-citation: "415 U.S. 130 (1974)"
-court: "U.S. Supreme Court"
-dateDecided: 1974-02-20
-docketNumber: "72-6156"
-courtlistener: "https://www.courtlistener.com/c/U.S./415/130/"
-holding: "A New Orleans ordinance making it unlawful to curse, revile, or use obscene or opprobrious language toward a police officer is facially overbroad in violation of the First and Fourteenth Amendments."
+title: Lewis v. City of New Orleans
+decisions:
+  - id: decision-1
+    citation: 415 U.S. 130 (1974)
+    court: U.S. Supreme Court
+    dateDecided: 1974-02-20
+    docketNumber: 72-6156
+    holding: A New Orleans ordinance making it unlawful to curse, revile, or use obscene or opprobrious language toward a police officer is facially overbroad in violation of the First and Fourteenth Amendments.
+    opinionUrl: https://www.courtlistener.com/c/U.S./415/130/
+    sourceKind: opinion
 tags:
-  - "national"
-  - "arrested-for-speech"
-  - "first-amendment"
-  - "wrongful-arrest"
+  - national
+  - arrested-for-speech
+  - first-amendment
+  - wrongful-arrest
 cites: []
 citedBy:
-  - "city-of-houston-v-hill"
-  - "spiller-v-city-of-tex-city-police-dep-t"
+  - city-of-houston-v-hill
+  - spiller-v-city-of-tex-city-police-dep-t
 ---
 
 ## What This Case Is About

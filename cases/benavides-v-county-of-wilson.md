@@ -1,32 +1,36 @@
 ---
-title: "Benavides v. County of Wilson"
-citation: "955 F.2d 968 (5th Cir. 1992)"
-court: "United States Court of Appeals for the Fifth Circuit"
-dateDecided: 1992-03-05
-docketNumber: "91-5557"
-holding: "A county was not liable to a man paralyzed in its jail, because he had no evidence that its hiring and training policies were deliberately indifferent."
+title: Benavides v. County of Wilson
+decisions:
+  - id: decision-1
+    citation: 955 F.2d 968 (5th Cir. 1992)
+    court: United States Court of Appeals for the Fifth Circuit
+    dateDecided: 1992-03-05
+    docketNumber: 91-5557
+    outcomes:
+      - dismissed
+    published: true
+    holding: A county was not liable to a man paralyzed in its jail, because he had no evidence that its hiring and training policies were deliberately indifferent.
 officers:
-  - name: "Sheriff Marvin H. Baumann"
-  - name: "Deputy John Blocker"
-  - name: "Jail Administrator Schwertlech"
-  - name: "Deputy Urbanczyk"
+  - name: Sheriff Marvin H. Baumann
+  - name: Deputy John Blocker
+  - name: Jail Administrator Schwertlech
+  - name: Deputy Urbanczyk
 tags:
-  - "louisiana"
-  - "mississippi"
-  - "texas"
-  - "beaten-by-police"
-  - "case-dismissed"
-  - "eighth-amendment"
-  - "ignored-medical-needs"
-  - "prisoner-case"
-  - "section-1983"
-  - "suing-the-city"
-  - "summary-judgment"
+  - louisiana
+  - mississippi
+  - texas
+  - beaten-by-police
+  - eighth-amendment
+  - ignored-medical-needs
+  - prisoner-case
+  - section-1983
+  - suing-the-city
+  - summary-judgment
 cites:
-  - "monell-v-dep-t-of-soc-servs"
-  - "city-of-canton-v-harris"
+  - monell-v-dep-t-of-soc-servs
+  - city-of-canton-v-harris
 citedBy:
-  - "baker-v-putnal"
+  - baker-v-putnal
 ---
 
 ## What This Case Is About

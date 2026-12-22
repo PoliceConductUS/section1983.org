@@ -1,22 +1,27 @@
 ---
-title: "Estelle v. Gamble"
-citation: "429 U.S. 97 (1976)"
-court: "U.S. Supreme Court"
-dateDecided: 1976-11-30
-docketNumber: "75-929"
-courtlistener: "https://www.courtlistener.com/opinion/109561/estelle-v-gamble/"
-holding: "Deliberate indifference to a prisoner's serious medical needs is cruel and unusual punishment under the Eighth Amendment and states a § 1983 claim. Negligence or medical malpractice is not enough. Gamble's claim against the prison doctor failed because he was seen and treated 17 times in three months. The claims against the director and warden went back for the Fifth Circuit to consider."
+title: Estelle v. Gamble
+decisions:
+  - id: decision-1
+    citation: 429 U.S. 97 (1976)
+    court: U.S. Supreme Court
+    dateDecided: 1976-11-30
+    docketNumber: 75-929
+    holding: Deliberate indifference to a prisoner's serious medical needs is cruel and unusual punishment under the Eighth Amendment and states a § 1983 claim. Negligence or medical malpractice is not enough. Gamble's claim against the prison doctor failed because he was seen and treated 17 times in three months. The claims against the director and warden went back for the Fifth Circuit to consider.
+    opinionUrl: https://www.courtlistener.com/opinion/109561/estelle-v-gamble/
+    sourceKind: opinion
 tags:
-  - "national"
-  - "landmark"
-  - "eighth-amendment"
-  - "prisoner-case"
-  - "ignored-medical-needs"
-  - "pro-se"
-  - "section-1983"
+  - national
+  - landmark
+  - eighth-amendment
+  - prisoner-case
+  - ignored-medical-needs
+  - pro-se
+  - section-1983
 cites: []
 citedBy:
-  - "carlson-v-green"
+  - carlson-v-green
+  - farmer-v-brennan
+  - gordon-v-county-of-orange
 ---
 
 ## What Happened

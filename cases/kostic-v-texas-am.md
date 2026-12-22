@@ -1,35 +1,38 @@
 ---
-title: "Kostic v. Texas A&M University at Commerce"
-citation: "No. 3:10-cv-2265-M (N.D. Tex. Mar. 31, 2014)"
-court: "United States District Court for the Northern District of Texas"
-dateDecided: 2014-03-31
-docketNumber: "3:10-cv-02265-M"
-holding: "A fired professor lost his § 1983 speech claim at summary judgment, but his Title VII retaliation claim survived and he later won $300,000 from a jury."
+title: Kostic v. Texas A&M University at Commerce
+decisions:
+  - id: decision-1
+    citation: No. 3:10-cv-2265-M (N.D. Tex. Mar. 31, 2014)
+    court: United States District Court for the Northern District of Texas
+    dateDecided: 2014-03-31
+    docketNumber: 3:10-cv-02265-M
+    outcomes:
+      - dismissed
+      - qi-denied
+      - qi-granted
+    holding: A fired professor lost his § 1983 speech claim at summary judgment, but his Title VII retaliation claim survived and he later won $300,000 from a jury.
 tags:
-  - "texas"
-  - "attorneys-fees"
-  - "case-dismissed"
-  - "due-process"
-  - "first-amendment"
-  - "qi-defeated"
-  - "qi-granted"
-  - "qualified-immunity"
-  - "retaliation"
-  - "section-1983"
-  - "summary-judgment"
+  - texas
+  - attorneys-fees
+  - due-process
+  - first-amendment
+  - qualified-immunity
+  - retaliation
+  - section-1983
+  - summary-judgment
 cites:
-  - "harlow-v-fitzgerald"
-  - "pearson-v-callahan"
-  - "ashcroft-v-al-kidd"
-  - "michalik-v-hermann"
-  - "benningfield-v-city-of-houston"
-  - "bell-atlantic-corp-v-twombly"
-  - "mendenhall-v-riser"
-  - "malley-v-briggs"
-  - "anderson-v-creighton"
-  - "morgan-v-swanson"
-  - "hope-v-pelzer"
-  - "farrar-v-hobby"
+  - harlow-v-fitzgerald
+  - pearson-v-callahan
+  - ashcroft-v-al-kidd
+  - michalik-v-hermann
+  - benningfield-v-city-of-houston
+  - bell-atlantic-corp-v-twombly
+  - mendenhall-v-riser
+  - malley-v-briggs
+  - anderson-v-creighton
+  - morgan-v-swanson
+  - hope-v-pelzer
+  - farrar-v-hobby
 citedBy: []
 ---
 

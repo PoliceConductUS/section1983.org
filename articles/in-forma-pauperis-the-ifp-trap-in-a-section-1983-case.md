@@ -14,6 +14,7 @@ That choice can get you into court without paying the fee up front. It can also 
 After reading this article, you should be able to:
 
 - identify what `IFP` does and what it triggers
+- tell whether the prisoner rules on screening and fees apply to you
 - spot the screening risk before you file
 - decide what has to be true about your complaint before `IFP` is worth the risk
 
@@ -46,24 +47,26 @@ Many pro se readers expect the financial question. The screening question is the
 If the court grants `IFP`, it can help with:
 
 - filing without prepaying the fee
-- service by the U.S. Marshals in many cases
+- service by the U.S. Marshals, which the court must order once it grants `IFP`
 - keeping the case moving when the filing fee would otherwise stop you from starting
 
 That is why `IFP` matters. For many people, it is the only realistic way to get into federal court at all.
 
 ## What `IFP` triggers
 
-`IFP` also triggers screening under `28 U.S.C. § 1915`.
+`IFP` also triggers screening under `28 U.S.C. § 1915(e)(2)`.
 
-That means the court can review the complaint before the defendants are even served and dismiss it if the judge thinks it:
+That means the court can review the complaint at any time, often before the defendants are even served, and must dismiss it if the judge finds it:
 
-- is frivolous
+- is frivolous or malicious
 - fails to state a claim
 - seeks money from a defendant who is immune
 
+The court must also dismiss if your statement of poverty is untrue.
+
 This is the trap.
 
-If you pay the filing fee, the defendants usually have to appear and make their own dismissal arguments. If you proceed `IFP`, the judge can cut the case off before the other side even shows up.
+If you are not a prisoner and you pay the filing fee, the defendants usually have to appear and make their own dismissal arguments. If you proceed `IFP`, the judge can cut the case off before the other side even shows up.
 
 ## Why this is a real trap
 
@@ -87,6 +90,19 @@ The defense gets help from this part of the process without doing anything.
 If your complaint is weak, the court may do the early narrowing or dismissal work for them.
 
 That is one reason `IFP` fits the broader theme of this site. The system has filters that can kill a case before it becomes a real fight.
+
+## If you are a prisoner, different rules apply
+
+For these rules, a prisoner is anyone held in a jail or prison who is accused of, convicted of, or sentenced for a crime. That includes a pretrial detainee in county jail. 28 U.S.C. §§ 1915(h), 1915A(c). The rules turn on whether you are locked up when you file.
+
+**Screening applies even if you pay the fee.** Under `28 U.S.C. § 1915A`, the court must screen any prisoner complaint against a government entity, officer, or employee. That covers nearly every § 1983 case against jail staff or police. The judge applies the same dismissal grounds whether or not you paid. So for a prisoner, paying the fee buys no escape from the trap.
+
+**A prisoner pays the full fee over time.** `IFP` spreads out the payments instead of waiving them. Under `28 U.S.C. § 1915(b)`, you still owe the full filing fee. The court collects it from your inmate account:
+
+- first, an initial partial fee of 20 percent of your average monthly deposits or average monthly balance over the last six months, whichever is greater
+- then, monthly payments of 20 percent of the prior month's income credited to your account, whenever the balance is over $10
+
+You owe the full fee even if the court dismisses your case at screening. If you are not a prisoner, `IFP` waives the filing fee.
 
 ## You can still owe costs if you lose
 
@@ -166,7 +182,13 @@ So ask two questions before you file:
      Fix the complaint first. `IFP` screening is exactly the wrong time to hand the court a vague complaint.
    </details>
 
-3. Think about your own case. Is the real problem money, complaint quality, or both?
+3. You are in county jail awaiting trial, and a relative pays the full filing fee for your § 1983 complaint against two jailers. Does paying the fee keep your complaint away from early screening?
+   <details>
+     <summary>Show answer</summary>
+     No. You count as a prisoner because you are detained on a criminal charge. Under § 1915A, the court must screen a prisoner complaint against government employees even when the fee is paid.
+   </details>
+
+4. Think about your own case. Is the real problem money, complaint quality, or both?
    <details>
      <summary>Show answer</summary>
      A strong answer would identify both the financial problem and the complaint-strength problem. If you need `IFP`, you also need to think harder about whether the complaint can survive a cold first read.

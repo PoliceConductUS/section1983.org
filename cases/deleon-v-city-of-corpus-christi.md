@@ -1,25 +1,30 @@
 ---
-title: "DeLeon v. City of Corpus Christi"
-citation: "488 F.3d 649 (5th Cir. 2007)"
-court: "United States Court of Appeals for the Fifth Circuit"
-dateDecided: 2007-05-31
-docketNumber: "05-41301"
-courtlistener: "https://www.courtlistener.com/opinion/50251/deleon-v-city-of-corpus-christi/"
-holding: "A Texas deferred adjudication order is a conviction for purposes of Heck v. Humphrey, so it blocks § 1983 claims that would undermine it. The court left open whether a successfully completed deferred adjudication also counts."
+title: DeLeon v. City of Corpus Christi
+decisions:
+  - id: decision-1
+    citation: 488 F.3d 649 (5th Cir. 2007)
+    court: United States Court of Appeals for the Fifth Circuit
+    dateDecided: 2007-05-31
+    docketNumber: 05-41301
+    outcomes:
+      - dismissed
+    published: true
+    holding: A Texas deferred adjudication order is a conviction for purposes of Heck v. Humphrey, so it blocks § 1983 claims that would undermine it. The court left open whether a successfully completed deferred adjudication also counts.
+    opinionUrl: https://www.courtlistener.com/opinion/50251/deleon-v-city-of-corpus-christi/
+    sourceKind: opinion
 officers:
-  - name: "Officer Billy Collins"
+  - name: Officer Billy Collins
 tags:
-  - "texas"
-  - "case-dismissed"
-  - "excessive-force"
-  - "heck-v-humphrey"
-  - "malicious-prosecution"
-  - "wrongful-arrest"
+  - texas
+  - excessive-force
+  - heck-v-humphrey
+  - malicious-prosecution
+  - wrongful-arrest
 cites:
-  - "heck-v-humphrey"
-  - "wallace-v-kato"
+  - heck-v-humphrey
+  - wallace-v-kato
 citedBy:
-  - "kleinman-v-city-of-cedar-park"
+  - kleinman-v-city-of-cedar-park
 ---
 
 ## What Happened

@@ -1,48 +1,52 @@
 ---
-title: "Deville v. Marcantel"
-citation: "567 F.3d 156 (5th Cir. 2009)"
-court: "United States Court of Appeals for the Fifth Circuit"
-dateDecided: 2009-05-01
-docketNumber: "07-31049"
-holding: "Officers were not entitled to summary judgment for breaking a passively resisting driver's window and dragging her out over an alleged speeding stop. A jury also had to decide whether the first officer had probable cause for the arrest. The § 1983 claim against the village failed."
+title: Deville v. Marcantel
+decisions:
+  - id: decision-1
+    citation: 567 F.3d 156 (5th Cir. 2009)
+    court: United States Court of Appeals for the Fifth Circuit
+    dateDecided: 2009-05-01
+    docketNumber: 07-31049
+    outcomes:
+      - qi-denied
+      - qi-granted
+    published: true
+    holding: Officers were not entitled to summary judgment for breaking a passively resisting driver's window and dragging her out over an alleged speeding stop. A jury also had to decide whether the first officer had probable cause for the arrest. The § 1983 claim against the village failed.
 officers:
-  - name: "Officer Dewayne Tarver"
-  - name: "Chief Louis Marcantel"
+  - name: Officer Dewayne Tarver
+  - name: Chief Louis Marcantel
 tags:
-  - "louisiana"
-  - "mississippi"
-  - "texas"
-  - "beaten-by-police"
-  - "plaintiff-won"
-  - "lied-in-report"
-  - "malicious-prosecution"
-  - "not-resisting"
-  - "probable-cause"
-  - "qualified-immunity"
-  - "suing-the-city"
-  - "traffic-stop"
-  - "wrongful-arrest"
-  - "qi-defeated"
-  - "qi-granted"
+  - louisiana
+  - mississippi
+  - texas
+  - beaten-by-police
+  - lied-in-report
+  - malicious-prosecution
+  - not-resisting
+  - probable-cause
+  - qualified-immunity
+  - suing-the-city
+  - traffic-stop
+  - wrongful-arrest
 cites:
-  - "graham-v-connor"
-  - "atwater-v-city-of-lago-vista"
-  - "monell-v-dep-t-of-soc-servs"
-  - "piotrowski-v-city-of-houston"
-  - "city-of-canton-v-harris"
-  - "hope-v-pelzer"
-  - "bd-of-comm-rs-of-bryan-cnty-v-brown-brown"
+  - graham-v-connor
+  - atwater-v-city-of-lago-vista
+  - monell-v-dep-t-of-soc-servs
+  - piotrowski-v-city-of-houston
+  - city-of-canton-v-harris
+  - hope-v-pelzer
+  - bd-of-comm-rs-of-bryan-cnty-v-brown-brown
 citedBy:
-  - "batyukova-v-doege"
-  - "carroll-v-ellington"
-  - "hanks-v-rogers"
-  - "morris-v-mekdessie"
-  - "pe-a-v-city-of-rio-grande"
-  - "poole-v-city-of-shreveport"
-  - "sligh-v-city-of-conroe"
-  - "tolan-v-cotton"
-  - "traylor-v-yorka"
-  - "westfall-v-luna"
+  - batyukova-v-doege
+  - carroll-v-ellington
+  - hanks-v-rogers
+  - morris-v-mekdessie
+  - pe-a-v-city-of-rio-grande
+  - poole-v-city-of-shreveport
+  - santander-v-salazar
+  - sligh-v-city-of-conroe
+  - tolan-v-cotton
+  - traylor-v-yorka
+  - westfall-v-luna
 ---
 
 ## What This Case Is About

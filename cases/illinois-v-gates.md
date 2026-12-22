@@ -1,25 +1,28 @@
 ---
-title: "Illinois v. Gates"
-citation: "462 U.S. 213 (1983)"
-court: "U.S. Supreme Court"
-dateDecided: 1983-06-08
-docketNumber: "81-430"
-courtlistener: "https://www.courtlistener.com/c/U.S./462/213/"
-holding: "The rigid 'two-pronged test' for evaluating informant tips under Aguilar-Spinelli is replaced by a 'totality of the circumstances' approach for determining probable cause."
+title: Illinois v. Gates
+decisions:
+  - id: decision-1
+    citation: 462 U.S. 213 (1983)
+    court: U.S. Supreme Court
+    dateDecided: 1983-06-08
+    docketNumber: 81-430
+    holding: The rigid 'two-pronged test' for evaluating informant tips under Aguilar-Spinelli is replaced by a 'totality of the circumstances' approach for determining probable cause.
+    opinionUrl: https://www.courtlistener.com/c/U.S./462/213/
+    sourceKind: opinion
 officers:
-  - name: "Detective Mader"
+  - name: Detective Mader
 tags:
-  - "national"
-  - "fourth-amendment"
-  - "landmark"
-  - "probable-cause"
+  - national
+  - fourth-amendment
+  - landmark
+  - probable-cause
 cites:
-  - "franks-v-delaware"
+  - franks-v-delaware
 citedBy:
-  - "kaley-v-united-states"
-  - "mendenhall-v-riser"
-  - "prim-v-stein"
-  - "winfrey-v-rogers"
+  - kaley-v-united-states
+  - mendenhall-v-riser
+  - prim-v-stein
+  - winfrey-v-rogers
 ---
 
 ## What This Case Is About

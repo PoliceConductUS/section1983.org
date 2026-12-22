@@ -1,29 +1,32 @@
 ---
-title: "Littell v. Houston Independent School District"
-citation: "894 F.3d 616 (5th Cir. 2018)"
-court: "United States Court of Appeals for the Fifth Circuit"
-dateDecided: 2018-06-27
-docketNumber: "16-20717"
-holding: "The complaint plausibly alleged failure-to-train liability because the district allegedly provided no Fourth Amendment training despite an obvious need arising from recurring student searches."
+title: Littell v. Houston Independent School District
+decisions:
+  - id: decision-1
+    citation: 894 F.3d 616 (5th Cir. 2018)
+    court: United States Court of Appeals for the Fifth Circuit
+    dateDecided: 2018-06-27
+    docketNumber: 16-20717
+    outcomes:
+      - survived-dismissal
+    published: true
+    holding: The complaint plausibly alleged failure-to-train liability because the district allegedly provided no Fourth Amendment training despite an obvious need arising from recurring student searches.
 tags:
-  - "louisiana"
-  - "mississippi"
-  - "texas"
-  - "fourth-amendment"
-  - "plaintiff-won"
-  - "school-case"
-  - "searched-illegally"
-  - "suing-the-city"
-  - "survived-mtd"
+  - louisiana
+  - mississippi
+  - texas
+  - fourth-amendment
+  - school-case
+  - searched-illegally
+  - suing-the-city
 cites:
-  - "city-of-canton-v-harris"
-  - "monell-v-dep-t-of-soc-servs"
-  - "ashcroft-v-iqbal"
-  - "leatherman-v-tarrant-cnty"
-  - "connick-v-thompson"
-  - "bd-of-comm-rs-of-bryan-cnty-v-brown-brown"
+  - city-of-canton-v-harris
+  - monell-v-dep-t-of-soc-servs
+  - ashcroft-v-iqbal
+  - leatherman-v-tarrant-cnty
+  - connick-v-thompson
+  - bd-of-comm-rs-of-bryan-cnty-v-brown-brown
 citedBy:
-  - "tamborello-v-town-of-highland-park"
+  - tamborello-v-town-of-highland-park
 ---
 
 ## What Happened

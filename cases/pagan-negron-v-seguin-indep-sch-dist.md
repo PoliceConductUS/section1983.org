@@ -1,20 +1,23 @@
 ---
-title: "Pagan-Negron v. Seguin Independent School District"
-citation: "No. SA-12-CV-055-XR (W.D. Tex. 2013)"
-court: "United States District Court for the Western District of Texas"
-dateDecided: 2013-09-24
-docketNumber: "SA-12-CV-055-XR"
-holding: "A Texas school district won summary judgment on § 1983, ADA, and Section 504 claims over a principal's alleged public humiliation of a student. The alleged conduct did not violate substantive due process, and there was no evidence of a district policy or of intentional disability discrimination."
+title: Pagan-Negron v. Seguin Independent School District
+decisions:
+  - id: decision-1
+    citation: No. SA-12-CV-055-XR (W.D. Tex. 2013)
+    court: United States District Court for the Western District of Texas
+    dateDecided: 2013-09-24
+    docketNumber: SA-12-CV-055-XR
+    outcomes:
+      - dismissed
+    holding: A Texas school district won summary judgment on § 1983, ADA, and Section 504 claims over a principal's alleged public humiliation of a student. The alleged conduct did not violate substantive due process, and there was no evidence of a district policy or of intentional disability discrimination.
 tags:
-  - "case-dismissed"
-  - "due-process"
-  - "school-case"
-  - "suing-the-city"
-  - "texas"
+  - due-process
+  - school-case
+  - suing-the-city
+  - texas
 cites:
-  - "bd-of-comm-rs-of-bryan-cnty-v-brown-brown"
-  - "city-of-canton-v-harris"
-  - "monell-v-dep-t-of-soc-servs"
+  - bd-of-comm-rs-of-bryan-cnty-v-brown-brown
+  - city-of-canton-v-harris
+  - monell-v-dep-t-of-soc-servs
 citedBy: []
 ---
 

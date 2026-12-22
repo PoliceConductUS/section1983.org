@@ -1,31 +1,33 @@
 ---
-title: "Monroe v. Pape"
-citation: "365 U.S. 167 (1961)"
-court: "U.S. Supreme Court"
-dateDecided: 1961-02-20
-docketNumber: "39"
-courtlistener: "https://www.courtlistener.com/c/U.S./365/167/"
-holding: "Section 1983 reaches police officers who misuse state authority even when their actions violate state law, and plaintiffs do not have to exhaust state remedies before suing in federal court."
+title: Monroe v. Pape
+decisions:
+  - id: decision-1
+    citation: 365 U.S. 167 (1961)
+    court: U.S. Supreme Court
+    dateDecided: 1961-02-20
+    docketNumber: "39"
+    holding: Section 1983 reaches police officers who misuse state authority even when their actions violate state law, and plaintiffs do not have to exhaust state remedies before suing in federal court.
+    opinionUrl: https://www.courtlistener.com/c/U.S./365/167/
+    sourceKind: opinion
 tags:
-  - "national"
-  - "landmark"
-  - "section-1983"
-  - "under-color-of-law"
-  - "wrongful-arrest"
-  - "searched-illegally"
-  - "plaintiff-won"
+  - national
+  - landmark
+  - section-1983
+  - under-color-of-law
+  - wrongful-arrest
+  - searched-illegally
 cites: []
 citedBy:
-  - "baxter-v-bracey"
-  - "bivens-v-six-unknown-named-agents"
-  - "carlson-v-green"
-  - "city-of-newport-v-fact-concerts-inc"
-  - "malley-v-briggs"
-  - "monell-v-dep-t-of-soc-servs"
-  - "owen-v-city-of-independence"
-  - "pierson-v-ray"
-  - "robertson-v-wegmann"
-  - "will-v-michigan-department-of-state-police"
+  - baxter-v-bracey
+  - bivens-v-six-unknown-named-agents
+  - carlson-v-green
+  - city-of-newport-v-fact-concerts-inc
+  - malley-v-briggs
+  - monell-v-dep-t-of-soc-servs
+  - owen-v-city-of-independence
+  - pierson-v-ray
+  - robertson-v-wegmann
+  - will-v-michigan-department-of-state-police
 ---
 
 ## What Happened

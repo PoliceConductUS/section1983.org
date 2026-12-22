@@ -1,42 +1,45 @@
 ---
-title: "Escalante v. Hammel"
-citation: "No. 3:23-cv-1871-L-BN (N.D. Tex. Dec. 20, 2024)"
-court: "United States District Court for the Northern District of Texas"
-dateDecided: 2024-12-20
-docketNumber: "3:23-cv-01871-L-BN"
-holding: "A pro se driver's § 1983 claims over a traffic stop were dismissed with prejudice because the video he filed contradicted his complaint."
+title: Escalante v. Hammel
+decisions:
+  - id: decision-1
+    citation: No. 3:23-cv-1871-L-BN (N.D. Tex. Dec. 20, 2024)
+    court: United States District Court for the Northern District of Texas
+    dateDecided: 2024-12-20
+    docketNumber: 3:23-cv-01871-L-BN
+    outcomes:
+      - dismissed
+    holding: A pro se driver's § 1983 claims over a traffic stop were dismissed with prejudice because the video he filed contradicted his complaint.
 officers:
-  - name: "Officer Preston Hammel"
-  - name: "Officer Nestor Munoz"
-  - name: "Chief Derick Miller"
+  - name: Officer Preston Hammel
+  - name: Officer Nestor Munoz
+  - name: Chief Derick Miller
 tags:
-  - "texas"
-  - "body-camera"
-  - "case-dismissed"
-  - "conspiracy"
-  - "failure-to-intervene"
-  - "fourth-amendment"
-  - "how-to-plead"
-  - "malicious-prosecution"
-  - "probable-cause"
-  - "pro-se"
-  - "section-1983"
-  - "traffic-stop"
+  - texas
+  - body-camera
+  - conspiracy
+  - failure-to-intervene
+  - fourth-amendment
+  - how-to-plead
+  - malicious-prosecution
+  - probable-cause
+  - pro-se
+  - section-1983
+  - traffic-stop
 cites:
-  - "in-re-katrina-canal-breaches-litig"
-  - "bell-atlantic-corp-v-twombly"
-  - "ashcroft-v-iqbal"
-  - "bryant-v-ditech-fin-l-l-c"
-  - "harmon-v-city-of-arlington"
-  - "johnson-v-city-of-shelby"
-  - "brown-v-tarrant-county"
-  - "scott-v-harris"
-  - "sligh-v-city-of-conroe"
-  - "terry-v-ohio"
-  - "whitley-v-hanna"
-  - "thompson-v-clark"
-  - "bd-of-comm-rs-of-bryan-cnty-v-brown-brown"
-  - "burge-v-st-tammany-parish"
+  - in-re-katrina-canal-breaches-litig
+  - bell-atlantic-corp-v-twombly
+  - ashcroft-v-iqbal
+  - bryant-v-ditech-fin-l-l-c
+  - harmon-v-city-of-arlington
+  - johnson-v-city-of-shelby
+  - brown-v-tarrant-county
+  - scott-v-harris
+  - sligh-v-city-of-conroe
+  - terry-v-ohio
+  - whitley-v-hanna
+  - thompson-v-clark
+  - bd-of-comm-rs-of-bryan-cnty-v-brown-brown
+  - burge-v-st-tammany-parish
 citedBy: []
 ---
 

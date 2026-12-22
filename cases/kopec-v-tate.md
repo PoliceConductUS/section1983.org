@@ -1,22 +1,27 @@
 ---
-title: "Kopec v. Tate"
-citation: "361 F.3d 772 (3d Cir. 2004)"
-court: "United States Court of Appeals for the Third Circuit"
-dateDecided: 2004-03-17
-docketNumber: "02-4188"
-courtlistener: "https://www.courtlistener.com/c/F.3d/361/772/"
-holding: "An officer accused of leaving painfully tight handcuffs on a man for about ten minutes despite repeated pleas was denied qualified immunity. The Third Circuit reversed summary judgment for Officer Tate and sent the Fourth Amendment excessive force claim back to the district court."
+title: Kopec v. Tate
+decisions:
+  - id: decision-1
+    citation: 361 F.3d 772 (3d Cir. 2004)
+    court: United States Court of Appeals for the Third Circuit
+    dateDecided: 2004-03-17
+    docketNumber: 02-4188
+    outcomes:
+      - qi-denied
+    published: true
+    holding: An officer accused of leaving painfully tight handcuffs on a man for about ten minutes despite repeated pleas was denied qualified immunity. The Third Circuit reversed summary judgment for Officer Tate and sent the Fourth Amendment excessive force claim back to the district court.
+    opinionUrl: https://www.courtlistener.com/c/F.3d/361/772/
+    sourceKind: opinion
 tags:
-  - "pennsylvania"
-  - "excessive-force"
-  - "qi-defeated"
-  - "fourth-amendment"
-  - "section-1983"
-  - "landmark"
-  - "summary-judgment"
-  - "qualified-immunity"
+  - pennsylvania
+  - excessive-force
+  - fourth-amendment
+  - section-1983
+  - landmark
+  - summary-judgment
+  - qualified-immunity
 officers:
-  - name: "Officer Tyrone Tate"
+  - name: Officer Tyrone Tate
 citedBy: []
 ---
 

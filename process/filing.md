@@ -43,12 +43,15 @@ Under the pleading standard set by _Ashcroft v. Iqbal_ and _Bell Atlantic v. Two
 
 If you can't afford the $405 filing fee, you can file a motion to proceed [IFP](/terms-and-concepts/in-forma-pauperis) with a financial affidavit.
 
-But `IFP` is not just free filing. It also triggers early screening under `28 U.S.C. § 1915`, which means the court can dismiss your complaint before the defendants are even served.
+`IFP` also triggers early screening under `28 U.S.C. § 1915(e)(2)`, which means the court can dismiss your complaint before the defendants are even served.
+
+If you are in jail or prison when you file, two more rules apply. The court must screen your complaint against government defendants even if you pay the fee (`28 U.S.C. § 1915A`). And `IFP` lets you pay the full fee in installments from your inmate account instead of waiving it (`28 U.S.C. § 1915(b)`).
 
 Read [In Forma Pauperis: The IFP Trap in a § 1983 Case](/articles/in-forma-pauperis-the-ifp-trap-in-a-section-1983-case) before you file. That article covers:
 
 - what `IFP` gets you
 - what screening it triggers
+- how the prisoner screening and fee rules work
 - why weak complaints often die there
 - how the three-strikes rule works
 

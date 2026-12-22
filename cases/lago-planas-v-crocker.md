@@ -1,27 +1,30 @@
 ---
-title: "Lago-Planas v. Crocker"
-citation: "No. 3:09-CV-2075-M-BK (N.D. Tex. Feb. 9, 2011)"
-court: "United States District Court for the Northern District of Texas"
-dateDecided: 2011-02-09
-docketNumber: "3:09-CV-2075-M-BK"
-holding: "Officers won summary judgment on every claim after the plaintiff filed no response to their evidence of probable cause and limited force."
+title: Lago-Planas v. Crocker
+decisions:
+  - id: decision-1
+    citation: No. 3:09-CV-2075-M-BK (N.D. Tex. Feb. 9, 2011)
+    court: United States District Court for the Northern District of Texas
+    dateDecided: 2011-02-09
+    docketNumber: 3:09-CV-2075-M-BK
+    outcomes:
+      - dismissed
+      - qi-granted
+    holding: Officers won summary judgment on every claim after the plaintiff filed no response to their evidence of probable cause and limited force.
 officers:
-  - name: "Officer Russell Crocker"
-  - name: "Officer Chris Papalexis"
+  - name: Officer Russell Crocker
+  - name: Officer Chris Papalexis
 tags:
-  - "beaten-by-police"
-  - "case-dismissed"
-  - "ignored-medical-needs"
-  - "pro-se"
-  - "probable-cause"
-  - "qi-granted"
-  - "qualified-immunity"
-  - "summary-judgment"
-  - "texas"
-  - "wrongful-arrest"
+  - beaten-by-police
+  - ignored-medical-needs
+  - pro-se
+  - probable-cause
+  - qualified-immunity
+  - summary-judgment
+  - texas
+  - wrongful-arrest
 cites:
-  - "graham-v-connor"
-  - "pearson-v-callahan"
+  - graham-v-connor
+  - pearson-v-callahan
 citedBy: []
 ---
 

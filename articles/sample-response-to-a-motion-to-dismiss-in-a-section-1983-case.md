@@ -186,6 +186,8 @@ Write more than "qualified immunity should be denied." Break it down:
 
 If your circuit has a close factual analogue, cite it. If not, explain why the conduct falls within an obvious-clarity case.
 
+This is where you carry the burden on clearly established law. Name the case here even if your complaint did not. If the motion argues that your complaint fails because it cites no cases, answer with [_Santander v. Salazar_](/cases/santander-v-salazar) and [_Arnold v. Williams_](/cases/arnold-v-williams). In the Fifth Circuit, qualified immunity adds no heightened pleading standard.
+
 ## What to attach and what not to attach
 
 In many districts, the judge decides this kind of dismissal motion from the complaint itself. Do not assume you can fix a bad complaint by attaching evidence to the response. Sometimes the court will ignore it. Sometimes attaching extra materials risks converting the motion into one for summary judgment.

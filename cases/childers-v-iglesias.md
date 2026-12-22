@@ -1,31 +1,35 @@
 ---
-title: "Childers v. Iglesias"
-citation: "848 F.3d 412 (5th Cir. 2017)"
-court: "United States Court of Appeals for the Fifth Circuit"
-dateDecided: 2017-02-09
-docketNumber: "16-10442"
-holding: "A rancher's § 1983 false arrest claim was properly dismissed where the facts alleged in the complaint established that the officer had probable cause to arrest for interfering with police duties, even though the charges were later dropped."
+title: Childers v. Iglesias
+decisions:
+  - id: decision-1
+    citation: 848 F.3d 412 (5th Cir. 2017)
+    court: United States Court of Appeals for the Fifth Circuit
+    dateDecided: 2017-02-09
+    docketNumber: 16-10442
+    outcomes:
+      - dismissed
+      - qi-granted
+    published: true
+    holding: A rancher's § 1983 false arrest claim was properly dismissed where the facts alleged in the complaint established that the officer had probable cause to arrest for interfering with police duties, even though the charges were later dropped.
 officers:
-  - name: "Deputy Ed Iglesias"
-  - name: "Deputy Anne Hollis"
+  - name: Deputy Ed Iglesias
+  - name: Deputy Anne Hollis
 tags:
-  - "louisiana"
-  - "mississippi"
-  - "texas"
-  - "case-dismissed"
-  - "fourth-amendment"
-  - "how-to-plead"
-  - "probable-cause"
-  - "qualified-immunity"
-  - "wrongful-arrest"
-  - "qi-granted"
+  - louisiana
+  - mississippi
+  - texas
+  - fourth-amendment
+  - how-to-plead
+  - probable-cause
+  - qualified-immunity
+  - wrongful-arrest
 cites:
-  - "bell-atlantic-corp-v-twombly"
-  - "city-of-houston-v-hill"
-  - "freeman-v-gore"
+  - bell-atlantic-corp-v-twombly
+  - city-of-houston-v-hill
+  - freeman-v-gore
 citedBy:
-  - "spiller-v-harris-county"
-  - "westfall-v-luna"
+  - spiller-v-harris-county
+  - westfall-v-luna
 ---
 
 ## What This Case Is About

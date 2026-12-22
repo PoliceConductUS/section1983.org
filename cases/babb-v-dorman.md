@@ -1,31 +1,35 @@
 ---
-title: "Babb v. Dorman"
-citation: "33 F.3d 472 (5th Cir. 1994)"
-court: "United States Court of Appeals for the Fifth Circuit"
-dateDecided: 1994-09-19
-docketNumber: "92-1984"
-holding: "An officer had qualified immunity for a public intoxication arrest because a reasonable officer could have believed there was probable cause. The driver admitted drinking five beers and tested at 0.08, and his later acquittal did not matter."
+title: Babb v. Dorman
+decisions:
+  - id: decision-1
+    citation: 33 F.3d 472 (5th Cir. 1994)
+    court: United States Court of Appeals for the Fifth Circuit
+    dateDecided: 1994-09-19
+    docketNumber: 92-1984
+    outcomes:
+      - dismissed
+      - qi-granted
+    published: true
+    holding: An officer had qualified immunity for a public intoxication arrest because a reasonable officer could have believed there was probable cause. The driver admitted drinking five beers and tested at 0.08, and his later acquittal did not matter.
 tags:
-  - "louisiana"
-  - "mississippi"
-  - "texas"
-  - "case-dismissed"
-  - "conspiracy"
-  - "how-to-plead"
-  - "probable-cause"
-  - "qualified-immunity"
-  - "suing-the-city"
-  - "wrongful-arrest"
-  - "qi-granted"
+  - louisiana
+  - mississippi
+  - texas
+  - conspiracy
+  - how-to-plead
+  - probable-cause
+  - qualified-immunity
+  - suing-the-city
+  - wrongful-arrest
 cites:
-  - "anderson-v-creighton"
-  - "harlow-v-fitzgerald"
-  - "leatherman-v-tarrant-cnty"
-  - "malley-v-briggs"
-  - "owen-v-city-of-independence"
+  - anderson-v-creighton
+  - harlow-v-fitzgerald
+  - leatherman-v-tarrant-cnty
+  - malley-v-briggs
+  - owen-v-city-of-independence
 citedBy:
-  - "club-retro-v-hilton"
-  - "mendenhall-v-riser"
+  - club-retro-v-hilton
+  - mendenhall-v-riser
 ---
 
 ## What This Case Is About

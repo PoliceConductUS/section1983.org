@@ -1,32 +1,36 @@
 ---
-title: "Hodge v. Engleman"
-citation: "90 F.4th 840 (5th Cir. 2024)"
-court: "United States Court of Appeals for the Fifth Circuit"
-dateDecided: 2024-01-16
-docketNumber: "22-11210"
-holding: "Officers were entitled to qualified immunity for fatally shooting a man who exited his car with a gun and pointed it at an officer after a brief pursuit, where bodycam footage blatantly contradicted the plaintiff's allegations. The court treated the district court's consideration of video evidence on a 12(b)(6) motion as an implicit conversion to summary judgment."
+title: Hodge v. Engleman
+decisions:
+  - id: decision-1
+    citation: 90 F.4th 840 (5th Cir. 2024)
+    court: United States Court of Appeals for the Fifth Circuit
+    dateDecided: 2024-01-16
+    docketNumber: 22-11210
+    outcomes:
+      - dismissed
+      - qi-granted
+    published: true
+    holding: Officers were entitled to qualified immunity for fatally shooting a man who exited his car with a gun and pointed it at an officer after a brief pursuit, where bodycam footage blatantly contradicted the plaintiff's allegations. The court treated the district court's consideration of video evidence on a 12(b)(6) motion as an implicit conversion to summary judgment.
 tags:
-  - "louisiana"
-  - "mississippi"
-  - "texas"
-  - "body-camera"
-  - "case-dismissed"
-  - "killed-by-police"
-  - "police-shooting"
-  - "qualified-immunity"
-  - "suing-the-city"
-  - "summary-judgment"
-  - "qi-granted"
+  - louisiana
+  - mississippi
+  - texas
+  - body-camera
+  - killed-by-police
+  - police-shooting
+  - qualified-immunity
+  - suing-the-city
+  - summary-judgment
 cites:
-  - "graham-v-connor"
-  - "tennessee-v-garner"
-  - "scott-v-harris"
-  - "ashcroft-v-iqbal"
-  - "bell-atlantic-corp-v-twombly"
-  - "pearson-v-callahan"
-  - "ziglar-v-abbasi"
+  - graham-v-connor
+  - tennessee-v-garner
+  - scott-v-harris
+  - ashcroft-v-iqbal
+  - bell-atlantic-corp-v-twombly
+  - pearson-v-callahan
+  - ziglar-v-abbasi
 citedBy:
-  - "graham-v-city-of-irving"
+  - graham-v-city-of-irving
 ---
 
 ## What This Case Is About

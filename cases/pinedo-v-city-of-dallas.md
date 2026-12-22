@@ -1,29 +1,32 @@
 ---
-title: "Pinedo v. City of Dallas"
-citation: "No. 3:14-CV-0958-D, 2015 WL 5021393 (N.D. Tex. Aug. 25, 2015)"
-court: "United States District Court for the Northern District of Texas"
-dateDecided: 2015-08-25
-docketNumber: "3:14-CV-0958-D"
-holding: "Dallas won dismissal of a police shooting suit because the complaint did not plausibly show a custom of excessive force or deficient training."
+title: Pinedo v. City of Dallas
+decisions:
+  - id: decision-1
+    citation: No. 3:14-CV-0958-D, 2015 WL 5021393 (N.D. Tex. Aug. 25, 2015)
+    court: United States District Court for the Northern District of Texas
+    dateDecided: 2015-08-25
+    docketNumber: 3:14-CV-0958-D
+    outcomes:
+      - dismissed
+    holding: Dallas won dismissal of a police shooting suit because the complaint did not plausibly show a custom of excessive force or deficient training.
 officers:
-  - name: "Officer Jamal Robinson"
-  - name: "Officer Mark Meltabarger"
+  - name: Officer Jamal Robinson
+  - name: Officer Mark Meltabarger
 tags:
-  - "texas"
-  - "beaten-by-police"
-  - "case-dismissed"
-  - "mental-health-crisis"
-  - "police-shooting"
+  - texas
+  - beaten-by-police
+  - mental-health-crisis
+  - police-shooting
 cites:
-  - "ashcroft-v-iqbal"
-  - "bell-atlantic-corp-v-twombly"
-  - "carnaby-v-city-of-houston"
-  - "monell-v-dep-t-of-soc-servs"
-  - "piotrowski-v-city-of-houston"
-  - "tennessee-v-garner"
-  - "valle-v-city-of-houston"
-  - "webster-v-city-of-houston"
-  - "zarnow-v-city-of-wichita-falls"
+  - ashcroft-v-iqbal
+  - bell-atlantic-corp-v-twombly
+  - carnaby-v-city-of-houston
+  - monell-v-dep-t-of-soc-servs
+  - piotrowski-v-city-of-houston
+  - tennessee-v-garner
+  - valle-v-city-of-houston
+  - webster-v-city-of-houston
+  - zarnow-v-city-of-wichita-falls
 citedBy: []
 ---
 

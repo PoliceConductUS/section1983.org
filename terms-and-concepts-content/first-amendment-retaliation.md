@@ -46,7 +46,11 @@ The third element — causation — is where most cases are won or lost.
 
 The narrow exception lets you overcome the probable cause bar. You must show that "officers have probable cause to make arrests, but typically exercise their discretion not to do so." In other words, if people who did the same thing without the protected speech wouldn't normally be arrested, the claim survives.
 
-This is the "similarly situated" exception, and it's hard to prove.
+This is the "similarly situated" exception, and it's hard to prove. [Gonzalez v. Trevino (2024)](/cases/gonzalez-v-trevino) held that you can use objective evidence other than identical comparators, such as records showing the charge is almost never used for conduct like yours.
+
+Meeting the exception gets you past the probable-cause rule. The officer can still raise [qualified immunity](/terms-and-concepts/qualified-immunity) and argue that no clearly established law, on the date of your arrest, made this arrest unlawful.
+
+A separate, narrow path exists when the city itself ordered the arrest under an official policy of retaliation. Under [Lozman v. City of Riviera Beach](/cases/lozman-v-city-of-riviera-beach), probable cause does not bar that claim against the city. See [Retaliation: Probable Cause, Arguable Probable Cause, and Nieves](/articles/retaliation-probable-cause-arguable-probable-cause-and-nieves).
 
 ## Temporal Proximity
 
@@ -64,5 +68,5 @@ The challenge: proving the officer's subjective motivation. Body camera footage,
 
 - [Nieves v. Bartlett, 587 U.S. 391 (2019)](/cases/nieves-v-bartlett) — Probable cause generally defeats retaliatory arrest claims, with narrow exception
 - [Hartman v. Moore, 547 U.S. 250 (2006)](/cases/hartman-v-moore) — Retaliatory prosecution requires showing absence of probable cause
-- [Lozman v. City of Riviera Beach, 585 U.S. 87 (2018)](https://www.courtlistener.com/c/U.S./585/87/) — Official-policy retaliation claims don't require showing absence of probable cause
+- [Lozman v. City of Riviera Beach, 585 U.S. 87 (2018)](/cases/lozman-v-city-of-riviera-beach) — When the city itself retaliates through an official policy, probable cause does not bar the claim
 - [Houston Community College System v. Wilson, 595 U.S. 468 (2022)](https://www.courtlistener.com/c/U.S./595/468/) — Verbal censure by elected body not actionable First Amendment retaliation

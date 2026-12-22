@@ -1,17 +1,19 @@
 ---
-title: "New York v. Quarles"
-citation: "467 U.S. 649 (1984)"
-court: "U.S. Supreme Court"
-dateDecided: 1984-06-12
-docketNumber: "82-1213"
-holding: "Police may ask limited questions without Miranda warnings when they face an immediate public-safety emergency, such as finding a missing weapon."
+title: New York v. Quarles
+decisions:
+  - id: decision-1
+    citation: 467 U.S. 649 (1984)
+    court: U.S. Supreme Court
+    dateDecided: 1984-06-12
+    docketNumber: 82-1213
+    holding: Police may ask limited questions without Miranda warnings when they face an immediate public-safety emergency, such as finding a missing weapon.
 tags:
-  - "national"
-  - "landmark"
-  - "miranda"
-  - "public-safety"
+  - national
+  - landmark
+  - miranda
+  - public-safety
 cites:
-  - "miranda-v-arizona"
+  - miranda-v-arizona
 citedBy: []
 ---
 

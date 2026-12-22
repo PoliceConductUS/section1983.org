@@ -1,57 +1,60 @@
 ---
-title: "City of Canton v. Harris"
-citation: "489 U.S. 378 (1989)"
-court: "U.S. Supreme Court"
-dateDecided: 1989-02-28
-docketNumber: "86-1088"
-courtlistener: "https://www.courtlistener.com/c/U.S./489/378/"
-holding: "A municipality can be liable under § 1983 for failing to train its employees when the failure to train amounts to deliberate indifference to the constitutional rights of persons the employees encounter."
+title: City of Canton v. Harris
+decisions:
+  - id: decision-1
+    citation: 489 U.S. 378 (1989)
+    court: U.S. Supreme Court
+    dateDecided: 1989-02-28
+    docketNumber: 86-1088
+    holding: A municipality can be liable under § 1983 for failing to train its employees when the failure to train amounts to deliberate indifference to the constitutional rights of persons the employees encounter.
+    opinionUrl: https://www.courtlistener.com/c/U.S./489/378/
+    sourceKind: opinion
 tags:
-  - "national"
-  - "ignored-medical-needs"
-  - "landmark"
-  - "suing-the-city"
+  - national
+  - ignored-medical-needs
+  - landmark
+  - suing-the-city
 cites:
-  - "monell-v-dep-t-of-soc-servs"
-  - "city-of-st-louis-v-praprotnik"
-  - "tennessee-v-garner"
+  - monell-v-dep-t-of-soc-servs
+  - city-of-st-louis-v-praprotnik
+  - tennessee-v-garner
 citedBy:
-  - "amnesty-america-v-town-of-west-hartford"
-  - "baker-v-putnal"
-  - "barrios-barrios-v-clipps"
-  - "bd-of-comm-rs-of-bryan-cnty-v-brown-brown"
-  - "benavides-v-county-of-wilson"
-  - "brown-v-bryan-county-bryan-county"
-  - "burge-v-st-tammany-parish"
-  - "campbell-v-city-of-san-antonio"
-  - "carnaby-v-city-of-houston"
-  - "case-v-city-of-new-york"
-  - "connick-v-thompson"
-  - "deville-v-marcantel"
-  - "estate-of-davis-ex-rel-mccully-v-city-of-n-richland-hills"
-  - "fraire-v-city-of-arlington"
-  - "gonzales-v-westbrook"
-  - "goodman-v-harris-cnty"
-  - "hicks-v-stahl"
-  - "huong-v-city-of-port-arthur"
-  - "keenan-v-tejeda"
-  - "leatherman-v-tarrant-cnty"
-  - "littell-v-hous-indep-sch-dist"
-  - "livingston-v-desoto-indep-sch-dist"
-  - "miranda-v-county-of-lake"
-  - "pagan-negron-v-seguin-indep-sch-dist"
-  - "pe-a-v-city-of-rio-grande"
-  - "peterson-v-city-of-fort-worth"
-  - "pineda-v-city-of-houston"
-  - "piotrowski-v-city-of-houston"
-  - "poole-v-city-of-shreveport"
-  - "roberts-v-city-of-forest-acres"
-  - "salas-v-carpenter"
-  - "shaw-v-stroud"
-  - "snyder-v-trepagnier"
-  - "valle-v-city-of-houston"
-  - "young-v-city-of-irving"
-  - "zarnow-v-city-of-wichita-falls"
+  - amnesty-america-v-town-of-west-hartford
+  - baker-v-putnal
+  - barrios-barrios-v-clipps
+  - bd-of-comm-rs-of-bryan-cnty-v-brown-brown
+  - benavides-v-county-of-wilson
+  - brown-v-bryan-county-bryan-county
+  - burge-v-st-tammany-parish
+  - campbell-v-city-of-san-antonio
+  - carnaby-v-city-of-houston
+  - case-v-city-of-new-york
+  - connick-v-thompson
+  - deville-v-marcantel
+  - estate-of-davis-ex-rel-mccully-v-city-of-n-richland-hills
+  - fraire-v-city-of-arlington
+  - gonzales-v-westbrook
+  - goodman-v-harris-cnty
+  - hicks-v-stahl
+  - huong-v-city-of-port-arthur
+  - keenan-v-tejeda
+  - leatherman-v-tarrant-cnty
+  - littell-v-hous-indep-sch-dist
+  - livingston-v-desoto-indep-sch-dist
+  - miranda-v-county-of-lake
+  - pagan-negron-v-seguin-indep-sch-dist
+  - pe-a-v-city-of-rio-grande
+  - peterson-v-city-of-fort-worth
+  - pineda-v-city-of-houston
+  - piotrowski-v-city-of-houston
+  - poole-v-city-of-shreveport
+  - roberts-v-city-of-forest-acres
+  - salas-v-carpenter
+  - shaw-v-stroud
+  - snyder-v-trepagnier
+  - valle-v-city-of-houston
+  - young-v-city-of-irving
+  - zarnow-v-city-of-wichita-falls
 ---
 
 ## What Happened

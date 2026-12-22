@@ -1,30 +1,33 @@
 ---
-title: "Brooks v. City of West Point, Mississippi"
-citation: "639 F. App'x 986 (5th Cir. 2016)"
-court: "United States Court of Appeals for the Fifth Circuit"
-dateDecided: 2016-02-11
-docketNumber: "14-60357"
-holding: "The Fifth Circuit reversed summary judgment for the officers on false arrest and First Amendment retaliation claims by a man arrested after cursing at police. It affirmed for the officers on excessive force because his injuries were de minimis."
+title: Brooks v. City of West Point, Mississippi
+decisions:
+  - id: decision-1
+    citation: 639 F. App'x 986 (5th Cir. 2016)
+    court: United States Court of Appeals for the Fifth Circuit
+    dateDecided: 2016-02-11
+    docketNumber: 14-60357
+    outcomes:
+      - qi-denied
+      - qi-granted
+    published: false
+    holding: The Fifth Circuit reversed summary judgment for the officers on false arrest and First Amendment retaliation claims by a man arrested after cursing at police. It affirmed for the officers on excessive force because his injuries were de minimis.
 officers:
-  - name: "Sergeant Jimmy Birchfield"
-  - name: "Corporal William Spradling"
+  - name: Sergeant Jimmy Birchfield
+  - name: Corporal William Spradling
 tags:
-  - "louisiana"
-  - "mississippi"
-  - "texas"
-  - "arrested-for-speech"
-  - "beaten-by-police"
-  - "fourth-amendment"
-  - "not-resisting"
-  - "plaintiff-won"
-  - "qi-defeated"
-  - "qi-granted"
-  - "qualified-immunity"
-  - "retaliation"
-  - "wrongful-arrest"
+  - louisiana
+  - mississippi
+  - texas
+  - arrested-for-speech
+  - beaten-by-police
+  - fourth-amendment
+  - not-resisting
+  - qualified-immunity
+  - retaliation
+  - wrongful-arrest
 cites:
-  - "graham-v-connor"
-  - "pearson-v-callahan"
+  - graham-v-connor
+  - pearson-v-callahan
 citedBy: []
 ---
 

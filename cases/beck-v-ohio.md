@@ -1,23 +1,26 @@
 ---
-title: "Beck v. Ohio"
-citation: "379 U.S. 89 (1964)"
-court: "U.S. Supreme Court"
-dateDecided: 1964-11-23
-docketNumber: "18"
-courtlistener: "https://www.courtlistener.com/c/U.S./379/89/"
-holding: "An arrest without a warrant must be based on probable cause, and where officers lacked sufficient facts to justify an arrest—relying only on the suspect's prior record and an unverified tip—the arrest violated the Fourth Amendment and evidence obtained in a search incident to that arrest must be suppressed."
+title: Beck v. Ohio
+decisions:
+  - id: decision-1
+    citation: 379 U.S. 89 (1964)
+    court: U.S. Supreme Court
+    dateDecided: 1964-11-23
+    docketNumber: "18"
+    holding: An arrest without a warrant must be based on probable cause, and where officers lacked sufficient facts to justify an arrest—relying only on the suspect's prior record and an unverified tip—the arrest violated the Fourth Amendment and evidence obtained in a search incident to that arrest must be suppressed.
+    opinionUrl: https://www.courtlistener.com/c/U.S./379/89/
+    sourceKind: opinion
 tags:
-  - "national"
-  - "fourth-amendment"
-  - "landmark"
-  - "probable-cause"
-  - "searched-illegally"
-  - "wrongful-arrest"
+  - national
+  - fourth-amendment
+  - landmark
+  - probable-cause
+  - searched-illegally
+  - wrongful-arrest
 cites: []
 citedBy:
-  - "mendenhall-v-riser"
-  - "simpson-v-state"
-  - "united-states-v-tinkle"
+  - mendenhall-v-riser
+  - simpson-v-state
+  - united-states-v-tinkle
 ---
 
 ## What This Case Is About

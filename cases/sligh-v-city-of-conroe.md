@@ -1,37 +1,40 @@
 ---
-title: "Sligh v. City of Conroe"
-citation: "No. 22-40518 (5th Cir. 2023)"
-court: "United States Court of Appeals for the Fifth Circuit"
-dateDecided: 2023-11-21
-docketNumber: "22-40518"
-holding: "While siccing a police dog on a suicidal woman who was not suspected of any crime and posed no threat to officers constituted excessive force, the officer was entitled to qualified immunity because the right was not clearly established under the specific circumstances, which involved active resistance followed by unintentionally prolonged canine force."
+title: Sligh v. City of Conroe
+decisions:
+  - id: decision-1
+    citation: No. 22-40518 (5th Cir. 2023)
+    court: United States Court of Appeals for the Fifth Circuit
+    dateDecided: 2023-11-21
+    docketNumber: 22-40518
+    outcomes:
+      - dismissed
+      - qi-granted
+    holding: While siccing a police dog on a suicidal woman who was not suspected of any crime and posed no threat to officers constituted excessive force, the officer was entitled to qualified immunity because the right was not clearly established under the specific circumstances, which involved active resistance followed by unintentionally prolonged canine force.
 officers:
-  - name: "Officer Tyson Sutton"
-  - name: "Deputy Alexis Alias Montes"
+  - name: Officer Tyson Sutton
+  - name: Deputy Alexis Alias Montes
 tags:
-  - "louisiana"
-  - "mississippi"
-  - "texas"
-  - "beaten-by-police"
-  - "body-camera"
-  - "case-dismissed"
-  - "failure-to-intervene"
-  - "fourth-amendment"
-  - "mental-health-crisis"
-  - "qi-granted"
-  - "qualified-immunity"
-  - "suing-the-city"
+  - louisiana
+  - mississippi
+  - texas
+  - beaten-by-police
+  - body-camera
+  - failure-to-intervene
+  - fourth-amendment
+  - mental-health-crisis
+  - qualified-immunity
+  - suing-the-city
 cites:
-  - "graham-v-connor"
-  - "pearson-v-callahan"
-  - "connick-v-thompson"
-  - "bennett-v-city-of-slidell"
-  - "ashcroft-v-al-kidd"
-  - "deville-v-marcantel"
-  - "poole-v-city-of-shreveport"
-  - "valle-v-city-of-houston"
+  - graham-v-connor
+  - pearson-v-callahan
+  - connick-v-thompson
+  - bennett-v-city-of-slidell
+  - ashcroft-v-al-kidd
+  - deville-v-marcantel
+  - poole-v-city-of-shreveport
+  - valle-v-city-of-houston
 citedBy:
-  - "escalante-v-hammel"
+  - escalante-v-hammel
 ---
 
 ## What This Case Is About

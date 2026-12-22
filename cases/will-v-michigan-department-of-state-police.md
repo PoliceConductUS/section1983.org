@@ -1,27 +1,31 @@
 ---
-title: "Will v. Michigan Department of State Police"
-citation: "491 U.S. 58 (1989)"
-court: "U.S. Supreme Court"
-dateDecided: 1989-06-15
-docketNumber: "87-1207"
-courtlistener: "https://www.courtlistener.com/c/U.S./491/58/"
-holding: "Neither a state nor its officials acting in their official capacity are 'persons' under § 1983 — meaning § 1983 cannot be used to sue states or state officials in their official capacity for money damages."
+title: Will v. Michigan Department of State Police
+decisions:
+  - id: decision-1
+    citation: 491 U.S. 58 (1989)
+    court: U.S. Supreme Court
+    dateDecided: 1989-06-15
+    docketNumber: 87-1207
+    outcomes:
+      - dismissed
+    holding: Neither a state nor its officials acting in their official capacity are 'persons' under § 1983 — meaning § 1983 cannot be used to sue states or state officials in their official capacity for money damages.
+    opinionUrl: https://www.courtlistener.com/c/U.S./491/58/
+    sourceKind: opinion
 tags:
-  - "national"
-  - "case-dismissed"
-  - "landmark"
-  - "official-capacity"
-  - "section-1983"
-  - "sovereign-immunity"
+  - national
+  - landmark
+  - official-capacity
+  - section-1983
+  - sovereign-immunity
 cites:
   - kentucky-v-graham
   - monell-v-dep-t-of-soc-servs
   - monroe-v-pape
 citedBy:
-  - "culbertson-v-lykos"
-  - "esquivel-v-eastburn"
-  - "northington-v-jackson"
-  - "texas-dps-v-petta"
+  - culbertson-v-lykos
+  - esquivel-v-eastburn
+  - northington-v-jackson
+  - texas-dps-v-petta
 ---
 
 ## What Happened

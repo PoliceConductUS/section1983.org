@@ -1,54 +1,58 @@
 ---
-title: "Anderson v. Creighton"
-citation: "483 U.S. 635 (1987)"
-court: "U.S. Supreme Court"
-dateDecided: 1987-06-25
-docketNumber: "85-1520"
-courtlistener: "https://www.courtlistener.com/c/U.S./483/635/"
-holding: "Qualified immunity turns on whether a reasonable officer could have believed the conduct was lawful in light of clearly established law and the specific facts the officer faced."
+title: Anderson v. Creighton
+decisions:
+  - id: decision-1
+    citation: 483 U.S. 635 (1987)
+    court: U.S. Supreme Court
+    dateDecided: 1987-06-25
+    docketNumber: 85-1520
+    holding: Qualified immunity turns on whether a reasonable officer could have believed the conduct was lawful in light of clearly established law and the specific facts the officer faced.
+    opinionUrl: https://www.courtlistener.com/c/U.S./483/635/
+    sourceKind: opinion
 tags:
-  - "national"
-  - "landmark"
-  - "qualified-immunity"
-  - "search-and-seizure"
-  - "federal-agents"
+  - national
+  - landmark
+  - qualified-immunity
+  - search-and-seizure
+  - federal-agents
 cites:
-  - "harlow-v-fitzgerald"
-  - "malley-v-briggs"
+  - harlow-v-fitzgerald
+  - malley-v-briggs
 citedBy:
-  - "babb-v-dorman"
-  - "baker-v-putnal"
-  - "bevill-v-wheeler"
-  - "brosseau-v-haugen"
-  - "brown-v-tarrant-county"
-  - "chacon-v-copeland"
-  - "club-retro-v-hilton"
-  - "fraire-v-city-of-arlington"
-  - "freeman-v-gore"
-  - "graham-v-connor"
-  - "hale-v-townley"
-  - "hope-v-pelzer"
-  - "kelson-v-clark"
-  - "kennedy-v-city-of-cincinnati"
-  - "kinney-v-weaver"
-  - "kostic-v-texas-am"
-  - "mendenhall-v-riser"
-  - "mullenix-v-luna"
-  - "padilla-v-mason"
-  - "pearson-v-callahan"
-  - "poole-v-city-of-shreveport"
-  - "presley-v-city-of-benbrook"
-  - "priester-v-city-of-riviera-beach"
-  - "roberts-v-city-of-forest-acres"
-  - "salas-v-carpenter"
-  - "snyder-v-trepagnier"
-  - "spiller-v-city-of-tex-city-police-dep-t"
-  - "tamborello-v-town-of-highland-park"
-  - "tarver-v-city-of-edna"
-  - "tolan-v-cotton"
-  - "turner-v-driver"
-  - "wyatt-v-cole"
-  - "ziglar-v-abbasi"
+  - babb-v-dorman
+  - baker-v-putnal
+  - behrens-v-pelletier
+  - bevill-v-wheeler
+  - brosseau-v-haugen
+  - brown-v-tarrant-county
+  - chacon-v-copeland
+  - club-retro-v-hilton
+  - fraire-v-city-of-arlington
+  - freeman-v-gore
+  - graham-v-connor
+  - hale-v-townley
+  - hope-v-pelzer
+  - kelson-v-clark
+  - kennedy-v-city-of-cincinnati
+  - kinney-v-weaver
+  - kostic-v-texas-am
+  - mendenhall-v-riser
+  - mullenix-v-luna
+  - padilla-v-mason
+  - pearson-v-callahan
+  - poole-v-city-of-shreveport
+  - presley-v-city-of-benbrook
+  - priester-v-city-of-riviera-beach
+  - roberts-v-city-of-forest-acres
+  - salas-v-carpenter
+  - snyder-v-trepagnier
+  - spiller-v-city-of-tex-city-police-dep-t
+  - tamborello-v-town-of-highland-park
+  - tarver-v-city-of-edna
+  - tolan-v-cotton
+  - turner-v-driver
+  - wyatt-v-cole
+  - ziglar-v-abbasi
 ---
 
 ## What Happened

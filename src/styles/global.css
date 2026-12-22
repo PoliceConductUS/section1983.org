@@ -106,6 +106,12 @@
   border: 1px solid color-mix(in srgb, var(--color-slate) 20%, white);
 }
 
+.tag-chip--court {
+  background: white;
+  color: var(--color-navy);
+  border: 1px solid color-mix(in srgb, var(--color-slate) 20%, white);
+}
+
 .tag-chip--active {
   background: var(--color-navy);
   color: white;
@@ -183,6 +189,10 @@
 
   .tag-chip-pill:hover {
     background: var(--color-navy-light);
+  }
+
+  .chip-link.tag-chip--outcome:hover {
+    background: var(--color-gold);
   }
 
   .share-action:hover {

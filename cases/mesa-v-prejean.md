@@ -1,31 +1,35 @@
 ---
-title: "Mesa v. Prejean"
-citation: "543 F.3d 264 (5th Cir. 2008)"
-court: "United States Court of Appeals for the Fifth Circuit"
-dateDecided: 2008-09-23
-docketNumber: "07-30953"
-holding: "Disputed facts about probable cause blocked qualified immunity for an officer who arrested a bar owner moments after she criticized him. The Fifth Circuit affirmed judgment for the officer on her excessive force claim and on her husband's claims."
+title: Mesa v. Prejean
+decisions:
+  - id: decision-1
+    citation: 543 F.3d 264 (5th Cir. 2008)
+    court: United States Court of Appeals for the Fifth Circuit
+    dateDecided: 2008-09-23
+    docketNumber: 07-30953
+    outcomes:
+      - qi-denied
+      - qi-granted
+    published: true
+    holding: Disputed facts about probable cause blocked qualified immunity for an officer who arrested a bar owner moments after she criticized him. The Fifth Circuit affirmed judgment for the officer on her excessive force claim and on her husband's claims.
 officers:
-  - name: "Officer Dwayne Prejean"
+  - name: Officer Dwayne Prejean
 tags:
-  - "louisiana"
-  - "mississippi"
-  - "texas"
-  - "arrested-for-speech"
-  - "beaten-by-police"
-  - "probable-cause"
-  - "qualified-immunity"
-  - "retaliation"
-  - "wrongful-arrest"
-  - "qi-defeated"
-  - "qi-granted"
+  - louisiana
+  - mississippi
+  - texas
+  - arrested-for-speech
+  - beaten-by-police
+  - probable-cause
+  - qualified-immunity
+  - retaliation
+  - wrongful-arrest
 cites:
-  - "presley-v-city-of-benbrook"
+  - presley-v-city-of-benbrook
 citedBy:
-  - "russell-v-altom"
-  - "spiller-v-harris-county"
-  - "stephenson-v-mcclelland"
-  - "wafer-v-molina"
+  - russell-v-altom
+  - spiller-v-harris-county
+  - stephenson-v-mcclelland
+  - wafer-v-molina
 ---
 
 ## What This Case Is About

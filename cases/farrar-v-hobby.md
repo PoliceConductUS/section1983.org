@@ -1,22 +1,25 @@
 ---
-title: "Farrar v. Hobby"
-citation: "506 U.S. 103 (1992)"
-court: "U.S. Supreme Court"
-dateDecided: 1992-12-14
-docketNumber: "91-990"
-courtlistener: "https://www.courtlistener.com/c/U.S./506/103/"
-holding: "A plaintiff who wins only nominal damages is a prevailing party under Section 1988, but the reasonable attorney-fee award in that situation may be little or nothing."
+title: Farrar v. Hobby
+decisions:
+  - id: decision-1
+    citation: 506 U.S. 103 (1992)
+    court: U.S. Supreme Court
+    dateDecided: 1992-12-14
+    docketNumber: 91-990
+    holding: A plaintiff who wins only nominal damages is a prevailing party under Section 1988, but the reasonable attorney-fee award in that situation may be little or nothing.
+    opinionUrl: https://www.courtlistener.com/c/U.S./506/103/
+    sourceKind: opinion
 tags:
-  - "national"
-  - "landmark"
-  - "attorneys-fees"
-  - "nominal-damages"
-  - "section-1988"
+  - national
+  - landmark
+  - attorneys-fees
+  - nominal-damages
+  - section-1988
 cites:
-  - "city-of-riverside-v-rivera"
-  - "kentucky-v-graham"
+  - city-of-riverside-v-rivera
+  - kentucky-v-graham
 citedBy:
-  - "kostic-v-texas-am"
+  - kostic-v-texas-am
 ---
 
 ## What Happened

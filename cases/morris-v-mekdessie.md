@@ -1,30 +1,34 @@
 ---
-title: "Morris v. Mekdessie"
-citation: "768 F. App'x 299 (5th Cir. 2019)"
-court: "United States Court of Appeals for the Fifth Circuit"
-dateDecided: 2019-04-26
-docketNumber: "18-30705"
-holding: "Completing a pretrial diversion program does not end a criminal case in the defendant's favor, so Heck v. Humphrey barred claims for false arrest, unlawful seizure, and malicious prosecution even though the charges were dismissed. Heck did not bar the excessive force claim. Unpublished."
+title: Morris v. Mekdessie
+decisions:
+  - id: decision-1
+    citation: 768 F. App'x 299 (5th Cir. 2019)
+    court: United States Court of Appeals for the Fifth Circuit
+    dateDecided: 2019-04-26
+    docketNumber: 18-30705
+    outcomes:
+      - dismissed
+      - qi-granted
+    published: false
+    holding: Completing a pretrial diversion program does not end a criminal case in the defendant's favor, so Heck v. Humphrey barred claims for false arrest, unlawful seizure, and malicious prosecution even though the charges were dismissed. Heck did not bar the excessive force claim. Unpublished.
 officers:
-  - name: "Officer Joseph Mekdessie"
-  - name: "Officer Brandon LeBlanc"
+  - name: Officer Joseph Mekdessie
+  - name: Officer Brandon LeBlanc
 tags:
-  - "louisiana"
-  - "case-dismissed"
-  - "excessive-force"
-  - "heck-v-humphrey"
-  - "malicious-prosecution"
-  - "qi-granted"
-  - "qualified-immunity"
-  - "tased"
-  - "traffic-stop"
-  - "wrongful-arrest"
+  - louisiana
+  - excessive-force
+  - heck-v-humphrey
+  - malicious-prosecution
+  - qualified-immunity
+  - tased
+  - traffic-stop
+  - wrongful-arrest
 cites:
-  - "deville-v-marcantel"
-  - "heck-v-humphrey"
-  - "piotrowski-v-city-of-houston"
-  - "tolan-v-cotton"
-  - "whitley-v-hanna"
+  - deville-v-marcantel
+  - heck-v-humphrey
+  - piotrowski-v-city-of-houston
+  - tolan-v-cotton
+  - whitley-v-hanna
 citedBy: []
 ---
 

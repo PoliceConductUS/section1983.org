@@ -1,41 +1,47 @@
 ---
-title: "Ashcroft v. al-Kidd"
-citation: "563 U.S. 731 (2011)"
-court: "U.S. Supreme Court"
-dateDecided: 2011-05-31
-docketNumber: "10-98"
-courtlistener: "https://www.courtlistener.com/opinion/7344719/ashcroft-v-al-kidd/"
-holding: "The objectively reasonable arrest and detention of a material witness pursuant to a validly obtained warrant cannot be challenged as unconstitutional on the basis of allegations that the arresting authority had an improper motive."
+title: Ashcroft v. al-Kidd
+decisions:
+  - id: decision-1
+    citation: 563 U.S. 731 (2011)
+    court: U.S. Supreme Court
+    dateDecided: 2011-05-31
+    docketNumber: 10-98
+    outcomes:
+      - qi-granted
+    holding: The objectively reasonable arrest and detention of a material witness pursuant to a validly obtained warrant cannot be challenged as unconstitutional on the basis of allegations that the arresting authority had an improper motive.
+    opinionUrl: https://www.courtlistener.com/opinion/7344719/ashcroft-v-al-kidd/
+    sourceKind: opinion
 tags:
-  - "national"
-  - "federal-agents"
-  - "fourth-amendment"
-  - "qi-granted"
-  - "qualified-immunity"
+  - national
+  - federal-agents
+  - fourth-amendment
+  - qualified-immunity
 cites:
-  - "ashcroft-v-iqbal"
-  - "bivens-v-six-unknown-named-agents"
-  - "pearson-v-callahan"
-  - "terry-v-ohio"
+  - ashcroft-v-iqbal
+  - bivens-v-six-unknown-named-agents
+  - pearson-v-callahan
+  - terry-v-ohio
 citedBy:
-  - "allen-v-cisneros"
-  - "baxter-v-bracey"
-  - "bevill-v-wheeler"
-  - "brown-v-tarrant-county"
-  - "curran-v-aleshire"
-  - "degenhardt-v-bintliff"
-  - "kelson-v-clark"
-  - "kostic-v-texas-am"
-  - "mullenix-v-luna"
-  - "nieves-v-bartlett"
-  - "rich-v-palko"
-  - "sligh-v-city-of-conroe"
-  - "taylor-v-barkes"
-  - "turner-v-driver"
-  - "vincent-v-city-of-sulphur"
-  - "winfrey-v-rogers"
-  - "young-v-city-of-irving"
-  - "ziglar-v-abbasi"
+  - allen-v-cisneros
+  - baxter-v-bracey
+  - bevill-v-wheeler
+  - brown-v-tarrant-county
+  - curran-v-aleshire
+  - degenhardt-v-bintliff
+  - kelson-v-clark
+  - kostic-v-texas-am
+  - mullenix-v-luna
+  - nieves-v-bartlett
+  - plumhoff-v-rickard
+  - rich-v-palko
+  - santander-v-salazar
+  - sligh-v-city-of-conroe
+  - taylor-v-barkes
+  - turner-v-driver
+  - vincent-v-city-of-sulphur
+  - winfrey-v-rogers
+  - young-v-city-of-irving
+  - ziglar-v-abbasi
 ---
 
 ## What This Case Is About

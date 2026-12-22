@@ -289,7 +289,7 @@ _These stories start with someone who got hurt by the government and doesn't kno
 ## Using the Site
 
 - **US-100** As someone who wants to find cases similar to mine, I want to search by claim type (4A arrest, 1A retaliation, excessive force), circuit, and outcome (survived MTD, won at trial), so I find the precedent I need.\
-  **In progress**: `src/pages/cases/index.astro`. Gap: circuit is a separate page, not a filter, and no filter covers winning at trial; "plaintiff won" also covers appeals and reversals.
+  **In progress**: `src/pages/cases/index.astro`, `src/lib/case-decisions.ts`. Gap: The Court filter is by court level, not by circuit.
 - **US-101** As someone who needs a template, I want downloadable, fillable templates for complaints, IFP applications, civil cover sheets, MTD responses, and discovery requests, so I have a starting point that's correctly formatted.\
   **In progress**: `src/pages/downloads/index.astro`, `process/discovery.md`. Gap: names the official complaint forms without linking to them; no links to the official IFP application and civil cover sheet; discovery requests can be copied but not downloaded.
 - **US-102** As someone who hit a legal word I don't know, I want to look it up in plain language, so I can keep reading.\

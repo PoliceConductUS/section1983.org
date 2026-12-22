@@ -1,44 +1,47 @@
 ---
-title: "Winegarner v. City of Irving"
-citation: "No. 3:24-CV-02171-K-BT (N.D. Tex. 2025)"
-court: "United States District Court for the Northern District of Texas"
-dateDecided: 2025-08-20
-docketNumber: "3:24-CV-02171-K-BT"
-holding: "The court dismissed all claims over a 2022 Irving arrest; officers had qualified immunity on the force, arrest, and malicious prosecution claims. The district judge accepted the magistrate judge's recommendation on September 8, 2025. The police department could not be sued, and the complaint alleged no city policy, training failure, or intentional discrimination."
+title: Winegarner v. City of Irving
+decisions:
+  - id: decision-1
+    citation: No. 3:24-CV-02171-K-BT (N.D. Tex. 2025)
+    court: United States District Court for the Northern District of Texas
+    dateDecided: 2025-08-20
+    docketNumber: 3:24-CV-02171-K-BT
+    outcomes:
+      - dismissed
+      - qi-granted
+    holding: The court dismissed all claims over a 2022 Irving arrest; officers had qualified immunity on the force, arrest, and malicious prosecution claims. The district judge accepted the magistrate judge's recommendation on September 8, 2025. The police department could not be sued, and the complaint alleged no city policy, training failure, or intentional discrimination.
 officers:
-  - name: "Officer Preston Hammel"
-  - name: "Officer Travis Reyes"
-  - name: "Officer Justin Ivey"
-  - name: "Officer John Phillips"
+  - name: Officer Preston Hammel
+  - name: Officer Travis Reyes
+  - name: Officer Justin Ivey
+  - name: Officer John Phillips
 tags:
-  - "beaten-by-police"
-  - "body-camera"
-  - "case-dismissed"
-  - "fourth-amendment"
-  - "malicious-prosecution"
-  - "monell-liability"
-  - "pro-se"
-  - "qualified-immunity"
-  - "section-1983"
-  - "suing-the-city"
-  - "texas"
-  - "video-evidence"
-  - "wrongful-arrest"
-  - "qi-granted"
+  - beaten-by-police
+  - body-camera
+  - fourth-amendment
+  - malicious-prosecution
+  - monell-liability
+  - pro-se
+  - qualified-immunity
+  - section-1983
+  - suing-the-city
+  - texas
+  - video-evidence
+  - wrongful-arrest
 cites:
-  - "monell-v-dep-t-of-soc-servs"
-  - "graham-v-connor"
-  - "ashcroft-v-iqbal"
-  - "bell-atlantic-corp-v-twombly"
-  - "valle-v-city-of-houston"
-  - "piotrowski-v-city-of-houston"
-  - "zarnow-v-city-of-wichita-falls"
-  - "peterson-v-city-of-fort-worth"
-  - "ramirez-v-martinez"
-  - "hanks-v-rogers"
-  - "young-v-city-of-irving"
-  - "terrell-v-town-of-woodworth"
-  - "thompson-v-clark"
+  - monell-v-dep-t-of-soc-servs
+  - graham-v-connor
+  - ashcroft-v-iqbal
+  - bell-atlantic-corp-v-twombly
+  - valle-v-city-of-houston
+  - piotrowski-v-city-of-houston
+  - zarnow-v-city-of-wichita-falls
+  - peterson-v-city-of-fort-worth
+  - ramirez-v-martinez
+  - hanks-v-rogers
+  - young-v-city-of-irving
+  - terrell-v-town-of-woodworth
+  - thompson-v-clark
 citedBy: []
 ---
 

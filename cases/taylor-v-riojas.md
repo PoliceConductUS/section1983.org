@@ -1,24 +1,28 @@
 ---
-title: "Taylor v. Riojas"
-citation: "592 U.S. 7 (2020)"
-court: "U.S. Supreme Court"
-dateDecided: 2020-11-02
-docketNumber: "19-1261"
-courtlistener: "https://www.courtlistener.com/c/U.S./592/7/"
-holding: "Officers accused of keeping an inmate in cells full of human waste for six days could not get qualified immunity at summary judgment on that basis."
+title: Taylor v. Riojas
+decisions:
+  - id: decision-1
+    citation: 592 U.S. 7 (2020)
+    court: U.S. Supreme Court
+    dateDecided: 2020-11-02
+    docketNumber: 19-1261
+    outcomes:
+      - qi-denied
+    holding: Officers accused of keeping an inmate in cells full of human waste for six days could not get qualified immunity at summary judgment on that basis.
+    opinionUrl: https://www.courtlistener.com/c/U.S./592/7/
+    sourceKind: opinion
 tags:
-  - "national"
-  - "eighth-amendment"
-  - "jail-conditions"
-  - "landmark"
-  - "prisoner-case"
-  - "qi-defeated"
-  - "qualified-immunity"
+  - national
+  - eighth-amendment
+  - jail-conditions
+  - landmark
+  - prisoner-case
+  - qualified-immunity
 cites:
-  - "hope-v-pelzer"
+  - hope-v-pelzer
 citedBy:
-  - "degenhardt-v-bintliff"
-  - "tamborello-v-town-of-highland-park"
+  - degenhardt-v-bintliff
+  - tamborello-v-town-of-highland-park
 ---
 
 ## What Happened

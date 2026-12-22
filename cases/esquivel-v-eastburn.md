@@ -1,34 +1,37 @@
 ---
-title: "Esquivel v. Eastburn"
-citation: "No. SA-20-CV-00377-OLG (W.D. Tex. Apr. 28, 2021)"
-court: "United States District Court for the Western District of Texas"
-dateDecided: 2021-04-28
-docketNumber: "SA-20-CV-00377-OLG"
-holding: "A pro se plaintiff's false arrest and malicious prosecution claims against state troopers failed, while his excessive force and search claims went forward. The magistrate judge also recommended dismissing the § 1983 claims against the Texas Department of Public Safety because a state agency is not a person under § 1983."
+title: Esquivel v. Eastburn
+decisions:
+  - id: decision-1
+    citation: No. SA-20-CV-00377-OLG (W.D. Tex. Apr. 28, 2021)
+    court: United States District Court for the Western District of Texas
+    dateDecided: 2021-04-28
+    docketNumber: SA-20-CV-00377-OLG
+    outcomes:
+      - dismissed
+      - qi-granted
+    holding: A pro se plaintiff's false arrest and malicious prosecution claims against state troopers failed, while his excessive force and search claims went forward. The magistrate judge also recommended dismissing the § 1983 claims against the Texas Department of Public Safety because a state agency is not a person under § 1983.
 officers:
-  - name: "Trooper Logan Eastburn"
-  - name: "Trooper Ryan Bibby"
-  - name: "Trooper Nicholas Wingate"
-  - name: "Officer David Kendrick"
+  - name: Trooper Logan Eastburn
+  - name: Trooper Ryan Bibby
+  - name: Trooper Nicholas Wingate
+  - name: Officer David Kendrick
 tags:
-  - "beaten-by-police"
-  - "case-dismissed"
-  - "held-too-long"
-  - "how-to-plead"
-  - "malicious-prosecution"
-  - "official-capacity"
-  - "pro-se"
-  - "qi-granted"
-  - "qualified-immunity"
-  - "searched-illegally"
-  - "texas"
-  - "wrongful-arrest"
+  - beaten-by-police
+  - held-too-long
+  - how-to-plead
+  - malicious-prosecution
+  - official-capacity
+  - pro-se
+  - qualified-immunity
+  - searched-illegally
+  - texas
+  - wrongful-arrest
 cites:
-  - "ashcroft-v-iqbal"
-  - "bell-atlantic-corp-v-twombly"
-  - "will-v-michigan-department-of-state-police"
-  - "pierson-v-ray"
-  - "harlow-v-fitzgerald"
+  - ashcroft-v-iqbal
+  - bell-atlantic-corp-v-twombly
+  - will-v-michigan-department-of-state-police
+  - pierson-v-ray
+  - harlow-v-fitzgerald
 citedBy: []
 ---
 

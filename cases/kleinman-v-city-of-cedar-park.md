@@ -1,18 +1,19 @@
 ---
-title: "Kleinman v. City of Cedar Park"
-citation: "No. 25-50260 (5th Cir. Dec. 19, 2025)"
-court: "United States Court of Appeals for the Fifth Circuit"
-dateDecided: 2025-12-19
-docketNumber: "25-50260"
-holding: "Heck v. Humphrey does not apply while a Texas municipal-court conviction is on appeal for a new trial in county court, because the appeal wipes out the first judgment and leaves no outstanding conviction."
+title: Kleinman v. City of Cedar Park
+decisions:
+  - id: decision-1
+    citation: No. 25-50260 (5th Cir. Dec. 19, 2025)
+    court: United States Court of Appeals for the Fifth Circuit
+    dateDecided: 2025-12-19
+    docketNumber: 25-50260
+    holding: Heck v. Humphrey does not apply while a Texas municipal-court conviction is on appeal for a new trial in county court, because the appeal wipes out the first judgment and leaves no outstanding conviction.
 tags:
-  - "texas"
-  - "heck-v-humphrey"
-  - "plaintiff-won"
+  - texas
+  - heck-v-humphrey
 cites:
-  - "deleon-v-city-of-corpus-christi"
-  - "heck-v-humphrey"
-  - "wallace-v-kato"
+  - deleon-v-city-of-corpus-christi
+  - heck-v-humphrey
+  - wallace-v-kato
 citedBy: []
 ---
 

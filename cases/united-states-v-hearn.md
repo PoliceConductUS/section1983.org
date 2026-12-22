@@ -1,17 +1,20 @@
 ---
-title: "United States v. Hearn"
-citation: "563 F.3d 95 (5th Cir. 2009)"
-court: "United States Court of Appeals for the Fifth Circuit"
-dateDecided: 2009-03-11
-docketNumber: "08-30369"
-holding: "Evidence in three hotel methamphetamine cases was admissible. A warrant based on an earlier drug buy stood even if the first entry was illegal. The Fifth Circuit also found probable cause for two arrests and an emergency justifying entry into a second hotel room."
+title: United States v. Hearn
+decisions:
+  - id: decision-1
+    citation: 563 F.3d 95 (5th Cir. 2009)
+    court: United States Court of Appeals for the Fifth Circuit
+    dateDecided: 2009-03-11
+    docketNumber: 08-30369
+    published: true
+    holding: Evidence in three hotel methamphetamine cases was admissible. A warrant based on an earlier drug buy stood even if the first entry was illegal. The Fifth Circuit also found probable cause for two arrests and an emergency justifying entry into a second hotel room.
 tags:
-  - "louisiana"
-  - "mississippi"
-  - "texas"
-  - "fourth-amendment"
-  - "probable-cause"
-  - "wrongful-arrest"
+  - louisiana
+  - mississippi
+  - texas
+  - fourth-amendment
+  - probable-cause
+  - wrongful-arrest
 cites: []
 citedBy: []
 ---

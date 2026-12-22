@@ -1,46 +1,49 @@
 ---
-title: "Hope v. Pelzer"
-citation: "536 U.S. 730 (2002)"
-court: "U.S. Supreme Court"
-dateDecided: 2002-06-27
-docketNumber: "01-309"
-courtlistener: "https://www.courtlistener.com/c/U.S./536/730/"
-holding: "A constitutional right can be 'clearly established' for qualified immunity purposes even without a prior case involving identical facts — the obvious cruelty of the conduct itself can provide fair warning."
+title: Hope v. Pelzer
+decisions:
+  - id: decision-1
+    citation: 536 U.S. 730 (2002)
+    court: U.S. Supreme Court
+    dateDecided: 2002-06-27
+    docketNumber: 01-309
+    outcomes:
+      - qi-denied
+    holding: A constitutional right can be 'clearly established' for qualified immunity purposes even without a prior case involving identical facts — the obvious cruelty of the conduct itself can provide fair warning.
+    opinionUrl: https://www.courtlistener.com/c/U.S./536/730/
+    sourceKind: opinion
 officers:
-  - name: "Sergeant Mark Pelzer"
-  - name: "Lieutenant Jim Gates"
-  - name: "Officer Gene McClaran"
+  - name: Sergeant Mark Pelzer
+  - name: Lieutenant Jim Gates
+  - name: Officer Gene McClaran
 tags:
-  - "national"
-  - "beaten-by-police"
-  - "eighth-amendment"
-  - "jail-conditions"
-  - "landmark"
-  - "plaintiff-won"
-  - "prisoner-case"
-  - "qi-defeated"
-  - "qualified-immunity"
+  - national
+  - beaten-by-police
+  - eighth-amendment
+  - jail-conditions
+  - landmark
+  - prisoner-case
+  - qualified-immunity
 cites:
-  - "harlow-v-fitzgerald"
-  - "anderson-v-creighton"
+  - harlow-v-fitzgerald
+  - anderson-v-creighton
 citedBy:
-  - "alexander-v-city-of-round-rock"
-  - "bevill-v-wheeler"
-  - "brosseau-v-haugen"
-  - "chacon-v-copeland"
-  - "club-retro-v-hilton"
-  - "cole-v-carson"
-  - "degenhardt-v-bintliff"
-  - "deville-v-marcantel"
-  - "kinney-v-weaver"
-  - "kostic-v-texas-am"
-  - "mullenix-v-luna"
-  - "pearson-v-callahan"
-  - "ratliff-v-aransas-county"
-  - "tamborello-v-town-of-highland-park"
-  - "taylor-v-riojas"
-  - "tolan-v-cotton"
-  - "winfrey-v-rogers"
+  - alexander-v-city-of-round-rock
+  - bevill-v-wheeler
+  - brosseau-v-haugen
+  - chacon-v-copeland
+  - club-retro-v-hilton
+  - cole-v-carson
+  - degenhardt-v-bintliff
+  - deville-v-marcantel
+  - kinney-v-weaver
+  - kostic-v-texas-am
+  - mullenix-v-luna
+  - pearson-v-callahan
+  - ratliff-v-aransas-county
+  - tamborello-v-town-of-highland-park
+  - taylor-v-riojas
+  - tolan-v-cotton
+  - winfrey-v-rogers
 ---
 
 ## What Happened

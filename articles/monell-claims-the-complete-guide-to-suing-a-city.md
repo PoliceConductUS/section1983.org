@@ -63,6 +63,8 @@ A single decision by the official with final authority over the subject. One dec
 
 You need the decision, the decisionmaker, the legal source of final authority over that subject, the timing, and the causal link. Read [Monell: Who Is the Final Policymaker?](/articles/monell-who-is-the-final-policymaker) and the term page on [final policymaker](/terms-and-concepts/final-policymaker).
 
+This path matters most in retaliatory-arrest cases. Against an individual officer, probable cause usually defeats a retaliatory-arrest claim under [_Nieves v. Bartlett_](/cases/nieves-v-bartlett). Against the city, [_Lozman v. City of Riviera Beach_](/cases/lozman-v-city-of-riviera-beach) carves out a narrow exception. If the city's policymakers adopted an official plan to retaliate against you and the arrest carried it out, probable cause does not bar the claim. You need records of that decision, such as council minutes, closed-session transcripts, or emails. Read [Retaliation: Probable Cause, Arguable Probable Cause, and Nieves](/articles/retaliation-probable-cause-arguable-probable-cause-and-nieves).
+
 ### 4. Ratification
 
 A final policymaker approved a subordinate's act and the basis for it. This is the path plaintiffs reach for when the city cleared the officer afterward. Standing alone, a failure to discipline one incident is usually not enough. Ratification works when the policymaker knew the basis for the conduct and expressly approved it. You must also tie the approval to an injury it could have caused. See [ratification](/terms-and-concepts/ratification).

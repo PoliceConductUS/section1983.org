@@ -1,80 +1,83 @@
 ---
-title: "Graham v. Connor"
-citation: "490 U.S. 386 (1989)"
-court: "U.S. Supreme Court"
-dateDecided: 1989-05-15
-docketNumber: "87-6571"
-courtlistener: "https://www.courtlistener.com/c/U.S./490/386/"
-holding: "All claims that law enforcement officers used excessive force during an arrest, investigatory stop, or other seizure of a free citizen must be analyzed under the Fourth Amendment's 'objective reasonableness' standard — not substantive due process."
+title: Graham v. Connor
+decisions:
+  - id: decision-1
+    citation: 490 U.S. 386 (1989)
+    court: U.S. Supreme Court
+    dateDecided: 1989-05-15
+    docketNumber: 87-6571
+    holding: All claims that law enforcement officers used excessive force during an arrest, investigatory stop, or other seizure of a free citizen must be analyzed under the Fourth Amendment's 'objective reasonableness' standard — not substantive due process.
+    opinionUrl: https://www.courtlistener.com/c/U.S./490/386/
+    sourceKind: opinion
 officers:
-  - name: "Officer Connor"
+  - name: Officer Connor
 tags:
-  - "national"
-  - "beaten-by-police"
-  - "fourth-amendment"
-  - "landmark"
-  - "not-resisting"
-  - "plaintiff-won"
-  - "stopped-for-no-reason"
+  - national
+  - beaten-by-police
+  - fourth-amendment
+  - landmark
+  - not-resisting
+  - stopped-for-no-reason
 cites:
-  - "anderson-v-creighton"
-  - "baker-v-mccollan"
-  - "terry-v-ohio"
-  - "tennessee-v-garner"
+  - anderson-v-creighton
+  - baker-v-mccollan
+  - terry-v-ohio
+  - tennessee-v-garner
 citedBy:
-  - "amnesty-america-v-town-of-west-hartford"
-  - "atwater-v-city-of-lago-vista"
-  - "bailey-v-ramos"
-  - "barnes-v-felix"
-  - "batyukova-v-doege"
-  - "baxter-v-bracey"
-  - "brooks-v-city-of-west-point-miss"
-  - "brosseau-v-haugen"
-  - "buehler-v-dear"
-  - "carnaby-v-city-of-houston"
-  - "carroll-v-ellington"
-  - "case-v-city-of-new-york"
-  - "chacon-v-copeland"
-  - "cole-v-carson"
-  - "county-of-sacramento-v-lewis"
-  - "curran-v-aleshire"
-  - "deville-v-marcantel"
-  - "estate-of-davis-ex-rel-mccully-v-city-of-n-richland-hills"
-  - "fraire-v-city-of-arlington"
-  - "glenn-v-city-of-tyler"
-  - "goodman-v-harris-cnty"
-  - "hanks-v-rogers"
-  - "harmon-v-city-of-arlington"
-  - "hodge-v-engleman"
-  - "huong-v-city-of-port-arthur"
-  - "kuha-v-city-of-minnetonka"
-  - "lago-planas-v-crocker"
-  - "mendenhall-v-riser"
-  - "mullenix-v-luna"
-  - "nieves-v-bartlett"
-  - "northington-v-jackson"
-  - "padilla-v-mason"
-  - "pe-a-v-city-of-rio-grande"
-  - "peterson-v-city-of-fort-worth"
-  - "poole-v-city-of-shreveport"
-  - "priester-v-city-of-riviera-beach"
-  - "ramirez-v-martinez"
-  - "ratliff-v-aransas-county"
-  - "roque-v-harvel"
-  - "scott-v-harris"
-  - "sligh-v-city-of-conroe"
-  - "snyder-v-trepagnier"
-  - "spencer-v-rau"
-  - "spiller-v-harris-county"
-  - "stephenson-v-mcclelland"
-  - "tarver-v-city-of-edna"
-  - "terrell-v-town-of-woodworth"
-  - "thompson-v-city-of-galveston"
-  - "tolan-v-cotton"
-  - "traylor-v-yorka"
-  - "westfall-v-luna"
-  - "winegarner-v-city-of-irving"
-  - "young-v-city-of-irving"
+  - amnesty-america-v-town-of-west-hartford
+  - atwater-v-city-of-lago-vista
+  - bailey-v-ramos
+  - barnes-v-felix
+  - batyukova-v-doege
+  - baxter-v-bracey
+  - brooks-v-city-of-west-point-miss
+  - brosseau-v-haugen
+  - buehler-v-dear
+  - carnaby-v-city-of-houston
+  - carroll-v-ellington
+  - case-v-city-of-new-york
+  - chacon-v-copeland
+  - cole-v-carson
+  - county-of-sacramento-v-lewis
+  - curran-v-aleshire
+  - deville-v-marcantel
+  - estate-of-davis-ex-rel-mccully-v-city-of-n-richland-hills
+  - fraire-v-city-of-arlington
+  - glenn-v-city-of-tyler
+  - goodman-v-harris-cnty
+  - hanks-v-rogers
+  - harmon-v-city-of-arlington
+  - hodge-v-engleman
+  - huong-v-city-of-port-arthur
+  - kuha-v-city-of-minnetonka
+  - lago-planas-v-crocker
+  - mendenhall-v-riser
+  - mullenix-v-luna
+  - nieves-v-bartlett
+  - northington-v-jackson
+  - padilla-v-mason
+  - pe-a-v-city-of-rio-grande
+  - peterson-v-city-of-fort-worth
+  - plumhoff-v-rickard
+  - poole-v-city-of-shreveport
+  - priester-v-city-of-riviera-beach
+  - ramirez-v-martinez
+  - ratliff-v-aransas-county
+  - roque-v-harvel
+  - scott-v-harris
+  - sligh-v-city-of-conroe
+  - snyder-v-trepagnier
+  - spencer-v-rau
+  - spiller-v-harris-county
+  - stephenson-v-mcclelland
+  - tarver-v-city-of-edna
+  - terrell-v-town-of-woodworth
+  - thompson-v-city-of-galveston
+  - tolan-v-cotton
+  - traylor-v-yorka
+  - westfall-v-luna
+  - winegarner-v-city-of-irving
+  - young-v-city-of-irving
 ---
 
 ## What Happened

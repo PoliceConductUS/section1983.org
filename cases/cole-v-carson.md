@@ -1,42 +1,47 @@
 ---
-title: "Cole v. Carson"
-citation: "935 F.3d 444 (5th Cir. 2019)"
-court: "United States Court of Appeals for the Fifth Circuit"
-dateDecided: 2019-08-20
-docketNumber: "14-10228"
-courtlistener: "https://www.courtlistener.com/c/F.3d/935/444/"
-holding: "Officers who shoot a suicidal teenager without warning — when the teen poses no threat and is unaware of the officers' presence — violate clearly established law, and disputed facts about the shooting must go to a jury."
+title: Cole v. Carson
+decisions:
+  - id: decision-1
+    citation: 935 F.3d 444 (5th Cir. 2019)
+    court: United States Court of Appeals for the Fifth Circuit
+    dateDecided: 2019-08-20
+    docketNumber: 14-10228
+    outcomes:
+      - qi-denied
+    published: true
+    holding: Officers who shoot a suicidal teenager without warning — when the teen poses no threat and is unaware of the officers' presence — violate clearly established law, and disputed facts about the shooting must go to a jury.
+    opinionUrl: https://www.courtlistener.com/c/F.3d/935/444/
+    sourceKind: opinion
 officers:
-  - name: "Officer Michael Hunter"
-  - name: "Officer Carl Carson"
-  - name: "Lieutenant Martin Cassidy"
-  - name: "Lieutenant Sneed"
-  - name: "Officer Vernon Doggett"
-  - name: "Officer Stephen Norris"
+  - name: Officer Michael Hunter
+  - name: Officer Carl Carson
+  - name: Lieutenant Martin Cassidy
+  - name: Lieutenant Sneed
+  - name: Officer Vernon Doggett
+  - name: Officer Stephen Norris
 tags:
-  - "louisiana"
-  - "mississippi"
-  - "texas"
-  - "beaten-by-police"
-  - "fourteenth-amendment"
-  - "fourth-amendment"
-  - "landmark"
-  - "lied-in-report"
-  - "police-shooting"
-  - "qi-defeated"
-  - "qualified-immunity"
+  - louisiana
+  - mississippi
+  - texas
+  - beaten-by-police
+  - fourteenth-amendment
+  - fourth-amendment
+  - landmark
+  - lied-in-report
+  - police-shooting
+  - qualified-immunity
 cites:
-  - "mullenix-v-luna"
-  - "tennessee-v-garner"
-  - "baker-v-putnal"
-  - "tolan-v-cotton"
-  - "graham-v-connor"
-  - "hope-v-pelzer"
-  - "brady-v-maryland"
+  - mullenix-v-luna
+  - tennessee-v-garner
+  - baker-v-putnal
+  - tolan-v-cotton
+  - graham-v-connor
+  - hope-v-pelzer
+  - brady-v-maryland
 citedBy:
-  - "batyukova-v-doege"
-  - "harmon-v-city-of-arlington"
-  - "roque-v-harvel"
+  - batyukova-v-doege
+  - harmon-v-city-of-arlington
+  - roque-v-harvel
 ---
 
 ## What Happened

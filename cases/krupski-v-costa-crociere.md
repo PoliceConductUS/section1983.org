@@ -1,16 +1,18 @@
 ---
-title: "Krupski v. Costa Crociere S.p.A."
-citation: "560 U.S. 538 (2010)"
-court: "U.S. Supreme Court"
-dateDecided: 2010-06-07
-docketNumber: "09-337"
-holding: "Under Rule 15(c)(1)(C), whether an amended complaint naming a new defendant relates back depends on what the new defendant knew or should have known during the Rule 4(m) period, not on what the plaintiff knew or how long the plaintiff waited to amend."
+title: Krupski v. Costa Crociere S.p.A.
+decisions:
+  - id: decision-1
+    citation: 560 U.S. 538 (2010)
+    court: U.S. Supreme Court
+    dateDecided: 2010-06-07
+    docketNumber: 09-337
+    holding: Under Rule 15(c)(1)(C), whether an amended complaint naming a new defendant relates back depends on what the new defendant knew or should have known during the Rule 4(m) period, not on what the plaintiff knew or how long the plaintiff waited to amend.
 tags:
-  - "national"
-  - "landmark"
-  - "how-to-plead"
+  - national
+  - landmark
+  - how-to-plead
 cites:
-  - "foman-v-davis"
+  - foman-v-davis
 citedBy: []
 ---
 

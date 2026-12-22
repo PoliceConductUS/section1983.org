@@ -1,34 +1,37 @@
 ---
-title: "Buehler v. Dear"
-citation: "No. 20-50822 (5th Cir. 2022)"
-court: "United States Court of Appeals for the Fifth Circuit"
-dateDecided: 2022-03-03
-docketNumber: "20-50822"
-holding: "The Fifth Circuit ruled against an activist arrested while filming Austin police. The officers used no excessive force, won on false arrest, and had qualified immunity on First Amendment retaliation, and the claims against the city also failed."
+title: Buehler v. Dear
+decisions:
+  - id: decision-1
+    citation: No. 20-50822 (5th Cir. 2022)
+    court: United States Court of Appeals for the Fifth Circuit
+    dateDecided: 2022-03-03
+    docketNumber: 20-50822
+    outcomes:
+      - dismissed
+      - qi-granted
+    holding: The Fifth Circuit ruled against an activist arrested while filming Austin police. The officers used no excessive force, won on false arrest, and had qualified immunity on First Amendment retaliation, and the claims against the city also failed.
 officers:
-  - name: "Officer Randy Dear"
-  - name: "Officer Quint Sebek"
-  - name: "Officer Aljoe Garibay"
-  - name: "Officer Wesley DeVries"
-  - name: "Officer Monika McCoy"
+  - name: Officer Randy Dear
+  - name: Officer Quint Sebek
+  - name: Officer Aljoe Garibay
+  - name: Officer Wesley DeVries
+  - name: Officer Monika McCoy
 tags:
-  - "louisiana"
-  - "mississippi"
-  - "texas"
-  - "arrested-for-filming"
-  - "beaten-by-police"
-  - "case-dismissed"
-  - "first-amendment"
-  - "qi-granted"
-  - "qualified-immunity"
-  - "retaliation"
-  - "suing-the-city"
-  - "wrongful-arrest"
+  - louisiana
+  - mississippi
+  - texas
+  - arrested-for-filming
+  - beaten-by-police
+  - first-amendment
+  - qualified-immunity
+  - retaliation
+  - suing-the-city
+  - wrongful-arrest
 cites:
-  - "graham-v-connor"
-  - "turner-v-driver"
+  - graham-v-connor
+  - turner-v-driver
 citedBy:
-  - "bailey-v-ramos"
+  - bailey-v-ramos
 ---
 
 ## What This Case Is About

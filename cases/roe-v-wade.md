@@ -1,17 +1,19 @@
 ---
-title: "Roe v. Wade"
-citation: "410 U.S. 113 (1973)"
-court: "U.S. Supreme Court"
-dateDecided: 1973-01-22
-docketNumber: "70-18"
-holding: "The Court held that the Constitution protected a woman's qualified right to choose abortion, a rule later overruled by Dobbs."
+title: Roe v. Wade
+decisions:
+  - id: decision-1
+    citation: 410 U.S. 113 (1973)
+    court: U.S. Supreme Court
+    dateDecided: 1973-01-22
+    docketNumber: 70-18
+    holding: The Court held that the Constitution protected a woman's qualified right to choose abortion, a rule later overruled by Dobbs.
 tags:
-  - "national"
-  - "overruled-precedent"
-  - "substantive-due-process"
+  - national
+  - overruled-precedent
+  - substantive-due-process
 cites: []
 citedBy:
-  - "dobbs-v-jackson-womens-health-organization"
+  - dobbs-v-jackson-womens-health-organization
 ---
 
 ## What Happened

@@ -1,20 +1,22 @@
 ---
 import Base from "./Base.astro";
+import DecisionSource from "../components/DecisionSource.astro";
 import { TOPICS } from "../lib/case-hubs";
 import { caseTitle } from "../lib/seo";
+import {
+  decisionBlockModel,
+  headlineDecision,
+  inForceOutcomes,
+  type Decision,
+} from "../lib/case-decisions";
 import type { RelatedLink } from "../lib/related";
 import type { HubLink } from "../lib/case-hub-index";
 
 interface Props {
   title: string;
-  citation: string;
-  court: string;
-  dateDecided: Date;
+  decisions: Decision[];
   updatedDate?: Date;
-  docketNumber: string;
   canonicalUrl: string;
-  courtlistener?: string;
-  holding: string;
   officers?: { name: string; profile?: string }[];
   tags?: string[];
   cites?: string[];
@@ -27,14 +29,9 @@ interface Props {
 
 const {
   title,
-  citation,
-  court,
-  dateDecided,
+  decisions,
   updatedDate,
-  docketNumber,
   canonicalUrl,
-  courtlistener,
-  holding,
   officers,
   tags,
   cites,
@@ -45,6 +42,16 @@ const {
   relatedArticles = [],
 } = Astro.props;
 
+const headline = headlineDecision(decisions);
+const { citation, court, docketNumber, holding } = headline;
+const block = decisionBlockModel(decisions, title);
+const several = decisions.length > 1;
+const courtLabelsHref =
+  "/terms-and-concepts/binding-precedent/#how-this-site-labels-courts";
+const linkClass =
+  "focus-ring surface-link text-navy underline decoration-gold decoration-2 underline-offset-2";
+
+const storedTags = new Set(tags ?? []);
 const hubHrefByTag = new Map<string, string>();
 for (const link of hubLinks) {
   if (link.kind === "state") {
@@ -58,17 +65,35 @@ for (const topic of TOPICS) {
     }
   }
 }
+const outcomeLinks = hubLinks.filter((l) => l.kind === "outcome");
 const topicLinks = hubLinks.filter((l) => l.kind === "topic");
 const circuitLink = hubLinks.find((l) => l.kind === "circuit");
+// State hubs the case reaches only through its headline court.
+const derivedStateLinks = hubLinks.filter(
+  (l) => l.kind === "state" && !storedTags.has(l.href.split("/")[3]),
+);
+const browseLinks = [
+  ...derivedStateLinks,
+  ...(circuitLink ? [circuitLink] : []),
+  ...topicLinks,
+];
 
-const formattedDate = dateDecided.toLocaleDateString("en-US", {
+const formattedDate = new Date(
+  `${new Date(headline.dateDecided).toISOString().slice(0, 10)}T00:00:00Z`,
+).toLocaleDateString("en-US", {
   timeZone: "UTC",
   year: "numeric",
   month: "long",
   day: "numeric",
 });
 
-const pageTitle = caseTitle(title, citation, court, tags);
+const pageTitle = caseTitle(
+  title,
+  citation,
+  court,
+  tags,
+  inForceOutcomes(decisions, decisions.indexOf(headline)),
+);
 
 const institute = {
   "@type": "Organization",
@@ -115,19 +140,12 @@ const structuredData = {
         <div>
           <span class="font-semibold text-navy">Docket:</span> {docketNumber}
         </div>
-        {courtlistener && (
-          <div>
-            <a
-              href={courtlistener}
-              target="_blank"
-              rel="noopener"
-              class="focus-ring surface-link text-navy underline decoration-gold decoration-2 underline-offset-2"
-            >
-              View on CourtListener ↗
-            </a>
-          </div>
-        )}
       </div>
+      {block.headerSource && (
+        <div class="mb-4">
+          <DecisionSource source={block.headerSource} />
+        </div>
+      )}
 
       {officers && officers.length > 0 && (
         <div class="text-sm text-slate-600 mb-4">
@@ -158,9 +176,102 @@ const structuredData = {
       </div>
     </div>
 
-    {tags && tags.length > 0 && (
+    <div class="mt-8 mb-8 not-prose">
+      <h2 class="text-lg font-bold text-navy mb-3">
+        {several ? "Decisions" : "Decision"}
+      </h2>
+      {(() => {
+        const items = block.entries.map((entry) => {
+          const heading = (
+            <>
+              {entry.date} ·{" "}
+              <a href={courtLabelsHref} class={linkClass}>
+                {entry.levelLabel}
+              </a>
+            </>
+          );
+          return (
+            <>
+              {several ? (
+                <h3 class="text-base font-semibold text-navy">{heading}</h3>
+              ) : (
+                <p class="text-sm text-slate-700">{heading}</p>
+              )}
+              {entry.marker && (
+                <p class="text-xs font-semibold uppercase text-slate-600">
+                  {entry.marker}
+                </p>
+              )}
+              {entry.postureLabel && (
+                <p class="text-sm text-slate-700">{entry.postureLabel}</p>
+              )}
+              {entry.outcomes.length > 0 && (
+                <p class="text-sm text-slate-700 font-semibold">
+                  {entry.outcomes.map((o, i) => (
+                    <>
+                      {i > 0 && ", "}
+                      {!o.inForce && !entry.marker ? (
+                        <>
+                          <s>{o.label}</s>
+                          <span class="sr-only"> (no longer in force)</span>
+                        </>
+                      ) : (
+                        o.label
+                      )}
+                    </>
+                  ))}
+                </p>
+              )}
+              {entry.unconfirmedNote && (
+                <p class="text-sm text-slate-600">{entry.unconfirmedNote}</p>
+              )}
+              {entry.notes.map((note) => (
+                <p class="text-sm text-slate-600">{note}</p>
+              ))}
+              {entry.treatment.map((t) => (
+                <p class="text-sm text-slate-600">
+                  {t.href ? (
+                    <a href={t.href} class={linkClass}>
+                      {t.note}
+                    </a>
+                  ) : (
+                    t.note
+                  )}
+                </p>
+              ))}
+              {several && (
+                <>
+                  <p class="text-sm text-slate-700 font-mono">
+                    {entry.citation}
+                  </p>
+                  <p class="text-sm text-slate-600">
+                    <span class="font-semibold text-navy">Docket:</span>{" "}
+                    {entry.docketNumber}
+                  </p>
+                  <div class="bg-cream rounded p-4 border-s-4 border-gold">
+                    <p class="text-slate-800">{entry.holding}</p>
+                  </div>
+                  {entry.source && <DecisionSource source={entry.source} />}
+                </>
+              )}
+            </>
+          );
+        });
+        return several ? (
+          <ol>
+            {items.map((item) => (
+              <li class="border-s-4 border-slate-200 ps-4 mb-6">{item}</li>
+            ))}
+          </ol>
+        ) : (
+          <div class="border-s-4 border-slate-200 ps-4 mb-6">{items[0]}</div>
+        );
+      })()}
+    </div>
+
+    {((tags && tags.length > 0) || outcomeLinks.length > 0) && (
       <div class="flex flex-wrap gap-2 mb-8">
-        {tags.map((tag) => (
+        {(tags ?? []).map((tag) => (
           <a
             href={hubHrefByTag.get(tag) ?? `/cases/?tags=${tag}`}
             class="text-xs chip-link bg-slate-100 hover:bg-gold hover:text-navy px-3 py-1 rounded transition-colors focus-ring"
@@ -168,13 +279,21 @@ const structuredData = {
             {tag.replace(/-/g, " ")}
           </a>
         ))}
+        {outcomeLinks.map((l) => (
+          <a
+            href={l.href}
+            class="text-xs chip-link tag-chip--outcome hover:bg-gold hover:text-navy px-3 py-1 rounded transition-colors focus-ring"
+          >
+            {l.label}
+          </a>
+        ))}
       </div>
     )}
 
-    {(circuitLink || topicLinks.length > 0) && (
+    {browseLinks.length > 0 && (
       <p class="text-sm text-slate-600 mb-8 not-prose">
         <span class="font-semibold text-navy">Browse related cases:</span>{" "}
-        {[...(circuitLink ? [circuitLink] : []), ...topicLinks].map((l, i) => (
+        {browseLinks.map((l, i) => (
           <>
             {i > 0 && " · "}
             <a

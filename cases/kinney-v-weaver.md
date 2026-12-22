@@ -1,42 +1,47 @@
 ---
-title: "Kinney v. Weaver"
-citation: "367 F.3d 337 (5th Cir. 2004) (en banc)"
-court: "United States Court of Appeals for the Fifth Circuit"
-dateDecided: 2004-04-15
-docketNumber: "00-40557"
-courtlistener: "https://www.courtlistener.com/opinion/34821/kinney-v-weaver/"
-holding: "Police chiefs and sheriffs who boycotted two police academy instructors and pressed the academy to fire them, because the instructors testified against police in a federal excessive force case, were denied qualified immunity at summary judgment on the § 1985(2) witness-retaliation claim and the First Amendment claim. The full court split 9 to 6. Officials kept immunity on the due process claim."
+title: Kinney v. Weaver
+decisions:
+  - id: decision-1
+    citation: 367 F.3d 337 (5th Cir. 2004) (en banc)
+    court: United States Court of Appeals for the Fifth Circuit
+    dateDecided: 2004-04-15
+    docketNumber: 00-40557
+    outcomes:
+      - qi-denied
+    published: true
+    holding: Police chiefs and sheriffs who boycotted two police academy instructors and pressed the academy to fire them, because the instructors testified against police in a federal excessive force case, were denied qualified immunity at summary judgment on the § 1985(2) witness-retaliation claim and the First Amendment claim. The full court split 9 to 6. Officials kept immunity on the due process claim.
+    opinionUrl: https://www.courtlistener.com/opinion/34821/kinney-v-weaver/
+    sourceKind: opinion
 officers:
-  - name: "Sheriff Bobby Weaver"
-  - name: "Sheriff J.B. Smith"
-  - name: "Sheriff Bob Green"
-  - name: 'Chief W.A. "Bill" Young'
-  - name: "Director of Public Safety Ronnie Moore"
-  - name: 'Chief Charles "Chuck" Williams'
-  - name: "Chief Ted Gibson"
+  - name: Sheriff Bobby Weaver
+  - name: Sheriff J.B. Smith
+  - name: Sheriff Bob Green
+  - name: Chief W.A. "Bill" Young
+  - name: Director of Public Safety Ronnie Moore
+  - name: Chief Charles "Chuck" Williams
+  - name: Chief Ted Gibson
 tags:
-  - "louisiana"
-  - "mississippi"
-  - "texas"
-  - "first-amendment"
-  - "first-amendment-retaliation"
-  - "retaliation"
-  - "conspiracy"
-  - "qualified-immunity"
-  - "qi-defeated"
-  - "summary-judgment"
-  - "landmark"
-  - "harlow-v-fitzgerald"
-  - "anderson-v-creighton"
-  - "hope-v-pelzer"
+  - louisiana
+  - mississippi
+  - texas
+  - first-amendment
+  - first-amendment-retaliation
+  - retaliation
+  - conspiracy
+  - qualified-immunity
+  - summary-judgment
+  - landmark
+  - harlow-v-fitzgerald
+  - anderson-v-creighton
+  - hope-v-pelzer
 cites:
-  - "anderson-v-creighton"
-  - "blackburn-v-city-of-marshall"
-  - "harlow-v-fitzgerald"
-  - "hope-v-pelzer"
+  - anderson-v-creighton
+  - blackburn-v-city-of-marshall
+  - harlow-v-fitzgerald
+  - hope-v-pelzer
 citedBy:
-  - "bevill-v-fletcher"
-  - "bevill-v-wheeler"
+  - bevill-v-fletcher
+  - bevill-v-wheeler
 ---
 
 ## What Happened

@@ -1,21 +1,22 @@
 ---
-title: "Barnes v. Felix"
-citation: "605 U.S. ___ (2025)"
-court: "U.S. Supreme Court"
-dateDecided: 2025-05-15
-docketNumber: "23-1239"
-holding: "The Fifth Circuit's 'moment-of-threat' rule, which limited the excessive force inquiry to only the instant of the shooting, conflicts with the totality-of-the-circumstances analysis required by the Fourth Amendment. Courts must consider the full sequence of events leading to the use of force."
+title: Barnes v. Felix
+decisions:
+  - id: decision-1
+    citation: 605 U.S. ___ (2025)
+    court: U.S. Supreme Court
+    dateDecided: 2025-05-15
+    docketNumber: 23-1239
+    holding: The Fifth Circuit's 'moment-of-threat' rule, which limited the excessive force inquiry to only the instant of the shooting, conflicts with the totality-of-the-circumstances analysis required by the Fourth Amendment. Courts must consider the full sequence of events leading to the use of force.
 tags:
-  - "national"
-  - "beaten-by-police"
-  - "fourth-amendment"
-  - "killed-by-police"
-  - "plaintiff-won"
-  - "police-shooting"
+  - national
+  - beaten-by-police
+  - fourth-amendment
+  - killed-by-police
+  - police-shooting
 cites:
-  - "graham-v-connor"
-  - "tennessee-v-garner"
-  - "scott-v-harris"
+  - graham-v-connor
+  - tennessee-v-garner
+  - scott-v-harris
 citedBy: []
 ---
 

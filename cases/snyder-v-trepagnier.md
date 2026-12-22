@@ -1,41 +1,45 @@
 ---
-title: "Snyder v. Trepagnier"
-citation: "142 F.3d 791 (5th Cir. 1998)"
-court: "United States Court of Appeals for the Fifth Circuit"
-dateDecided: 1998-05-27
-docketNumber: "96-30935"
-holding: "New Orleans was not liable for an officer shooting a fleeing man in the back because the evidence did not show deliberate indifference or causation. The officer kept qualified immunity: the jury could find excessive force and still find he reasonably believed the man was armed."
+title: Snyder v. Trepagnier
+decisions:
+  - id: decision-1
+    citation: 142 F.3d 791 (5th Cir. 1998)
+    court: United States Court of Appeals for the Fifth Circuit
+    dateDecided: 1998-05-27
+    docketNumber: 96-30935
+    outcomes:
+      - dismissed
+      - qi-granted
+    published: true
+    holding: "New Orleans was not liable for an officer shooting a fleeing man in the back because the evidence did not show deliberate indifference or causation. The officer kept qualified immunity: the jury could find excessive force and still find he reasonably believed the man was armed."
 officers:
-  - name: "Officer Sidney Trepagnier"
-  - name: "Officer Joseph Valiente"
+  - name: Officer Sidney Trepagnier
+  - name: Officer Joseph Valiente
 tags:
-  - "louisiana"
-  - "mississippi"
-  - "texas"
-  - "beaten-by-police"
-  - "case-dismissed"
-  - "excessive-force"
-  - "fourth-amendment"
-  - "police-shooting"
-  - "qi-granted"
-  - "qualified-immunity"
-  - "suing-the-city"
+  - louisiana
+  - mississippi
+  - texas
+  - beaten-by-police
+  - excessive-force
+  - fourth-amendment
+  - police-shooting
+  - qualified-immunity
+  - suing-the-city
 cites:
-  - "monell-v-dep-t-of-soc-servs"
-  - "city-of-canton-v-harris"
-  - "bd-of-comm-rs-of-bryan-cnty-v-brown-brown"
-  - "hale-v-townley"
-  - "graham-v-connor"
-  - "anderson-v-creighton"
-  - "presley-v-city-of-benbrook"
+  - monell-v-dep-t-of-soc-servs
+  - city-of-canton-v-harris
+  - bd-of-comm-rs-of-bryan-cnty-v-brown-brown
+  - hale-v-townley
+  - graham-v-connor
+  - anderson-v-creighton
+  - presley-v-city-of-benbrook
 citedBy:
-  - "brown-v-bryan-county-bryan-county"
-  - "estate-of-davis-ex-rel-mccully-v-city-of-n-richland-hills"
-  - "fuentes-v-nueces-county"
-  - "gros-v-city-of-grand-prairie"
-  - "peterson-v-city-of-fort-worth"
-  - "piotrowski-v-city-of-houston"
-  - "tamborello-v-town-of-highland-park"
+  - brown-v-bryan-county-bryan-county
+  - estate-of-davis-ex-rel-mccully-v-city-of-n-richland-hills
+  - fuentes-v-nueces-county
+  - gros-v-city-of-grand-prairie
+  - peterson-v-city-of-fort-worth
+  - piotrowski-v-city-of-houston
+  - tamborello-v-town-of-highland-park
 ---
 
 ## What This Case Is About

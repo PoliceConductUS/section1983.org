@@ -1,0 +1,14 @@
+apiVersion: ralph.lit/v1alpha1
+kind: Authority
+metadata:
+  name: candidate-only
+  labels:
+    tier: candidate
+spec:
+  citation: 2 F.4th 2
+  caseRecord:
+    docket:
+      docketNumber: 2:00-cv-00002
+  source:
+    storage:
+      uri: https://opinions.example.org/candidate-only

@@ -18,6 +18,24 @@ npm ci
 npm run dev
 ```
 
+### Git hooks
+
+Enable the privacy hooks once per clone:
+
+```sh
+git config core.hooksPath .githooks
+```
+
+They refuse a commit, merge, or commit message that holds the home folder, the library location, the cloud-sync folder prefix, or the CourtListener token. They need `node` on `PATH` (activate mise) and read `.env` from the worktree being committed. `npm run privacy:check -- --all` checks every tracked file.
+
+### Authority library lookup
+
+```sh
+npm run authorities:check -- --fields <slug>
+```
+
+It reads one case's record in the local authority library at `AUTHORITIES_DIR` (set in `.env`) and prints its citation, docket number, and public source URL. In place of a URI it will not show, it prints `non-web`, `personal-storage`, `credentialed`, or `absent`, and it prints a `status:` line for a missing folder or record. It never writes to the library. Make the library folder available offline before you run it.
+
 ## Build
 
 ```bash
@@ -39,6 +57,8 @@ The link check builds the site and runs lychee over every page in `dist/`. It ch
 ```sh
 COURTLISTENER_API_TOKEN=<your token> npm run links:courtlistener
 ```
+
+`npm run links:courtlistener` also loads `.env` when it exists, so you can set `COURTLISTENER_API_TOKEN` there instead.
 
 ## Agent Workflow
 

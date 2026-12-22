@@ -1,30 +1,32 @@
 ---
-title: "Leatherman v. Tarrant County Narcotics Intelligence & Coordination Unit"
-citation: "507 U.S. 163 (1993)"
-court: "U.S. Supreme Court"
-dateDecided: 1993-03-03
-docketNumber: "91-1657"
-courtlistener: "https://www.courtlistener.com/c/U.S./507/163/"
-holding: "The ordinary Rule 8 pleading requirements apply to § 1983 municipal-liability claims. A special heightened pleading standard is improper."
+title: Leatherman v. Tarrant County Narcotics Intelligence & Coordination Unit
+decisions:
+  - id: decision-1
+    citation: 507 U.S. 163 (1993)
+    court: U.S. Supreme Court
+    dateDecided: 1993-03-03
+    docketNumber: 91-1657
+    holding: The ordinary Rule 8 pleading requirements apply to § 1983 municipal-liability claims. A special heightened pleading standard is improper.
+    opinionUrl: https://www.courtlistener.com/c/U.S./507/163/
+    sourceKind: opinion
 tags:
-  - "national"
-  - "how-to-plead"
-  - "landmark"
-  - "plaintiff-won"
-  - "suing-the-city"
+  - national
+  - how-to-plead
+  - landmark
+  - suing-the-city
 cites:
-  - "monell-v-dep-t-of-soc-servs"
-  - "city-of-canton-v-harris"
-  - "owen-v-city-of-independence"
+  - monell-v-dep-t-of-soc-servs
+  - city-of-canton-v-harris
+  - owen-v-city-of-independence
 citedBy:
-  - "anderson-v-pasadena-independent-school-district"
-  - "babb-v-dorman"
-  - "baker-v-putnal"
-  - "burns-toole-v-byrne"
-  - "johnson-v-city-of-shelby"
-  - "littell-v-hous-indep-sch-dist"
-  - "livingston-v-desoto-indep-sch-dist"
-  - "ratliff-v-aransas-county"
+  - anderson-v-pasadena-independent-school-district
+  - babb-v-dorman
+  - baker-v-putnal
+  - burns-toole-v-byrne
+  - johnson-v-city-of-shelby
+  - littell-v-hous-indep-sch-dist
+  - livingston-v-desoto-indep-sch-dist
+  - ratliff-v-aransas-county
 ---
 
 ## What Happened

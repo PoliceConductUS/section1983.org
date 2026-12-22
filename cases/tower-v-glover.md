@@ -1,24 +1,25 @@
 ---
-title: "Tower v. Glover"
-citation: "467 U.S. 914 (1984)"
-court: "U.S. Supreme Court"
-dateDecided: 1984-06-25
-docketNumber: "82-1988"
-holding: "Public defenders do not have immunity from § 1983 suits alleging they intentionally conspired with state officials to deprive a client of federal rights."
+title: Tower v. Glover
+decisions:
+  - id: decision-1
+    citation: 467 U.S. 914 (1984)
+    court: U.S. Supreme Court
+    dateDecided: 1984-06-25
+    docketNumber: 82-1988
+    holding: Public defenders do not have immunity from § 1983 suits alleging they intentionally conspired with state officials to deprive a client of federal rights.
 tags:
-  - "national"
-  - "landmark"
-  - "section-1983"
-  - "court-made-rules"
-  - "absolute-immunity"
-  - "conspiracy"
-  - "plaintiff-won"
+  - national
+  - landmark
+  - section-1983
+  - court-made-rules
+  - absolute-immunity
+  - conspiracy
 cites:
-  - "imbler-v-pachtman"
-  - "pierson-v-ray"
+  - imbler-v-pachtman
+  - pierson-v-ray
 citedBy:
-  - "malley-v-briggs"
-  - "wyatt-v-cole"
+  - malley-v-briggs
+  - wyatt-v-cole
 ---
 
 ## What Happened

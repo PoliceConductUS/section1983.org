@@ -1,15 +1,19 @@
 ---
-title: "Gonzalez v. Kay"
-citation: "577 F.3d 600 (5th Cir. 2009)"
-court: "United States Court of Appeals for the Fifth Circuit"
-dateDecided: 2009-08-03
-docketNumber: "08-20544"
-holding: "A debt collection letter sent on a law firm's letterhead, with a disclaimer on the back stating no attorney had reviewed the account, could constitute a false, deceptive, or misleading representation under the Fair Debt Collection Practices Act."
-tags:
-  - "survived-mtd"
+title: Gonzalez v. Kay
+decisions:
+  - id: decision-1
+    citation: 577 F.3d 600 (5th Cir. 2009)
+    court: United States Court of Appeals for the Fifth Circuit
+    dateDecided: 2009-08-03
+    docketNumber: 08-20544
+    outcomes:
+      - survived-dismissal
+    published: true
+    holding: A debt collection letter sent on a law firm's letterhead, with a disclaimer on the back stating no attorney had reviewed the account, could constitute a false, deceptive, or misleading representation under the Fair Debt Collection Practices Act.
+tags: []
 cites:
-  - "bell-atlantic-corp-v-twombly"
-  - "ashcroft-v-iqbal"
+  - bell-atlantic-corp-v-twombly
+  - ashcroft-v-iqbal
 citedBy: []
 ---
 

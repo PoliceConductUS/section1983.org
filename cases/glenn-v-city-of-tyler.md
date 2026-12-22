@@ -1,28 +1,32 @@
 ---
-title: "Glenn v. City of Tyler"
-citation: "242 F.3d 307 (5th Cir. 2001)"
-court: "United States Court of Appeals for the Fifth Circuit"
-dateDecided: 2001-02-22
-docketNumber: "00-40133"
-holding: "The Fifth Circuit reversed and held that the officers had qualified immunity on false arrest, unreasonable seizure, and excessive force claims. Handcuffing too tightly, without more, is not excessive force. State-law claims were remanded."
+title: Glenn v. City of Tyler
+decisions:
+  - id: decision-1
+    citation: 242 F.3d 307 (5th Cir. 2001)
+    court: United States Court of Appeals for the Fifth Circuit
+    dateDecided: 2001-02-22
+    docketNumber: 00-40133
+    outcomes:
+      - qi-granted
+    published: true
+    holding: The Fifth Circuit reversed and held that the officers had qualified immunity on false arrest, unreasonable seizure, and excessive force claims. Handcuffing too tightly, without more, is not excessive force. State-law claims were remanded.
 officers:
-  - name: "Officer Kyle Rhodes"
-  - name: "Officer Brian Tomlin"
+  - name: Officer Kyle Rhodes
+  - name: Officer Brian Tomlin
 tags:
-  - "louisiana"
-  - "mississippi"
-  - "texas"
-  - "probable-cause"
-  - "qi-granted"
-  - "qualified-immunity"
-  - "wrongful-arrest"
-  - "excessive-force"
+  - louisiana
+  - mississippi
+  - texas
+  - probable-cause
+  - qualified-immunity
+  - wrongful-arrest
+  - excessive-force
 cites:
-  - "graham-v-connor"
+  - graham-v-connor
 citedBy:
-  - "freeman-v-gore"
-  - "spencer-v-rau"
-  - "tarver-v-city-of-edna"
+  - freeman-v-gore
+  - spencer-v-rau
+  - tarver-v-city-of-edna
 ---
 
 ## What This Case Is About

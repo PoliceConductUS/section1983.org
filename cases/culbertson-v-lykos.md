@@ -1,34 +1,37 @@
 ---
-title: "Culbertson v. Lykos"
-citation: "790 F.3d 608 (5th Cir. 2015)"
-court: "United States Court of Appeals for the Fifth Circuit"
-dateDecided: 2015-06-22
-docketNumber: "13-20569"
-holding: "Former crime lab employees stated a plausible § 1983 First Amendment retaliation claim against Harris County based on the Commissioners Court's ratification of the district attorney's alleged retaliatory campaign, but the assistant district attorney was entitled to qualified immunity because it was not clearly established that a non-final-decision-maker could be individually liable for a recommendation leading to adverse action."
+title: Culbertson v. Lykos
+decisions:
+  - id: decision-1
+    citation: 790 F.3d 608 (5th Cir. 2015)
+    court: United States Court of Appeals for the Fifth Circuit
+    dateDecided: 2015-06-22
+    docketNumber: 13-20569
+    outcomes:
+      - qi-granted
+      - survived-dismissal
+    published: true
+    holding: Former crime lab employees stated a plausible § 1983 First Amendment retaliation claim against Harris County based on the Commissioners Court's ratification of the district attorney's alleged retaliatory campaign, but the assistant district attorney was entitled to qualified immunity because it was not clearly established that a non-final-decision-maker could be individually liable for a recommendation leading to adverse action.
 tags:
-  - "louisiana"
-  - "mississippi"
-  - "texas"
-  - "first-amendment"
-  - "plaintiff-won"
-  - "qi-granted"
-  - "qualified-immunity"
-  - "retaliation"
-  - "suing-the-city"
-  - "survived-mtd"
+  - louisiana
+  - mississippi
+  - texas
+  - first-amendment
+  - qualified-immunity
+  - retaliation
+  - suing-the-city
 cites:
-  - "monell-v-dep-t-of-soc-servs"
-  - "city-of-st-louis-v-praprotnik"
-  - "piotrowski-v-city-of-houston"
-  - "will-v-michigan-department-of-state-police"
-  - "kentucky-v-graham"
-  - "ashcroft-v-iqbal"
-  - "bell-atlantic-corp-v-twombly"
-  - "jett-v-dallas-independent-school-district"
-  - "imbler-v-pachtman"
+  - monell-v-dep-t-of-soc-servs
+  - city-of-st-louis-v-praprotnik
+  - piotrowski-v-city-of-houston
+  - will-v-michigan-department-of-state-police
+  - kentucky-v-graham
+  - ashcroft-v-iqbal
+  - bell-atlantic-corp-v-twombly
+  - jett-v-dallas-independent-school-district
+  - imbler-v-pachtman
 citedBy:
-  - "bevill-v-fletcher"
-  - "tamborello-v-town-of-highland-park"
+  - bevill-v-fletcher
+  - tamborello-v-town-of-highland-park
 ---
 
 ## What This Case Is About

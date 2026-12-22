@@ -1,20 +1,23 @@
 ---
-title: "Strickler v. Greene"
-citation: "527 U.S. 263 (1999)"
-court: "U.S. Supreme Court"
-dateDecided: 1999-06-17
-docketNumber: "98-5864"
-courtlistener: "https://www.courtlistener.com/c/U.S./527/263/"
-holding: "Virginia withheld favorable evidence, but Strickler lost his Brady claim because he did not show a reasonable probability of a different result. A Brady violation requires evidence favorable to the accused, suppression by the State, and prejudice."
+title: Strickler v. Greene
+decisions:
+  - id: decision-1
+    citation: 527 U.S. 263 (1999)
+    court: U.S. Supreme Court
+    dateDecided: 1999-06-17
+    docketNumber: 98-5864
+    holding: Virginia withheld favorable evidence, but Strickler lost his Brady claim because he did not show a reasonable probability of a different result. A Brady violation requires evidence favorable to the accused, suppression by the State, and prejudice.
+    opinionUrl: https://www.courtlistener.com/c/U.S./527/263/
+    sourceKind: opinion
 tags:
-  - "national"
-  - "brady-violation"
-  - "due-process"
-  - "fourteenth-amendment"
-  - "section-1983"
+  - national
+  - brady-violation
+  - due-process
+  - fourteenth-amendment
+  - section-1983
 cites:
-  - "brady-v-maryland"
-  - "kyles-v-whitley"
+  - brady-v-maryland
+  - kyles-v-whitley
 citedBy: []
 ---
 

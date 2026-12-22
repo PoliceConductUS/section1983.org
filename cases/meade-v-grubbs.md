@@ -1,38 +1,42 @@
 ---
-title: "Meade v. Grubbs"
-citation: "841 F.2d 1512 (10th Cir. 1988)"
-court: "United States Court of Appeals for the Tenth Circuit"
-dateDecided: 1988-03-11
-docketNumber: "84-2631"
-courtlistener: "https://www.courtlistener.com/c/F.2d/841/1512/"
-holding: "A man who alleged deputies beat him during jail booking and denied him medical care stated § 1983 claims, so dismissal of his suit was reversed in part. The Tenth Circuit also held that missing a local-rule deadline by days did not justify dismissal with prejudice."
+title: Meade v. Grubbs
+decisions:
+  - id: decision-1
+    citation: 841 F.2d 1512 (10th Cir. 1988)
+    court: United States Court of Appeals for the Tenth Circuit
+    dateDecided: 1988-03-11
+    docketNumber: 84-2631
+    outcomes:
+      - survived-dismissal
+    published: true
+    holding: A man who alleged deputies beat him during jail booking and denied him medical care stated § 1983 claims, so dismissal of his suit was reversed in part. The Tenth Circuit also held that missing a local-rule deadline by days did not justify dismissal with prejudice.
+    opinionUrl: https://www.courtlistener.com/c/F.2d/841/1512/
+    sourceKind: opinion
 tags:
-  - "colorado"
-  - "kansas"
-  - "new-mexico"
-  - "oklahoma"
-  - "utah"
-  - "wyoming"
-  - "beaten-by-police"
-  - "excessive-force"
-  - "fourteenth-amendment"
-  - "how-to-plead"
-  - "ignored-medical-needs"
-  - "plaintiff-won"
-  - "pro-se"
-  - "section-1983"
-  - "suing-the-city"
-  - "survived-mtd"
-  - "landmark"
-  - "qualified-immunity"
+  - colorado
+  - kansas
+  - new-mexico
+  - oklahoma
+  - utah
+  - wyoming
+  - beaten-by-police
+  - excessive-force
+  - fourteenth-amendment
+  - how-to-plead
+  - ignored-medical-needs
+  - pro-se
+  - section-1983
+  - suing-the-city
+  - landmark
+  - qualified-immunity
 officers:
-  - name: "Deputy Grubbs"
-  - name: "Sheriff J.D. Sharp"
+  - name: Deputy Grubbs
+  - name: Sheriff J.D. Sharp
 cites:
-  - "monell-v-dep-t-of-soc-servs"
-  - "kentucky-v-graham"
-  - "harlow-v-fitzgerald"
-  - "imbler-v-pachtman"
+  - monell-v-dep-t-of-soc-servs
+  - kentucky-v-graham
+  - harlow-v-fitzgerald
+  - imbler-v-pachtman
 citedBy: []
 ---
 

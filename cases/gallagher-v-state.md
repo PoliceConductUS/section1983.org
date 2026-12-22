@@ -1,16 +1,18 @@
 ---
-title: "Gallagher v. State"
-citation: "778 S.W.2d 153 (Tex. App.—Houston [1st Dist.] 1989)"
-court: "Texas Court of Appeals, First District, Houston"
-dateDecided: 1989-09-14
-docketNumber: "01-88-00546-CR"
-holding: "An officer had probable cause to arrest a visibly drunk car passenger for public intoxication after a restaurant manager reported his condition. The court upheld the denial of his motion to suppress the drugs found during booking."
+title: Gallagher v. State
+decisions:
+  - id: decision-1
+    citation: 778 S.W.2d 153 (Tex. App.—Houston [1st Dist.] 1989)
+    court: Texas Court of Appeals, First District, Houston
+    dateDecided: 1989-09-14
+    docketNumber: 01-88-00546-CR
+    holding: An officer had probable cause to arrest a visibly drunk car passenger for public intoxication after a restaurant manager reported his condition. The court upheld the denial of his motion to suppress the drugs found during booking.
 officers:
-  - name: "Officer Torres"
+  - name: Officer Torres
 tags:
-  - "probable-cause"
-  - "texas"
-  - "wrongful-arrest"
+  - probable-cause
+  - texas
+  - wrongful-arrest
 cites: []
 citedBy: []
 ---

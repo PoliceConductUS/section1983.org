@@ -1,38 +1,43 @@
 ---
-title: "Mattos v. Agarano"
-citation: "661 F.3d 433 (9th Cir. 2011)"
-court: "United States Court of Appeals for the Ninth Circuit"
-dateDecided: 2011-10-17
-docketNumber: "08-15567"
-courtlistener: "https://www.courtlistener.com/opinion/615433/mattos-v-agarano/"
-holding: "Two women tased by police alleged excessive force, but the officers received qualified immunity because the law was not clearly established in 2004 or 2006. The en banc Ninth Circuit let Malaika Brooks's state-law assault and battery claims go forward."
+title: Mattos v. Agarano
+decisions:
+  - id: decision-1
+    citation: 661 F.3d 433 (9th Cir. 2011)
+    court: United States Court of Appeals for the Ninth Circuit
+    dateDecided: 2011-10-17
+    docketNumber: 08-15567
+    outcomes:
+      - qi-granted
+    published: true
+    holding: Two women tased by police alleged excessive force, but the officers received qualified immunity because the law was not clearly established in 2004 or 2006. The en banc Ninth Circuit let Malaika Brooks's state-law assault and battery claims go forward.
+    opinionUrl: https://www.courtlistener.com/opinion/615433/mattos-v-agarano/
+    sourceKind: opinion
 tags:
-  - "alaska"
-  - "arizona"
-  - "california"
-  - "hawaii"
-  - "idaho"
-  - "montana"
-  - "nevada"
-  - "oregon"
-  - "washington"
-  - "excessive-force"
-  - "fourth-amendment"
-  - "section-1983"
-  - "landmark"
-  - "qualified-immunity"
-  - "qi-granted"
-  - "tased"
+  - alaska
+  - arizona
+  - california
+  - hawaii
+  - idaho
+  - montana
+  - nevada
+  - oregon
+  - washington
+  - excessive-force
+  - fourth-amendment
+  - section-1983
+  - landmark
+  - qualified-immunity
+  - tased
 officers:
-  - name: "Sergeant Steven Daman"
-  - name: "Officer Juan Ornelas"
-  - name: "Officer Donald Jones"
-  - name: "Officer Ryan Aikala"
-  - name: "Officer Darren Agarano"
-  - name: "Officer Stuart Kunioka"
-  - name: "Officer Halayudha MacKnight"
+  - name: Sergeant Steven Daman
+  - name: Officer Juan Ornelas
+  - name: Officer Donald Jones
+  - name: Officer Ryan Aikala
+  - name: Officer Darren Agarano
+  - name: Officer Stuart Kunioka
+  - name: Officer Halayudha MacKnight
 citedBy:
-  - "carroll-v-ellington"
+  - carroll-v-ellington
 ---
 
 ## What Happened

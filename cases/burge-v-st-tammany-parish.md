@@ -1,37 +1,41 @@
 ---
-title: "Burge v. St. Tammany Parish"
-citation: "336 F.3d 363 (5th Cir. 2003)"
-court: "United States Court of Appeals for the Fifth Circuit"
-dateDecided: 2003-06-25
-docketNumber: "01-31017"
-holding: "The sheriff was not liable in his official capacity for a Brady violation because the evidence did not show that he was deliberately indifferent."
+title: Burge v. St. Tammany Parish
+decisions:
+  - id: decision-1
+    citation: 336 F.3d 363 (5th Cir. 2003)
+    court: United States Court of Appeals for the Fifth Circuit
+    dateDecided: 2003-06-25
+    docketNumber: 01-31017
+    outcomes:
+      - dismissed
+    published: true
+    holding: The sheriff was not liable in his official capacity for a Brady violation because the evidence did not show that he was deliberately indifferent.
 officers:
-  - name: "Sheriff Rodney Strain"
-  - name: "Detective Gary Hale"
-  - name: "Lieutenant Hermann"
-  - name: "Captain Debra McCormick"
-  - name: "Sheriff Patrick Canulette"
+  - name: Sheriff Rodney Strain
+  - name: Detective Gary Hale
+  - name: Lieutenant Hermann
+  - name: Captain Debra McCormick
+  - name: Sheriff Patrick Canulette
 tags:
-  - "louisiana"
-  - "mississippi"
-  - "texas"
-  - "case-dismissed"
-  - "brady-violation"
-  - "destroyed-evidence"
-  - "due-process"
-  - "official-capacity"
-  - "suing-the-city"
+  - louisiana
+  - mississippi
+  - texas
+  - brady-violation
+  - destroyed-evidence
+  - due-process
+  - official-capacity
+  - suing-the-city
 cites:
-  - "brady-v-maryland"
-  - "city-of-canton-v-harris"
-  - "bennett-v-city-of-slidell"
-  - "piotrowski-v-city-of-houston"
-  - "pineda-v-city-of-houston"
-  - "brown-v-bryan-county-bryan-county"
+  - brady-v-maryland
+  - city-of-canton-v-harris
+  - bennett-v-city-of-slidell
+  - piotrowski-v-city-of-houston
+  - pineda-v-city-of-houston
+  - brown-v-bryan-county-bryan-county
 citedBy:
-  - "escalante-v-hammel"
-  - "tamborello-v-town-of-highland-park"
-  - "westfall-v-luna"
+  - escalante-v-hammel
+  - tamborello-v-town-of-highland-park
+  - westfall-v-luna
 ---
 
 ## What This Case Is About

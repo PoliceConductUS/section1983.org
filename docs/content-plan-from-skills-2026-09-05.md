@@ -1,7 +1,7 @@
 # Content Plan: Porting Substantive Guidance from section-1983-skills
 
 Date: 2026-09-05
-Source repo: `/Users/dalelotts/dev/PoliceConductUS/section-1983-skills` (v0.1.0)
+Source repo: `section-1983-skills` (v0.1.0)
 Companion: `docs/seo-audit-2026-09-05.md`
 Status: all four phases drafted 2026-09-05; every item below is in the working tree awaiting legal review and commit. New case pages carry an `<!-- UNVERIFIED -->` marker until checked against authority files.
 

@@ -4,11 +4,24 @@
  * 488 U.S. 235 (1989), the borrowed period is the state's general or residual
  * personal-injury statute of limitations.
  *
- * `confidence: "verify"` marks states where the legislature recently changed
- * the general personal-injury period or recodified the statute, so the
- * applicable period can depend on the incident date. Every page built from
- * this file tells the reader to confirm the statute before relying on it.
+ * `years` and `statute` give the period for a claim that arises today.
+ * `earlierPeriods` lists the periods that still govern older claims after a
+ * legislature changed the period, so every generated page shows the period
+ * that matches the reader's incident date.
+ *
+ * `confidence: "verify"` marks states where the borrowed period is an open
+ * question in the courts or the statute was recodified. Every page built
+ * from this file tells the reader to confirm the statute before relying on it.
  */
+
+export interface EarlierPeriod {
+  years: number;
+  statute: string;
+  /** Last date (ISO, inclusive) on which a claim gets this period. */
+  through: string;
+  /** The verb the amending act uses for the cutoff: "arose" or "accrued". */
+  trigger: "arose" | "accrued";
+}
 
 export interface StateLimitations {
   slug: string;
@@ -16,6 +29,7 @@ export interface StateLimitations {
   years: number;
   statute: string;
   confidence: "settled" | "verify";
+  earlierPeriods?: EarlierPeriod[];
   note?: string;
   /** Where the statute text was read when this entry was compiled. */
   source?: string;
@@ -189,12 +203,19 @@ export const STATE_LIMITATIONS: StateLimitations[] = [
   {
     slug: "louisiana",
     name: "Louisiana",
-    years: 1,
-    statute:
-      "La. Civ. Code art. 3492 (acts before July 1, 2024); art. 3493.1 (acts on or after July 1, 2024)",
-    confidence: "verify",
-    source: "https://law.justia.com/codes/louisiana/civil-code/article-3493-1/",
-    note: "Louisiana changed its prescriptive period for delictual (tort) actions from one year to two years for acts occurring on or after July 1, 2024 (Act 423 of 2024). For an incident before that date, the one-year period applies. For an incident on or after it, federal courts should borrow the new two-year period, but confirm the Fifth Circuit's treatment before relying on it. Louisiana calls this doctrine prescription, not limitations.",
+    years: 2,
+    statute: "La. Civ. Code art. 3493.1",
+    confidence: "settled",
+    earlierPeriods: [
+      {
+        years: 1,
+        statute: "La. Civ. Code art. 3492",
+        through: "2024-07-01",
+        trigger: "arose",
+      },
+    ],
+    source: "https://www.legis.la.gov/Legis/Law.aspx?d=1386443",
+    note: "Act 423 of 2024 replaced the one-year prescriptive period for delictual (tort) actions with a two-year period in article 3493.1, effective July 1, 2024. The Act applies only to claims arising after that date. The Fifth Circuit still applies the one-year period of former article 3492 to claims that arose earlier. Louisiana calls this doctrine prescription.",
   },
   {
     slug: "maine",
@@ -467,9 +488,17 @@ export const STATE_LIMITATIONS: StateLimitations[] = [
     name: "Wisconsin",
     years: 3,
     statute: "Wis. Stat. § 893.53",
-    confidence: "verify",
+    confidence: "settled",
+    earlierPeriods: [
+      {
+        years: 6,
+        statute: "Wis. Stat. § 893.53 (2015-16)",
+        through: "2018-04-04",
+        trigger: "accrued",
+      },
+    ],
     source: "https://docs.legis.wisconsin.gov/statutes/statutes/893/V/53",
-    note: "Wisconsin cut the period from six years to three for causes of action accruing on or after April 5, 2018 (2017 Wis. Act 235). Section 893.53 is the residual injury-to-rights statute that state annotations identify as the one applicable to Section 1983 actions; § 893.54 (injury to the person) is also three years. An incident before April 2018 has six years.",
+    note: "2017 Wis. Act 235 cut the period from six years to three for causes of action accruing on or after April 5, 2018. Section 893.53 is the residual injury-to-rights statute that state annotations identify as the one that applies to Section 1983 actions. Section 893.54 (injury to the person) is also three years.",
   },
   {
     slug: "wyoming",
@@ -484,4 +513,76 @@ export const STATE_LIMITATIONS: StateLimitations[] = [
 
 export function limitationsFor(slug: string) {
   return STATE_LIMITATIONS.find((s) => s.slug === slug);
+}
+
+/** "July 1, 2024" from "2024-07-01". */
+export function formatSolDate(iso: string): string {
+  return new Date(`${iso}T00:00:00Z`).toLocaleDateString("en-US", {
+    year: "numeric",
+    month: "long",
+    day: "numeric",
+    timeZone: "UTC",
+  });
+}
+
+/** The day after an ISO date, as an ISO date. */
+function nextDay(iso: string): string {
+  const d = new Date(`${iso}T00:00:00Z`);
+  d.setUTCDate(d.getUTCDate() + 1);
+  return d.toISOString().slice(0, 10);
+}
+
+export interface DatedPeriod {
+  years: number;
+  statute: string;
+  /** Plain-English range, such as "Claims that arose on or before July 1, 2024". */
+  appliesTo: string;
+  /** `appliesTo` for use mid-sentence: "claims that arose on or before July 1, 2024". */
+  appliesToInline: string;
+}
+
+/**
+ * Every period a state has applied, newest first. A state with no change
+ * returns one entry that applies to all claims.
+ */
+export function datedPeriods(s: StateLimitations): DatedPeriod[] {
+  const earlier = [...(s.earlierPeriods ?? [])].sort((a, b) =>
+    b.through.localeCompare(a.through),
+  );
+  if (earlier.length === 0) {
+    return [
+      withInline({
+        years: s.years,
+        statute: s.statute,
+        appliesTo: "All claims",
+      }),
+    ];
+  }
+  const latest = earlier[0];
+  const periods: Omit<DatedPeriod, "appliesToInline">[] = [
+    {
+      years: s.years,
+      statute: s.statute,
+      appliesTo: `Claims that ${latest.trigger} on or after ${formatSolDate(nextDay(latest.through))}`,
+    },
+  ];
+  earlier.forEach((p, i) => {
+    const older = earlier[i + 1];
+    const range = older
+      ? `from ${formatSolDate(nextDay(older.through))} through ${formatSolDate(p.through)}`
+      : `on or before ${formatSolDate(p.through)}`;
+    periods.push({
+      years: p.years,
+      statute: p.statute,
+      appliesTo: `Claims that ${p.trigger} ${range}`,
+    });
+  });
+  return periods.map(withInline);
+}
+
+function withInline(p: Omit<DatedPeriod, "appliesToInline">): DatedPeriod {
+  return {
+    ...p,
+    appliesToInline: p.appliesTo[0].toLowerCase() + p.appliesTo.slice(1),
+  };
 }

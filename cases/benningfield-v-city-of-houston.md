@@ -1,26 +1,30 @@
 ---
-title: "Benningfield v. City of Houston"
-citation: "157 F.3d 369 (5th Cir. 1998)"
-court: "United States Court of Appeals for the Fifth Circuit"
-dateDecided: 1998-10-05
-docketNumber: "97-20429"
-holding: "Two Houston police employees can pursue First Amendment claims that supervisors demoted them for reporting problems; their other § 1983 claims fail. The Fifth Circuit also let a third employee's emotional distress claim against one supervisor proceed and rejected the § 1985 conspiracy and tortious interference claims."
+title: Benningfield v. City of Houston
+decisions:
+  - id: decision-1
+    citation: 157 F.3d 369 (5th Cir. 1998)
+    court: United States Court of Appeals for the Fifth Circuit
+    dateDecided: 1998-10-05
+    docketNumber: 97-20429
+    outcomes:
+      - qi-denied
+      - qi-granted
+    published: true
+    holding: Two Houston police employees can pursue First Amendment claims that supervisors demoted them for reporting problems; their other § 1983 claims fail. The Fifth Circuit also let a third employee's emotional distress claim against one supervisor proceed and rejected the § 1985 conspiracy and tortious interference claims.
 tags:
-  - "louisiana"
-  - "mississippi"
-  - "texas"
-  - "conspiracy"
-  - "first-amendment"
-  - "qi-defeated"
-  - "qi-granted"
-  - "retaliation"
-  - "section-1983"
-  - "qualified-immunity"
+  - louisiana
+  - mississippi
+  - texas
+  - conspiracy
+  - first-amendment
+  - retaliation
+  - section-1983
+  - qualified-immunity
 cites: []
 citedBy:
-  - "collins-v-bauer"
-  - "kostic-v-texas-am"
-  - "swilley-v-city-of-houston"
+  - collins-v-bauer
+  - kostic-v-texas-am
+  - swilley-v-city-of-houston
 ---
 
 ## What This Case Is About

@@ -50,6 +50,12 @@ The goal is not just to make the repo pass lint. The goal is to make sure new co
 - Any case mentioned and/or linked in an article must exist in the case library. If it does not exist, add it or change the article so it does not point to a missing case entry.
 - If a shorthand or shortened case title refers to an existing case page, link it.
 
+## Case Editing
+
+- Before adding or editing a case in `cases/`, read `scripts/AUDIT-INSTRUCTIONS.md` and follow it.
+- A value from `npm run authorities:check -- --fields <slug>` goes into the repository only as an `opinionUrl` or citation confirmed from the public opinion.
+- Never use `--no-verify` on a commit or merge, and never unset `core.hooksPath`.
+
 ## Branches And Worktrees
 
 - Each task gets its own branch and its own worktree folder. Any number of worktrees may be open at once. Work only in the folder of your own task branch.

@@ -1,28 +1,32 @@
 ---
-title: "Lynch v. Cannatella"
-citation: "810 F.2d 1363 (5th Cir. 1987)"
-court: "United States Court of Appeals for the Fifth Circuit"
-dateDecided: 1987-02-27
-docketNumber: "86-3232"
-holding: "Excludable aliens physically in the United States have a due process right to be free of gross physical abuse by state or federal officials. The court rejected the harbor police officers' immunity defense, remanded for specific allegations against each officer, and dismissed the INS director and the port director."
+title: Lynch v. Cannatella
+decisions:
+  - id: decision-1
+    citation: 810 F.2d 1363 (5th Cir. 1987)
+    court: United States Court of Appeals for the Fifth Circuit
+    dateDecided: 1987-02-27
+    docketNumber: 86-3232
+    outcomes:
+      - dismissed
+      - qi-denied
+      - qi-granted
+    published: true
+    holding: Excludable aliens physically in the United States have a due process right to be free of gross physical abuse by state or federal officials. The court rejected the harbor police officers' immunity defense, remanded for specific allegations against each officer, and dismissed the INS director and the port director.
 tags:
-  - "louisiana"
-  - "mississippi"
-  - "texas"
-  - "beaten-by-police"
-  - "case-dismissed"
-  - "color-of-law"
-  - "conspiracy"
-  - "due-process"
-  - "fourteenth-amendment"
-  - "qi-defeated"
-  - "qi-granted"
-  - "qualified-immunity"
+  - louisiana
+  - mississippi
+  - texas
+  - beaten-by-police
+  - color-of-law
+  - conspiracy
+  - due-process
+  - fourteenth-amendment
+  - qualified-immunity
 cites:
-  - "baker-v-mccollan"
-  - "harlow-v-fitzgerald"
-  - "monell-v-dep-t-of-soc-servs"
-  - "owen-v-city-of-independence"
+  - baker-v-mccollan
+  - harlow-v-fitzgerald
+  - monell-v-dep-t-of-soc-servs
+  - owen-v-city-of-independence
 citedBy: []
 ---
 

@@ -1,20 +1,24 @@
 ---
-title: "Fernandez-Montes v. Allied Pilots Ass'n"
-citation: "987 F.2d 278 (5th Cir. 1993)"
-court: "United States Court of Appeals for the Fifth Circuit"
-dateDecided: 1993-04-01
-docketNumber: "91-7325"
-holding: "A new judge could reverse an earlier denial of a motion to dismiss and end the case at a pretrial conference without fresh notice or Rule 56 procedures. The complaint pleaded conclusions and failed to state a claim."
+title: Fernandez-Montes v. Allied Pilots Ass'n
+decisions:
+  - id: decision-1
+    citation: 987 F.2d 278 (5th Cir. 1993)
+    court: United States Court of Appeals for the Fifth Circuit
+    dateDecided: 1993-04-01
+    docketNumber: 91-7325
+    outcomes:
+      - dismissed
+    published: true
+    holding: A new judge could reverse an earlier denial of a motion to dismiss and end the case at a pretrial conference without fresh notice or Rule 56 procedures. The complaint pleaded conclusions and failed to state a claim.
 tags:
-  - "louisiana"
-  - "mississippi"
-  - "texas"
-  - "case-dismissed"
-  - "how-to-plead"
-  - "summary-judgment"
+  - louisiana
+  - mississippi
+  - texas
+  - how-to-plead
+  - summary-judgment
 cites: []
 citedBy:
-  - "blackburn-v-city-of-marshall"
+  - blackburn-v-city-of-marshall
 ---
 
 ## What This Case Is About

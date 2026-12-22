@@ -1,39 +1,44 @@
 ---
-title: "Nieves v. Bartlett"
-citation: "587 U.S. 391 (2019)"
-court: "U.S. Supreme Court"
-dateDecided: 2019-05-28
-docketNumber: "17-1174"
-courtlistener: "https://www.courtlistener.com/opinion/9231236/nieves-v-bartlett/"
-holding: "The existence of probable cause generally defeats a First Amendment retaliatory arrest claim under § 1983, with a narrow exception for cases where the plaintiff shows that similarly situated individuals not engaged in protected speech were not arrested."
+title: Nieves v. Bartlett
+decisions:
+  - id: decision-1
+    citation: 587 U.S. 391 (2019)
+    court: U.S. Supreme Court
+    dateDecided: 2019-05-28
+    docketNumber: 17-1174
+    outcomes:
+      - dismissed
+    holding: The existence of probable cause generally defeats a First Amendment retaliatory arrest claim under § 1983, with a narrow exception for cases where the plaintiff shows that similarly situated individuals not engaged in protected speech were not arrested.
+    opinionUrl: https://www.courtlistener.com/opinion/9231236/nieves-v-bartlett/
+    sourceKind: opinion
 officers:
-  - name: "Sergeant Luis Nieves"
-  - name: "Trooper Bryce Weight"
+  - name: Sergeant Luis Nieves
+  - name: Trooper Bryce Weight
 tags:
-  - "national"
-  - "arrested-for-speech"
-  - "case-dismissed"
-  - "first-amendment"
-  - "landmark"
-  - "probable-cause"
-  - "retaliation"
-  - "section-1983"
+  - national
+  - arrested-for-speech
+  - first-amendment
+  - landmark
+  - probable-cause
+  - retaliation
+  - section-1983
 cites:
-  - "heck-v-humphrey"
-  - "hartman-v-moore"
-  - "graham-v-connor"
-  - "harlow-v-fitzgerald"
-  - "ashcroft-v-al-kidd"
-  - "atwater-v-city-of-lago-vista"
-  - "devenpeck-v-alford"
-  - "wallace-v-kato"
+  - heck-v-humphrey
+  - hartman-v-moore
+  - graham-v-connor
+  - harlow-v-fitzgerald
+  - ashcroft-v-al-kidd
+  - atwater-v-city-of-lago-vista
+  - devenpeck-v-alford
+  - wallace-v-kato
+  - lozman-v-city-of-riviera-beach
 citedBy:
-  - "bailey-v-ramos"
-  - "batyukova-v-doege"
-  - "degenhardt-v-bintliff"
-  - "gonzalez-v-trevino"
-  - "spiller-v-harris-county"
-  - "thompson-v-clark"
+  - bailey-v-ramos
+  - batyukova-v-doege
+  - degenhardt-v-bintliff
+  - gonzalez-v-trevino
+  - spiller-v-harris-county
+  - thompson-v-clark
 ---
 
 ## What Happened

@@ -27,7 +27,18 @@ This is where most Section 1983 cases end. The R&R on the [Rule 12 motion](/proc
 
 ## The deadline
 
-You have **14 days** from service of the R&R to file written objections. Fed. R. Civ. P. 72(b)(2). If the court mailed the R&R to you, add **3 days**. Fed. R. Civ. P. 6(d).
+You have **14 days** from service of the R&R to file written objections. Fed. R. Civ. P. 72(b)(2).
+
+If the court mailed the R&R to you, you get **3 more days**, but you add them last. Fed. R. Civ. P. 6(d).
+
+1. Exclude the day of service and count 14 days.
+2. If day 14 is a Saturday, Sunday, or legal holiday, move to the next business day. Fed. R. Civ. P. 6(a)(1)(C).
+3. Add 3 days to that date.
+4. If that lands on a weekend or holiday, move to the next business day again.
+
+Example: the R&R is mailed on a Saturday. Day 14 is a Saturday, so the deadline moves to Monday. Add 3 days, and your objections are due Thursday. A straight 17-day count would give you Tuesday.
+
+If you receive the R&R through the court's electronic filing system or by email you agreed to, you get no extra days. See [How to count days](/articles/what-do-i-file-and-when-section-1983-deadline-map#how-to-count-days).
 
 The other side then has 14 days from service of your objections to respond.
 
@@ -107,19 +118,23 @@ The response is the mirror image of the objection:
 
 ## What to expect
 
-The district judge will usually rule on the objections without a hearing. The order may be one paragraph adopting the R&R, or it may engage with your objections. Either way, the order on a motion to dismiss that ends every claim is a final judgment, and the 30-day appeal clock starts.
+The district judge will usually rule on the objections without a hearing. The order may be one paragraph adopting the R&R, or it may engage with your objections. If the order ends every claim, the court should then enter a final judgment. That is usually a separate one-page document titled "Judgment" or "Final Judgment." Fed. R. Civ. P. 58(a).
+
+The 30-day appeal clock and the 28-day Rule 59(e) clock start when the judgment is entered on the docket. The order adopting the R&R and the judgment are often entered the same day, but not always. Find the judgment's entry date on the docket and count from it.
+
+If the court never enters a separate judgment, the judgment counts as entered 150 days after the dismissal order was docketed. Fed. R. Civ. P. 58(c)(2); Fed. R. App. P. 4(a)(7). You can appeal as soon as the final order is entered, and the missing judgment does not make the appeal invalid. Fed. R. App. P. 4(a)(7)(B).
 
 If the order dismisses some claims and leaves others, the case continues on the surviving claims. If it dismisses everything without giving you a chance to amend, read [Rule 59(e) after dismissal](/articles/rule-59e-motion-after-dismissal-in-a-section-1983-case).
 
 ## Timeline
 
-| Event                                    | Deadline                                                |
-| ---------------------------------------- | ------------------------------------------------------- |
-| R&R issued                               | Day 0                                                   |
-| Your objections due                      | Day 14 (Day 17 if served by mail)                       |
-| Defendants' response to your objections  | 14 days after service of your objections                |
-| District judge rules                     | No fixed deadline. Often 30 to 90 days.                 |
-| Notice of appeal, if judgment is entered | 30 days from entry of judgment, Fed. R. App. P. 4(a)(1) |
+| Event                                    | Deadline                                                                                           |
+| ---------------------------------------- | -------------------------------------------------------------------------------------------------- |
+| R&R served                               | Day 0                                                                                              |
+| Your objections due                      | Day 14, moved past any weekend or holiday. If mailed, then add 3 days                              |
+| Defendants' response to your objections  | 14 days after service of your objections                                                           |
+| District judge rules                     | No fixed deadline. Often 30 to 90 days.                                                            |
+| Notice of appeal, if judgment is entered | 30 days from entry of judgment, filed with the district clerk. Fed. R. App. P. 3(a)(1), 4(a)(1)(A) |
 
 ## Common traps
 

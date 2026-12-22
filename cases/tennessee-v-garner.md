@@ -1,47 +1,51 @@
 ---
-title: "Tennessee v. Garner"
-citation: "471 U.S. 1 (1985)"
-court: "U.S. Supreme Court"
-dateDecided: 1985-03-27
-docketNumber: "83-1035"
-courtlistener: "https://www.courtlistener.com/c/U.S./471/1/"
-holding: "Police may not use deadly force to prevent the escape of a fleeing suspect unless the officer has probable cause to believe the suspect poses a significant threat of death or serious physical injury to the officer or others."
+title: Tennessee v. Garner
+decisions:
+  - id: decision-1
+    citation: 471 U.S. 1 (1985)
+    court: U.S. Supreme Court
+    dateDecided: 1985-03-27
+    docketNumber: 83-1035
+    holding: Police may not use deadly force to prevent the escape of a fleeing suspect unless the officer has probable cause to believe the suspect poses a significant threat of death or serious physical injury to the officer or others.
+    opinionUrl: https://www.courtlistener.com/c/U.S./471/1/
+    sourceKind: opinion
 officers:
-  - name: "Officer Elton Hymon"
-  - name: "Officer Leslie Wright"
+  - name: Officer Elton Hymon
+  - name: Officer Leslie Wright
 tags:
-  - "national"
-  - "beaten-by-police"
-  - "fourth-amendment"
-  - "landmark"
-  - "police-shooting"
+  - national
+  - beaten-by-police
+  - fourth-amendment
+  - landmark
+  - police-shooting
 cites:
-  - "monell-v-dep-t-of-soc-servs"
-  - "terry-v-ohio"
+  - monell-v-dep-t-of-soc-servs
+  - terry-v-ohio
 citedBy:
-  - "atwater-v-city-of-lago-vista"
-  - "barnes-v-felix"
-  - "batyukova-v-doege"
-  - "brosseau-v-haugen"
-  - "carnaby-v-city-of-houston"
-  - "city-of-canton-v-harris"
-  - "cole-v-carson"
-  - "estate-of-davis-ex-rel-mccully-v-city-of-n-richland-hills"
-  - "fraire-v-city-of-arlington"
-  - "graham-v-connor"
-  - "harmon-v-city-of-arlington"
-  - "hernandez-v-mesa"
-  - "hodge-v-engleman"
-  - "huong-v-city-of-port-arthur"
-  - "kuha-v-city-of-minnetonka"
-  - "mullenix-v-luna"
-  - "pinedo-v-city-of-dallas"
-  - "roque-v-harvel"
-  - "scott-v-harris"
-  - "shaw-v-stroud"
-  - "terrell-v-town-of-woodworth"
-  - "tolan-v-cotton"
-  - "whren-v-united-states"
+  - atwater-v-city-of-lago-vista
+  - barnes-v-felix
+  - batyukova-v-doege
+  - brosseau-v-haugen
+  - carnaby-v-city-of-houston
+  - city-of-canton-v-harris
+  - cole-v-carson
+  - estate-of-davis-ex-rel-mccully-v-city-of-n-richland-hills
+  - fraire-v-city-of-arlington
+  - graham-v-connor
+  - harmon-v-city-of-arlington
+  - hernandez-v-mesa
+  - hodge-v-engleman
+  - huong-v-city-of-port-arthur
+  - kuha-v-city-of-minnetonka
+  - mullenix-v-luna
+  - pinedo-v-city-of-dallas
+  - plumhoff-v-rickard
+  - roque-v-harvel
+  - scott-v-harris
+  - shaw-v-stroud
+  - terrell-v-town-of-woodworth
+  - tolan-v-cotton
+  - whren-v-united-states
 ---
 
 ## What Happened

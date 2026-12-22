@@ -1,0 +1,14 @@
+apiVersion: ralph.lit/v1alpha1
+kind: Authority
+metadata:
+  name: candidate-duplicate
+  labels:
+    tier: candidate
+spec:
+  citation: 4 F.4th 4
+  caseRecord:
+    docket:
+      docketNumber: 4:00-cv-00004
+  source:
+    storage:
+      uri: https://opinions.example.org/candidate-copy

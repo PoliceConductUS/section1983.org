@@ -1,28 +1,31 @@
 ---
-title: "Zavala v. Harris County"
-citation: "No. 22-20611 (5th Cir. 2023)"
-court: "United States Court of Appeals for the Fifth Circuit"
-dateDecided: 2023-11-21
-docketNumber: "22-20611"
-holding: "Affirmed dismissal of Monell claims against Harris County and grant of qualified immunity to a jailer on excessive force claims arising from use of hog-tie restraints on a pretrial detainee, holding that the use of hog-ties was not clearly established as unconstitutional where the detainee exhibited disorderly and self-injurious behavior."
+title: Zavala v. Harris County
+decisions:
+  - id: decision-1
+    citation: No. 22-20611 (5th Cir. 2023)
+    court: United States Court of Appeals for the Fifth Circuit
+    dateDecided: 2023-11-21
+    docketNumber: 22-20611
+    outcomes:
+      - dismissed
+      - qi-granted
+    holding: Affirmed dismissal of Monell claims against Harris County and grant of qualified immunity to a jailer on excessive force claims arising from use of hog-tie restraints on a pretrial detainee, holding that the use of hog-ties was not clearly established as unconstitutional where the detainee exhibited disorderly and self-injurious behavior.
 tags:
-  - "louisiana"
-  - "mississippi"
-  - "texas"
-  - "beaten-by-police"
-  - "case-dismissed"
-  - "fourteenth-amendment"
-  - "jail-conditions"
-  - "mental-health-crisis"
-  - "prisoner-case"
-  - "qi-granted"
-  - "qualified-immunity"
-  - "suing-the-city"
+  - louisiana
+  - mississippi
+  - texas
+  - beaten-by-police
+  - fourteenth-amendment
+  - jail-conditions
+  - mental-health-crisis
+  - prisoner-case
+  - qualified-immunity
+  - suing-the-city
 cites:
-  - "monell-v-dep-t-of-soc-servs"
-  - "peterson-v-city-of-fort-worth"
-  - "brosseau-v-haugen"
-  - "pearson-v-callahan"
+  - monell-v-dep-t-of-soc-servs
+  - peterson-v-city-of-fort-worth
+  - brosseau-v-haugen
+  - pearson-v-callahan
 citedBy: []
 ---
 

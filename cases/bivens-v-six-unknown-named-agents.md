@@ -1,28 +1,33 @@
 ---
-title: "Bivens v. Six Unknown Named Agents of Federal Bureau of Narcotics"
-citation: "403 U.S. 388 (1971)"
-court: "U.S. Supreme Court"
-dateDecided: 1971-06-21
-docketNumber: "301"
-courtlistener: "https://www.courtlistener.com/opinion/108375/bivens-v-six-unknown-named-agents-of-federal-bureau-of-narcotics/"
-holding: "A person whose Fourth Amendment rights are violated by federal agents can sue those agents for money damages in federal court, even though no statute creates that remedy. The Court left the agents' immunity defense for the lower courts."
+title: Bivens v. Six Unknown Named Agents of Federal Bureau of Narcotics
+decisions:
+  - id: decision-1
+    citation: 403 U.S. 388 (1971)
+    court: U.S. Supreme Court
+    dateDecided: 1971-06-21
+    docketNumber: "301"
+    holding: A person whose Fourth Amendment rights are violated by federal agents can sue those agents for money damages in federal court, even though no statute creates that remedy. The Court left the agents' immunity defense for the lower courts.
+    opinionUrl: https://www.courtlistener.com/opinion/108375/bivens-v-six-unknown-named-agents-of-federal-bureau-of-narcotics/
+    sourceKind: opinion
 tags:
-  - "national"
-  - "landmark"
-  - "federal-agents"
-  - "fourth-amendment"
-  - "searched-illegally"
-  - "wrongful-arrest"
+  - national
+  - landmark
+  - federal-agents
+  - fourth-amendment
+  - searched-illegally
+  - wrongful-arrest
 cites:
-  - "monroe-v-pape"
+  - monroe-v-pape
 citedBy:
-  - "ashcroft-v-al-kidd"
-  - "ashcroft-v-iqbal"
-  - "carlson-v-green"
-  - "davis-v-passman"
-  - "hartman-v-moore"
-  - "hernandez-v-mesa"
-  - "ziglar-v-abbasi"
+  - ashcroft-v-al-kidd
+  - ashcroft-v-iqbal
+  - behrens-v-pelletier
+  - carlson-v-green
+  - davis-v-passman
+  - hartman-v-moore
+  - hernandez-v-mesa
+  - mitchell-v-forsyth
+  - ziglar-v-abbasi
 ---
 
 ## What Happened

@@ -1,41 +1,44 @@
 ---
-title: "Club Retro, L.L.C. v. Hilton"
-citation: "568 F.3d 181 (5th Cir. 2009)"
-court: "United States Court of Appeals for the Fifth Circuit"
-dateDecided: 2009-05-06
-docketNumber: "08-30512"
-holding: "On the facts alleged, the Fifth Circuit allowed Fourth Amendment search, seizure, and false-arrest claims to proceed past qualified immunity, while granting immunity on the First Amendment and equal-protection claims."
+title: Club Retro, L.L.C. v. Hilton
+decisions:
+  - id: decision-1
+    citation: 568 F.3d 181 (5th Cir. 2009)
+    court: United States Court of Appeals for the Fifth Circuit
+    dateDecided: 2009-05-06
+    docketNumber: 08-30512
+    outcomes:
+      - qi-denied
+      - qi-granted
+      - survived-dismissal
+    published: true
+    holding: On the facts alleged, the Fifth Circuit allowed Fourth Amendment search, seizure, and false-arrest claims to proceed past qualified immunity, while granting immunity on the First Amendment and equal-protection claims.
 officers:
-  - name: "Sheriff William Hilton"
+  - name: Sheriff William Hilton
 tags:
-  - "louisiana"
-  - "mississippi"
-  - "texas"
-  - "fourth-amendment"
-  - "wrongful-arrest"
-  - "searched-illegally"
-  - "qi-defeated"
-  - "qi-granted"
-  - "qualified-immunity"
-  - "survived-mtd"
-  - "beaten-by-police"
-  - "plaintiff-won"
+  - louisiana
+  - mississippi
+  - texas
+  - fourth-amendment
+  - wrongful-arrest
+  - searched-illegally
+  - qualified-immunity
+  - beaten-by-police
 cites:
-  - "anderson-v-creighton"
-  - "babb-v-dorman"
-  - "bell-atlantic-corp-v-twombly"
-  - "devenpeck-v-alford"
-  - "hope-v-pelzer"
-  - "mendenhall-v-riser"
-  - "piazza-v-mayne"
-  - "sibron-v-new-york"
-  - "tarver-v-city-of-edna"
-  - "terry-v-ohio"
+  - anderson-v-creighton
+  - babb-v-dorman
+  - bell-atlantic-corp-v-twombly
+  - devenpeck-v-alford
+  - hope-v-pelzer
+  - mendenhall-v-riser
+  - piazza-v-mayne
+  - sibron-v-new-york
+  - tarver-v-city-of-edna
+  - terry-v-ohio
 citedBy:
-  - "alexander-v-city-of-round-rock"
-  - "carroll-v-ellington"
-  - "collins-v-bauer"
-  - "ramirez-v-martinez"
+  - alexander-v-city-of-round-rock
+  - carroll-v-ellington
+  - collins-v-bauer
+  - ramirez-v-martinez
 ---
 
 ## What Happened

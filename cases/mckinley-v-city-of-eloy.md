@@ -1,32 +1,35 @@
 ---
-title: "McKinley v. City of Eloy"
-citation: "705 F.2d 1110 (9th Cir. 1983)"
-court: "United States Court of Appeals for the Ninth Circuit"
-dateDecided: 1983-05-09
-docketNumber: "81-5850"
-courtlistener: "https://www.courtlistener.com/c/F.2d/705/1110/"
-holding: "The Ninth Circuit affirmed a jury verdict against a city that fired a probationary police officer for publicly criticizing its decision on police pay. The city was liable under § 1983 because the city manager who fired him had final authority over personnel decisions."
+title: McKinley v. City of Eloy
+decisions:
+  - id: decision-1
+    citation: 705 F.2d 1110 (9th Cir. 1983)
+    court: United States Court of Appeals for the Ninth Circuit
+    dateDecided: 1983-05-09
+    docketNumber: 81-5850
+    published: true
+    holding: The Ninth Circuit affirmed a jury verdict against a city that fired a probationary police officer for publicly criticizing its decision on police pay. The city was liable under § 1983 because the city manager who fired him had final authority over personnel decisions.
+    opinionUrl: https://www.courtlistener.com/c/F.2d/705/1110/
+    sourceKind: opinion
 tags:
-  - "alaska"
-  - "arizona"
-  - "california"
-  - "hawaii"
-  - "idaho"
-  - "montana"
-  - "nevada"
-  - "oregon"
-  - "washington"
-  - "first-amendment"
-  - "landmark"
-  - "plaintiff-won"
-  - "retaliation"
-  - "section-1983"
-  - "suing-the-city"
+  - alaska
+  - arizona
+  - california
+  - hawaii
+  - idaho
+  - montana
+  - nevada
+  - oregon
+  - washington
+  - first-amendment
+  - landmark
+  - retaliation
+  - section-1983
+  - suing-the-city
 officers: []
 cites:
-  - "monell-v-dep-t-of-soc-servs"
+  - monell-v-dep-t-of-soc-servs
 citedBy:
-  - "bevill-v-fletcher"
+  - bevill-v-fletcher
 ---
 
 ## What Happened

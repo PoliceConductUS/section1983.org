@@ -1,26 +1,28 @@
 ---
-title: "Johnson v. City of Shelby"
-citation: "574 U.S. 10 (2014)"
-court: "U.S. Supreme Court"
-dateDecided: 2014-11-10
-docketNumber: "13-1318"
-courtlistener: "https://www.courtlistener.com/opinion/2750101/johnson-v-city-of-shelby/"
-holding: "A complaint that adequately states a constitutional claim against a city can proceed despite omitting an express citation to § 1983."
+title: Johnson v. City of Shelby
+decisions:
+  - id: decision-1
+    citation: 574 U.S. 10 (2014)
+    court: U.S. Supreme Court
+    dateDecided: 2014-11-10
+    docketNumber: 13-1318
+    holding: A complaint that adequately states a constitutional claim against a city can proceed despite omitting an express citation to § 1983.
+    opinionUrl: https://www.courtlistener.com/opinion/2750101/johnson-v-city-of-shelby/
+    sourceKind: opinion
 tags:
-  - "national"
-  - "how-to-plead"
-  - "landmark"
-  - "plaintiff-won"
-  - "pro-se"
-  - "section-1983"
+  - national
+  - how-to-plead
+  - landmark
+  - pro-se
+  - section-1983
 cites:
-  - "ashcroft-v-iqbal"
-  - "bell-atlantic-corp-v-twombly"
-  - "leatherman-v-tarrant-cnty"
-  - "owen-v-city-of-independence"
+  - ashcroft-v-iqbal
+  - bell-atlantic-corp-v-twombly
+  - leatherman-v-tarrant-cnty
+  - owen-v-city-of-independence
 citedBy:
-  - "escalante-v-hammel"
-  - "tamborello-v-town-of-highland-park"
+  - escalante-v-hammel
+  - tamborello-v-town-of-highland-park
 ---
 
 ## What Happened

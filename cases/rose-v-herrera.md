@@ -1,17 +1,19 @@
 ---
-title: "Rose v. Herrera"
-citation: "2023 WL 10476031 (S.D. Tex. Feb. 8, 2023)"
-court: "United States District Court for the Southern District of Texas"
-dateDecided: 2023-02-08
-docketNumber: "2:21-cv-00186"
-holding: "Probable cause for any offense defeats a false arrest claim, even if that offense is different from, and unrelated to, the one the officer named at the scene."
+title: Rose v. Herrera
+decisions:
+  - id: decision-1
+    citation: 2023 WL 10476031 (S.D. Tex. Feb. 8, 2023)
+    court: United States District Court for the Southern District of Texas
+    dateDecided: 2023-02-08
+    docketNumber: 2:21-cv-00186
+    holding: Probable cause for any offense defeats a false arrest claim, even if that offense is different from, and unrelated to, the one the officer named at the scene.
 tags:
-  - "fourth-amendment"
-  - "probable-cause"
-  - "texas"
-  - "wrongful-arrest"
+  - fourth-amendment
+  - probable-cause
+  - texas
+  - wrongful-arrest
 cites:
-  - "devenpeck-v-alford"
+  - devenpeck-v-alford
 citedBy: []
 ---
 
