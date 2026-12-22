@@ -1,0 +1,272 @@
+# Improve Legal Authority Verification Implementation Plan
+
+> **For agentic workers:** REQUIRED SUB-SKILL: Use superpowers:subagent-driven-development or superpowers:executing-plans to implement this plan task-by-task. Steps use checkbox (`- [ ]`) syntax for tracking.
+
+**Goal:** Replace each case page's single decision with a `decisions[]` list whose in-force outcomes, court levels, and source links drive every case page, hub, filter, title, and search entry, and add a local read-only library report and a privacy check.
+
+**Architecture:** Pure, plain-object helpers in `src/lib/` (`courts.ts`, `personal-storage.ts`, `case-schema.ts`, `case-decisions.ts`) hold every rule; Astro pages and layouts only render what the helpers return. Two standalone Node scripts (`scripts/authorities-check.mjs`, `scripts/privacy-check.mjs`) use Node built-ins plus `yaml` and never touch the build. Review work after the code lands is a documented agent procedure, logged in `docs/case-review-log.md`.
+
+**Tech Stack:** Astro 7, Zod from `astro/zod`, TypeScript with erasable syntax only, Node 26 `node:test`, `yaml` 2.9.1, Playwright a11y tests.
+
+**Spec:** `openspec/changes/improve-legal-authority-verification/design.md` (governs), `implementation-notes.md` (fuller rules), and `specs/*/spec.md`. Every task below names the design decision and notes section it implements; read both before starting a task.
+
+## Global Constraints
+
+- Work on branch `correct-legal-guidance` in its own folder; after every commit follow the design's "Syncing the parent branch" procedure, ending in `git town sync`. Never rebase. Squash-merge only.
+- No backward compatibility: remove `courtlistener`, the five old outcome tags, and the old top-level decision fields outright. No redirects or aliases.
+- New `src/lib` modules use erasable TypeScript only (no `enum`, `namespace`, parameter properties). `case-decisions.ts` imports `case-schema.ts` with `import type` only.
+- Helpers take plain objects; `dateDecided` may be a `Date` or a `YYYY-MM-DD` string; compare as `YYYY-MM-DD` strings.
+- `yaml` devDependency pinned to exactly `"2.9.1"`.
+- Never write, print, or commit the library location, the home folder, the cloud-sync folder prefix, the CourtListener token, or any `SOURCE.yaml` content other than a public citation, docket number, or public `storage.uri` used as `opinionUrl`. Fixtures are synthetic.
+- Never open a file under `AUTHORITIES_DIR` except through `scripts/lib/read-source.mjs` (code) or `npm run authorities:check -- --fields` (agents).
+- Reader copy is exact as quoted in `design.md`; review it against `README-STYLE.md` before each commit that changes it.
+- Every commit leaves `npm run validate`, `npm run lint`, and `npm run build` passing.
+- Contact URL: `https://policeconduct.org/about/contact/`.
+
+## Review Focus
+
+1. **A case whose only decision is unconfirmed** (no outcomes, no posture): hub index, title, search, filter, and grouping must treat it as having no outcomes without throwing. Test in Task 3 (`groupPlaintiffRulings` and `caseInForceOutcomes` on an unconfirmed-only case) and Task 5 (`caseTitle` with empty outcomes falls back to the tag label or none).
+2. **`dateDecided` as `Date` versus string on a shared date**: two decisions on the same date must keep file order as "later". Test in Task 3 (`headlineDecision` and `inForceOutcomes` with a `Date` and a string on one day).
+3. **A `laterTreatment` entry naming a page with no `decision` id** falls back to that page's headline. Test in Task 4 (`case-decisions.test.mjs` content check resolves the headline when `decision` is unset).
+4. **`?outcome=` or `?level=` values with no button** (typos, old links): the page must show a removable pill with the raw value, hyphens as spaces, escaped. Test in Task 7 (a11y spec opens `/cases/?outcome=not-a-value` and finds the pill "not a value ✕").
+5. **Case title over `maxLength` with a long outcome label** ("Reversed or Vacated for Plaintiff"): title must still fit. Test in Task 5 (`caseTitle` with a long name and that label stays within 60 characters).
+
+---
+
+### Task 1: Court table and personal-storage hosts
+
+Implements design Decision 4 (court table, `published` rules) and the notes section "Personal-storage hosts".
+
+**Files:**
+
+- Create: `src/lib/courts.ts`, `src/lib/personal-storage.ts`
+- Test: `scripts/case-decisions.test.mjs` (create; later tasks add to it)
+- Modify: `package.json` (add `yaml` `"2.9.1"` devDependency; add `test:case-decisions`: `node --test scripts/case-decisions.test.mjs` to `validate` right after `test:cases`)
+
+**Interfaces:**
+
+- Produces:
+  - `type CourtTableLevel = "supreme-court" | "circuit" | "district" | "state-high" | "state-intermediate"`
+  - `interface CourtInfo { level: CourtTableLevel; shortName: string; circuit?: string; published?: "always" | "unless-marked" }`
+  - `COURTS: Record<string, CourtInfo>` keyed by the full court name exactly as it appears in `cases/*.md` today
+  - `courtInfo(court: string): CourtInfo | undefined`
+  - `PERSONAL_STORAGE_HOSTS: readonly string[]` (the list in the notes)
+  - `isPersonalStorageUrl(url: string): boolean` — true when the host equals a listed host or ends with `.` + a listed host
+
+- [ ] **Step 1: Write failing tests** in `scripts/case-decisions.test.mjs`:
+  - `test("every court in cases/ is in the court table")`: read each `cases/*.md` front matter `court:` line with a regex and assert `courtInfo(court)` is defined.
+  - `test("court table levels")`: `courtInfo("U.S. Supreme Court").level === "supreme-court"`; Northern District of Texas → `{ level: "district", shortName: "N.D. Tex.", circuit: "fifth" }`; Supreme Court of Texas → `published: "always"`; each Texas Court of Appeals key → `level: "state-intermediate"`, `published: "unless-marked"`.
+  - `test("personal-storage hosts")`: true for `https://drive.google.com/x`, `https://www.dropbox.com/s/x`, `https://foo.sharepoint.com/x`; false for `https://www.google.com/x` and `https://www.courtlistener.com/opinion/1/x/`.
+- [ ] **Step 2: Run** `node --test scripts/case-decisions.test.mjs` — expected FAIL (module not found).
+- [ ] **Step 3: Implement** both modules with the rows of the design's court table (Decision 4), using the existing full court strings in `cases/`.
+- [ ] **Step 4: Run** `node --test scripts/case-decisions.test.mjs` — expected PASS.
+- [ ] **Step 5: Commit** (`npm install` first for `yaml`): `git add src/lib/courts.ts src/lib/personal-storage.ts scripts/case-decisions.test.mjs package.json package-lock.json && git commit -m "feat: add court table and personal-storage host list"`. These modules are unused by the build until Task 6; the build stays green. (Builder's call: the library modules land as preparatory commits ahead of the single cutover commit in Task 6, so each gets its own review.)
+
+### Task 2: Case schemas
+
+Implements design Decision 1 (field table, unconfirmed rules, later treatment) and notes "Decision 1 field table and rules (full text)" and the Test inventories "Schema (`case-schema.ts`)" list.
+
+**Files:**
+
+- Create: `src/lib/case-schema.ts`
+- Test: `scripts/case-decisions.test.mjs`
+
+**Interfaces:**
+
+- Consumes: `courtInfo`, `isPersonalStorageUrl` (Task 1); `OUTCOMES`, `POSTURES` (Task 3 — create the two value lists in `src/lib/case-decisions.ts` in this task as exported constants only, with their labels and sides from design Decision 2, in title-priority order)
+- Produces: `caseSchema`, `caseSchemaFinal` (Zod objects from `astro/zod`, both `.strict()`); `type CaseData = z.infer<typeof caseSchema>`; `type DecisionData = CaseData["decisions"][number]`
+- `OUTCOMES: readonly { value: string; label: string; side: "plaintiff" | "defense" | "neutral" }[]`; `POSTURES: readonly { value: string; label: string }[]`
+
+- [ ] **Step 1: Write failing tests**, one `test()` per rule, each asserting `caseSchema.safeParse(x).success === false` for the bad input and `true` for a valid base case built by a `validCase(overrides)` helper in the test file:
+  - old top-level `citation`/`court`/`dateDecided`/`docketNumber`/`courtlistener`/`holding`; each removed tag; unsorted decisions; duplicate ids; `supersedes.id` naming a later or missing decision; `published` on a district, Supreme Court, or Supreme Court of Texas decision; `published: true` on a Texas Court of Appeals decision; unknown court; `sourceKind: unknown` with `opinionUrl`; `sourceKind: opinion` without `opinionUrl`; `opinionUrl` on a personal-storage host, on `storage.courtlistener.com`, with userinfo; two `headline: true`; `outcomes`, `posture`, or `published` on an unconfirmed decision; unconfirmed without `sourceKind`; a `supersedes` entry with `outcomes` on an unconfirmed decision; `laterTreatment.kind` outside the four; `reversed` or `later-ruling` without `case`; `later-ruling` with `outcomes`; a trial-level decision whose `supersedes` names an appellate decision.
+  - `caseSchemaFinal`: rejects a confirmed decision without `posture`, `outcomes`, `sourceKind`, or (unless `unknown`) `opinionUrl`; rejects a circuit decision without `published`; accepts a Texas Court of Appeals decision without `published`; rejects two state tags and a stored `national`.
+  - Accepts: the single-decision base case; a two-decision _Young_-shaped case with `supersedes: [{ id: "2024-09-motion-to-dismiss" }]`.
+- [ ] **Step 2: Run** `node --test scripts/case-decisions.test.mjs` — expected FAIL.
+- [ ] **Step 3: Implement** `case-schema.ts`: a decision object schema plus `superRefine` on the case for cross-decision rules (sort order, ids, `supersedes`, headline count, trial-cannot-list-appellate using `courtInfo(...).level`). `caseSchemaFinal` extends with the step-5 requirements. State tags are the keys of `STATE_LABELS` in `src/lib/case-hubs.ts`.
+- [ ] **Step 4: Run** the tests — expected PASS.
+- [ ] **Step 5: Commit** `git commit -m "feat: add decisions case schemas"` with the two `src/lib` files and the test.
+
+### Task 3: Decision helpers
+
+Implements design Decision 1 (headline, outcome states, notes, supersession, superseded marker), Decision 2 (labels, grouping), Decision 4 (precedential split, label table), Decision 5 (block model), and notes "Decision helpers" and "Decision 1 Superseded marker and Later history (full text)".
+
+**Files:**
+
+- Modify: `src/lib/case-decisions.ts`
+- Test: `scripts/case-decisions.test.mjs`
+
+**Interfaces:**
+
+- Consumes: `courtInfo` (Task 1); `OUTCOMES`, `POSTURES` (Task 2)
+- Produces (exact signatures from the notes):
+  - `headlineDecision(decisions: Decision[]): Decision`
+  - `inForceOutcomes(decisions: Decision[], index: number): string[]`
+  - `caseInForceOutcomes(decisions: Decision[]): string[]`
+  - `laterRulingNotes(decisions: Decision[], index: number): string[]`
+  - `isSuperseded(decisions: Decision[], index: number): false | "superseded" | "overruled"`
+  - `courtFilterLevel(decisions: Decision[], index: number): CourtLevel`
+  - `courtLevelLabel(decisions: Decision[], index: number): string`
+  - `groupPlaintiffRulings<T extends { data: { decisions: Decision[] } }>(entries: T[]): { heading: string; intro: string; entries: T[] }[]`
+  - `decisionBlockModel(decisions: Decision[], caseTitle: string): { headerSource: Source | undefined; entries: DecisionBlockEntry[] }`
+  - `outcomeLabel(value: string): string`, `postureLabel(value: string): string`
+  - Types `Decision`, `CourtLevel` (the seven filter levels), `Source`, `DecisionBlockEntry` as defined in the notes
+  - `COURT_LEVEL_BUTTONS: readonly { level: CourtLevel; label: string }[]` (button text from the design's label table)
+
+- [ ] **Step 1: Write failing tests** (one `test()` each):
+  - headline: `headline: true` on the first of two wins; otherwise last; same-date `Date` and string keep file order.
+  - Each Supersession table row gives the in-force outcomes it states (build each pair as a literal); _Young_ leaves only the 2025 outcomes in force; partial `supersedes` and partial `overruled` undo only listed outcomes; `limited` undoes nothing; not chained (A superseded by B, B reversed by C: A's outcomes stay undone).
+  - notes: QI denial then defense verdict → `["A later ruling in this case went for the defense"]` and denial in force; later unconfirmed → unknown-outcome note; later mixed ruling → no defense note; `later-ruling` entry → defense note; both notes in order defense first.
+  - `isSuperseded`: `"overruled"` for a whole `overruled` entry, `"superseded"` for whole `supersedes`, `false` when one outcome stays.
+  - `courtFilterLevel`/`courtLevelLabel`: every row of the label table, including pre-1996 unpublished Fifth Circuit (`circuit-precedential`, "…, unpublished opinion, 5th Cir. (precedential: issued before 1996)"), superseded published circuit (`circuit-nonprecedential`, no precedential note), unset circuit (`circuit-unconfirmed`), Texas appeals unset confirmed (no qualifier), unconfirmed Supreme Court of Texas (no qualifier), unconfirmed Texas appeals ("(publication not confirmed)").
+  - `groupPlaintiffRulings`: a case with in-force `survived-dismissal` and `judgment-for-plaintiff` lands only under "Final wins"; reinstated-verdict appellate decision lands under "Final wins"; neutral-only and unconfirmed-only cases land nowhere; empty groups omitted; newest first by headline date.
+  - `decisionBlockModel`: single decision sets no `citation`/`holding`/`source` on the entry; two decisions set them on both; `sourceKind: unknown` gives `{ unknown: true, contactText }` where `contactText` is `Know where to find the opinion in ${caseTitle} (${citation})? Send us a link` for the test's title and citation; unconfirmed with `opinion` gives `unconfirmedNote` "Read the opinion for this ruling's outcome", with `unknown` or `docket-entry` "Outcome unknown"; struck outcome has `inForce: false`; `date` formatted "September 12, 2024".
+- [ ] **Step 2: Run** — expected FAIL.
+- [ ] **Step 3: Implement** the helpers. Group text strings are the three in design Decision 3.
+- [ ] **Step 4: Run** — expected PASS.
+- [ ] **Step 5: Commit** `git commit -m "feat: add decision helpers for outcome states, labels, and grouping"`.
+
+### Task 4: Migration script and cross-page content checks
+
+Implements design Decision 8 (migration) and the notes "Migration script" section; the content checks of design Test Plan "Content".
+
+**Files:**
+
+- Create: `scripts/migrate-case-decisions.mjs`, `scripts/migrate-case-decisions.test.mjs`
+- Modify: `scripts/case-decisions.test.mjs` (content checks over real `cases/`), `package.json` (`test:migrate`: `node --test scripts/migrate-case-decisions.test.mjs`, in `validate` right after `test:case-decisions`)
+
+**Interfaces:**
+
+- Produces: `migrateCaseFile(text: string): string` (exported; pure) and a CLI that rewrites every `cases/*.md` in place then runs Prettier as the notes specify.
+- Consumes: `headlineDecision` (Task 3) for the content checks.
+
+- [ ] **Step 1: Write failing tests** in `migrate-case-decisions.test.mjs`: `qi-defeated` → `outcomes: [qi-denied]` and tag removed; `case-dismissed` → `dismissed`; `survived-mtd` → `survived-dismissal`; `plaintiff-won` dropped; F.3d circuit citation → `published: true`; F. App'x → `false`; district court → no `published`; `courtlistener` → `opinionUrl` plus `sourceKind: opinion`; no `courtlistener` → neither field; `id: decision-1`; `dateDecided` written as `YYYY-MM-DD`; second run returns identical text. Run the CLI on a temporary copy of three fixture cases and compare to expected output.
+- [ ] **Step 2: Add content tests** to `case-decisions.test.mjs` that read every `cases/*.md` with `yaml`, skipped (`test.skip`) while any case is still old-shape: every `laterTreatment.case` names an existing slug and, when set, an existing id (unset resolves to that page's headline); its date is on or after the treated decision; every `later-ruling` still passes the defense test.
+- [ ] **Step 3: Run** both test files — migration tests FAIL, content tests skip.
+- [ ] **Step 4: Implement** `migrateCaseFile` and the CLI.
+- [ ] **Step 5: Run** — migration tests PASS.
+- [ ] **Step 6: Commit** `git commit -m "feat: add case decisions migration script"` (cases not yet migrated).
+
+### Task 5: Hubs, titles, duplicates, search keywords
+
+Implements design Decisions 3, 4 (state hubs), 9 and notes "Decision 3 hub plumbing (full text)" and "Decision 4 state hubs (full text)".
+
+**Files:**
+
+- Modify: `src/lib/case-hubs.ts`, `src/lib/case-hub-index.ts`, `src/lib/seo.ts`, `scripts/seo.test.mjs`, `scripts/lib/case-duplicates.mjs`, `scripts/case-duplicates.test.mjs`
+
+**Interfaces:**
+
+- Consumes: Task 1 `courtInfo`; Task 3 `headlineDecision`, `caseInForceOutcomes`, `outcomeLabel`.
+- Produces:
+  - `TopicMeta.outcomes?: string[]`, `TopicMeta.grouped?: boolean`
+  - `HubCase { id: string; tags: string[]; outcomes: string[]; court: string }`
+  - `HubCaseSummary` (moved from `CaseHub.astro` into `case-hub-index.ts`, exported)
+  - `hubCaseFromEntry(entry: { id: string; data: CaseData }): HubCase`
+  - `hubSummaryFromEntry(entry: { id: string; data: CaseData }): HubCaseSummary`
+  - `HubLink.kind` gains `"outcome"`
+  - `circuitForCourt(court: string): string | undefined` reads `courtInfo(court)?.circuit`
+  - `caseTitle(name: string, decision: { citation: string; court: string }, outcomes: string[], tags: string[] | undefined, maxLength = 60): string`
+  - `isSlipCitation(citation: string): boolean` in `scripts/lib/case-duplicates.mjs` (regex `/^No\. |U\.S\. ___/`)
+  - `findDuplicateCases(cases, separateRulings)` where each case is `{ slug, title, decisions: { id, citation, court, docketNumber }[] }` and each separate-rulings pair is `[ "<slug>#<id>", "<slug>#<id>" ]`
+- Deletes: `topicsForTags`, `statesForTags`, the name-parsing regexes in `case-hubs.ts`.
+
+- [ ] **Step 1: Write failing tests** in `scripts/seo.test.mjs`: `buildHubIndex` puts a case on `qualified-immunity-denied` by in-force `qi-denied` and off it when the outcome is absent; puts `dismissed` + `survived-dismissal` on both hubs; `qi-granted` joins `dismissed-cases`; a Fifth Circuit `HubCase` with tag `texas` reaches Louisiana and Mississippi via `hubCaseFromEntry`; a Supreme Court headline adds `national` to tags and no state hub; an overruled Supreme Court case stays on the Supreme Court circuit hub; `caseTitle` returns label "Reversed or Vacated for Plaintiff" for `["reversed-for-plaintiff"]`, "QI Split" for `["qi-denied","qi-granted"]`, "Judgment for Plaintiff" for `["judgment-for-plaintiff","qi-denied","qi-granted"]`, "Qualified Immunity" from the tag with `[]`, and a long name with the longest label stays ≤ 60 characters.
+- [ ] **Step 2: Write failing tests** in `case-duplicates.test.mjs`: a non-headline decision sharing a reported citation with another page is a duplicate; a `SEPARATE_RULINGS` pair exempts the docket comparison and the case-name comparison for those two pages; the existing "every case page cites a reporter, or a docket" test runs per decision. Convert `SEPARATE_RULINGS` to `<slug>#<id>` pairs.
+- [ ] **Step 3: Run** `npm run test:seo && npm run test:cases` — expected FAIL.
+- [ ] **Step 4: Implement**: hub table and copy exactly as design Decision 3 (labels, titles, descriptions, intros, circuit notes and descriptions, Supreme Court description, "in the case library" count lines); rekey `CASE_TAG_TO_TERMS` and `CASE_TAG_TO_ARTICLE_TAGS` as the notes say; state derivation via `STATE_CIRCUIT`.
+- [ ] **Step 5: Run** — expected PASS for the unit tests. The site build still uses the old schema and is not run here.
+- [ ] **Step 6: Do not commit.** Tasks 5, 6, and 7 land together as the cutover commit in Task 6, because these modules change their callers' shapes.
+
+### Task 6: Cutover — migrate cases and switch the site to decisions
+
+Implements design Migration Plan step 1, Decisions 5 and 6 rendering, and notes "Decision 5 and 6 layout and filter (full text)", "Decision block markup", "Outcome hub chips".
+
+**Files:**
+
+- Modify: `src/content.config.ts` (cases use `caseSchema`), every `cases/*.md` (by the migration CLI), `src/layouts/Case.astro`, `src/layouts/CaseHub.astro`, `src/pages/cases/[slug].astro`, `src/pages/cases/index.astro`, `src/pages/cases/topic/[topic].astro`, `src/pages/cases/circuit/[circuit].astro`, `src/pages/cases/state/[state].astro`, `src/pages/index.astro`, `src/pages/statute-of-limitations/[state].astro`, `src/pages/articles/[...slug].astro`, `src/pages/search.json.ts`, `src/styles/global.css`, `terms-and-concepts-content/binding-precedent.md`, `articles/you-will-probably-lose-you-might-sue-anyway-heres-why-that-still-matters.md`, `USER-STORIES.md`, `requirements.md`, `README.md` (CourtListener token note), `package.json` (`links:courtlistener` → `node --env-file-if-exists=.env scripts/check-courtlistener-links.mjs`; `scripts/check-courtlistener-links.mjs` reads `decisions[].opinionUrl`)
+- Delete: `scripts/remap-tags.mjs`
+
+**Interfaces:**
+
+- Consumes: everything from Tasks 1–5.
+
+- [ ] **Step 1: Run** `node scripts/migrate-case-decisions.mjs` and confirm `git diff --stat cases/` touches 289 files and `rg -n "^courtlistener:|^citation:|qi-defeated|plaintiff-won|case-dismissed|survived-mtd" cases/` returns nothing.
+- [ ] **Step 2: Switch** `src/content.config.ts` to `caseSchema` and update every page and layout to read decisions through the helpers: header from `decisionBlockModel(...).headerSource` and the headline; the decision block markup and classes from the notes; outcome chips; derived state links in "Browse related cases"; the grouped Rulings for the Plaintiff hub via `CaseHub.astro`'s `groups` prop; card `data-outcomes` and `data-court-levels`; Outcome and Court filter groups, pills, focus, empty state, and help text exactly as the notes "`/cases/` filter copy" section; search keywords from every decision plus in-force outcome labels; `tag-chip--court` and outcome-chip hover in `global.css`.
+- [ ] **Step 3: Update copy**: the glossary section "How this site labels courts" (anchor `how-this-site-labels-courts`) and the three "published" edits in `binding-precedent.md`; the `/cases/` and article win-rate paragraphs; state hub intro, link, and note; US-100 lines.
+- [ ] **Step 4: Enable** the Task 4 content tests (remove the skip) and run `npm run test:case-decisions` — expected PASS.
+- [ ] **Step 5: Review** every changed reader-facing string against `README-STYLE.md` (negative-first openings, undefined legal labels, second-person voice) and fix violations.
+- [ ] **Step 6: Run** `npm run validate`, `npm run lint`, `npm run build`, all PASS. No `.env` exists yet (Task 8 adds it), so this build also proves the site builds without the library.
+- [ ] **Step 7: Commit** the cutover as one commit: `git add -A -- src cases scripts terms-and-concepts-content articles USER-STORIES.md requirements.md README.md package.json package-lock.json && git commit -m "feat: record case rulings as decisions with in-force outcomes and court levels"`, then sync.
+
+### Task 7: Filter and case-page accessibility tests
+
+Implements the design Test Plan "Filters (a11y)" and "Case page".
+
+**Files:**
+
+- Modify: `tests/a11y/case-filters.spec.ts`
+
+- [ ] **Step 1: Write tests**: `/cases/?outcome=qi-denied` shows only cards whose `data-outcomes` include `qi-denied`, and the button count equals the visible cards; selecting "District court" and "QI Denied" narrows to cards having both; `/cases/?outcome=not-a-value` shows a pill "not a value ✕" with `aria-label` "Remove filter not a value"; removing the last pill focuses `[data-tag="all"]`; `/cases/topic/plaintiff-won/` has `h2` headings in group order; a Fifth Circuit case page's "Browse related cases" line links Louisiana and Mississippi; a migrated case with no `opinionUrl` shows no source line in its header; the axe scan passes on `/cases/`, a case page, and the grouped hub.
+- [ ] **Step 2: Run** `npm run test:a11y` — expected PASS (write the test, see it fail on a deliberately wrong selector, then correct it).
+- [ ] **Step 3: Commit** `git commit -m "test: cover outcome and court filters and decision block"` and sync.
+
+### Task 8: Privacy check and git hooks
+
+Implements design Decision 10, Migration Plan steps 2.1–2.4, and notes "Privacy check" and the privacy Test inventory.
+
+**Files:**
+
+- Create: `scripts/privacy-check.mjs`, `scripts/privacy-check.test.mjs`, `.githooks/pre-commit`, `.githooks/pre-merge-commit`, `.githooks/commit-msg`
+- Modify: `package.json` (`privacy:check`: `node --env-file-if-exists=.env scripts/privacy-check.mjs`; `test:privacy`: `node --test scripts/privacy-check.test.mjs`, in `validate` right after `test:migrate`)
+
+**Interfaces:**
+
+- Produces: `run({ argv, env, cwd, stdout, stderr }): Promise<number>` exported from `privacy-check.mjs`; the CLI calls it with process values and exits with its code. Hooks run `node scripts/privacy-check.mjs` (pre-commit, pre-merge-commit) and `node scripts/privacy-check.mjs --message "$1"` (commit-msg) and `exit 1` on any non-zero code.
+
+- [ ] **Step 1: Owner task:** add `AUTHORITIES_DIR` and `COURTLISTENER_API_TOKEN` to the untracked `.env`. Do not read `.env`.
+- [ ] **Step 2: Write failing tests**: every item in the notes' privacy Test inventory, including the five hook cases in a temporary repository with `core.hooksPath` set and the hooks and script copied in.
+- [ ] **Step 3: Run** `npm run test:privacy` — expected FAIL.
+- [ ] **Step 4: Implement** the script with Node built-ins only, git commands exactly as the notes list them, the cloud-sync prefix assembled from string parts, and output of file and line number only.
+- [ ] **Step 5: Run** `npm run test:privacy` — expected PASS.
+- [ ] **Step 6: Run** `node scripts/privacy-check.mjs` on the staged change — exit 0 — then commit `git commit -m "feat: add privacy check and git hooks"`.
+- [ ] **Step 7: Run** `git config core.hooksPath .githooks`; stage a throwaway file holding `$HOME/x` and confirm `git commit` is refused; unstage and delete it.
+- [ ] **Step 8: Confirm** `rg -n "AUTHORITIES_DIR=|/Library/" requirements.md scripts/AUDIT-INSTRUCTIONS.md` shows no library location. Sync.
+
+### Task 9: Library report, fixtures, and agent instructions
+
+Implements design Decision 7, Migration Plan steps 2.5–2.7, and notes "Library report", "Report fixtures", and the report Test inventory.
+
+**Files:**
+
+- Create: `scripts/lib/read-source.mjs`, `scripts/authorities-check.mjs`, `scripts/authorities-check.test.mjs`, `scripts/fixtures/authorities/**` (synthetic), `scripts/authority-map.json` (`{}`)
+- Modify: `.prettierignore` (add `scripts/fixtures/authorities/`), `package.json` (`authorities:check`: `node --env-file-if-exists=.env scripts/authorities-check.mjs`; `test:authorities`: `node --test scripts/authorities-check.test.mjs`, in `validate` after `test:privacy`), `docs/content-plan-from-skills-2026-09-05.md` (remove the home-folder path on line 4), `scripts/AUDIT-INSTRUCTIONS.md`, `AGENTS.md`, `README.md`
+
+**Interfaces:**
+
+- Consumes: `headlineDecision` (Task 3), `courtInfo` (Task 1), `isPersonalStorageUrl` (Task 1), `reportedCitation` and `isSlipCitation` (Task 5).
+- Produces: `run({ argv, env, stdout, stderr, readTimeoutMs = 30000, maxTimeouts = 20, readerCommand }): Promise<number>` exported from `authorities-check.mjs`; `read-source.mjs` CLI with the exit codes in the notes.
+
+- [ ] **Step 1: Write the fixtures** listed in the notes' fixture table, by hand, from the contract; include the sentinel string in `verified-match`'s notes and access fields.
+- [ ] **Step 2: Write failing tests**: every item in the notes' report Test inventory, plus "fixture library byte-identical after a run" (hash every fixture file before and after).
+- [ ] **Step 3: Run** `npm run test:authorities` — expected FAIL.
+- [ ] **Step 4: Implement** `read-source.mjs` and `authorities-check.mjs`: folder resolution, status, comparison table, findings, suggestions, `--fields` masking (first rule wins), `--out` containment via `fs.realpathSync.native` and `path.relative`, child-process reads with SIGKILL at `readTimeoutMs`, stop at `maxTimeouts` with exit 2 and "library not available".
+- [ ] **Step 5: Run** `npm run test:authorities` — expected PASS.
+- [ ] **Step 6: Rewrite** `scripts/AUDIT-INSTRUCTIONS.md`: the lasting rules for adding or editing a case (Decisions 1, 2, 4, 8) and the First, Second, and Deciding reading prompts with the outline in the notes' "Reading prompts" section; remove the old library steps. Update `AGENTS.md` (case-editing rule pointing to `scripts/AUDIT-INSTRUCTIONS.md`; never use `--no-verify` on commits or merges) and `README.md` (enable hooks with `git config core.hooksPath .githooks`; make the library folder available offline before `npm run authorities:check`).
+- [ ] **Step 7: Run** `npm run validate`, `npm run lint`, `npm run build` — PASS. Commit `git commit -m "feat: add read-only library authority report"` and sync.
+- [ ] **Step 8: Run** `npm run privacy:check -- --all` — exit 0, no warnings.
+- [ ] **Step 9: Run** `npm run authorities:check -- --out "$(mktemp -d)/authorities-start.txt"` (a path outside the repository and the library) for the starting list. Do not commit its output.
+
+### Task 10: Case review, reconciliation, and finish (procedure)
+
+Implements Migration Plan steps 3–5 and the design's Review rules. This task is agent procedure, not code; each batch is one commit under the rules below.
+
+**Files:**
+
+- Create: `docs/case-review-log.md` (heading `# Case review log`, line format from the notes)
+- Modify: `cases/*.md`, `docs/case-review-log.md`, `scripts/authority-map.json`, `scripts/case-duplicates.test.mjs` (`SEPARATE_RULINGS`), `src/lib/courts.ts` (new courts), `lychee.toml`, `lychee.ci.toml`, `tests/a11y/case-filters.spec.ts` (Young), `src/content.config.ts` (final schema)
+- Delete (step 5): `scripts/migrate-case-decisions.mjs`, `scripts/migrate-case-decisions.test.mjs`, and `test:migrate` in `package.json`
+
+- [ ] **Step 1: First batch.** Pick one case group (every page in one case). For each decision, in date order: history check and treatment search (CourtListener v4, at most one request per second); opinion URL with the identity check; first and second readings by the two models with the prompts, deciding reading on disagreement; single readings for posture, headline, state tag; cross-page and mirror passes; holding check; log lines. Run `npm run validate`, `npm run lint`, `npm run build`, `npm run links:validate`, `npm run links:courtlistener`; commit `"chore: review cases <slugs>"`; sync. Report the cost per case to the owner and wait for the owner's decision to continue.
+- [ ] **Step 2: Remaining batches** the same way. Each commit message names held cases (more than five later rulings) and any state hub that dropped below `STATE_HUB_MIN`. Young's batch adds the a11y assertion that its block shows two entries, the 2024 dismissal superseded.
+- [ ] **Step 3: Reconcile the report** (step 4): for each decision that does not Match, pick a suggested folder via `--fields`, confirm against the public opinion, set `folder` or `sameDecision` in `scripts/authority-map.json`; replace `docket-entry` or `unknown` sources with a matched public opinion URL after the identity check and update those log lines. Commit and sync.
+- [ ] **Step 4: Finish** (step 5): sync; review every case with an unlogged decision, including held ones; re-run and reconcile the report; switch `src/content.config.ts` to `caseSchemaFinal` and fix rejections; delete the migration script, its test, and `test:migrate`; confirm `scripts/AUDIT-INSTRUCTIONS.md` matches Decisions 1, 2, 4, 8; run `npm run validate`, `npm run lint`, `npm run build`, `npm run privacy:check -- --all`; check the PR title and body by hand for the four private forms; mark the PR ready.
