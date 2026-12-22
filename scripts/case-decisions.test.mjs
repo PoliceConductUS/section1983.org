@@ -37,9 +37,9 @@ test("every court in cases/ is in the court table", () => {
   let found = 0;
   for (const file of readdirSync(casesDir)) {
     if (!file.endsWith(".md")) continue;
-    const data = frontMatter(file);
-    const courts = data.decisions?.map((d) => d.court) ?? [data.court];
-    for (const court of courts) {
+    const { decisions } = frontMatter(file);
+    assert.ok(Array.isArray(decisions), `${file} has no decisions array`);
+    for (const { court } of decisions) {
       assert.ok(court !== undefined, `${file}: a decision has no court`);
       found += 1;
       assert.ok(courtInfo(court), `${file}: unknown court "${court}"`);

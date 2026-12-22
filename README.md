@@ -34,7 +34,7 @@ They refuse a commit, merge, or commit message that holds the home folder, the l
 npm run authorities:check -- --fields <slug>
 ```
 
-It reads one case's record in the local authority library at `AUTHORITIES_DIR` (set in `.env`) and prints its citation, docket number, and public source URL. It never writes to the library. Make the library folder available offline before you run it.
+It reads one case's record in the local authority library at `AUTHORITIES_DIR` (set in `.env`) and prints its citation, docket number, and public source URL. In place of a URI it will not show, it prints `non-web`, `personal-storage`, `credentialed`, or `absent`, and it prints a `status:` line for a missing folder or record. It never writes to the library. Make the library folder available offline before you run it.
 
 ## Build
 

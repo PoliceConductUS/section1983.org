@@ -33,8 +33,8 @@ function readCases() {
       const match = source.match(/^---\r?\n([\s\S]*?)\r?\n---/);
       assert.ok(match, `${file} has no front matter`);
       const data = parse(match[1]);
-      // An old-shape page is one decision with the migration's id.
-      const decisions = data.decisions ?? [{ id: "decision-1", ...data }];
+      const { decisions } = data;
+      assert.ok(Array.isArray(decisions), `${file} has no decisions array`);
       for (const decision of decisions) {
         for (const name of DECISION_FIELDS) {
           assert.equal(

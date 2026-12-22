@@ -166,7 +166,7 @@ For a decision with a CourtListener cluster, `search` with `type=o`, `order_by=s
 
 `outcomes`, `published`, `supersedes`, and `overruled` and `limited` entries are read twice, independently: first by `claude-opus-5-5`, second by `claude-fable-5-2`, with the prompts under Reading prompts. Each reading, and the holding check, runs as a separate subagent that holds only its prompt inputs. No prompt holds the site's holding, body, or summary. Both get the same fetched text. A decision is read only after every earlier decision in the case is settled. `published` is not read for district courts, the Supreme Court, or `always` courts. If either model becomes unavailable, pause until the owner names a replacement, and log it in `models`.
 
-Readings agree when every field is equal: lists as sets, `supersedes` entries matched by `id`, and `laterTreatment` entries matched by `kind` and the treating citation, with `outcomes` as sets. `note` is not compared; write it afterward, and set `case` and `decision` from the citation. On disagreement, `claude-opus-5-5` runs the Deciding reading on each disputed field, seeing the two values unlabeled and in random order. Its value is final, even when it matches neither. The owner does not review classifications.
+Readings agree when every field is equal: lists as sets, `supersedes` entries matched by `id`, and `laterTreatment` entries matched by `kind` and the treating citation. `note` is not compared; write it afterward, and set `case` and `decision` from the citation. On disagreement, `claude-opus-5-5` runs the Deciding reading on each disputed field, seeing the two values unlabeled and in random order. Its value is final, even when it matches neither. The owner does not review classifications.
 
 **Cross-page pass.** For each decision and each later ruling in the case that is an entry on another page, read `reversed` the same way, with the cross-page prompts. Supersession is not chained, so read it whether or not the later ruling is still in force. When either ruling is unconfirmed, do not read; add only the whole-decision entry the docket supports.
 
@@ -228,7 +228,7 @@ Classify one court decision from its opinion text, using only the inputs below.
 {Paste these sections of this file: Decisions and later history (with Supersession), Outcomes and posture, and Courts and publication.}
 
 ### Fields
-Return `published` as `true` or `false` for federal appeals courts, the Texas Court of Criminal Appeals, and other state appellate courts with no publication rule; as `false` or `none` for Texas courts of appeals; and omit the line for district courts, the Supreme Court, and the Supreme Court of Texas. `laterTreatment` holds only `overruled` and `limited` entries.
+Return `published` as `true` or `false` for federal appeals courts, the Texas Court of Criminal Appeals, and other state appellate courts with no publication rule; as `false` or `none` for courts whose `published` rule in `src/lib/courts.ts` is `unless-marked`; and omit the line for district courts, the Supreme Court, and courts whose `published` rule there is `always`. `laterTreatment` holds only `overruled` and `limited` entries.
 
 Reply with one line per field, in this form, and nothing else:
 
@@ -293,7 +293,7 @@ Start from what this court actually did: who asked for what, what the court gran
 - Did a later court in another case overrule, abrogate, or narrow this ruling? (`laterTreatment`, kinds `overruled` and `limited` only)
 - Did this ruling undo any earlier ruling listed for this page? (`supersedes`)
 - Which outcome values describe what the court did? (`outcomes`)
-- Is the opinion published? (`published`) Return `published` as `true` or `false` for federal appeals courts, the Texas Court of Criminal Appeals, and other state appellate courts with no publication rule; as `false` or `none` for Texas courts of appeals; and omit the line for district courts, the Supreme Court, and the Supreme Court of Texas.
+- Is the opinion published? (`published`) Return `published` as `true` or `false` for federal appeals courts, the Texas Court of Criminal Appeals, and other state appellate courts with no publication rule; as `false` or `none` for courts whose `published` rule in `src/lib/courts.ts` is `unless-marked`; and omit the line for district courts, the Supreme Court, and courts whose `published` rule there is `always`.
 
 Reply with one line per field, in this form, and nothing else:
 
