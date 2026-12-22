@@ -17,7 +17,7 @@
     "links:courtlistener": "node --env-file-if-exists=.env scripts/check-courtlistener-links.mjs",
     "links:validate": "astro build && lychee --config lychee.toml ${CI:+--config lychee.ci.toml} --root-dir \"$PWD/dist\" 'dist/**/*.html'",
     "typecheck": "astro check && tsc --noEmit",
-    "validate": "npm run format:validate && npm run lint && npm run validate:openspec && npm run typecheck && npm run infra:format:validate && npm run test:infra && npm run test:analytics-config && npm run test:consent && npm run test:seo && npm run test:cases && npm run test:case-decisions && npm run test:migrate && npm run test:privacy && npm run test:sol && npm run links:validate",
+    "validate": "npm run format:validate && npm run lint && npm run validate:openspec && npm run typecheck && npm run infra:format:validate && npm run test:infra && npm run test:analytics-config && npm run test:consent && npm run test:seo && npm run test:cases && npm run test:case-decisions && npm run test:migrate && npm run test:privacy && npm run test:authorities && npm run test:sol && npm run links:validate",
     "analytics:pull": "bash scripts/analytics.sh pull",
     "analytics:push": "bash scripts/analytics.sh push",
     "analytics:compare": "bash scripts/analytics.sh compare",
@@ -44,7 +44,9 @@
     "test:case-decisions": "node --test scripts/case-decisions.test.mjs",
     "test:migrate": "node --test scripts/migrate-case-decisions.test.mjs",
     "privacy:check": "node --env-file-if-exists=.env scripts/privacy-check.mjs",
-    "test:privacy": "node --test scripts/privacy-check.test.mjs"
+    "test:privacy": "node --test scripts/privacy-check.test.mjs",
+    "authorities:check": "node --env-file-if-exists=.env scripts/authorities-check.mjs",
+    "test:authorities": "node --test scripts/authorities-check.test.mjs"
   },
   "dependencies": {
     "@astrojs/markdown-satteri": "^0.5.0",

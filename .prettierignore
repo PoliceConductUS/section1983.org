@@ -8,3 +8,6 @@ public/diagrams/
 .agents/skills/
 .agents/egm/
 openspec/schemas/superpowers-bridge/
+
+# Synthetic library fixtures, including deliberately broken YAML.
+scripts/fixtures/authorities/

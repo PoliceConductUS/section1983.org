@@ -28,6 +28,14 @@ git config core.hooksPath .githooks
 
 They refuse a commit, merge, or commit message that holds the home folder, the library location, the cloud-sync folder prefix, or the CourtListener token. They need `node` on `PATH` (activate mise) and read `.env` from the worktree being committed. `npm run privacy:check -- --all` checks every tracked file.
 
+### Authority library lookup
+
+```sh
+npm run authorities:check -- --fields <slug>
+```
+
+It reads one case's record in the local authority library at `AUTHORITIES_DIR` (set in `.env`) and prints its citation, docket number, and public source URL. It never writes to the library. Make the library folder available offline before you run it.
+
 ## Build
 
 ```bash
