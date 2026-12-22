@@ -1,18 +1,20 @@
 ---
-title: "Thomas v. Arn"
-citation: "474 U.S. 140 (1985)"
-court: "U.S. Supreme Court"
-dateDecided: 1985-12-04
-docketNumber: "84-5630"
-holding: "A court of appeals may adopt a rule that a party who fails to file timely objections to a magistrate judge's report and recommendation forfeits appellate review of the unobjected findings, so long as the party was warned of that consequence."
+title: Thomas v. Arn
+decisions:
+  - id: decision-1
+    citation: 474 U.S. 140 (1985)
+    court: U.S. Supreme Court
+    dateDecided: 1985-12-04
+    docketNumber: 84-5630
+    holding: A court of appeals may adopt a rule that a party who fails to file timely objections to a magistrate judge's report and recommendation forfeits appellate review of the unobjected findings, so long as the party was warned of that consequence.
 tags:
-  - "national"
-  - "landmark"
-  - "prisoner-case"
-  - "court-made-rules"
+  - national
+  - landmark
+  - prisoner-case
+  - court-made-rules
 cites: []
 citedBy:
-  - "davenport-v-city-of-garland-tex"
+  - davenport-v-city-of-garland-tex
 ---
 
 ## What Happened

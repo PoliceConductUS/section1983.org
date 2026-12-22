@@ -1,35 +1,38 @@
 ---
-title: "Hanks v. Rogers"
-citation: "853 F.3d 738 (5th Cir. 2017)"
-court: "United States Court of Appeals for the Fifth Circuit"
-dateDecided: 2017-04-05
-docketNumber: "15-11295"
-holding: "An officer was not entitled to qualified immunity where he used a physical 'half spear' takedown against a passively resisting motorist who posed no immediate threat, had his empty hands displayed behind his back, and was stopped for only a minor traffic violation."
+title: Hanks v. Rogers
+decisions:
+  - id: decision-1
+    citation: 853 F.3d 738 (5th Cir. 2017)
+    court: United States Court of Appeals for the Fifth Circuit
+    dateDecided: 2017-04-05
+    docketNumber: 15-11295
+    outcomes:
+      - qi-denied
+    published: true
+    holding: An officer was not entitled to qualified immunity where he used a physical 'half spear' takedown against a passively resisting motorist who posed no immediate threat, had his empty hands displayed behind his back, and was stopped for only a minor traffic violation.
 officers:
-  - name: "Officer Rogers"
+  - name: Officer Rogers
 tags:
-  - "louisiana"
-  - "mississippi"
-  - "texas"
-  - "beaten-by-police"
-  - "fourth-amendment"
-  - "not-resisting"
-  - "plaintiff-won"
-  - "qi-defeated"
-  - "qualified-immunity"
-  - "traffic-stop"
+  - louisiana
+  - mississippi
+  - texas
+  - beaten-by-police
+  - fourth-amendment
+  - not-resisting
+  - qualified-immunity
+  - traffic-stop
 cites:
-  - "graham-v-connor"
-  - "scott-v-harris"
-  - "deville-v-marcantel"
-  - "poole-v-city-of-shreveport"
-  - "curran-v-aleshire"
-  - "tarver-v-city-of-edna"
-  - "mullenix-v-luna"
+  - graham-v-connor
+  - scott-v-harris
+  - deville-v-marcantel
+  - poole-v-city-of-shreveport
+  - curran-v-aleshire
+  - tarver-v-city-of-edna
+  - mullenix-v-luna
 citedBy:
-  - "batyukova-v-doege"
-  - "winegarner-v-city-of-irving"
-  - "young-v-city-of-irving"
+  - batyukova-v-doege
+  - winegarner-v-city-of-irving
+  - young-v-city-of-irving
 ---
 
 ## What This Case Is About

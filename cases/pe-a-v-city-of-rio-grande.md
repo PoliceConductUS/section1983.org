@@ -1,38 +1,41 @@
 ---
-title: "Peña v. City of Rio Grande City"
-citation: "879 F.3d 613 (5th Cir. 2018)"
-court: "United States Court of Appeals for the Fifth Circuit"
-dateDecided: 2018-01-12
-docketNumber: "16-41522"
-holding: "A minor plausibly alleged excessive force by the officer who tased her as she fled and the lieutenant who ordered it. The Fifth Circuit revived those claims, sent qualified immunity back to the district court, and affirmed dismissal of the claims against the city."
+title: Peña v. City of Rio Grande City
+decisions:
+  - id: decision-1
+    citation: 879 F.3d 613 (5th Cir. 2018)
+    court: United States Court of Appeals for the Fifth Circuit
+    dateDecided: 2018-01-12
+    docketNumber: 16-41522
+    outcomes:
+      - survived-dismissal
+    published: true
+    holding: A minor plausibly alleged excessive force by the officer who tased her as she fled and the lieutenant who ordered it. The Fifth Circuit revived those claims, sent qualified immunity back to the district court, and affirmed dismissal of the claims against the city.
 officers:
-  - name: "Officer Rosa Salinas"
-  - name: "Lieutenant Jose Solis"
-  - name: "Officer Humberto Vela"
+  - name: Officer Rosa Salinas
+  - name: Lieutenant Jose Solis
+  - name: Officer Humberto Vela
 tags:
-  - "louisiana"
-  - "mississippi"
-  - "texas"
-  - "beaten-by-police"
-  - "plaintiff-won"
-  - "survived-mtd"
-  - "suing-the-city"
-  - "how-to-plead"
-  - "qualified-immunity"
-  - "tased"
+  - louisiana
+  - mississippi
+  - texas
+  - beaten-by-police
+  - suing-the-city
+  - how-to-plead
+  - qualified-immunity
+  - tased
 cites:
-  - "ashcroft-v-iqbal"
-  - "bell-atlantic-corp-v-twombly"
-  - "city-of-canton-v-harris"
-  - "connick-v-thompson"
-  - "deville-v-marcantel"
-  - "graham-v-connor"
-  - "scott-v-harris"
-  - "spiller-v-city-of-tex-city-police-dep-t"
+  - ashcroft-v-iqbal
+  - bell-atlantic-corp-v-twombly
+  - city-of-canton-v-harris
+  - connick-v-thompson
+  - deville-v-marcantel
+  - graham-v-connor
+  - scott-v-harris
+  - spiller-v-city-of-tex-city-police-dep-t
 citedBy:
-  - "graham-v-city-of-irving"
-  - "ratliff-v-aransas-county"
-  - "tamborello-v-town-of-highland-park"
+  - graham-v-city-of-irving
+  - ratliff-v-aransas-county
+  - tamborello-v-town-of-highland-park
 ---
 
 ## What This Case Is About

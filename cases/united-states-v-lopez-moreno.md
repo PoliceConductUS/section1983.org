@@ -1,29 +1,32 @@
 ---
-title: "United States v. Lopez-Moreno"
-citation: "420 F.3d 420 (5th Cir. 2005)"
-court: "United States Court of Appeals for the Fifth Circuit"
-dateDecided: 2005-08-08
-docketNumber: "04-30633"
-holding: "A traffic stop is lawful at its start if the officer has objectively reasonable suspicion of a traffic violation, whatever the officer's own reason. Two broken brake lights on a van driven at night justified this stop, and new suspicion that arose during the stop justified extending it."
+title: United States v. Lopez-Moreno
+decisions:
+  - id: decision-1
+    citation: 420 F.3d 420 (5th Cir. 2005)
+    court: United States Court of Appeals for the Fifth Circuit
+    dateDecided: 2005-08-08
+    docketNumber: 04-30633
+    published: true
+    holding: A traffic stop is lawful at its start if the officer has objectively reasonable suspicion of a traffic violation, whatever the officer's own reason. Two broken brake lights on a van driven at night justified this stop, and new suspicion that arose during the stop justified extending it.
 officers:
-  - name: "Officer Parker"
-  - name: "Agent Craig Griffin"
+  - name: Officer Parker
+  - name: Agent Craig Griffin
 tags:
-  - "louisiana"
-  - "mississippi"
-  - "texas"
-  - "fourth-amendment"
-  - "probable-cause"
-  - "reasonable-suspicion"
-  - "traffic-stop"
+  - louisiana
+  - mississippi
+  - texas
+  - fourth-amendment
+  - probable-cause
+  - reasonable-suspicion
+  - traffic-stop
 cites:
-  - "devenpeck-v-alford"
-  - "terry-v-ohio"
-  - "whren-v-united-states"
+  - devenpeck-v-alford
+  - terry-v-ohio
+  - whren-v-united-states
 citedBy:
-  - "degenhardt-v-bintliff"
-  - "winfrey-v-rogers"
-  - "young-v-city-of-irving"
+  - degenhardt-v-bintliff
+  - winfrey-v-rogers
+  - young-v-city-of-irving
 ---
 
 ## What This Case Is About

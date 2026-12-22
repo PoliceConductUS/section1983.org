@@ -1,33 +1,38 @@
 ---
-title: "Cope v. Cogdill"
-citation: "3 F.4th 198 (5th Cir. 2021)"
-court: "United States Court of Appeals for the Fifth Circuit"
-dateDecided: 2021-07-02
-docketNumber: "19-10798"
-courtlistener: "https://www.courtlistener.com/opinion/4897232/cope-v-cogdill/"
-holding: "The Fifth Circuit held that Kingsley v. Hendrickson did not change its rule for pretrial detainees' medical-care claims, so a detainee must prove the jailer actually knew of the risk. It also held that failing to promptly call for emergency help during a known suicide attempt is unconstitutional, but gave the jailer qualified immunity because no earlier case clearly said so. The sheriff and jail administrator also received qualified immunity."
+title: Cope v. Cogdill
+decisions:
+  - id: decision-1
+    citation: 3 F.4th 198 (5th Cir. 2021)
+    court: United States Court of Appeals for the Fifth Circuit
+    dateDecided: 2021-07-02
+    docketNumber: 19-10798
+    outcomes:
+      - qi-granted
+    published: true
+    holding: The Fifth Circuit held that Kingsley v. Hendrickson did not change its rule for pretrial detainees' medical-care claims, so a detainee must prove the jailer actually knew of the risk. It also held that failing to promptly call for emergency help during a known suicide attempt is unconstitutional, but gave the jailer qualified immunity because no earlier case clearly said so. The sheriff and jail administrator also received qualified immunity.
+    opinionUrl: https://www.courtlistener.com/opinion/4897232/cope-v-cogdill/
+    sourceKind: opinion
 officers:
-  - name: "Jailer Jessie W. Laws"
-  - name: "Sheriff Leslie W. Cogdill"
-  - name: "Jail Administrator Mary Jo Brixey"
+  - name: Jailer Jessie W. Laws
+  - name: Sheriff Leslie W. Cogdill
+  - name: Jail Administrator Mary Jo Brixey
 tags:
-  - "texas"
-  - "louisiana"
-  - "mississippi"
-  - "ignored-medical-needs"
-  - "jail-suicide"
-  - "due-process"
-  - "fourteenth-amendment"
-  - "prisoner-case"
-  - "qualified-immunity"
-  - "qi-granted"
-  - "section-1983"
+  - texas
+  - louisiana
+  - mississippi
+  - ignored-medical-needs
+  - jail-suicide
+  - due-process
+  - fourteenth-amendment
+  - prisoner-case
+  - qualified-immunity
+  - section-1983
 cites:
-  - "kingsley-v-hendrickson"
-  - "farmer-v-brennan"
-  - "taylor-v-riojas"
-  - "mullenix-v-luna"
-  - "pearson-v-callahan"
+  - kingsley-v-hendrickson
+  - farmer-v-brennan
+  - taylor-v-riojas
+  - mullenix-v-luna
+  - pearson-v-callahan
 citedBy: []
 ---
 

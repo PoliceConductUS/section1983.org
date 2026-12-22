@@ -1,20 +1,22 @@
 ---
-title: "Foman v. Davis"
-citation: "371 U.S. 178 (1962)"
-court: "U.S. Supreme Court"
-dateDecided: 1962-12-03
-docketNumber: "41"
-courtlistener: "https://www.courtlistener.com/c/U.S./371/178/"
-holding: "Leave to amend a pleading under Rule 15(a) should be freely given when justice so requires, and should not be denied absent undue delay, bad faith, dilatory motive, repeated failure to cure deficiencies, undue prejudice to the opposing party, or futility of the amendment."
+title: Foman v. Davis
+decisions:
+  - id: decision-1
+    citation: 371 U.S. 178 (1962)
+    court: U.S. Supreme Court
+    dateDecided: 1962-12-03
+    docketNumber: "41"
+    holding: Leave to amend a pleading under Rule 15(a) should be freely given when justice so requires, and should not be denied absent undue delay, bad faith, dilatory motive, repeated failure to cure deficiencies, undue prejudice to the opposing party, or futility of the amendment.
+    opinionUrl: https://www.courtlistener.com/c/U.S./371/178/
+    sourceKind: opinion
 tags:
-  - "national"
-  - "plaintiff-won"
-  - "how-to-plead"
-  - "landmark"
+  - national
+  - how-to-plead
+  - landmark
 cites: []
 citedBy:
-  - "hicks-v-stahl"
-  - "krupski-v-costa-crociere"
+  - hicks-v-stahl
+  - krupski-v-costa-crociere
 ---
 
 ## What This Case Is About

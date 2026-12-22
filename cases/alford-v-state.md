@@ -1,20 +1,22 @@
 ---
-title: "Alford v. State"
-citation: "358 S.W.3d 647 (Tex. Crim. App. 2012)"
-court: "Texas Court of Criminal Appeals"
-dateDecided: 2012-02-08
-docketNumber: "PD-0225-11"
-holding: "An appellate court reviews de novo whether a question falls within the booking-question exception to Miranda, and routine booking questions that are reasonably related to administrative processing do not constitute custodial interrogation."
+title: Alford v. State
+decisions:
+  - id: decision-1
+    citation: 358 S.W.3d 647 (Tex. Crim. App. 2012)
+    court: Texas Court of Criminal Appeals
+    dateDecided: 2012-02-08
+    docketNumber: PD-0225-11
+    holding: An appellate court reviews de novo whether a question falls within the booking-question exception to Miranda, and routine booking questions that are reasonably related to administrative processing do not constitute custodial interrogation.
 officers:
-  - name: "Officer Ramirez"
-  - name: "Officer Caffey"
+  - name: Officer Ramirez
+  - name: Officer Caffey
 tags:
-  - "fifth-amendment"
-  - "miranda"
-  - "texas"
+  - fifth-amendment
+  - miranda
+  - texas
 cites:
-  - "miranda-v-arizona"
-  - "pennsylvania-v-muniz"
+  - miranda-v-arizona
+  - pennsylvania-v-muniz
 citedBy: []
 ---
 

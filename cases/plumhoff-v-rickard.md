@@ -1,35 +1,39 @@
 ---
-title: "Plumhoff v. Rickard"
-citation: "572 U.S. 765 (2014)"
-court: "U.S. Supreme Court"
-dateDecided: 2014-05-27
-docketNumber: "12-1117"
-courtlistener: "https://www.courtlistener.com/c/U.S./572/765/"
-holding: "The appeals court had jurisdiction over the officers' interlocutory appeal because they raised legal issues, not a dispute about which facts the evidence could prove. Officers who fired 15 shots to end a dangerous high-speed chase did not violate the Fourth Amendment, and in the alternative they were entitled to qualified immunity because no clearly established law barred their conduct."
+title: Plumhoff v. Rickard
+decisions:
+  - id: decision-1
+    citation: 572 U.S. 765 (2014)
+    court: U.S. Supreme Court
+    dateDecided: 2014-05-27
+    docketNumber: 12-1117
+    outcomes:
+      - qi-granted
+    holding: The appeals court had jurisdiction over the officers' interlocutory appeal because they raised legal issues, not a dispute about which facts the evidence could prove. Officers who fired 15 shots to end a dangerous high-speed chase did not violate the Fourth Amendment, and in the alternative they were entitled to qualified immunity because no clearly established law barred their conduct.
+    opinionUrl: https://www.courtlistener.com/c/U.S./572/765/
+    sourceKind: opinion
 officers:
-  - name: "Sergeant Vance Plumhoff"
-  - name: "Officer Jimmy Evans"
-  - name: "Officer Lance Ellis"
-  - name: "Officer Troy Galtelli"
-  - name: "Officer John Gardner"
+  - name: Sergeant Vance Plumhoff
+  - name: Officer Jimmy Evans
+  - name: Officer Lance Ellis
+  - name: Officer Troy Galtelli
+  - name: Officer John Gardner
 tags:
-  - "national"
-  - "excessive-force"
-  - "fourth-amendment"
-  - "killed-by-police"
-  - "police-shooting"
-  - "qualified-immunity"
-  - "qi-granted"
-  - "section-1983"
-  - "summary-judgment"
+  - national
+  - excessive-force
+  - fourth-amendment
+  - killed-by-police
+  - police-shooting
+  - qualified-immunity
+  - section-1983
+  - summary-judgment
 cites:
-  - "ashcroft-v-al-kidd"
-  - "brosseau-v-haugen"
-  - "graham-v-connor"
-  - "johnson-v-jones"
-  - "mitchell-v-forsyth"
-  - "scott-v-harris"
-  - "tennessee-v-garner"
+  - ashcroft-v-al-kidd
+  - brosseau-v-haugen
+  - graham-v-connor
+  - johnson-v-jones
+  - mitchell-v-forsyth
+  - scott-v-harris
+  - tennessee-v-garner
 citedBy: []
 ---
 

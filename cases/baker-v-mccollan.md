@@ -1,30 +1,34 @@
 ---
-title: "Baker v. McCollan"
-citation: "443 U.S. 137 (1979)"
-court: "U.S. Supreme Court"
-dateDecided: 1979-06-26
-docketNumber: "78-752"
-courtlistener: "https://www.courtlistener.com/c/U.S./443/137/"
-holding: "Jailing the wrong man for three days under a valid arrest warrant did not violate due process, so he had no § 1983 claim against the sheriff. A sheriff holding someone on a valid warrant is not constitutionally required to investigate every claim of innocence."
+title: Baker v. McCollan
+decisions:
+  - id: decision-1
+    citation: 443 U.S. 137 (1979)
+    court: U.S. Supreme Court
+    dateDecided: 1979-06-26
+    docketNumber: 78-752
+    outcomes:
+      - dismissed
+    holding: Jailing the wrong man for three days under a valid arrest warrant did not violate due process, so he had no § 1983 claim against the sheriff. A sheriff holding someone on a valid warrant is not constitutionally required to investigate every claim of innocence.
+    opinionUrl: https://www.courtlistener.com/c/U.S./443/137/
+    sourceKind: opinion
 officers:
-  - name: "Sheriff Baker"
+  - name: Sheriff Baker
 tags:
-  - "national"
-  - "case-dismissed"
-  - "due-process"
-  - "fourth-amendment"
-  - "landmark"
-  - "prisoner-case"
-  - "held-too-long"
-  - "section-1983"
+  - national
+  - due-process
+  - fourth-amendment
+  - landmark
+  - prisoner-case
+  - held-too-long
+  - section-1983
 cites: []
 citedBy:
-  - "campbell-v-city-of-san-antonio"
-  - "graham-v-connor"
-  - "hartman-v-moore"
-  - "jackson-v-procunier"
-  - "lynch-v-cannatella"
-  - "thompson-v-city-of-galveston"
+  - campbell-v-city-of-san-antonio
+  - graham-v-connor
+  - hartman-v-moore
+  - jackson-v-procunier
+  - lynch-v-cannatella
+  - thompson-v-city-of-galveston
 ---
 
 ## What This Case Is About

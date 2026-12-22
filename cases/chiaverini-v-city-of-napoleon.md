@@ -1,21 +1,24 @@
 ---
-title: "Chiaverini v. City of Napoleon"
-citation: "602 U.S. 556 (2024)"
-court: "U.S. Supreme Court"
-dateDecided: 2024-06-20
-docketNumber: "23-50"
-courtlistener: "https://www.courtlistener.com/opinion/9598798/chiaverini-v-city-of-napoleon/"
-holding: "Probable cause for one charge does not automatically defeat a Fourth Amendment malicious-prosecution claim about a different, baseless charge brought in the same case. Courts look at the charges one by one. The Court sent the case back to decide whether the baseless charge caused the plaintiff's detention."
+title: Chiaverini v. City of Napoleon
+decisions:
+  - id: decision-1
+    citation: 602 U.S. 556 (2024)
+    court: U.S. Supreme Court
+    dateDecided: 2024-06-20
+    docketNumber: 23-50
+    holding: Probable cause for one charge does not automatically defeat a Fourth Amendment malicious-prosecution claim about a different, baseless charge brought in the same case. Courts look at the charges one by one. The Court sent the case back to decide whether the baseless charge caused the plaintiff's detention.
+    opinionUrl: https://www.courtlistener.com/opinion/9598798/chiaverini-v-city-of-napoleon/
+    sourceKind: opinion
 tags:
-  - "national"
-  - "landmark"
-  - "malicious-prosecution"
-  - "fourth-amendment"
-  - "probable-cause"
-  - "wrongful-arrest"
+  - national
+  - landmark
+  - malicious-prosecution
+  - fourth-amendment
+  - probable-cause
+  - wrongful-arrest
 cites:
-  - "thompson-v-clark"
-  - "heck-v-humphrey"
+  - thompson-v-clark
+  - heck-v-humphrey
 ---
 
 ## What Happened

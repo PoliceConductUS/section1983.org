@@ -1,31 +1,35 @@
 ---
-title: "Campbell v. City of San Antonio"
-citation: "43 F.3d 973 (5th Cir. 1995)"
-court: "United States Court of Appeals for the Fifth Circuit"
-dateDecided: 1995-01-19
-docketNumber: "93-8117"
-holding: "A detective's negligent misidentification that led to the wrong woman's arrest on a valid warrant did not violate the Constitution."
+title: Campbell v. City of San Antonio
+decisions:
+  - id: decision-1
+    citation: 43 F.3d 973 (5th Cir. 1995)
+    court: United States Court of Appeals for the Fifth Circuit
+    dateDecided: 1995-01-19
+    docketNumber: 93-8117
+    outcomes:
+      - dismissed
+      - qi-granted
+    published: true
+    holding: A detective's negligent misidentification that led to the wrong woman's arrest on a valid warrant did not violate the Constitution.
 officers:
-  - name: "Detective George R. Vidal"
+  - name: Detective George R. Vidal
 tags:
-  - "louisiana"
-  - "mississippi"
-  - "texas"
-  - "case-dismissed"
-  - "malicious-prosecution"
-  - "probable-cause"
-  - "qi-granted"
-  - "qualified-immunity"
-  - "suing-the-city"
-  - "wrongful-arrest"
+  - louisiana
+  - mississippi
+  - texas
+  - malicious-prosecution
+  - probable-cause
+  - qualified-immunity
+  - suing-the-city
+  - wrongful-arrest
 cites:
-  - "baker-v-mccollan"
-  - "city-of-canton-v-harris"
-  - "webster-v-city-of-houston"
-  - "malley-v-briggs"
+  - baker-v-mccollan
+  - city-of-canton-v-harris
+  - webster-v-city-of-houston
+  - malley-v-briggs
 citedBy:
-  - "keane-v-fox-tv-stations-inc"
-  - "livingston-v-desoto-indep-sch-dist"
+  - keane-v-fox-tv-stations-inc
+  - livingston-v-desoto-indep-sch-dist
 ---
 
 ## What This Case Is About

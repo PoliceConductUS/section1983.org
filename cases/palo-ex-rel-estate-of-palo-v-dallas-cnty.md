@@ -1,23 +1,24 @@
 ---
-title: "Palo ex rel. Estate of Palo v. Dallas County"
-citation: "No. 3:05-CV-0527-D, 2006 WL 3702655 (N.D. Tex. Dec. 15, 2006)"
-court: "United States District Court for the Northern District of Texas"
-dateDecided: 2006-12-15
-docketNumber: "3:05-CV-0527-D"
-holding: "A jail-death claim over conditions of confinement survived because the county's summary judgment motion never addressed it. The separate claim that jail officials ignored the detainee's medical needs failed for lack of evidence of what any official knew."
+title: Palo ex rel. Estate of Palo v. Dallas County
+decisions:
+  - id: decision-1
+    citation: No. 3:05-CV-0527-D, 2006 WL 3702655 (N.D. Tex. Dec. 15, 2006)
+    court: United States District Court for the Northern District of Texas
+    dateDecided: 2006-12-15
+    docketNumber: 3:05-CV-0527-D
+    holding: A jail-death claim over conditions of confinement survived because the county's summary judgment motion never addressed it. The separate claim that jail officials ignored the detainee's medical needs failed for lack of evidence of what any official knew.
 tags:
-  - "fourteenth-amendment"
-  - "ignored-medical-needs"
-  - "jail-conditions"
-  - "plaintiff-won"
-  - "prisoner-case"
-  - "sovereign-immunity"
-  - "suing-the-city"
-  - "summary-judgment"
-  - "texas"
+  - fourteenth-amendment
+  - ignored-medical-needs
+  - jail-conditions
+  - prisoner-case
+  - sovereign-immunity
+  - suing-the-city
+  - summary-judgment
+  - texas
 cites:
-  - "monell-v-dep-t-of-soc-servs"
-  - "kentucky-v-graham"
+  - monell-v-dep-t-of-soc-servs
+  - kentucky-v-graham
 citedBy: []
 ---
 

@@ -1,5 +1,10 @@
 import { getCollection } from "astro:content";
 import type { APIContext } from "astro";
+import {
+  caseInForceOutcomes,
+  headlineDecision,
+  outcomeLabel,
+} from "../lib/case-decisions";
 
 export async function GET(_context: APIContext) {
   const articles = await getCollection("articles", ({ data }) => !data.draft);
@@ -32,10 +37,13 @@ export async function GET(_context: APIContext) {
     ...cases.map((c) => ({
       type: "case",
       title: c.data.title,
-      description: c.data.holding ?? "",
+      description: headlineDecision(c.data.decisions).holding,
       url: `/cases/${c.id}/`,
       tags: c.data.tags ?? [],
-      keywords: [c.data.citation, c.data.docketNumber],
+      keywords: [
+        ...c.data.decisions.flatMap((d) => [d.citation, d.docketNumber]),
+        ...caseInForceOutcomes(c.data.decisions).map(outcomeLabel),
+      ],
     })),
   ];
 

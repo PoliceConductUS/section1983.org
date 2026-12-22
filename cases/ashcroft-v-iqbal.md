@@ -1,67 +1,71 @@
 ---
-title: "Ashcroft v. Iqbal"
-citation: "556 U.S. 662 (2009)"
-court: "U.S. Supreme Court"
-dateDecided: 2009-05-18
-docketNumber: "07-1015"
-courtlistener: "https://www.courtlistener.com/c/U.S./556/662/"
-holding: "A complaint must plead facts that make a claim plausible, not merely possible — conclusory allegations and legal labels are not enough."
+title: Ashcroft v. Iqbal
+decisions:
+  - id: decision-1
+    citation: 556 U.S. 662 (2009)
+    court: U.S. Supreme Court
+    dateDecided: 2009-05-18
+    docketNumber: 07-1015
+    outcomes:
+      - dismissed
+    holding: A complaint must plead facts that make a claim plausible, not merely possible — conclusory allegations and legal labels are not enough.
+    opinionUrl: https://www.courtlistener.com/c/U.S./556/662/
+    sourceKind: opinion
 tags:
-  - "national"
-  - "case-dismissed"
-  - "federal-agents"
-  - "how-to-plead"
-  - "landmark"
-  - "qualified-immunity"
+  - national
+  - federal-agents
+  - how-to-plead
+  - landmark
+  - qualified-immunity
 cites:
-  - "bell-atlantic-corp-v-twombly"
-  - "bivens-v-six-unknown-named-agents"
-  - "harlow-v-fitzgerald"
-  - "hartman-v-moore"
-  - "monell-v-dep-t-of-soc-servs"
+  - bell-atlantic-corp-v-twombly
+  - bivens-v-six-unknown-named-agents
+  - harlow-v-fitzgerald
+  - hartman-v-moore
+  - monell-v-dep-t-of-soc-servs
 citedBy:
-  - "arnold-v-williams"
-  - "ashcroft-v-al-kidd"
-  - "bevill-v-fletcher"
-  - "bevill-v-wheeler"
-  - "bryant-v-ditech-fin-l-l-c"
-  - "carnaby-v-city-of-houston"
-  - "case-v-city-of-new-york"
-  - "collins-v-bauer"
-  - "culbertson-v-lykos"
-  - "davenport-v-city-of-garland-tex"
-  - "degenhardt-v-bintliff"
-  - "escalante-v-hammel"
-  - "esquivel-v-eastburn"
-  - "gentilello-v-rege"
-  - "gonzalez-v-kay"
-  - "graham-v-city-of-irving"
-  - "harmon-v-city-of-arlington"
-  - "hernandez-v-mesa"
-  - "hicks-v-stahl"
-  - "hodge-v-engleman"
-  - "hughes-v-garcia"
-  - "hutcheson-v-dallas-county"
-  - "jabary-v-city-of-allen"
-  - "johnson-v-city-of-shelby"
-  - "kelson-v-clark"
-  - "littell-v-hous-indep-sch-dist"
-  - "lone-star-fund-v-u-s-l-p-v-barclays-bank-plc"
-  - "maxwell-v-mesquite-isd"
-  - "morgan-v-swanson"
-  - "pe-a-v-city-of-rio-grande"
-  - "pinedo-v-city-of-dallas"
-  - "ratliff-v-aransas-county"
-  - "santander-v-salazar"
-  - "spiller-v-harris-county"
-  - "tamborello-v-town-of-highland-park"
-  - "turner-v-driver"
-  - "wafer-v-molina"
-  - "walters-v-mcmahen"
-  - "westfall-v-luna"
-  - "winegarner-v-city-of-irving"
-  - "young-v-city-of-irving"
-  - "ziglar-v-abbasi"
+  - arnold-v-williams
+  - ashcroft-v-al-kidd
+  - bevill-v-fletcher
+  - bevill-v-wheeler
+  - bryant-v-ditech-fin-l-l-c
+  - carnaby-v-city-of-houston
+  - case-v-city-of-new-york
+  - collins-v-bauer
+  - culbertson-v-lykos
+  - davenport-v-city-of-garland-tex
+  - degenhardt-v-bintliff
+  - escalante-v-hammel
+  - esquivel-v-eastburn
+  - gentilello-v-rege
+  - gonzalez-v-kay
+  - graham-v-city-of-irving
+  - harmon-v-city-of-arlington
+  - hernandez-v-mesa
+  - hicks-v-stahl
+  - hodge-v-engleman
+  - hughes-v-garcia
+  - hutcheson-v-dallas-county
+  - jabary-v-city-of-allen
+  - johnson-v-city-of-shelby
+  - kelson-v-clark
+  - littell-v-hous-indep-sch-dist
+  - lone-star-fund-v-u-s-l-p-v-barclays-bank-plc
+  - maxwell-v-mesquite-isd
+  - morgan-v-swanson
+  - pe-a-v-city-of-rio-grande
+  - pinedo-v-city-of-dallas
+  - ratliff-v-aransas-county
+  - santander-v-salazar
+  - spiller-v-harris-county
+  - tamborello-v-town-of-highland-park
+  - turner-v-driver
+  - wafer-v-molina
+  - walters-v-mcmahen
+  - westfall-v-luna
+  - winegarner-v-city-of-irving
+  - young-v-city-of-irving
+  - ziglar-v-abbasi
 ---
 
 ## What Happened

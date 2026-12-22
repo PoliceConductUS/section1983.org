@@ -1,23 +1,27 @@
 ---
-title: "Pyles v. Raisor"
-citation: "60 F.3d 1211 (6th Cir. 1995)"
-court: "United States Court of Appeals for the Sixth Circuit"
-dateDecided: 1995-08-01
-docketNumber: "94-5047"
-courtlistener: "https://www.courtlistener.com/c/F.3d/60/1211/"
-holding: "An officer who had probable cause for a misdemeanor arrest did not violate the Fourth Amendment, even if the arrest broke a Kentucky law requiring the offense to occur in the officer's presence. The Sixth Circuit reversed a $35,000 judgment for the plaintiff."
+title: Pyles v. Raisor
+decisions:
+  - id: decision-1
+    citation: 60 F.3d 1211 (6th Cir. 1995)
+    court: United States Court of Appeals for the Sixth Circuit
+    dateDecided: 1995-08-01
+    docketNumber: 94-5047
+    published: true
+    holding: An officer who had probable cause for a misdemeanor arrest did not violate the Fourth Amendment, even if the arrest broke a Kentucky law requiring the offense to occur in the officer's presence. The Sixth Circuit reversed a $35,000 judgment for the plaintiff.
+    opinionUrl: https://www.courtlistener.com/c/F.3d/60/1211/
+    sourceKind: opinion
 tags:
-  - "kentucky"
-  - "michigan"
-  - "ohio"
-  - "tennessee"
-  - "fourth-amendment"
-  - "section-1983"
-  - "landmark"
-  - "probable-cause"
-  - "wrongful-arrest"
+  - kentucky
+  - michigan
+  - ohio
+  - tennessee
+  - fourth-amendment
+  - section-1983
+  - landmark
+  - probable-cause
+  - wrongful-arrest
 officers:
-  - name: "Officer Robert S. Raisor"
+  - name: Officer Robert S. Raisor
 citedBy: []
 ---
 

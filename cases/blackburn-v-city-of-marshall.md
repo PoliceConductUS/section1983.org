@@ -1,34 +1,37 @@
 ---
-title: "Blackburn v. City of Marshall"
-citation: "42 F.3d 925 (5th Cir. 1995)"
-court: "United States Court of Appeals for the Fifth Circuit"
-dateDecided: 1995-01-12
-docketNumber: "93-5149"
-holding: "A tow operator who lost police radio access after criticizing city bidding could sue the city and police chief for First Amendment retaliation. His due process claims failed because he had no protected interest in staying on the towing rotation list, and all claims against the county sheriff were dismissed."
+title: Blackburn v. City of Marshall
+decisions:
+  - id: decision-1
+    citation: 42 F.3d 925 (5th Cir. 1995)
+    court: United States Court of Appeals for the Fifth Circuit
+    dateDecided: 1995-01-12
+    docketNumber: 93-5149
+    outcomes:
+      - qi-denied
+      - survived-dismissal
+    published: true
+    holding: A tow operator who lost police radio access after criticizing city bidding could sue the city and police chief for First Amendment retaliation. His due process claims failed because he had no protected interest in staying on the towing rotation list, and all claims against the county sheriff were dismissed.
 officers:
-  - name: "Chief of Police Chuck Williams"
-  - name: "Sheriff Bill Oldham"
+  - name: Chief of Police Chuck Williams
+  - name: Sheriff Bill Oldham
 tags:
-  - "louisiana"
-  - "mississippi"
-  - "texas"
-  - "due-process"
-  - "first-amendment"
-  - "plaintiff-won"
-  - "qi-defeated"
-  - "qualified-immunity"
-  - "retaliation"
-  - "section-1983"
-  - "suing-the-city"
-  - "survived-mtd"
+  - louisiana
+  - mississippi
+  - texas
+  - due-process
+  - first-amendment
+  - qualified-immunity
+  - retaliation
+  - section-1983
+  - suing-the-city
 cites:
-  - "city-of-st-louis-v-praprotnik"
-  - "fernandez-montes-v-allied-pilots-ass-n"
-  - "pfannstiel-v-city-of-marion"
+  - city-of-st-louis-v-praprotnik
+  - fernandez-montes-v-allied-pilots-ass-n
+  - pfannstiel-v-city-of-marion
 citedBy:
-  - "gentilello-v-rege"
-  - "keane-v-fox-tv-stations-inc"
-  - "kinney-v-weaver"
+  - gentilello-v-rege
+  - keane-v-fox-tv-stations-inc
+  - kinney-v-weaver
 ---
 
 ## What This Case Is About

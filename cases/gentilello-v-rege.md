@@ -1,27 +1,31 @@
 ---
-title: "Gentilello v. Rege"
-citation: "627 F.3d 540 (5th Cir. 2010)"
-court: "United States Court of Appeals for the Fifth Circuit"
-dateDecided: 2010-12-01
-docketNumber: "09-11216"
-holding: "A tenured professor removed from two chair positions lost his due process claim because he pleaded no source of a property interest in those positions."
+title: Gentilello v. Rege
+decisions:
+  - id: decision-1
+    citation: 627 F.3d 540 (5th Cir. 2010)
+    court: United States Court of Appeals for the Fifth Circuit
+    dateDecided: 2010-12-01
+    docketNumber: 09-11216
+    outcomes:
+      - dismissed
+      - qi-granted
+    published: true
+    holding: A tenured professor removed from two chair positions lost his due process claim because he pleaded no source of a property interest in those positions.
 tags:
-  - "louisiana"
-  - "mississippi"
-  - "texas"
-  - "case-dismissed"
-  - "due-process"
-  - "fourteenth-amendment"
-  - "how-to-plead"
-  - "qi-granted"
-  - "qualified-immunity"
-  - "retaliation"
-  - "school-case"
+  - louisiana
+  - mississippi
+  - texas
+  - due-process
+  - fourteenth-amendment
+  - how-to-plead
+  - qualified-immunity
+  - retaliation
+  - school-case
 cites:
-  - "ashcroft-v-iqbal"
-  - "bell-atlantic-corp-v-twombly"
-  - "blackburn-v-city-of-marshall"
-  - "harlow-v-fitzgerald"
+  - ashcroft-v-iqbal
+  - bell-atlantic-corp-v-twombly
+  - blackburn-v-city-of-marshall
+  - harlow-v-fitzgerald
 citedBy: []
 ---
 

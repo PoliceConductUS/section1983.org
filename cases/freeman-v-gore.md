@@ -1,36 +1,40 @@
 ---
-title: "Freeman v. Gore"
-citation: "483 F.3d 404 (5th Cir. 2007)"
-court: "United States Court of Appeals for the Fifth Circuit"
-dateDecided: 2007-04-02
-docketNumber: "05-41684"
-holding: "Deputies who arrested a mother who refused a warrantless home search get no qualified immunity for the arrest, but her excessive force claim fails. The deputies had a warrant only for her son, who lived next door."
+title: Freeman v. Gore
+decisions:
+  - id: decision-1
+    citation: 483 F.3d 404 (5th Cir. 2007)
+    court: United States Court of Appeals for the Fifth Circuit
+    dateDecided: 2007-04-02
+    docketNumber: 05-41684
+    outcomes:
+      - qi-denied
+      - qi-granted
+    published: true
+    holding: Deputies who arrested a mother who refused a warrantless home search get no qualified immunity for the arrest, but her excessive force claim fails. The deputies had a warrant only for her son, who lived next door.
 officers:
-  - name: "Deputy Jason Gore"
-  - name: "Deputy Jeff Bragg"
-  - name: "Deputy Brian Allison"
+  - name: Deputy Jason Gore
+  - name: Deputy Jeff Bragg
+  - name: Deputy Brian Allison
 tags:
-  - "louisiana"
-  - "mississippi"
-  - "texas"
-  - "beaten-by-police"
-  - "fourth-amendment"
-  - "probable-cause"
-  - "qi-defeated"
-  - "qi-granted"
-  - "qualified-immunity"
-  - "wrongful-arrest"
+  - louisiana
+  - mississippi
+  - texas
+  - beaten-by-police
+  - fourth-amendment
+  - probable-cause
+  - qualified-immunity
+  - wrongful-arrest
 cites:
-  - "anderson-v-creighton"
-  - "devenpeck-v-alford"
-  - "glenn-v-city-of-tyler"
+  - anderson-v-creighton
+  - devenpeck-v-alford
+  - glenn-v-city-of-tyler
 citedBy:
-  - "childers-v-iglesias"
-  - "curran-v-aleshire"
-  - "ratliff-v-aransas-county"
-  - "stephenson-v-mcclelland"
-  - "turner-v-driver"
-  - "westfall-v-luna"
+  - childers-v-iglesias
+  - curran-v-aleshire
+  - ratliff-v-aransas-county
+  - stephenson-v-mcclelland
+  - turner-v-driver
+  - westfall-v-luna
 ---
 
 ## What This Case Is About

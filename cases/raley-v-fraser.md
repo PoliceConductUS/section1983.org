@@ -1,24 +1,28 @@
 ---
-title: "Raley v. Fraser"
-citation: "747 F.2d 287 (5th Cir. 1984)"
-court: "United States Court of Appeals for the Fifth Circuit"
-dateDecided: 1984-11-26
-docketNumber: "84-1274"
-holding: "Where an officer used four choke holds and caused bruises and scrapes during an arrest for public intoxication, the force constituted assault and battery under state law but did not rise to the level of a Section 1983 excessive force violation under then-existing precedent requiring severe injuries."
+title: Raley v. Fraser
+decisions:
+  - id: decision-1
+    citation: 747 F.2d 287 (5th Cir. 1984)
+    court: United States Court of Appeals for the Fifth Circuit
+    dateDecided: 1984-11-26
+    docketNumber: 84-1274
+    outcomes:
+      - dismissed
+    published: true
+    holding: Where an officer used four choke holds and caused bruises and scrapes during an arrest for public intoxication, the force constituted assault and battery under state law but did not rise to the level of a Section 1983 excessive force violation under then-existing precedent requiring severe injuries.
 officers:
-  - name: "Officer Thomas Fraser"
-  - name: "Officer Gary Trupe"
+  - name: Officer Thomas Fraser
+  - name: Officer Gary Trupe
 tags:
-  - "louisiana"
-  - "mississippi"
-  - "texas"
-  - "attorneys-fees"
-  - "beaten-by-police"
-  - "case-dismissed"
-  - "excessive-force"
-  - "probable-cause"
-  - "section-1983"
-  - "wrongful-arrest"
+  - louisiana
+  - mississippi
+  - texas
+  - attorneys-fees
+  - beaten-by-police
+  - excessive-force
+  - probable-cause
+  - section-1983
+  - wrongful-arrest
 cites: []
 citedBy: []
 ---

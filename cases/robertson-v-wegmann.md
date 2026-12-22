@@ -1,21 +1,25 @@
 ---
-title: "Robertson v. Wegmann"
-citation: "436 U.S. 584 (1978)"
-court: "U.S. Supreme Court"
-dateDecided: 1978-05-31
-docketNumber: "77-178"
-courtlistener: "https://www.courtlistener.com/opinion/109877/robertson-v-wegmann/"
-holding: "Under 42 U.S.C. § 1988, state survival law decides whether a § 1983 claim survives the plaintiff's death unless that law is inconsistent with federal law. Louisiana law, which ended Shaw's suit because no spouse, child, parent, or sibling survived him, applied. The Court left open cases where the violation caused the death or where state law blocks survival of most claims."
+title: Robertson v. Wegmann
+decisions:
+  - id: decision-1
+    citation: 436 U.S. 584 (1978)
+    court: U.S. Supreme Court
+    dateDecided: 1978-05-31
+    docketNumber: 77-178
+    outcomes:
+      - dismissed
+    holding: Under 42 U.S.C. § 1988, state survival law decides whether a § 1983 claim survives the plaintiff's death unless that law is inconsistent with federal law. Louisiana law, which ended Shaw's suit because no spouse, child, parent, or sibling survived him, applied. The Court left open cases where the violation caused the death or where state law blocks survival of most claims.
+    opinionUrl: https://www.courtlistener.com/opinion/109877/robertson-v-wegmann/
+    sourceKind: opinion
 tags:
-  - "national"
-  - "louisiana"
-  - "case-dismissed"
-  - "section-1983"
-  - "section-1988"
+  - national
+  - louisiana
+  - section-1983
+  - section-1988
 cites:
-  - "monroe-v-pape"
+  - monroe-v-pape
 citedBy:
-  - "carlson-v-green"
+  - carlson-v-green
 ---
 
 ## What Happened

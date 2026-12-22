@@ -1,23 +1,26 @@
 ---
-title: "Anderson v. Pasadena Independent School District"
-citation: "184 F.3d 439 (5th Cir. 1999)"
-court: "United States Court of Appeals for the Fifth Circuit"
-dateDecided: 1999-08-05
-docketNumber: "97-20980"
-holding: "A school administrator's First Amendment retaliation claims were revived because the Pickering balance required facts about his job duties. The court also held that he pleaded enough detail against the board members and superintendent, and affirmed dismissal of his due process claims."
+title: Anderson v. Pasadena Independent School District
+decisions:
+  - id: decision-1
+    citation: 184 F.3d 439 (5th Cir. 1999)
+    court: United States Court of Appeals for the Fifth Circuit
+    dateDecided: 1999-08-05
+    docketNumber: 97-20980
+    outcomes:
+      - survived-dismissal
+    published: true
+    holding: A school administrator's First Amendment retaliation claims were revived because the Pickering balance required facts about his job duties. The court also held that he pleaded enough detail against the board members and superintendent, and affirmed dismissal of his due process claims.
 tags:
-  - "louisiana"
-  - "mississippi"
-  - "texas"
-  - "first-amendment"
-  - "plaintiff-won"
-  - "qualified-immunity"
-  - "retaliation"
-  - "school-case"
-  - "section-1983"
-  - "survived-mtd"
+  - louisiana
+  - mississippi
+  - texas
+  - first-amendment
+  - qualified-immunity
+  - retaliation
+  - school-case
+  - section-1983
 cites:
-  - "leatherman-v-tarrant-cnty"
+  - leatherman-v-tarrant-cnty
 citedBy: []
 ---
 

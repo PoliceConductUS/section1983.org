@@ -1,21 +1,24 @@
 ---
-title: "Bell v. Wolfish"
-citation: "441 U.S. 520 (1979)"
-court: "U.S. Supreme Court"
-dateDecided: 1979-05-14
-docketNumber: "77-1829"
-courtlistener: "https://www.courtlistener.com/c/U.S./441/520/"
-holding: "Pretrial detainees may not be punished before trial. Absent an expressed intent to punish, a condition or restriction that is reasonably related to a legitimate nonpunitive government objective is not punishment. A condition that is arbitrary or purposeless lets a court infer punishment. The challenged practices at a federal jail, including double-bunking and body-cavity searches after contact visits, did not violate the Constitution."
+title: Bell v. Wolfish
+decisions:
+  - id: decision-1
+    citation: 441 U.S. 520 (1979)
+    court: U.S. Supreme Court
+    dateDecided: 1979-05-14
+    docketNumber: 77-1829
+    holding: Pretrial detainees may not be punished before trial. Absent an expressed intent to punish, a condition or restriction that is reasonably related to a legitimate nonpunitive government objective is not punishment. A condition that is arbitrary or purposeless lets a court infer punishment. The challenged practices at a federal jail, including double-bunking and body-cavity searches after contact visits, did not violate the Constitution.
+    opinionUrl: https://www.courtlistener.com/c/U.S./441/520/
+    sourceKind: opinion
 tags:
-  - "national"
-  - "landmark"
-  - "due-process"
-  - "fifth-amendment"
-  - "fourth-amendment"
-  - "jail-conditions"
+  - national
+  - landmark
+  - due-process
+  - fifth-amendment
+  - fourth-amendment
+  - jail-conditions
 cites: []
 citedBy:
-  - "kingsley-v-hendrickson"
+  - kingsley-v-hendrickson
 ---
 
 ## What Happened

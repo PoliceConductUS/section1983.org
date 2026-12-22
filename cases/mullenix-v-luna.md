@@ -1,52 +1,56 @@
 ---
-title: "Mullenix v. Luna"
-citation: "577 U.S. 7 (2015)"
-court: "U.S. Supreme Court"
-dateDecided: 2015-11-09
-docketNumber: "14-1143"
-courtlistener: "https://www.courtlistener.com/c/U.S./577/7/"
-holding: "A trooper who shot and killed a fleeing driver received qualified immunity because no precedent put the unlawfulness of the shooting beyond debate."
+title: Mullenix v. Luna
+decisions:
+  - id: decision-1
+    citation: 577 U.S. 7 (2015)
+    court: U.S. Supreme Court
+    dateDecided: 2015-11-09
+    docketNumber: 14-1143
+    outcomes:
+      - qi-granted
+    holding: A trooper who shot and killed a fleeing driver received qualified immunity because no precedent put the unlawfulness of the shooting beyond debate.
+    opinionUrl: https://www.courtlistener.com/c/U.S./577/7/
+    sourceKind: opinion
 officers:
-  - name: "Trooper Chadrin Mullenix"
-  - name: "Sergeant Randy Baker"
-  - name: "Trooper Gabriel Rodriguez"
-  - name: "Officer Troy Ducheneaux"
-  - name: "Deputy Tom Shipman"
-  - name: "Sergeant Byrd"
+  - name: Trooper Chadrin Mullenix
+  - name: Sergeant Randy Baker
+  - name: Trooper Gabriel Rodriguez
+  - name: Officer Troy Ducheneaux
+  - name: Deputy Tom Shipman
+  - name: Sergeant Byrd
 tags:
-  - "national"
-  - "beaten-by-police"
-  - "fourth-amendment"
-  - "landmark"
-  - "police-shooting"
-  - "qi-granted"
-  - "qualified-immunity"
+  - national
+  - beaten-by-police
+  - fourth-amendment
+  - landmark
+  - police-shooting
+  - qualified-immunity
 cites:
-  - "anderson-v-creighton"
-  - "ashcroft-v-al-kidd"
-  - "brosseau-v-haugen"
-  - "graham-v-connor"
-  - "harlow-v-fitzgerald"
-  - "hope-v-pelzer"
-  - "malley-v-briggs"
-  - "pearson-v-callahan"
-  - "scott-v-harris"
-  - "tennessee-v-garner"
+  - anderson-v-creighton
+  - ashcroft-v-al-kidd
+  - brosseau-v-haugen
+  - graham-v-connor
+  - harlow-v-fitzgerald
+  - hope-v-pelzer
+  - malley-v-briggs
+  - pearson-v-callahan
+  - scott-v-harris
+  - tennessee-v-garner
 citedBy:
-  - "allen-v-cisneros"
-  - "batyukova-v-doege"
-  - "bevill-v-fletcher"
-  - "cole-v-carson"
-  - "degenhardt-v-bintliff"
-  - "hanks-v-rogers"
-  - "harmon-v-city-of-arlington"
-  - "kelson-v-clark"
-  - "ratliff-v-aransas-county"
-  - "roque-v-harvel"
-  - "santander-v-salazar"
-  - "tamborello-v-town-of-highland-park"
-  - "winfrey-v-rogers"
-  - "ziglar-v-abbasi"
+  - allen-v-cisneros
+  - batyukova-v-doege
+  - bevill-v-fletcher
+  - cole-v-carson
+  - degenhardt-v-bintliff
+  - hanks-v-rogers
+  - harmon-v-city-of-arlington
+  - kelson-v-clark
+  - ratliff-v-aransas-county
+  - roque-v-harvel
+  - santander-v-salazar
+  - tamborello-v-town-of-highland-park
+  - winfrey-v-rogers
+  - ziglar-v-abbasi
 ---
 
 ## What Happened

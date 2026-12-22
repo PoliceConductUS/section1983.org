@@ -1,45 +1,49 @@
 ---
-title: "Carroll v. Ellington"
-citation: "800 F.3d 154 (5th Cir. 2015)"
-court: "United States Court of Appeals for the Fifth Circuit"
-dateDecided: 2015-08-26
-docketNumber: "13-20388"
-holding: "Deputies had qualified immunity for the stop, home entry, and initial force, but not for force used after the man was restrained and stopped resisting."
+title: Carroll v. Ellington
+decisions:
+  - id: decision-1
+    citation: 800 F.3d 154 (5th Cir. 2015)
+    court: United States Court of Appeals for the Fifth Circuit
+    dateDecided: 2015-08-26
+    docketNumber: 13-20388
+    outcomes:
+      - qi-denied
+      - qi-granted
+    published: true
+    holding: Deputies had qualified immunity for the stop, home entry, and initial force, but not for force used after the man was restrained and stopped resisting.
 officers:
-  - name: "Deputy Andy Viruette"
-  - name: "Deputy Kevin Sims"
-  - name: "Deputy Juan Celestial"
-  - name: "Deputy George W. Ellington"
-  - name: "Deputy Andy Hulsey"
-  - name: "Deputy Nicholas Carter"
-  - name: "Deputy Rex Evans"
+  - name: Deputy Andy Viruette
+  - name: Deputy Kevin Sims
+  - name: Deputy Juan Celestial
+  - name: Deputy George W. Ellington
+  - name: Deputy Andy Hulsey
+  - name: Deputy Nicholas Carter
+  - name: Deputy Rex Evans
 tags:
-  - "louisiana"
-  - "mississippi"
-  - "texas"
-  - "beaten-by-police"
-  - "fourth-amendment"
-  - "killed-by-police"
-  - "mental-health-crisis"
-  - "qi-defeated"
-  - "qi-granted"
-  - "failure-to-intervene"
-  - "tased"
-  - "qualified-immunity"
-  - "searched-illegally"
+  - louisiana
+  - mississippi
+  - texas
+  - beaten-by-police
+  - fourth-amendment
+  - killed-by-police
+  - mental-health-crisis
+  - failure-to-intervene
+  - tased
+  - qualified-immunity
+  - searched-illegally
 cites:
-  - "graham-v-connor"
-  - "hale-v-townley"
-  - "club-retro-v-hilton"
-  - "poole-v-city-of-shreveport"
-  - "ramirez-v-martinez"
-  - "deville-v-marcantel"
-  - "mattos-v-agarano"
-  - "pearson-v-callahan"
-  - "terry-v-ohio"
+  - graham-v-connor
+  - hale-v-townley
+  - club-retro-v-hilton
+  - poole-v-city-of-shreveport
+  - ramirez-v-martinez
+  - deville-v-marcantel
+  - mattos-v-agarano
+  - pearson-v-callahan
+  - terry-v-ohio
 citedBy:
-  - "santander-v-salazar"
-  - "young-v-city-of-irving"
+  - santander-v-salazar
+  - young-v-city-of-irving
 ---
 
 ## What This Case Is About

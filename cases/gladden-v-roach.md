@@ -1,26 +1,30 @@
 ---
-title: "Gladden v. Roach"
-citation: "864 F.2d 1196 (5th Cir. 1989)"
-court: "United States Court of Appeals for the Fifth Circuit"
-dateDecided: 1989-02-08
-docketNumber: "87-6173"
-holding: "Routine booking questions about name, address, and date of birth are not Miranda interrogation, so an arrestee had no absolute right to refuse them. The Fifth Circuit also affirmed a $1 award for an 87-hour detention before arraignment."
+title: Gladden v. Roach
+decisions:
+  - id: decision-1
+    citation: 864 F.2d 1196 (5th Cir. 1989)
+    court: United States Court of Appeals for the Fifth Circuit
+    dateDecided: 1989-02-08
+    docketNumber: 87-6173
+    outcomes:
+      - dismissed
+    published: true
+    holding: Routine booking questions about name, address, and date of birth are not Miranda interrogation, so an arrestee had no absolute right to refuse them. The Fifth Circuit also affirmed a $1 award for an 87-hour detention before arraignment.
 officers:
-  - name: "Officer Randy Roach"
-  - name: "Officer Britt"
+  - name: Officer Randy Roach
+  - name: Officer Britt
 tags:
-  - "louisiana"
-  - "mississippi"
-  - "texas"
-  - "case-dismissed"
-  - "fifth-amendment"
-  - "fourth-amendment"
-  - "held-too-long"
-  - "miranda"
+  - louisiana
+  - mississippi
+  - texas
+  - fifth-amendment
+  - fourth-amendment
+  - held-too-long
+  - miranda
 cites:
-  - "miranda-v-arizona"
-  - "city-of-houston-v-hill"
-  - "pierson-v-ray"
+  - miranda-v-arizona
+  - city-of-houston-v-hill
+  - pierson-v-ray
 citedBy: []
 ---
 

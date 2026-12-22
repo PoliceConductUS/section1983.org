@@ -2,17 +2,15 @@
 import { getCollection } from "astro:content";
 import CaseHub from "../../../layouts/CaseHub.astro";
 import { CIRCUITS } from "../../../lib/case-hubs";
-import { buildHubIndex } from "../../../lib/case-hub-index";
+import {
+  buildHubIndex,
+  hubCaseFromEntry,
+  hubSummaryFromEntry,
+} from "../../../lib/case-hub-index";
 
 export async function getStaticPaths() {
   const cases = await getCollection("cases");
-  const index = buildHubIndex(
-    cases.map((c) => ({
-      id: c.id,
-      tags: c.data.tags ?? [],
-      court: c.data.court,
-    })),
-  );
+  const index = buildHubIndex(cases.map(hubCaseFromEntry));
   const byId = new Map(cases.map((c) => [c.id, c]));
   const allCircuits = [...index.circuits.entries()].map(([slug, ids]) => ({
     slug,
@@ -35,12 +33,16 @@ const title = isSupreme
   ? "U.S. Supreme Court Section 1983 Cases"
   : `${meta.label} Section 1983 Cases`;
 const description = isSupreme
-  ? "Every Supreme Court Section 1983 decision in the library: qualified immunity, Monell, excessive force, probable cause, pleading standards, and accrual, explained in plain language."
-  : `Section 1983 decisions from the ${meta.label}: qualified immunity, excessive force, false arrest, retaliatory arrest, and Monell rulings that bind federal courts in the circuit, explained in plain language.`;
+  ? "U.S. Supreme Court decisions in the case library that matter to Section 1983 cases."
+  : `Federal court decisions from courts in the ${meta.label} that matter to Section 1983 cases.`;
 const intro = meta.description;
+const authorities =
+  circuit === "fifth"
+    ? "Published circuit opinions, unpublished Fifth Circuit opinions issued before 1996, and Supreme Court decisions"
+    : "Published circuit opinions and Supreme Court decisions";
 const note = isSupreme
   ? undefined
-  : `Only published circuit opinions and Supreme Court decisions can clearly establish law for qualified immunity in the ${meta.label}. District-court decisions from the circuit are included here for how they apply that law, not as its source.`;
+  : `${authorities} can make the law clear enough to defeat qualified immunity in the ${meta.label}. District court decisions from the circuit are listed here for how they apply that law.`;
 
 const articles = await getCollection("articles", ({ data }) => !data.draft);
 const pick = (slugs: string[]) =>
@@ -93,15 +95,7 @@ const siblings = {
   note={note}
   canonicalUrl={canonicalUrl}
   crumbs={crumbs}
-  cases={cases.map((c) => ({
-    id: c.id,
-    title: c.data.title,
-    citation: c.data.citation,
-    court: c.data.court,
-    dateDecided: c.data.dateDecided,
-    holding: c.data.holding,
-    tags: c.data.tags ?? [],
-  }))}
+  cases={cases.map(hubSummaryFromEntry)}
   relatedArticles={relatedArticles}
   siblings={siblings}
 />

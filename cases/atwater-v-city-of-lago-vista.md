@@ -1,30 +1,34 @@
 ---
-title: "Atwater v. City of Lago Vista"
-citation: "532 U.S. 318 (2001)"
-court: "U.S. Supreme Court"
-dateDecided: 2001-04-24
-docketNumber: "99-1408"
-courtlistener: "https://www.courtlistener.com/c/U.S./532/318/"
-holding: "The Fourth Amendment does not forbid a warrantless custodial arrest for a minor criminal offense — even a misdemeanor punishable only by a fine — as long as the officer has probable cause."
+title: Atwater v. City of Lago Vista
+decisions:
+  - id: decision-1
+    citation: 532 U.S. 318 (2001)
+    court: U.S. Supreme Court
+    dateDecided: 2001-04-24
+    docketNumber: 99-1408
+    outcomes:
+      - dismissed
+    holding: The Fourth Amendment does not forbid a warrantless custodial arrest for a minor criminal offense — even a misdemeanor punishable only by a fine — as long as the officer has probable cause.
+    opinionUrl: https://www.courtlistener.com/c/U.S./532/318/
+    sourceKind: opinion
 officers:
-  - name: "Officer Bart Turek"
+  - name: Officer Bart Turek
 tags:
-  - "national"
-  - "case-dismissed"
-  - "fourth-amendment"
-  - "landmark"
-  - "probable-cause"
-  - "traffic-stop"
-  - "wrongful-arrest"
+  - national
+  - fourth-amendment
+  - landmark
+  - probable-cause
+  - traffic-stop
+  - wrongful-arrest
 cites:
-  - "whren-v-united-states"
-  - "tennessee-v-garner"
-  - "graham-v-connor"
+  - whren-v-united-states
+  - tennessee-v-garner
+  - graham-v-connor
 citedBy:
-  - "allen-v-cisneros"
-  - "deville-v-marcantel"
-  - "nieves-v-bartlett"
-  - "spencer-v-rau"
+  - allen-v-cisneros
+  - deville-v-marcantel
+  - nieves-v-bartlett
+  - spencer-v-rau
 ---
 
 ## What Happened

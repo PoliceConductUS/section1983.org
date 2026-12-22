@@ -1,33 +1,36 @@
 ---
-title: "Amnesty America v. Town of West Hartford"
-citation: "361 F.3d 113 (2d Cir. 2004)"
-court: "United States Court of Appeals for the Second Circuit"
-dateDecided: 2004-03-15
-docketNumber: "03-7332"
-courtlistener: "https://www.courtlistener.com/opinion/8438132/amnesty-america-v-town-of-west-hartford/"
-holding: "A town can be liable under § 1983 when its police chief watches officers use excessive force and deliberately fails to stop it. The Second Circuit sent the protesters' excessive force and failure-to-supervise claims back for trial and affirmed summary judgment for the town on failure to train."
+title: Amnesty America v. Town of West Hartford
+decisions:
+  - id: decision-1
+    citation: 361 F.3d 113 (2d Cir. 2004)
+    court: United States Court of Appeals for the Second Circuit
+    dateDecided: 2004-03-15
+    docketNumber: 03-7332
+    published: true
+    holding: A town can be liable under § 1983 when its police chief watches officers use excessive force and deliberately fails to stop it. The Second Circuit sent the protesters' excessive force and failure-to-supervise claims back for trial and affirmed summary judgment for the town on failure to train.
+    opinionUrl: https://www.courtlistener.com/opinion/8438132/amnesty-america-v-town-of-west-hartford/
+    sourceKind: opinion
 tags:
-  - "connecticut"
-  - "new-york"
-  - "vermont"
-  - "beaten-by-police"
-  - "excessive-force"
-  - "fourth-amendment"
-  - "plaintiff-won"
-  - "section-1983"
-  - "suing-the-city"
-  - "summary-judgment"
-  - "landmark"
+  - connecticut
+  - new-york
+  - vermont
+  - beaten-by-police
+  - excessive-force
+  - fourth-amendment
+  - section-1983
+  - suing-the-city
+  - summary-judgment
+  - landmark
 officers:
-  - name: "Chief Robert McCue"
+  - name: Chief Robert McCue
 cites:
-  - "city-of-canton-v-harris"
-  - "city-of-st-louis-v-praprotnik"
-  - "bd-of-comm-rs-of-bryan-cnty-v-brown-brown"
-  - "graham-v-connor"
-  - "monell-v-dep-t-of-soc-servs"
+  - city-of-canton-v-harris
+  - city-of-st-louis-v-praprotnik
+  - bd-of-comm-rs-of-bryan-cnty-v-brown-brown
+  - graham-v-connor
+  - monell-v-dep-t-of-soc-servs
 citedBy:
-  - "case-v-city-of-new-york"
+  - case-v-city-of-new-york
 ---
 
 ## What This Case Is About

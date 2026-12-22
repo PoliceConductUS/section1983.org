@@ -1,30 +1,33 @@
 ---
-title: "Hughes v. Lott"
-citation: "350 F.3d 1157 (11th Cir. 2003)"
-court: "United States Court of Appeals for the Eleventh Circuit"
-dateDecided: 2003-11-14
-docketNumber: "02-11508"
-courtlistener: "https://www.courtlistener.com/c/F.3d/350/1157/"
-holding: "Heck v. Humphrey does not generally bar a convicted prisoner's Fourth Amendment search and seizure claims for damages. The Eleventh Circuit revived those claims, sent the nominal damages question back to the district court, and affirmed dismissal of a property claim as filed too late."
+title: Hughes v. Lott
+decisions:
+  - id: decision-1
+    citation: 350 F.3d 1157 (11th Cir. 2003)
+    court: United States Court of Appeals for the Eleventh Circuit
+    dateDecided: 2003-11-14
+    docketNumber: 02-11508
+    published: true
+    holding: Heck v. Humphrey does not generally bar a convicted prisoner's Fourth Amendment search and seizure claims for damages. The Eleventh Circuit revived those claims, sent the nominal damages question back to the district court, and affirmed dismissal of a property claim as filed too late.
+    opinionUrl: https://www.courtlistener.com/c/F.3d/350/1157/
+    sourceKind: opinion
 tags:
-  - "alabama"
-  - "florida"
-  - "georgia"
-  - "wrongful-arrest"
-  - "searched-illegally"
-  - "fourth-amendment"
-  - "fourteenth-amendment"
-  - "section-1983"
-  - "landmark"
-  - "heck-v-humphrey"
-  - "plaintiff-won"
-  - "prisoner-case"
-  - "pro-se"
+  - alabama
+  - florida
+  - georgia
+  - wrongful-arrest
+  - searched-illegally
+  - fourth-amendment
+  - fourteenth-amendment
+  - section-1983
+  - landmark
+  - heck-v-humphrey
+  - prisoner-case
+  - pro-se
 cites:
-  - "heck-v-humphrey"
+  - heck-v-humphrey
 officers:
-  - name: "Officer Charles Lott"
-  - name: "Officer Dennis Johnson"
+  - name: Officer Charles Lott
+  - name: Officer Dennis Johnson
 citedBy: []
 ---
 

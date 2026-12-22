@@ -1,14 +1,18 @@
 ---
-title: "Tuchman v. DSC Communications Corp."
-citation: "14 F.3d 1061 (5th Cir. 1994)"
-court: "United States Court of Appeals for the Fifth Circuit"
-dateDecided: 1994-02-25
-docketNumber: "93-1328"
-holding: "A securities fraud complaint was dismissed because it lacked specific facts showing the defendants knew their statements were false or misleading."
+title: Tuchman v. DSC Communications Corp.
+decisions:
+  - id: decision-1
+    citation: 14 F.3d 1061 (5th Cir. 1994)
+    court: United States Court of Appeals for the Fifth Circuit
+    dateDecided: 1994-02-25
+    docketNumber: 93-1328
+    outcomes:
+      - dismissed
+    published: true
+    holding: A securities fraud complaint was dismissed because it lacked specific facts showing the defendants knew their statements were false or misleading.
 tags:
-  - "texas"
-  - "case-dismissed"
-  - "how-to-plead"
+  - texas
+  - how-to-plead
 cites: []
 citedBy: []
 ---

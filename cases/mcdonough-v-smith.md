@@ -1,21 +1,22 @@
 ---
-title: "McDonough v. Smith"
-citation: "588 U.S. 109 (2019)"
-court: "U.S. Supreme Court"
-dateDecided: 2019-06-20
-docketNumber: "18-485"
-holding: "A Section 1983 claim that fabricated evidence was used against the plaintiff in a criminal proceeding, in violation of due process, does not accrue until the criminal proceedings terminate in the plaintiff's favor."
+title: McDonough v. Smith
+decisions:
+  - id: decision-1
+    citation: 588 U.S. 109 (2019)
+    court: U.S. Supreme Court
+    dateDecided: 2019-06-20
+    docketNumber: 18-485
+    holding: A Section 1983 claim that fabricated evidence was used against the plaintiff in a criminal proceeding, in violation of due process, does not accrue until the criminal proceedings terminate in the plaintiff's favor.
 tags:
-  - "national"
-  - "landmark"
-  - "malicious-prosecution"
-  - "due-process"
-  - "plaintiff-won"
+  - national
+  - landmark
+  - malicious-prosecution
+  - due-process
 cites:
-  - "heck-v-humphrey"
-  - "wallace-v-kato"
+  - heck-v-humphrey
+  - wallace-v-kato
 citedBy:
-  - "thompson-v-clark"
+  - thompson-v-clark
 ---
 
 ## What Happened

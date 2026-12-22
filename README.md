@@ -40,6 +40,8 @@ The link check builds the site and runs lychee over every page in `dist/`. It ch
 COURTLISTENER_API_TOKEN=<your token> npm run links:courtlistener
 ```
 
+`npm run links:courtlistener` also loads `.env` when it exists, so you can set `COURTLISTENER_API_TOKEN` there instead.
+
 ## Agent Workflow
 
 This repo uses [OpenSpec](https://github.com/Fission-AI/OpenSpec) for intended

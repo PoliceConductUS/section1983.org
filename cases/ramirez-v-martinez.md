@@ -1,44 +1,47 @@
 ---
-title: "Ramirez v. Martinez"
-citation: "716 F.3d 369 (5th Cir. 2013)"
-court: "United States Court of Appeals for the Fifth Circuit"
-dateDecided: 2013-05-15
-docketNumber: "11-41109"
-holding: "A deputy accused of tasing a business owner twice, once while he was handcuffed face down, was denied qualified immunity for excessive force. The deputy won immunity on the false arrest claim because pulling an arm from his grasp gave him probable cause to arrest for resisting under Texas law."
+title: Ramirez v. Martinez
+decisions:
+  - id: decision-1
+    citation: 716 F.3d 369 (5th Cir. 2013)
+    court: United States Court of Appeals for the Fifth Circuit
+    dateDecided: 2013-05-15
+    docketNumber: 11-41109
+    outcomes:
+      - qi-denied
+      - qi-granted
+    published: true
+    holding: A deputy accused of tasing a business owner twice, once while he was handcuffed face down, was denied qualified immunity for excessive force. The deputy won immunity on the false arrest claim because pulling an arm from his grasp gave him probable cause to arrest for resisting under Texas law.
 officers:
-  - name: "Deputy Jose Martinez"
-  - name: "Deputy Michael Teodecki"
+  - name: Deputy Jose Martinez
+  - name: Deputy Michael Teodecki
 tags:
-  - "louisiana"
-  - "mississippi"
-  - "texas"
-  - "beaten-by-police"
-  - "fourth-amendment"
-  - "not-resisting"
-  - "plaintiff-won"
-  - "probable-cause"
-  - "qualified-immunity"
-  - "qi-defeated"
-  - "qi-granted"
-  - "summary-judgment"
-  - "tased"
-  - "video-evidence"
-  - "wrongful-arrest"
+  - louisiana
+  - mississippi
+  - texas
+  - beaten-by-police
+  - fourth-amendment
+  - not-resisting
+  - probable-cause
+  - qualified-immunity
+  - summary-judgment
+  - tased
+  - video-evidence
+  - wrongful-arrest
 cites:
-  - "brosseau-v-haugen"
-  - "club-retro-v-hilton"
-  - "graham-v-connor"
-  - "padilla-v-mason"
-  - "pearson-v-callahan"
-  - "poole-v-city-of-shreveport"
-  - "scott-v-harris"
+  - brosseau-v-haugen
+  - club-retro-v-hilton
+  - graham-v-connor
+  - padilla-v-mason
+  - pearson-v-callahan
+  - poole-v-city-of-shreveport
+  - scott-v-harris
 citedBy:
-  - "carroll-v-ellington"
-  - "chacon-v-copeland"
-  - "russell-v-altom"
-  - "santander-v-salazar"
-  - "spiller-v-harris-county"
-  - "winegarner-v-city-of-irving"
+  - carroll-v-ellington
+  - chacon-v-copeland
+  - russell-v-altom
+  - santander-v-salazar
+  - spiller-v-harris-county
+  - winegarner-v-city-of-irving
 ---
 
 ## What This Case Is About

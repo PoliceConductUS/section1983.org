@@ -1,22 +1,25 @@
 ---
-title: "Farmer v. Brennan"
-citation: "511 U.S. 825 (1994)"
-court: "U.S. Supreme Court"
-dateDecided: 1994-06-06
-docketNumber: "92-7247"
-courtlistener: "https://www.courtlistener.com/opinion/1087956/farmer-v-brennan/"
-holding: "A prison official violates the Eighth Amendment by deliberate indifference only if the official knows that an inmate faces a substantial risk of serious harm and disregards it by failing to take reasonable steps to stop it. A jury may infer that knowledge from the fact that the risk was obvious. The Court vacated a judgment for federal prison officials and remanded."
+title: Farmer v. Brennan
+decisions:
+  - id: decision-1
+    citation: 511 U.S. 825 (1994)
+    court: U.S. Supreme Court
+    dateDecided: 1994-06-06
+    docketNumber: 92-7247
+    holding: A prison official violates the Eighth Amendment by deliberate indifference only if the official knows that an inmate faces a substantial risk of serious harm and disregards it by failing to take reasonable steps to stop it. A jury may infer that knowledge from the fact that the risk was obvious. The Court vacated a judgment for federal prison officials and remanded.
+    opinionUrl: https://www.courtlistener.com/opinion/1087956/farmer-v-brennan/
+    sourceKind: opinion
 tags:
-  - "national"
-  - "landmark"
-  - "eighth-amendment"
-  - "prisoner-case"
-  - "federal-agents"
+  - national
+  - landmark
+  - eighth-amendment
+  - prisoner-case
+  - federal-agents
 cites:
-  - "estelle-v-gamble"
+  - estelle-v-gamble
 citedBy:
-  - "cope-v-cogdill"
-  - "short-v-hartman"
+  - cope-v-cogdill
+  - short-v-hartman
 ---
 
 ## What Happened

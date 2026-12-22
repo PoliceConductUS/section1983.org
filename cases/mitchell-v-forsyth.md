@@ -1,30 +1,34 @@
 ---
-title: "Mitchell v. Forsyth"
-citation: "472 U.S. 511 (1985)"
-court: "U.S. Supreme Court"
-dateDecided: 1985-06-19
-docketNumber: "84-335"
-courtlistener: "https://www.courtlistener.com/c/U.S./472/511/"
-holding: "A district court's denial of qualified immunity, to the extent it turns on a question of law, is an immediately appealable final decision under the collateral order doctrine. Qualified immunity is an immunity from suit, which is effectively lost if the case goes to trial. The Attorney General had only qualified immunity, and it protected him because warrantless national-security wiretaps were not clearly unlawful in 1970."
+title: Mitchell v. Forsyth
+decisions:
+  - id: decision-1
+    citation: 472 U.S. 511 (1985)
+    court: U.S. Supreme Court
+    dateDecided: 1985-06-19
+    docketNumber: 84-335
+    outcomes:
+      - qi-granted
+    holding: A district court's denial of qualified immunity, to the extent it turns on a question of law, is an immediately appealable final decision under the collateral order doctrine. Qualified immunity is an immunity from suit, which is effectively lost if the case goes to trial. The Attorney General had only qualified immunity, and it protected him because warrantless national-security wiretaps were not clearly unlawful in 1970.
+    opinionUrl: https://www.courtlistener.com/c/U.S./472/511/
+    sourceKind: opinion
 officers:
-  - name: "Attorney General John N. Mitchell"
+  - name: Attorney General John N. Mitchell
 tags:
-  - "national"
-  - "landmark"
-  - "fourth-amendment"
-  - "qualified-immunity"
-  - "qi-granted"
-  - "section-1983"
+  - national
+  - landmark
+  - fourth-amendment
+  - qualified-immunity
+  - section-1983
 cites:
-  - "harlow-v-fitzgerald"
-  - "imbler-v-pachtman"
-  - "pierson-v-ray"
-  - "bivens-v-six-unknown-named-agents"
-  - "cohen-v-beneficial-indus-loan-corp"
+  - harlow-v-fitzgerald
+  - imbler-v-pachtman
+  - pierson-v-ray
+  - bivens-v-six-unknown-named-agents
+  - cohen-v-beneficial-indus-loan-corp
 citedBy:
-  - "behrens-v-pelletier"
-  - "johnson-v-jones"
-  - "plumhoff-v-rickard"
+  - behrens-v-pelletier
+  - johnson-v-jones
+  - plumhoff-v-rickard
 ---
 
 ## What Happened

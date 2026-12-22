@@ -1,29 +1,33 @@
 ---
-title: "Turner v. Driver"
-citation: "848 F.3d 678 (5th Cir. 2017)"
-court: "United States Court of Appeals for the Fifth Circuit"
-dateDecided: 2017-02-16
-docketNumber: "16-10312"
-courtlistener: "https://www.courtlistener.com/c/F.3d/848/678/"
-holding: "The First Amendment protects recording the police, but officers got qualified immunity because the right was not clearly established in September 2015. The court denied two officers immunity on the unlawful arrest claim."
+title: Turner v. Driver
+decisions:
+  - id: decision-1
+    citation: 848 F.3d 678 (5th Cir. 2017)
+    court: United States Court of Appeals for the Fifth Circuit
+    dateDecided: 2017-02-16
+    docketNumber: 16-10312
+    outcomes:
+      - qi-denied
+      - qi-granted
+    published: true
+    holding: The First Amendment protects recording the police, but officers got qualified immunity because the right was not clearly established in September 2015. The court denied two officers immunity on the unlawful arrest claim.
+    opinionUrl: https://www.courtlistener.com/c/F.3d/848/678/
+    sourceKind: opinion
 officers:
-  - name: "Lieutenant Driver"
-  - name: "Officer Grinalds"
-  - name: "Officer Dyess"
+  - name: Lieutenant Driver
+  - name: Officer Grinalds
+  - name: Officer Dyess
 tags:
-  - "louisiana"
-  - "mississippi"
-  - "texas"
-  - "arrested-for-filming"
-  - "first-amendment"
-  - "fourth-amendment"
-  - "held-too-long"
-  - "landmark"
-  - "qi-defeated"
-  - "qi-granted"
-  - "plaintiff-won"
-  - "qualified-immunity"
-  - "wrongful-arrest"
+  - louisiana
+  - mississippi
+  - texas
+  - arrested-for-filming
+  - first-amendment
+  - fourth-amendment
+  - held-too-long
+  - landmark
+  - qualified-immunity
+  - wrongful-arrest
 cites:
   - anderson-v-creighton
   - ashcroft-v-al-kidd
@@ -32,9 +36,9 @@ cites:
   - morgan-v-swanson
   - pearson-v-callahan
 citedBy:
-  - "bailey-v-ramos"
-  - "buehler-v-dear"
-  - "degenhardt-v-bintliff"
+  - bailey-v-ramos
+  - buehler-v-dear
+  - degenhardt-v-bintliff
 ---
 
 ## What Happened

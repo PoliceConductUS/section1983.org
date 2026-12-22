@@ -1,23 +1,25 @@
 ---
-title: "Kyles v. Whitley"
-citation: "514 U.S. 419 (1995)"
-court: "U.S. Supreme Court"
-dateDecided: 1995-04-19
-docketNumber: "93-7927"
-holding: "Suppressed favorable evidence is material under Brady when, considered cumulatively, it undermines confidence in the verdict. The defendant need not show acquittal was more likely than not, and the prosecutor has a duty to learn of favorable evidence known to police acting on the government's behalf."
+title: Kyles v. Whitley
+decisions:
+  - id: decision-1
+    citation: 514 U.S. 419 (1995)
+    court: U.S. Supreme Court
+    dateDecided: 1995-04-19
+    docketNumber: 93-7927
+    holding: Suppressed favorable evidence is material under Brady when, considered cumulatively, it undermines confidence in the verdict. The defendant need not show acquittal was more likely than not, and the prosecutor has a duty to learn of favorable evidence known to police acting on the government's behalf.
 tags:
-  - "national"
-  - "brady-violation"
-  - "due-process"
-  - "fourteenth-amendment"
-  - "landmark"
-  - "section-1983"
+  - national
+  - brady-violation
+  - due-process
+  - fourteenth-amendment
+  - landmark
+  - section-1983
 cites:
-  - "brady-v-maryland"
-  - "giglio-v-united-states"
+  - brady-v-maryland
+  - giglio-v-united-states
 citedBy:
-  - "connick-v-thompson"
-  - "strickler-v-greene"
+  - connick-v-thompson
+  - strickler-v-greene
 ---
 
 ## What Happened

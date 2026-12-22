@@ -1,34 +1,37 @@
 ---
-title: "Curran v. Aleshire"
-citation: "800 F.3d 656 (5th Cir. 2015)"
-court: "United States Court of Appeals for the Fifth Circuit"
-dateDecided: 2015-08-25
-docketNumber: "15-30027"
-holding: "The Fifth Circuit dismissed a school officer's immunity appeal because disputed facts about slamming a student into walls were material. Slamming a student's head into a wall after her resistance ended violates clearly established law."
+title: Curran v. Aleshire
+decisions:
+  - id: decision-1
+    citation: 800 F.3d 656 (5th Cir. 2015)
+    court: United States Court of Appeals for the Fifth Circuit
+    dateDecided: 2015-08-25
+    docketNumber: 15-30027
+    outcomes:
+      - qi-denied
+    published: true
+    holding: The Fifth Circuit dismissed a school officer's immunity appeal because disputed facts about slamming a student into walls were material. Slamming a student's head into a wall after her resistance ended violates clearly established law.
 officers:
-  - name: "Deputy Phillip Aleshire"
+  - name: Deputy Phillip Aleshire
 tags:
-  - "louisiana"
-  - "mississippi"
-  - "texas"
-  - "beaten-by-police"
-  - "fourth-amendment"
-  - "not-resisting"
-  - "plaintiff-won"
-  - "qualified-immunity"
-  - "qi-defeated"
-  - "school-case"
+  - louisiana
+  - mississippi
+  - texas
+  - beaten-by-police
+  - fourth-amendment
+  - not-resisting
+  - qualified-immunity
+  - school-case
 cites:
-  - "graham-v-connor"
-  - "scott-v-harris"
-  - "tolan-v-cotton"
-  - "heck-v-humphrey"
-  - "ashcroft-v-al-kidd"
-  - "brosseau-v-haugen"
-  - "freeman-v-gore"
-  - "poole-v-city-of-shreveport"
+  - graham-v-connor
+  - scott-v-harris
+  - tolan-v-cotton
+  - heck-v-humphrey
+  - ashcroft-v-al-kidd
+  - brosseau-v-haugen
+  - freeman-v-gore
+  - poole-v-city-of-shreveport
 citedBy:
-  - "hanks-v-rogers"
+  - hanks-v-rogers
 ---
 
 ## What This Case Is About

@@ -1,39 +1,43 @@
 ---
-title: "Harmon v. City of Arlington"
-citation: "16 F.4th 1159 (5th Cir. 2021)"
-court: "United States Court of Appeals for the Fifth Circuit"
-dateDecided: 2021-10-26
-docketNumber: "20-10830"
-holding: "An officer who fatally shot a driver while clinging to the side of the driver's fleeing SUV was entitled to qualified immunity because he reasonably perceived a threat of serious physical harm, and plaintiffs failed to identify clearly established law prohibiting deadly force under those specific circumstances."
+title: Harmon v. City of Arlington
+decisions:
+  - id: decision-1
+    citation: 16 F.4th 1159 (5th Cir. 2021)
+    court: United States Court of Appeals for the Fifth Circuit
+    dateDecided: 2021-10-26
+    docketNumber: 20-10830
+    outcomes:
+      - dismissed
+      - qi-granted
+    published: true
+    holding: An officer who fatally shot a driver while clinging to the side of the driver's fleeing SUV was entitled to qualified immunity because he reasonably perceived a threat of serious physical harm, and plaintiffs failed to identify clearly established law prohibiting deadly force under those specific circumstances.
 officers:
-  - name: "Officer Bau Tran"
+  - name: Officer Bau Tran
 tags:
-  - "louisiana"
-  - "mississippi"
-  - "texas"
-  - "beaten-by-police"
-  - "body-camera"
-  - "case-dismissed"
-  - "killed-by-police"
-  - "police-shooting"
-  - "qi-granted"
-  - "qualified-immunity"
-  - "suing-the-city"
+  - louisiana
+  - mississippi
+  - texas
+  - beaten-by-police
+  - body-camera
+  - killed-by-police
+  - police-shooting
+  - qualified-immunity
+  - suing-the-city
 cites:
-  - "graham-v-connor"
-  - "tennessee-v-garner"
-  - "scott-v-harris"
-  - "ashcroft-v-iqbal"
-  - "monell-v-dep-t-of-soc-servs"
-  - "pearson-v-callahan"
-  - "mullenix-v-luna"
-  - "morgan-v-swanson"
-  - "fraire-v-city-of-arlington"
-  - "malley-v-briggs"
-  - "cole-v-carson"
+  - graham-v-connor
+  - tennessee-v-garner
+  - scott-v-harris
+  - ashcroft-v-iqbal
+  - monell-v-dep-t-of-soc-servs
+  - pearson-v-callahan
+  - mullenix-v-luna
+  - morgan-v-swanson
+  - fraire-v-city-of-arlington
+  - malley-v-briggs
+  - cole-v-carson
 citedBy:
-  - "escalante-v-hammel"
-  - "tamborello-v-town-of-highland-park"
+  - escalante-v-hammel
+  - tamborello-v-town-of-highland-park
 ---
 
 ## What This Case Is About

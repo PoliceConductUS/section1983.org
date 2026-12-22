@@ -1,35 +1,38 @@
 ---
-title: "Bailey v. Ramos"
-citation: "No. 23-50185 (5th Cir. 2025)"
-court: "United States Court of Appeals for the Fifth Circuit"
-dateDecided: 2025-01-10
-docketNumber: "23-50185"
-holding: "An officer who arrested a man filming at a crime scene and took him to the ground won qualified immunity, and the man's retaliation claim failed. The officer could reasonably have believed he had probable cause, no clearly established law barred the takedown, and the man had no evidence that retaliation caused the arrest."
+title: Bailey v. Ramos
+decisions:
+  - id: decision-1
+    citation: No. 23-50185 (5th Cir. 2025)
+    court: United States Court of Appeals for the Fifth Circuit
+    dateDecided: 2025-01-10
+    docketNumber: 23-50185
+    outcomes:
+      - dismissed
+      - qi-granted
+    holding: An officer who arrested a man filming at a crime scene and took him to the ground won qualified immunity, and the man's retaliation claim failed. The officer could reasonably have believed he had probable cause, no clearly established law barred the takedown, and the man had no evidence that retaliation caused the arrest.
 officers:
-  - name: "Officer Christopher Dech"
-  - name: "Officer Oscar Ramos"
+  - name: Officer Christopher Dech
+  - name: Officer Oscar Ramos
 tags:
-  - "louisiana"
-  - "mississippi"
-  - "texas"
-  - "arrested-for-filming"
-  - "arrested-for-speech"
-  - "beaten-by-police"
-  - "body-camera"
-  - "case-dismissed"
-  - "fourth-amendment"
-  - "probable-cause"
-  - "qi-granted"
-  - "qualified-immunity"
-  - "retaliation"
-  - "wrongful-arrest"
+  - louisiana
+  - mississippi
+  - texas
+  - arrested-for-filming
+  - arrested-for-speech
+  - beaten-by-police
+  - body-camera
+  - fourth-amendment
+  - probable-cause
+  - qualified-immunity
+  - retaliation
+  - wrongful-arrest
 cites:
-  - "graham-v-connor"
-  - "nieves-v-bartlett"
-  - "scott-v-harris"
-  - "turner-v-driver"
-  - "gonzalez-v-trevino"
-  - "buehler-v-dear"
+  - graham-v-connor
+  - nieves-v-bartlett
+  - scott-v-harris
+  - turner-v-driver
+  - gonzalez-v-trevino
+  - buehler-v-dear
 citedBy: []
 ---
 

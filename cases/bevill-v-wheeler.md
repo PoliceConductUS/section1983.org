@@ -1,34 +1,37 @@
 ---
-title: "Bevill v. Wheeler"
-citation: "103 F.4th 363 (5th Cir. 2024)"
-court: "United States Court of Appeals for the Fifth Circuit"
-dateDecided: 2024-05-30
-docketNumber: "23-40321"
-holding: "Affirmed the denial of qualified immunity at summary judgment to officials accused of conspiring to fire a police captain over an affidavit he signed. The court also held that the district attorney lacked absolute prosecutorial immunity."
+title: Bevill v. Wheeler
+decisions:
+  - id: decision-1
+    citation: 103 F.4th 363 (5th Cir. 2024)
+    court: United States Court of Appeals for the Fifth Circuit
+    dateDecided: 2024-05-30
+    docketNumber: 23-40321
+    outcomes:
+      - qi-denied
+    published: true
+    holding: Affirmed the denial of qualified immunity at summary judgment to officials accused of conspiring to fire a police captain over an affidavit he signed. The court also held that the district attorney lacked absolute prosecutorial immunity.
 officers:
-  - name: "District Attorney James Wheeler"
-  - name: "Sheriff Thomas Castloo"
+  - name: District Attorney James Wheeler
+  - name: Sheriff Thomas Castloo
 tags:
-  - "louisiana"
-  - "mississippi"
-  - "texas"
-  - "first-amendment"
-  - "conspiracy"
-  - "qi-defeated"
-  - "plaintiff-won"
-  - "qualified-immunity"
-  - "retaliation"
-  - "section-1983"
+  - louisiana
+  - mississippi
+  - texas
+  - first-amendment
+  - conspiracy
+  - qualified-immunity
+  - retaliation
+  - section-1983
 cites:
-  - "anderson-v-creighton"
-  - "ashcroft-v-al-kidd"
-  - "ashcroft-v-iqbal"
-  - "bevill-v-fletcher"
-  - "harlow-v-fitzgerald"
-  - "hope-v-pelzer"
-  - "imbler-v-pachtman"
-  - "kinney-v-weaver"
-  - "ziglar-v-abbasi"
+  - anderson-v-creighton
+  - ashcroft-v-al-kidd
+  - ashcroft-v-iqbal
+  - bevill-v-fletcher
+  - harlow-v-fitzgerald
+  - hope-v-pelzer
+  - imbler-v-pachtman
+  - kinney-v-weaver
+  - ziglar-v-abbasi
 citedBy: []
 ---
 

@@ -1,20 +1,23 @@
 ---
-title: "Walters v. McMahen"
-citation: "795 F. Supp. 2d 350 (D. Md. 2011)"
-court: "United States District Court for the District of Maryland"
-dateDecided: 2011-07-06
-docketNumber: "RDB-11-0751"
-holding: "Dismissed civil RICO class action alleging that corporate employees conspired to hire illegal immigrants to depress wages, holding that the intracorporate conspiracy doctrine bars conspiracy claims among employees of the same corporation acting within the scope of their employment."
+title: Walters v. McMahen
+decisions:
+  - id: decision-1
+    citation: 795 F. Supp. 2d 350 (D. Md. 2011)
+    court: United States District Court for the District of Maryland
+    dateDecided: 2011-07-06
+    docketNumber: RDB-11-0751
+    outcomes:
+      - dismissed
+    holding: Dismissed civil RICO class action alleging that corporate employees conspired to hire illegal immigrants to depress wages, holding that the intracorporate conspiracy doctrine bars conspiracy claims among employees of the same corporation acting within the scope of their employment.
 tags:
-  - "case-dismissed"
-  - "conspiracy"
-  - "how-to-plead"
-  - "maryland"
+  - conspiracy
+  - how-to-plead
+  - maryland
 cites:
-  - "bell-atlantic-corp-v-twombly"
-  - "ashcroft-v-iqbal"
+  - bell-atlantic-corp-v-twombly
+  - ashcroft-v-iqbal
 citedBy:
-  - "collins-v-bauer"
+  - collins-v-bauer
 ---
 
 ## What This Case Is About

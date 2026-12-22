@@ -1,27 +1,31 @@
 ---
-title: "Skyy v. City of Arlington"
-citation: "712 F. App'x 396 (5th Cir. 2017)"
-court: "United States Court of Appeals for the Fifth Circuit"
-dateDecided: 2017-11-09
-docketNumber: "17-10529"
-holding: "Pro se plaintiffs' § 1983 claims against the city were dismissed because they relied on a respondeat superior theory—that city officers violated city personnel manual policies—rather than identifying a municipal policy or custom that was the moving force behind the alleged constitutional violations."
+title: Skyy v. City of Arlington
+decisions:
+  - id: decision-1
+    citation: 712 F. App'x 396 (5th Cir. 2017)
+    court: United States Court of Appeals for the Fifth Circuit
+    dateDecided: 2017-11-09
+    docketNumber: 17-10529
+    outcomes:
+      - dismissed
+    published: false
+    holding: Pro se plaintiffs' § 1983 claims against the city were dismissed because they relied on a respondeat superior theory—that city officers violated city personnel manual policies—rather than identifying a municipal policy or custom that was the moving force behind the alleged constitutional violations.
 tags:
-  - "louisiana"
-  - "mississippi"
-  - "texas"
-  - "case-dismissed"
-  - "eighth-amendment"
-  - "fourth-amendment"
-  - "ignored-medical-needs"
-  - "prisoner-case"
-  - "punitive-damages"
-  - "respondeat-superior"
-  - "suing-the-city"
+  - louisiana
+  - mississippi
+  - texas
+  - eighth-amendment
+  - fourth-amendment
+  - ignored-medical-needs
+  - prisoner-case
+  - punitive-damages
+  - respondeat-superior
+  - suing-the-city
 cites:
-  - "monell-v-dep-t-of-soc-servs"
-  - "piotrowski-v-city-of-houston"
-  - "peterson-v-city-of-fort-worth"
-  - "city-of-newport-v-fact-concerts-inc"
+  - monell-v-dep-t-of-soc-servs
+  - piotrowski-v-city-of-houston
+  - peterson-v-city-of-fort-worth
+  - city-of-newport-v-fact-concerts-inc
 citedBy: []
 ---
 

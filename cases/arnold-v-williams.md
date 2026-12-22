@@ -1,30 +1,35 @@
 ---
-title: "Arnold v. Williams"
-citation: "979 F.3d 262 (5th Cir. 2020)"
-court: "United States Court of Appeals for the Fifth Circuit"
-dateDecided: 2020-10-23
-docketNumber: "19-30555"
-courtlistener: "https://www.courtlistener.com/opinion/4799821/sidney-arnold-v-steven-williams/"
-holding: "Section 1983 claims that face qualified immunity are judged under the ordinary Rule 8 standard from Twombly and Iqbal, with no heightened pleading standard. The plaintiff must plead specific facts that would defeat the immunity. A man who alleged that a deputy entered the carport of his home at 2 a.m. plausibly alleged an unreasonable search. His other claims failed."
+title: Arnold v. Williams
+decisions:
+  - id: decision-1
+    citation: 979 F.3d 262 (5th Cir. 2020)
+    court: United States Court of Appeals for the Fifth Circuit
+    dateDecided: 2020-10-23
+    docketNumber: 19-30555
+    outcomes:
+      - survived-dismissal
+    published: true
+    holding: Section 1983 claims that face qualified immunity are judged under the ordinary Rule 8 standard from Twombly and Iqbal, with no heightened pleading standard. The plaintiff must plead specific facts that would defeat the immunity. A man who alleged that a deputy entered the carport of his home at 2 a.m. plausibly alleged an unreasonable search. His other claims failed.
+    opinionUrl: https://www.courtlistener.com/opinion/4799821/sidney-arnold-v-steven-williams/
+    sourceKind: opinion
 officers:
-  - name: "Deputy Steven W. Williams"
+  - name: Deputy Steven W. Williams
 tags:
-  - "louisiana"
-  - "mississippi"
-  - "texas"
-  - "fourth-amendment"
-  - "how-to-plead"
-  - "malicious-prosecution"
-  - "qualified-immunity"
-  - "searched-illegally"
-  - "section-1983"
-  - "survived-mtd"
-  - "wrongful-arrest"
+  - louisiana
+  - mississippi
+  - texas
+  - fourth-amendment
+  - how-to-plead
+  - malicious-prosecution
+  - qualified-immunity
+  - searched-illegally
+  - section-1983
+  - wrongful-arrest
 cites:
-  - "ashcroft-v-iqbal"
-  - "bell-atlantic-corp-v-twombly"
+  - ashcroft-v-iqbal
+  - bell-atlantic-corp-v-twombly
 citedBy:
-  - "santander-v-salazar"
+  - santander-v-salazar
 ---
 
 ## What This Case Is About

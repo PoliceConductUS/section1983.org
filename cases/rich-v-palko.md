@@ -1,34 +1,38 @@
 ---
-title: "Rich v. Palko"
-citation: "920 F.3d 288 (5th Cir. 2019)"
-court: "United States Court of Appeals for the Fifth Circuit"
-dateDecided: 2019-04-03
-docketNumber: "18-40415"
-holding: "Officers had qualified immunity for detaining a mentally ill man and forcing him to the floor, handcuffed, after he spat at them in a hospital. His head hit a cabinet. No clearly established law barred the force, and the detention was lawful."
+title: Rich v. Palko
+decisions:
+  - id: decision-1
+    citation: 920 F.3d 288 (5th Cir. 2019)
+    court: United States Court of Appeals for the Fifth Circuit
+    dateDecided: 2019-04-03
+    docketNumber: 18-40415
+    outcomes:
+      - dismissed
+      - qi-granted
+    published: true
+    holding: Officers had qualified immunity for detaining a mentally ill man and forcing him to the floor, handcuffed, after he spat at them in a hospital. His head hit a cabinet. No clearly established law barred the force, and the detention was lawful.
 officers:
-  - name: "Detective Michael Palko"
-  - name: "Officer Keith Duane Hudgens"
+  - name: Detective Michael Palko
+  - name: Officer Keith Duane Hudgens
 tags:
-  - "louisiana"
-  - "mississippi"
-  - "texas"
-  - "beaten-by-police"
-  - "case-dismissed"
-  - "excessive-force"
-  - "fourteenth-amendment"
-  - "fourth-amendment"
-  - "mental-health-crisis"
-  - "qi-granted"
-  - "qualified-immunity"
-  - "summary-judgment"
-  - "video-evidence"
+  - louisiana
+  - mississippi
+  - texas
+  - beaten-by-police
+  - excessive-force
+  - fourteenth-amendment
+  - fourth-amendment
+  - mental-health-crisis
+  - qualified-immunity
+  - summary-judgment
+  - video-evidence
 cites:
-  - "ashcroft-v-al-kidd"
-  - "malley-v-briggs"
-  - "pearson-v-callahan"
-  - "scott-v-harris"
+  - ashcroft-v-al-kidd
+  - malley-v-briggs
+  - pearson-v-callahan
+  - scott-v-harris
 citedBy:
-  - "tamborello-v-town-of-highland-park"
+  - tamborello-v-town-of-highland-park
 ---
 
 ## What This Case Is About

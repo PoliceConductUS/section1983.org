@@ -1,18 +1,20 @@
 ---
-title: "Plessy v. Ferguson"
-citation: "163 U.S. 537 (1896)"
-court: "U.S. Supreme Court"
-dateDecided: 1896-05-18
-docketNumber: "210"
-holding: "The Court upheld state-enforced racial segregation under the 'separate but equal' doctrine, a rule later rejected by Brown."
+title: Plessy v. Ferguson
+decisions:
+  - id: decision-1
+    citation: 163 U.S. 537 (1896)
+    court: U.S. Supreme Court
+    dateDecided: 1896-05-18
+    docketNumber: "210"
+    holding: The Court upheld state-enforced racial segregation under the 'separate but equal' doctrine, a rule later rejected by Brown.
 tags:
-  - "national"
-  - "landmark"
-  - "overruled-precedent"
-  - "equal-protection"
+  - national
+  - landmark
+  - overruled-precedent
+  - equal-protection
 cites: []
 citedBy:
-  - "brown-v-board-of-education"
+  - brown-v-board-of-education
 ---
 
 ## What Happened

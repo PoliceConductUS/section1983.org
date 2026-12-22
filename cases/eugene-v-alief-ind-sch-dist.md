@@ -1,24 +1,28 @@
 ---
-title: "Eugene v. Alief Independent School District"
-citation: "65 F.3d 1299 (5th Cir. 1995)"
-court: "United States Court of Appeals for the Fifth Circuit"
-dateDecided: 1995-10-05
-docketNumber: "94-20352"
-holding: "A parent can pursue § 1983 false arrest and malicious prosecution claims against a principal and a school officer, but not against the school district. The Fifth Circuit reversed qualified immunity for the two individuals, ordered that she be allowed to replead under the Fourth Amendment, and found no evidence of a district policy."
+title: Eugene v. Alief Independent School District
+decisions:
+  - id: decision-1
+    citation: 65 F.3d 1299 (5th Cir. 1995)
+    court: United States Court of Appeals for the Fifth Circuit
+    dateDecided: 1995-10-05
+    docketNumber: 94-20352
+    outcomes:
+      - qi-denied
+    published: true
+    holding: A parent can pursue § 1983 false arrest and malicious prosecution claims against a principal and a school officer, but not against the school district. The Fifth Circuit reversed qualified immunity for the two individuals, ordered that she be allowed to replead under the Fourth Amendment, and found no evidence of a district policy.
 tags:
-  - "louisiana"
-  - "mississippi"
-  - "texas"
-  - "malicious-prosecution"
-  - "qi-defeated"
-  - "qualified-immunity"
-  - "school-case"
-  - "suing-the-city"
-  - "wrongful-arrest"
+  - louisiana
+  - mississippi
+  - texas
+  - malicious-prosecution
+  - qualified-immunity
+  - school-case
+  - suing-the-city
+  - wrongful-arrest
 cites:
-  - "monell-v-dep-t-of-soc-servs"
-  - "harlow-v-fitzgerald"
-  - "city-of-st-louis-v-praprotnik"
+  - monell-v-dep-t-of-soc-servs
+  - harlow-v-fitzgerald
+  - city-of-st-louis-v-praprotnik
 citedBy: []
 ---
 

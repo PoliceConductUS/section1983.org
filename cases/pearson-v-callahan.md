@@ -1,46 +1,50 @@
 ---
-title: "Pearson v. Callahan"
-citation: "555 U.S. 223 (2009)"
-court: "U.S. Supreme Court"
-dateDecided: 2009-01-21
-docketNumber: "07-751"
-courtlistener: "https://www.courtlistener.com/c/U.S./555/223/"
-holding: "Courts deciding qualified immunity claims have discretion to skip the constitutional-violation question and resolve the case solely on the 'clearly established' prong."
+title: Pearson v. Callahan
+decisions:
+  - id: decision-1
+    citation: 555 U.S. 223 (2009)
+    court: U.S. Supreme Court
+    dateDecided: 2009-01-21
+    docketNumber: 07-751
+    outcomes:
+      - qi-granted
+    holding: Courts deciding qualified immunity claims have discretion to skip the constitutional-violation question and resolve the case solely on the 'clearly established' prong.
+    opinionUrl: https://www.courtlistener.com/c/U.S./555/223/
+    sourceKind: opinion
 tags:
-  - "national"
-  - "landmark"
-  - "qi-granted"
-  - "qualified-immunity"
+  - national
+  - landmark
+  - qualified-immunity
 cites:
-  - "anderson-v-creighton"
-  - "harlow-v-fitzgerald"
-  - "hope-v-pelzer"
-  - "scott-v-harris"
+  - anderson-v-creighton
+  - harlow-v-fitzgerald
+  - hope-v-pelzer
+  - scott-v-harris
 citedBy:
-  - "alexander-v-city-of-round-rock"
-  - "allen-v-cisneros"
-  - "ashcroft-v-al-kidd"
-  - "baxter-v-bracey"
-  - "brooks-v-city-of-west-point-miss"
-  - "brown-v-tarrant-county"
-  - "carroll-v-ellington"
-  - "chacon-v-copeland"
-  - "collins-v-bauer"
-  - "harmon-v-city-of-arlington"
-  - "hodge-v-engleman"
-  - "kennedy-v-city-of-cincinnati"
-  - "kostic-v-texas-am"
-  - "lago-planas-v-crocker"
-  - "miranda-v-county-of-lake"
-  - "mullenix-v-luna"
-  - "ramirez-v-martinez"
-  - "rich-v-palko"
-  - "sligh-v-city-of-conroe"
-  - "tamborello-v-town-of-highland-park"
-  - "tolan-v-cotton"
-  - "turner-v-driver"
-  - "young-v-city-of-irving"
-  - "zavala-v-harris-county"
+  - alexander-v-city-of-round-rock
+  - allen-v-cisneros
+  - ashcroft-v-al-kidd
+  - baxter-v-bracey
+  - brooks-v-city-of-west-point-miss
+  - brown-v-tarrant-county
+  - carroll-v-ellington
+  - chacon-v-copeland
+  - collins-v-bauer
+  - harmon-v-city-of-arlington
+  - hodge-v-engleman
+  - kennedy-v-city-of-cincinnati
+  - kostic-v-texas-am
+  - lago-planas-v-crocker
+  - miranda-v-county-of-lake
+  - mullenix-v-luna
+  - ramirez-v-martinez
+  - rich-v-palko
+  - sligh-v-city-of-conroe
+  - tamborello-v-town-of-highland-park
+  - tolan-v-cotton
+  - turner-v-driver
+  - young-v-city-of-irving
+  - zavala-v-harris-county
 ---
 
 ## What Happened

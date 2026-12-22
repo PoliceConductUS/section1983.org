@@ -1,37 +1,41 @@
 ---
-title: "Ziglar v. Abbasi"
-citation: "582 U.S. 120 (2017)"
-court: "U.S. Supreme Court"
-dateDecided: 2017-06-19
-docketNumber: "15-1358"
-courtlistener: "https://www.courtlistener.com/c/U.S./582/120/"
-holding: "Detainees could not use Bivens to sue federal officials over post-9/11 detention policy, and officials had qualified immunity on the § 1985(3) claim. The Court sent the guard-abuse claim against the warden back for further analysis."
+title: Ziglar v. Abbasi
+decisions:
+  - id: decision-1
+    citation: 582 U.S. 120 (2017)
+    court: U.S. Supreme Court
+    dateDecided: 2017-06-19
+    docketNumber: 15-1358
+    outcomes:
+      - dismissed
+      - qi-granted
+    holding: Detainees could not use Bivens to sue federal officials over post-9/11 detention policy, and officials had qualified immunity on the § 1985(3) claim. The Court sent the guard-abuse claim against the warden back for further analysis.
+    opinionUrl: https://www.courtlistener.com/c/U.S./582/120/
+    sourceKind: opinion
 tags:
-  - "national"
-  - "case-dismissed"
-  - "conspiracy"
-  - "federal-agents"
-  - "how-to-plead"
-  - "landmark"
-  - "prisoner-case"
-  - "qi-granted"
-  - "qualified-immunity"
+  - national
+  - conspiracy
+  - federal-agents
+  - how-to-plead
+  - landmark
+  - prisoner-case
+  - qualified-immunity
 cites:
-  - "anderson-v-creighton"
-  - "ashcroft-v-al-kidd"
-  - "ashcroft-v-iqbal"
-  - "bell-atlantic-corp-v-twombly"
-  - "bivens-v-six-unknown-named-agents"
-  - "carlson-v-green"
-  - "davis-v-passman"
-  - "harlow-v-fitzgerald"
-  - "malley-v-briggs"
-  - "mullenix-v-luna"
+  - anderson-v-creighton
+  - ashcroft-v-al-kidd
+  - ashcroft-v-iqbal
+  - bell-atlantic-corp-v-twombly
+  - bivens-v-six-unknown-named-agents
+  - carlson-v-green
+  - davis-v-passman
+  - harlow-v-fitzgerald
+  - malley-v-briggs
+  - mullenix-v-luna
 citedBy:
-  - "baxter-v-bracey"
-  - "bevill-v-wheeler"
-  - "hernandez-v-mesa"
-  - "hodge-v-engleman"
+  - baxter-v-bracey
+  - bevill-v-wheeler
+  - hernandez-v-mesa
+  - hodge-v-engleman
 ---
 
 ## What Happened

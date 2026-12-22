@@ -1,31 +1,36 @@
 ---
-title: "Grossman v. City of Portland"
-citation: "33 F.3d 1200 (9th Cir. 1994)"
-court: "United States Court of Appeals for the Ninth Circuit"
-dateDecided: 1994-09-06
-docketNumber: "92-35492"
-courtlistener: "https://www.courtlistener.com/c/F.3d/33/1200/"
-holding: "The Ninth Circuit struck down a Portland ordinance requiring permits for park demonstrations and held that a protester arrested under it could recover damages from the city. The arresting officer had qualified immunity for enforcing it."
+title: Grossman v. City of Portland
+decisions:
+  - id: decision-1
+    citation: 33 F.3d 1200 (9th Cir. 1994)
+    court: United States Court of Appeals for the Ninth Circuit
+    dateDecided: 1994-09-06
+    docketNumber: 92-35492
+    outcomes:
+      - qi-granted
+    published: true
+    holding: The Ninth Circuit struck down a Portland ordinance requiring permits for park demonstrations and held that a protester arrested under it could recover damages from the city. The arresting officer had qualified immunity for enforcing it.
+    opinionUrl: https://www.courtlistener.com/c/F.3d/33/1200/
+    sourceKind: opinion
 tags:
-  - "alaska"
-  - "arizona"
-  - "california"
-  - "hawaii"
-  - "idaho"
-  - "montana"
-  - "nevada"
-  - "oregon"
-  - "washington"
-  - "section-1983"
-  - "suing-the-city"
-  - "qi-granted"
-  - "qualified-immunity"
-  - "landmark"
-  - "first-amendment"
-  - "arrested-for-speech"
-  - "wrongful-arrest"
+  - alaska
+  - arizona
+  - california
+  - hawaii
+  - idaho
+  - montana
+  - nevada
+  - oregon
+  - washington
+  - section-1983
+  - suing-the-city
+  - qualified-immunity
+  - landmark
+  - first-amendment
+  - arrested-for-speech
+  - wrongful-arrest
 officers:
-  - name: "Officer Todd Davis"
+  - name: Officer Todd Davis
 citedBy: []
 ---
 

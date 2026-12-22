@@ -1,25 +1,27 @@
 ---
-title: "Sibron v. New York"
-citation: "392 U.S. 40 (1968)"
-court: "U.S. Supreme Court"
-dateDecided: 1968-06-10
-docketNumber: "63"
-holding: "Talking with known narcotics addicts for eight hours gave police no basis to search Nelson Sibron, so the heroin from his pocket was inadmissible. The officer lacked probable cause to arrest, had no facts suggesting Sibron was armed, and reached straight into the pocket without a pat-down."
+title: Sibron v. New York
+decisions:
+  - id: decision-1
+    citation: 392 U.S. 40 (1968)
+    court: U.S. Supreme Court
+    dateDecided: 1968-06-10
+    docketNumber: "63"
+    holding: Talking with known narcotics addicts for eight hours gave police no basis to search Nelson Sibron, so the heroin from his pocket was inadmissible. The officer lacked probable cause to arrest, had no facts suggesting Sibron was armed, and reached straight into the pocket without a pat-down.
 officers:
-  - name: "Patrolman Anthony Martin"
+  - name: Patrolman Anthony Martin
 tags:
-  - "national"
-  - "fourth-amendment"
-  - "landmark"
-  - "probable-cause"
-  - "reasonable-suspicion"
-  - "searched-illegally"
-  - "stopped-for-no-reason"
+  - national
+  - fourth-amendment
+  - landmark
+  - probable-cause
+  - reasonable-suspicion
+  - searched-illegally
+  - stopped-for-no-reason
 cites:
-  - "terry-v-ohio"
+  - terry-v-ohio
 citedBy:
-  - "club-retro-v-hilton"
-  - "terry-v-ohio"
+  - club-retro-v-hilton
+  - terry-v-ohio
 ---
 
 ## What This Case Is About

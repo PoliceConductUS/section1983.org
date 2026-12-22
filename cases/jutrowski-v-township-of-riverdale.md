@@ -1,26 +1,31 @@
 ---
-title: "Jutrowski v. Township of Riverdale"
-citation: "904 F.3d 280 (3d Cir. 2018)"
-court: "United States Court of Appeals for the Third Circuit"
-dateDecided: 2018-09-12
-docketNumber: "17-2594"
-courtlistener: "https://www.courtlistener.com/c/F.3d/904/280/"
-holding: "A plaintiff who cannot show which officer kicked him loses his excessive force claim at summary judgment, the Third Circuit held. But it revived his claim that the officers conspired afterward to cover up the kick and deny him access to the courts."
+title: Jutrowski v. Township of Riverdale
+decisions:
+  - id: decision-1
+    citation: 904 F.3d 280 (3d Cir. 2018)
+    court: United States Court of Appeals for the Third Circuit
+    dateDecided: 2018-09-12
+    docketNumber: 17-2594
+    outcomes:
+      - survived-dismissal
+    published: true
+    holding: A plaintiff who cannot show which officer kicked him loses his excessive force claim at summary judgment, the Third Circuit held. But it revived his claim that the officers conspired afterward to cover up the kick and deny him access to the courts.
+    opinionUrl: https://www.courtlistener.com/c/F.3d/904/280/
+    sourceKind: opinion
 tags:
-  - "new-jersey"
-  - "excessive-force"
-  - "beaten-by-police"
-  - "fourth-amendment"
-  - "section-1983"
-  - "landmark"
-  - "survived-mtd"
-  - "conspiracy"
-  - "lied-in-report"
+  - new-jersey
+  - excessive-force
+  - beaten-by-police
+  - fourth-amendment
+  - section-1983
+  - landmark
+  - conspiracy
+  - lied-in-report
 officers:
-  - name: "Officer Travis Roemmele"
-  - name: "Officer Christopher Biro"
-  - name: "Trooper Jeffrey Heimbach"
-  - name: "Trooper James Franchino"
+  - name: Officer Travis Roemmele
+  - name: Officer Christopher Biro
+  - name: Trooper Jeffrey Heimbach
+  - name: Trooper James Franchino
 citedBy: []
 ---
 

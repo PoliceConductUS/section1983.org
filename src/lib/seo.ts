@@ -1,3 +1,5 @@
+import { OUTCOMES, outcomeLabel } from "./case-decisions.ts";
+
 const SITE_NAME = "section1983.org";
 const MAX_TITLE_LENGTH = 60;
 const MAX_DESCRIPTION_LENGTH = 155;
@@ -94,14 +96,35 @@ const CASE_TOPIC_LABELS: [string, string][] = [
   ["punitive-damages", "Punitive Damages"],
 ];
 
-const CASE_OUTCOME_LABELS: [string, string][] = [
-  ["qi-defeated", "QI Denied"],
-  ["qi-granted", "QI Granted"],
-  ["plaintiff-won", "Plaintiff Won"],
-  ["survived-mtd", "Survived Dismissal"],
-  ["case-dismissed", "Dismissed"],
-  ["qualified-immunity", "Qualified Immunity"],
-];
+const OUTCOME_ORDER: readonly string[] = OUTCOMES.map((o) => o.value);
+
+/** Final wins and appeals won: with one in force, a QI split is not the headline. */
+const WINS_OVER_QI_SPLIT: ReadonlySet<string> = new Set([
+  "judgment-for-plaintiff",
+  "damages-awarded",
+  "reversed-for-plaintiff",
+  "affirmed-for-plaintiff",
+  "defense-appeal-dismissed",
+]);
+
+/** The second title label (design Decision 9). */
+function resultLabel(
+  tagSet: ReadonlySet<string>,
+  outcomes: string[],
+): string | undefined {
+  if (
+    outcomes.includes("qi-denied") &&
+    outcomes.includes("qi-granted") &&
+    !outcomes.some((o) => WINS_OVER_QI_SPLIT.has(o))
+  ) {
+    return "QI Split";
+  }
+  const top = outcomes
+    .filter((o) => OUTCOME_ORDER.includes(o))
+    .sort((a, b) => OUTCOME_ORDER.indexOf(a) - OUTCOME_ORDER.indexOf(b))[0];
+  if (top) return outcomeLabel(top);
+  return tagSet.has("qualified-immunity") ? "Qualified Immunity" : undefined;
+}
 
 function courtLabel(citation: string, court: string): string | undefined {
   // The court's parenthetical ends in a year, unlike "(en banc)".
@@ -117,38 +140,32 @@ function courtLabel(citation: string, court: string): string | undefined {
 /**
  * Build a case-page title such as
  * "Adams v. Metiva (6th Cir. 1994): Excessive Force, QI Denied".
- * Topics are appended only while the title stays within the snippet budget.
+ * `citation`, `court`, and `outcomes` come from the headline decision, with
+ * its in-force outcomes. Labels are appended only while the title stays
+ * within `maxLength`.
  */
 export function caseTitle(
   name: string,
   citation: string,
   court: string,
   tags: string[] | undefined,
+  outcomes: string[],
   maxLength = 60,
 ): string {
   const label = courtLabel(citation, court);
-  let base = label ? `${name} (${label})` : name;
+  const base = label ? `${name} (${label})` : name;
 
   const tagSet = new Set(tags ?? []);
   const labels: string[] = [];
   const topic = CASE_TOPIC_LABELS.find(([tag]) => tagSet.has(tag));
   if (topic) labels.push(topic[1]);
-  if (tagSet.has("qi-defeated") && tagSet.has("qi-granted")) {
-    labels.push("QI Split");
-  } else {
-    const outcome = CASE_OUTCOME_LABELS.find(([tag]) => tagSet.has(tag));
-    if (outcome && outcome[1] !== topic?.[1]) labels.push(outcome[1]);
-  }
+  const result = resultLabel(tagSet, outcomes);
+  if (result && result !== topic?.[1]) labels.push(result);
 
   const chosen: string[] = [];
   for (const candidate of labels) {
     const attempt = `${base}: ${[...chosen, candidate].join(", ")}`;
     if (attempt.length <= maxLength) chosen.push(candidate);
-  }
-
-  if (chosen.length === 0 && labels.length > 0 && base.length < maxLength - 8) {
-    // Always try to carry at least one topic, even if it runs a little long.
-    chosen.push(labels[0]);
   }
 
   return chosen.length > 0 ? `${base}: ${chosen.join(", ")}` : base;

@@ -1,28 +1,30 @@
 ---
-title: "Devenpeck v. Alford"
-citation: "543 U.S. 146 (2004)"
-court: "U.S. Supreme Court"
-dateDecided: 2004-12-13
-docketNumber: "03-710"
-holding: "A warrantless arrest is reasonable under the Fourth Amendment if there is probable cause to believe that any crime has been or is being committed, regardless of whether that offense is 'closely related' to the offense the officer states at the time of arrest."
+title: Devenpeck v. Alford
+decisions:
+  - id: decision-1
+    citation: 543 U.S. 146 (2004)
+    court: U.S. Supreme Court
+    dateDecided: 2004-12-13
+    docketNumber: 03-710
+    holding: A warrantless arrest is reasonable under the Fourth Amendment if there is probable cause to believe that any crime has been or is being committed, regardless of whether that offense is 'closely related' to the offense the officer states at the time of arrest.
 tags:
-  - "national"
-  - "fourth-amendment"
-  - "landmark"
-  - "probable-cause"
-  - "wrongful-arrest"
+  - national
+  - fourth-amendment
+  - landmark
+  - probable-cause
+  - wrongful-arrest
 cites:
-  - "whren-v-united-states"
+  - whren-v-united-states
 citedBy:
-  - "alexander-v-city-of-round-rock"
-  - "allen-v-cisneros"
-  - "club-retro-v-hilton"
-  - "freeman-v-gore"
-  - "lozman-v-city-of-riviera-beach"
-  - "nieves-v-bartlett"
-  - "rose-v-herrera"
-  - "spencer-v-rau"
-  - "united-states-v-lopez-moreno"
+  - alexander-v-city-of-round-rock
+  - allen-v-cisneros
+  - club-retro-v-hilton
+  - freeman-v-gore
+  - lozman-v-city-of-riviera-beach
+  - nieves-v-bartlett
+  - rose-v-herrera
+  - spencer-v-rau
+  - united-states-v-lopez-moreno
 ---
 
 ## What This Case Is About

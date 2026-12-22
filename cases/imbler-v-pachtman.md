@@ -1,33 +1,36 @@
 ---
-title: "Imbler v. Pachtman"
-citation: "424 U.S. 409 (1976)"
-court: "U.S. Supreme Court"
-dateDecided: 1976-03-02
-docketNumber: "74-5435"
-courtlistener: "https://www.courtlistener.com/c/U.S./424/409/"
-holding: "A state prosecutor has absolute immunity from Section 1983 damages claims for acts tied to initiating and pursuing a criminal prosecution and presenting the State's case."
+title: Imbler v. Pachtman
+decisions:
+  - id: decision-1
+    citation: 424 U.S. 409 (1976)
+    court: U.S. Supreme Court
+    dateDecided: 1976-03-02
+    docketNumber: 74-5435
+    holding: A state prosecutor has absolute immunity from Section 1983 damages claims for acts tied to initiating and pursuing a criminal prosecution and presenting the State's case.
+    opinionUrl: https://www.courtlistener.com/c/U.S./424/409/
+    sourceKind: opinion
 tags:
-  - "national"
-  - "landmark"
-  - "absolute-immunity"
-  - "prosecutorial-immunity"
-  - "section-1983"
+  - national
+  - landmark
+  - absolute-immunity
+  - prosecutorial-immunity
+  - section-1983
 cites: []
 citedBy:
-  - "baxter-v-bracey"
-  - "bevill-v-wheeler"
-  - "carlson-v-green"
-  - "city-of-newport-v-fact-concerts-inc"
-  - "culbertson-v-lykos"
-  - "harlow-v-fitzgerald"
-  - "hartman-v-moore"
-  - "kentucky-v-graham"
-  - "malley-v-briggs"
-  - "meade-v-grubbs"
-  - "mitchell-v-forsyth"
-  - "owen-v-city-of-independence"
-  - "tower-v-glover"
-  - "wyatt-v-cole"
+  - baxter-v-bracey
+  - bevill-v-wheeler
+  - carlson-v-green
+  - city-of-newport-v-fact-concerts-inc
+  - culbertson-v-lykos
+  - harlow-v-fitzgerald
+  - hartman-v-moore
+  - kentucky-v-graham
+  - malley-v-briggs
+  - meade-v-grubbs
+  - mitchell-v-forsyth
+  - owen-v-city-of-independence
+  - tower-v-glover
+  - wyatt-v-cole
 ---
 
 ## What Happened

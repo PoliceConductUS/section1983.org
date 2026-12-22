@@ -1,29 +1,33 @@
 ---
-title: "Darnell v. Pineiro"
-citation: "849 F.3d 17 (2d Cir. 2017)"
-court: "United States Court of Appeals for the Second Circuit"
-dateDecided: 2017-02-21
-docketNumber: "15-2870"
-courtlistener: "https://www.courtlistener.com/opinion/4369355/darnell-v-city-of-new-york/"
-holding: "After Kingsley v. Hendrickson, a pretrial detainee's deliberate-indifference claim under the Fourteenth Amendment uses an objective test. The detainee must show the official acted intentionally, or recklessly failed to act, when the official knew or should have known the condition posed an excessive risk. The Second Circuit vacated summary judgment for New York City and two police captains on most of the detainees' claims about conditions at Brooklyn Central Booking."
+title: Darnell v. Pineiro
+decisions:
+  - id: decision-1
+    citation: 849 F.3d 17 (2d Cir. 2017)
+    court: United States Court of Appeals for the Second Circuit
+    dateDecided: 2017-02-21
+    docketNumber: 15-2870
+    published: true
+    holding: After Kingsley v. Hendrickson, a pretrial detainee's deliberate-indifference claim under the Fourteenth Amendment uses an objective test. The detainee must show the official acted intentionally, or recklessly failed to act, when the official knew or should have known the condition posed an excessive risk. The Second Circuit vacated summary judgment for New York City and two police captains on most of the detainees' claims about conditions at Brooklyn Central Booking.
+    opinionUrl: https://www.courtlistener.com/opinion/4369355/darnell-v-city-of-new-york/
+    sourceKind: opinion
 officers:
-  - name: "Captain Kenneth Kobetitsch"
-  - name: "Captain William Tobin"
+  - name: Captain Kenneth Kobetitsch
+  - name: Captain William Tobin
 tags:
-  - "new-york"
-  - "connecticut"
-  - "vermont"
-  - "jail-conditions"
-  - "due-process"
-  - "fourteenth-amendment"
-  - "suing-the-city"
-  - "section-1983"
+  - new-york
+  - connecticut
+  - vermont
+  - jail-conditions
+  - due-process
+  - fourteenth-amendment
+  - suing-the-city
+  - section-1983
 cites:
-  - "kingsley-v-hendrickson"
-  - "monell-v-dep-t-of-soc-servs"
+  - kingsley-v-hendrickson
+  - monell-v-dep-t-of-soc-servs
 citedBy:
-  - "brawner-v-scott-county"
-  - "short-v-hartman"
+  - brawner-v-scott-county
+  - short-v-hartman
 ---
 
 ## What Happened

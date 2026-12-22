@@ -1,33 +1,36 @@
 ---
-title: "Kingsley v. Hendrickson"
-citation: "576 U.S. 389 (2015)"
-court: "U.S. Supreme Court"
-dateDecided: 2015-06-22
-docketNumber: "14-6368"
-courtlistener: "https://www.courtlistener.com/opinion/2811847/kingsley-v-hendrickson/"
-holding: "A pretrial detainee suing over force used in jail must show only that the force purposely or knowingly used against him was objectively unreasonable. He need not prove the officers knew their force was unreasonable. The Court vacated the Seventh Circuit's judgment for the officers and remanded."
+title: Kingsley v. Hendrickson
+decisions:
+  - id: decision-1
+    citation: 576 U.S. 389 (2015)
+    court: U.S. Supreme Court
+    dateDecided: 2015-06-22
+    docketNumber: 14-6368
+    holding: A pretrial detainee suing over force used in jail must show only that the force purposely or knowingly used against him was objectively unreasonable. He need not prove the officers knew their force was unreasonable. The Court vacated the Seventh Circuit's judgment for the officers and remanded.
+    opinionUrl: https://www.courtlistener.com/opinion/2811847/kingsley-v-hendrickson/
+    sourceKind: opinion
 officers:
-  - name: "Sergeant Stan Hendrickson"
-  - name: "Deputy Sheriff Fritz Degner"
+  - name: Sergeant Stan Hendrickson
+  - name: Deputy Sheriff Fritz Degner
 tags:
-  - "national"
-  - "landmark"
-  - "excessive-force"
-  - "taser"
-  - "due-process"
-  - "fourteenth-amendment"
-  - "prisoner-case"
-  - "section-1983"
+  - national
+  - landmark
+  - excessive-force
+  - taser
+  - due-process
+  - fourteenth-amendment
+  - prisoner-case
+  - section-1983
 cites:
-  - "bell-v-wolfish"
-  - "graham-v-connor"
+  - bell-v-wolfish
+  - graham-v-connor
 citedBy:
-  - "brawner-v-scott-county"
-  - "cope-v-cogdill"
-  - "darnell-v-pineiro"
-  - "gordon-v-county-of-orange"
-  - "miranda-v-county-of-lake"
-  - "short-v-hartman"
+  - brawner-v-scott-county
+  - cope-v-cogdill
+  - darnell-v-pineiro
+  - gordon-v-county-of-orange
+  - miranda-v-county-of-lake
+  - short-v-hartman
 ---
 
 ## What Happened

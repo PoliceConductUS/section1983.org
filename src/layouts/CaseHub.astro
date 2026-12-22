@@ -3,16 +3,7 @@ import Base from "./Base.astro";
 import Breadcrumbs from "../components/Breadcrumbs.astro";
 import type { RelatedLink } from "../lib/related";
 import { plural } from "../lib/plural";
-
-interface HubCaseSummary {
-  id: string;
-  title: string;
-  citation: string;
-  court: string;
-  dateDecided: Date;
-  holding: string;
-  tags: string[];
-}
+import type { HubCaseSummary } from "../lib/case-hub-index";
 
 interface SiblingLink {
   href: string;
@@ -31,6 +22,10 @@ interface Props {
   relatedArticles?: RelatedLink[];
   siblings?: { heading: string; links: SiblingLink[] };
   note?: string;
+  /** A link shown after the intro. */
+  introLink?: { href: string; label: string };
+  /** Grouped hubs: one `h2` per group, in place of the single case list. */
+  groups?: { heading: string; intro: string; cases: HubCaseSummary[] }[];
 }
 
 const {
@@ -44,11 +39,18 @@ const {
   relatedArticles = [],
   siblings,
   note,
+  introLink,
+  groups,
 } = Astro.props;
 
-const sorted = [...cases].sort(
-  (a, b) => b.dateDecided.getTime() - a.dateDecided.getTime(),
-);
+const newestFirst = (list: HubCaseSummary[]) =>
+  [...list].sort((a, b) => b.dateDecided.getTime() - a.dateDecided.getTime());
+const sections = (
+  groups
+    ? groups.map((g) => ({ ...g, cases: newestFirst(g.cases) }))
+    : [{ heading: "Cases, newest first", intro: "", cases: newestFirst(cases) }]
+).filter((section) => section.cases.length > 0);
+const listed = sections.flatMap((section) => section.cases);
 
 const structuredData = {
   "@context": "https://schema.org",
@@ -63,8 +65,8 @@ const structuredData = {
   },
   mainEntity: {
     "@type": "ItemList",
-    numberOfItems: sorted.length,
-    itemListElement: sorted.map((c, index) => ({
+    numberOfItems: listed.length,
+    itemListElement: listed.map((c, index) => ({
       "@type": "ListItem",
       position: index + 1,
       url: `https://www.section1983.org/cases/${c.id}/`,
@@ -92,9 +94,20 @@ const formatDate = (d: Date) =>
 
   <h1 class="text-3xl font-bold text-navy mb-2">{title}</h1>
   <p class="text-sm text-slate-600 mb-4">
-    {plural(sorted.length, { one: "# case", other: "# cases" })} in the library
+    {plural(cases.length, { one: "# case", other: "# cases" })} in the case
+    library
   </p>
   <p class="text-lg text-slate-700 mb-6 max-w-3xl">{intro}</p>
+  {introLink && (
+    <p class="mb-6">
+      <a
+        href={introLink.href}
+        class="focus-ring surface-link text-navy underline decoration-gold decoration-2"
+      >
+        {introLink.label}
+      </a>
+    </p>
+  )}
   {note && <p class="text-sm text-slate-600 mb-8 max-w-3xl">{note}</p>}
 
   {relatedArticles.length > 0 && (
@@ -118,21 +131,28 @@ const formatDate = (d: Date) =>
     </aside>
   )}
 
-  <h2 class="text-xl font-bold text-navy mb-4">Cases, newest first</h2>
-  <div class="space-y-4">
-    {sorted.map((c) => (
-      <a
-        href={`/cases/${c.id}/`}
-        class="interactive-card focus-ring block rounded-lg border border-slate-200 bg-white p-5"
-      >
-        <p class="font-semibold text-navy italic">{c.title}</p>
-        <p class="text-sm text-slate-600 font-mono mt-1">
-          {c.citation} · {formatDate(c.dateDecided)}
-        </p>
-        <p class="mt-2 text-sm text-slate-700">{c.holding}</p>
-      </a>
-    ))}
-  </div>
+  {sections.map((section) => (
+    <section class="mb-10">
+      <h2 class="text-xl font-bold text-navy mb-4">{section.heading}</h2>
+      {section.intro && (
+        <p class="text-slate-700 mb-4 max-w-3xl">{section.intro}</p>
+      )}
+      <div class="space-y-4">
+        {section.cases.map((c) => (
+          <a
+            href={`/cases/${c.id}/`}
+            class="interactive-card focus-ring block rounded-lg border border-slate-200 bg-white p-5"
+          >
+            <p class="font-semibold text-navy italic">{c.title}</p>
+            <p class="text-sm text-slate-600 font-mono mt-1">
+              {c.citation} · {formatDate(c.dateDecided)}
+            </p>
+            <p class="mt-2 text-sm text-slate-700">{c.holding}</p>
+          </a>
+        ))}
+      </div>
+    </section>
+  ))}
 
   {siblings && siblings.links.length > 0 && (
     <nav

@@ -1,21 +1,23 @@
 ---
-title: "Ordonez v. Gonzalez"
-citation: "2024 WL 1250181 (W.D. Tex. Mar. 25, 2024)"
-court: "United States District Court for the Western District of Texas"
-dateDecided: 2024-03-25
-docketNumber: "3:23-cv-00099-KC"
-holding: "In a suit by a woman arrested after filming El Paso police, the court said that failing to obey an officer's instruction to stand back is not protected speech and gives probable cause to arrest for interference under Texas law."
+title: Ordonez v. Gonzalez
+decisions:
+  - id: decision-1
+    citation: 2024 WL 1250181 (W.D. Tex. Mar. 25, 2024)
+    court: United States District Court for the Western District of Texas
+    dateDecided: 2024-03-25
+    docketNumber: 3:23-cv-00099-KC
+    holding: In a suit by a woman arrested after filming El Paso police, the court said that failing to obey an officer's instruction to stand back is not protected speech and gives probable cause to arrest for interference under Texas law.
 officers:
-  - name: "Officer Daisy Gonzalez"
-  - name: "Officer Claudia Campa"
-  - name: "Officer Christopher Hernandez"
+  - name: Officer Daisy Gonzalez
+  - name: Officer Claudia Campa
+  - name: Officer Christopher Hernandez
 tags:
-  - "arrested-for-speech"
-  - "first-amendment"
-  - "probable-cause"
-  - "retaliation"
-  - "texas"
-  - "wrongful-arrest"
+  - arrested-for-speech
+  - first-amendment
+  - probable-cause
+  - retaliation
+  - texas
+  - wrongful-arrest
 cites: []
 citedBy: []
 ---

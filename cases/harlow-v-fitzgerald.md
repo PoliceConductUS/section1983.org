@@ -1,63 +1,66 @@
 ---
-title: "Harlow v. Fitzgerald"
-citation: "457 U.S. 800 (1982)"
-court: "U.S. Supreme Court"
-dateDecided: 1982-06-24
-docketNumber: "80-945"
-courtlistener: "https://www.courtlistener.com/c/U.S./457/800/"
-holding: "Government officials performing discretionary functions are shielded from damages liability unless they violate clearly established statutory or constitutional rights of which a reasonable person would have known."
+title: Harlow v. Fitzgerald
+decisions:
+  - id: decision-1
+    citation: 457 U.S. 800 (1982)
+    court: U.S. Supreme Court
+    dateDecided: 1982-06-24
+    docketNumber: 80-945
+    holding: Government officials performing discretionary functions are shielded from damages liability unless they violate clearly established statutory or constitutional rights of which a reasonable person would have known.
+    opinionUrl: https://www.courtlistener.com/c/U.S./457/800/
+    sourceKind: opinion
 tags:
-  - "national"
-  - "landmark"
-  - "qualified-immunity"
-  - "section-1983"
+  - national
+  - landmark
+  - qualified-immunity
+  - section-1983
 cites:
-  - "imbler-v-pachtman"
-  - "pierson-v-ray"
+  - imbler-v-pachtman
+  - pierson-v-ray
 citedBy:
-  - "allen-v-cisneros"
-  - "anderson-v-creighton"
-  - "ashcroft-v-iqbal"
-  - "babb-v-dorman"
-  - "baxter-v-bracey"
-  - "behrens-v-pelletier"
-  - "bevill-v-wheeler"
-  - "burns-toole-v-byrne"
-  - "collins-v-bauer"
-  - "esquivel-v-eastburn"
-  - "estate-of-davis-ex-rel-mccully-v-city-of-n-richland-hills"
-  - "eugene-v-alief-ind-sch-dist"
-  - "fraire-v-city-of-arlington"
-  - "gentilello-v-rege"
-  - "goodman-v-harris-cnty"
-  - "hope-v-pelzer"
-  - "jabary-v-city-of-allen"
-  - "johnson-v-jones"
-  - "kentucky-v-graham"
-  - "kinney-v-weaver"
-  - "kostic-v-texas-am"
-  - "kuha-v-city-of-minnetonka"
-  - "lynch-v-cannatella"
-  - "malley-v-briggs"
-  - "meade-v-grubbs"
-  - "mendenhall-v-riser"
-  - "mitchell-v-forsyth"
-  - "mullenix-v-luna"
-  - "nieves-v-bartlett"
-  - "padilla-v-mason"
-  - "pearson-v-callahan"
-  - "piazza-v-mayne"
-  - "priester-v-city-of-riviera-beach"
-  - "prim-v-stein"
-  - "roberts-v-city-of-forest-acres"
-  - "salas-v-carpenter"
-  - "shaw-v-stroud"
-  - "stephenson-v-mcclelland"
-  - "tarver-v-city-of-edna"
-  - "thompson-v-city-of-galveston"
-  - "vincent-v-city-of-sulphur"
-  - "wyatt-v-cole"
-  - "ziglar-v-abbasi"
+  - allen-v-cisneros
+  - anderson-v-creighton
+  - ashcroft-v-iqbal
+  - babb-v-dorman
+  - baxter-v-bracey
+  - behrens-v-pelletier
+  - bevill-v-wheeler
+  - burns-toole-v-byrne
+  - collins-v-bauer
+  - esquivel-v-eastburn
+  - estate-of-davis-ex-rel-mccully-v-city-of-n-richland-hills
+  - eugene-v-alief-ind-sch-dist
+  - fraire-v-city-of-arlington
+  - gentilello-v-rege
+  - goodman-v-harris-cnty
+  - hope-v-pelzer
+  - jabary-v-city-of-allen
+  - johnson-v-jones
+  - kentucky-v-graham
+  - kinney-v-weaver
+  - kostic-v-texas-am
+  - kuha-v-city-of-minnetonka
+  - lynch-v-cannatella
+  - malley-v-briggs
+  - meade-v-grubbs
+  - mendenhall-v-riser
+  - mitchell-v-forsyth
+  - mullenix-v-luna
+  - nieves-v-bartlett
+  - padilla-v-mason
+  - pearson-v-callahan
+  - piazza-v-mayne
+  - priester-v-city-of-riviera-beach
+  - prim-v-stein
+  - roberts-v-city-of-forest-acres
+  - salas-v-carpenter
+  - shaw-v-stroud
+  - stephenson-v-mcclelland
+  - tarver-v-city-of-edna
+  - thompson-v-city-of-galveston
+  - vincent-v-city-of-sulphur
+  - wyatt-v-cole
+  - ziglar-v-abbasi
 ---
 
 ## What Happened

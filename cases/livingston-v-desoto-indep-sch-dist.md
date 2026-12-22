@@ -1,29 +1,32 @@
 ---
-title: "Livingston v. DeSoto Independent School District"
-citation: "391 F. Supp. 2d 463 (N.D. Tex. 2005)"
-court: "United States District Court for the Northern District of Texas"
-dateDecided: 2005-05-12
-docketNumber: "3:04-CV-1818-G"
-holding: "A coach, a trainer, and a school district were not liable for a student's death after a training run, because the evidence showed at most negligence."
+title: Livingston v. DeSoto Independent School District
+decisions:
+  - id: decision-1
+    citation: 391 F. Supp. 2d 463 (N.D. Tex. 2005)
+    court: United States District Court for the Northern District of Texas
+    dateDecided: 2005-05-12
+    docketNumber: 3:04-CV-1818-G
+    outcomes:
+      - dismissed
+      - qi-granted
+    holding: A coach, a trainer, and a school district were not liable for a student's death after a training run, because the evidence showed at most negligence.
 tags:
-  - "texas"
-  - "case-dismissed"
-  - "due-process"
-  - "fourteenth-amendment"
-  - "ignored-medical-needs"
-  - "qi-granted"
-  - "qualified-immunity"
-  - "school-case"
-  - "section-1983"
-  - "suing-the-city"
-  - "summary-judgment"
+  - texas
+  - due-process
+  - fourteenth-amendment
+  - ignored-medical-needs
+  - qualified-immunity
+  - school-case
+  - section-1983
+  - suing-the-city
+  - summary-judgment
 cites:
-  - "piotrowski-v-city-of-houston"
-  - "leatherman-v-tarrant-cnty"
-  - "monell-v-dep-t-of-soc-servs"
-  - "campbell-v-city-of-san-antonio"
-  - "city-of-canton-v-harris"
-  - "webster-v-city-of-houston"
+  - piotrowski-v-city-of-houston
+  - leatherman-v-tarrant-cnty
+  - monell-v-dep-t-of-soc-servs
+  - campbell-v-city-of-san-antonio
+  - city-of-canton-v-harris
+  - webster-v-city-of-houston
 citedBy: []
 ---
 

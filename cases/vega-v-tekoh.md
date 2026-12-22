@@ -1,21 +1,24 @@
 ---
-title: "Vega v. Tekoh"
-citation: "597 U.S. 134 (2022)"
-court: "U.S. Supreme Court"
-dateDecided: 2022-06-23
-docketNumber: "21-499"
-courtlistener: "https://www.courtlistener.com/c/U.S./597/134/"
-holding: "A violation of Miranda's warning rules does not itself provide a basis for a Section 1983 damages claim."
+title: Vega v. Tekoh
+decisions:
+  - id: decision-1
+    citation: 597 U.S. 134 (2022)
+    court: U.S. Supreme Court
+    dateDecided: 2022-06-23
+    docketNumber: 21-499
+    holding: A violation of Miranda's warning rules does not itself provide a basis for a Section 1983 damages claim.
+    opinionUrl: https://www.courtlistener.com/c/U.S./597/134/
+    sourceKind: opinion
 tags:
-  - "national"
-  - "landmark"
-  - "fifth-amendment"
-  - "miranda"
-  - "section-1983"
+  - national
+  - landmark
+  - fifth-amendment
+  - miranda
+  - section-1983
 cites:
-  - "heck-v-humphrey"
-  - "miranda-v-arizona"
-  - "stone-v-powell"
+  - heck-v-humphrey
+  - miranda-v-arizona
+  - stone-v-powell
 citedBy: []
 ---
 

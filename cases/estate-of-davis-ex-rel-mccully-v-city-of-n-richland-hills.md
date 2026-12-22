@@ -1,37 +1,41 @@
 ---
-title: "Estate of Davis ex rel. McCully v. City of North Richland Hills"
-citation: "406 F.3d 375 (5th Cir. 2005)"
-court: "United States Court of Appeals for the Fifth Circuit"
-dateDecided: 2005-04-11
-docketNumber: "04-10036"
-holding: "Supervisory officials were entitled to qualified immunity where the record could not support a conclusion that supervisory liability would attach for a SWAT officer's shooting during execution of a no-knock warrant."
+title: Estate of Davis ex rel. McCully v. City of North Richland Hills
+decisions:
+  - id: decision-1
+    citation: 406 F.3d 375 (5th Cir. 2005)
+    court: United States Court of Appeals for the Fifth Circuit
+    dateDecided: 2005-04-11
+    docketNumber: 04-10036
+    outcomes:
+      - qi-granted
+    published: true
+    holding: Supervisory officials were entitled to qualified immunity where the record could not support a conclusion that supervisory liability would attach for a SWAT officer's shooting during execution of a no-knock warrant.
 officers:
-  - name: "Officer Allen L. Hill"
-  - name: "Officer J.A. Wallace"
-  - name: "Chief Tom Shockley"
+  - name: Officer Allen L. Hill
+  - name: Officer J.A. Wallace
+  - name: Chief Tom Shockley
 tags:
-  - "louisiana"
-  - "mississippi"
-  - "texas"
-  - "beaten-by-police"
-  - "killed-by-police"
-  - "police-shooting"
-  - "qi-granted"
-  - "qualified-immunity"
+  - louisiana
+  - mississippi
+  - texas
+  - beaten-by-police
+  - killed-by-police
+  - police-shooting
+  - qualified-immunity
 cites:
-  - "graham-v-connor"
-  - "tennessee-v-garner"
-  - "city-of-canton-v-harris"
-  - "bd-of-comm-rs-of-bryan-cnty-v-brown-brown"
-  - "brown-v-bryan-county-bryan-county"
-  - "monell-v-dep-t-of-soc-servs"
-  - "harlow-v-fitzgerald"
-  - "malley-v-briggs"
-  - "snyder-v-trepagnier"
-  - "gros-v-city-of-grand-prairie"
+  - graham-v-connor
+  - tennessee-v-garner
+  - city-of-canton-v-harris
+  - bd-of-comm-rs-of-bryan-cnty-v-brown-brown
+  - brown-v-bryan-county-bryan-county
+  - monell-v-dep-t-of-soc-servs
+  - harlow-v-fitzgerald
+  - malley-v-briggs
+  - snyder-v-trepagnier
+  - gros-v-city-of-grand-prairie
 citedBy:
-  - "fuentes-v-nueces-county"
-  - "wafer-v-molina"
+  - fuentes-v-nueces-county
+  - wafer-v-molina
 ---
 
 ## What This Case Is About

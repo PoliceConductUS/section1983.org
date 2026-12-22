@@ -1,29 +1,33 @@
 ---
-title: "Fuentes v. Nueces County"
-citation: "690 F. App'x 775 (5th Cir. 2017)"
-court: "United States Court of Appeals for the Fifth Circuit"
-dateDecided: 2017-04-27
-docketNumber: "16-41471"
-holding: "A county was not liable under § 1983 for a pretrial detainee's jail suicide where the plaintiffs failed to establish that any official county policy or custom was the moving force behind the constitutional violation."
+title: Fuentes v. Nueces County
+decisions:
+  - id: decision-1
+    citation: 690 F. App'x 775 (5th Cir. 2017)
+    court: United States Court of Appeals for the Fifth Circuit
+    dateDecided: 2017-04-27
+    docketNumber: 16-41471
+    outcomes:
+      - dismissed
+    published: false
+    holding: A county was not liable under § 1983 for a pretrial detainee's jail suicide where the plaintiffs failed to establish that any official county policy or custom was the moving force behind the constitutional violation.
 officers:
-  - name: "Officer Erasmus Gomez"
-  - name: "Officer Aldo Garza"
+  - name: Officer Erasmus Gomez
+  - name: Officer Aldo Garza
 tags:
-  - "suing-the-city"
-  - "case-dismissed"
-  - "jail-suicide"
-  - "prisoner-case"
-  - "summary-judgment"
+  - suing-the-city
+  - jail-suicide
+  - prisoner-case
+  - summary-judgment
 cites:
-  - "monell-v-dep-t-of-soc-servs"
-  - "piotrowski-v-city-of-houston"
-  - "pineda-v-city-of-houston"
-  - "valle-v-city-of-houston"
-  - "zarnow-v-city-of-wichita-falls"
-  - "peterson-v-city-of-fort-worth"
-  - "webster-v-city-of-houston"
-  - "estate-of-davis-ex-rel-mccully-v-city-of-n-richland-hills"
-  - "snyder-v-trepagnier"
+  - monell-v-dep-t-of-soc-servs
+  - piotrowski-v-city-of-houston
+  - pineda-v-city-of-houston
+  - valle-v-city-of-houston
+  - zarnow-v-city-of-wichita-falls
+  - peterson-v-city-of-fort-worth
+  - webster-v-city-of-houston
+  - estate-of-davis-ex-rel-mccully-v-city-of-n-richland-hills
+  - snyder-v-trepagnier
 citedBy: []
 ---
 

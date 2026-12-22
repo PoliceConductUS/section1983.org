@@ -1,33 +1,37 @@
 ---
-title: "Pfannstiel v. City of Marion"
-citation: "918 F.2d 1178 (5th Cir. 1990)"
-court: "United States Court of Appeals for the Fifth Circuit"
-dateDecided: 1990-12-12
-docketNumber: "89-5619"
-holding: "The Fifth Circuit granted qualified immunity to five officers on false arrest, excessive force, and denial of medical care claims because their actions were objectively reasonable under 1985 law. The related conspiracy claim failed too, and the claims against them were dismissed."
+title: Pfannstiel v. City of Marion
+decisions:
+  - id: decision-1
+    citation: 918 F.2d 1178 (5th Cir. 1990)
+    court: United States Court of Appeals for the Fifth Circuit
+    dateDecided: 1990-12-12
+    docketNumber: 89-5619
+    outcomes:
+      - dismissed
+      - qi-granted
+    published: true
+    holding: The Fifth Circuit granted qualified immunity to five officers on false arrest, excessive force, and denial of medical care claims because their actions were objectively reasonable under 1985 law. The related conspiracy claim failed too, and the claims against them were dismissed.
 officers:
-  - name: "Chief of Police Michael Earl"
-  - name: "Officer Harvey Faulkner"
-  - name: "Officer Waldon Boecker"
+  - name: Chief of Police Michael Earl
+  - name: Officer Harvey Faulkner
+  - name: Officer Waldon Boecker
 tags:
-  - "louisiana"
-  - "mississippi"
-  - "texas"
-  - "arrested-for-speech"
-  - "wrongful-arrest"
-  - "beaten-by-police"
-  - "case-dismissed"
-  - "conspiracy"
-  - "fourth-amendment"
-  - "ignored-medical-needs"
-  - "qualified-immunity"
-  - "qi-granted"
+  - louisiana
+  - mississippi
+  - texas
+  - arrested-for-speech
+  - wrongful-arrest
+  - beaten-by-police
+  - conspiracy
+  - fourth-amendment
+  - ignored-medical-needs
+  - qualified-immunity
 cites: []
 citedBy:
-  - "blackburn-v-city-of-marshall"
-  - "collins-v-bauer"
-  - "hale-v-townley"
-  - "spencer-v-rau"
+  - blackburn-v-city-of-marshall
+  - collins-v-bauer
+  - hale-v-townley
+  - spencer-v-rau
 ---
 
 ## What This Case Is About

@@ -1,47 +1,59 @@
 import assert from "node:assert/strict";
 import { readdirSync, readFileSync } from "node:fs";
 import test from "node:test";
+import { parse } from "yaml";
 
 import {
   findDuplicateCases,
+  isSlipCitation,
   reportedCitation,
 } from "./lib/case-duplicates.mjs";
 
-// Pairs of case pages that look alike and cover different rulings, such as two
-// opinions in one lawsuit. Add a pair here only after reading both opinions.
+// Pairs of decisions, as "<slug>#<decision id>", that look alike and are
+// different rulings, such as two opinions in one lawsuit. A pair exempts the
+// two decisions' docket comparison and the two pages' case-name comparison.
+// Add a pair here only after reading both opinions.
 const SEPARATE_RULINGS = [];
 
 const FIFTH = "United States Court of Appeals for the Fifth Circuit";
 const page = (id, title, citation, docketNumber, court = FIFTH) => ({
   id,
   title,
-  citation,
-  docketNumber,
-  court,
+  decisions: [{ id: "decision-1", citation, court, docketNumber }],
 });
+
+const DECISION_FIELDS = ["citation", "court", "docketNumber"];
 
 function readCases() {
   const dir = new URL("../cases/", import.meta.url);
   return readdirSync(dir, { recursive: true })
     .filter((file) => file.endsWith(".md"))
     .map((file) => {
-      const frontmatter = readFileSync(new URL(file, dir), "utf8").split(
-        "\n---",
-      )[0];
-      const field = (name) => {
-        const match = frontmatter.match(
-          new RegExp(`^${name}: (["']?)([^>|].*)\\1$`, "m"),
-        );
-        assert.ok(match, `${file} has no ${name}`);
-        return match[2];
+      const source = readFileSync(new URL(file, dir), "utf8");
+      const match = source.match(/^---\r?\n([\s\S]*?)\r?\n---/);
+      assert.ok(match, `${file} has no front matter`);
+      const data = parse(match[1]);
+      // An old-shape page is one decision with the migration's id.
+      const decisions = data.decisions ?? [{ id: "decision-1", ...data }];
+      for (const decision of decisions) {
+        for (const name of DECISION_FIELDS) {
+          assert.equal(
+            typeof decision[name],
+            "string",
+            `${file} has no ${name}`,
+          );
+        }
+      }
+      return {
+        id: file.replace(/\.md$/, ""),
+        title: data.title,
+        decisions: decisions.map(({ id, citation, court, docketNumber }) => ({
+          id,
+          citation,
+          court,
+          docketNumber,
+        })),
       };
-      return page(
-        file.replace(/\.md$/, ""),
-        field("title"),
-        field("citation"),
-        field("docketNumber"),
-        field("court"),
-      );
     });
 }
 
@@ -55,11 +67,61 @@ test("every case page covers a different ruling", () => {
   );
 });
 
-test("every case page cites a reporter, or a docket if it has none", () => {
+test("every decision cites a reporter, or a docket if it has none", () => {
   const unread = readCases()
-    .map(({ citation }) => citation)
-    .filter((c) => !reportedCitation(c) && !/^No\. |U\.S\. ___/.test(c));
+    .flatMap(({ id, decisions }) =>
+      decisions.map((d) => ({ at: `${id}#${d.id}`, citation: d.citation })),
+    )
+    .filter(({ citation: c }) => !reportedCitation(c) && !isSlipCitation(c));
   assert.deepEqual(unread, []);
+});
+
+test("a later decision sharing a reported citation with another page is a duplicate", () => {
+  const a = page("a", "Alpha v. Beta", "No. 1", "1");
+  a.decisions.push({
+    id: "decision-2",
+    citation: "495 F.3d 191 (5th Cir. 2007)",
+    court: FIFTH,
+    docketNumber: "07-30119",
+  });
+  const b = page("b", "Gamma v. Delta", "495 F. 3d 191", "07-30120");
+  assert.deepEqual(findDuplicateCases([a, b]), ["a and b: same citation"]);
+});
+
+test("a separate-rulings pair exempts its docket and the case names only", () => {
+  const a = page("a", "Spiller v. Harris County", "No. 1", "3:11-cv-39");
+  const b = page("b", "Spiller v. Harris Cnty.", "No. 2", "3:11-CV-39");
+  assert.deepEqual(findDuplicateCases([a, b]), [
+    "a and b: same docket number, case name",
+  ]);
+  assert.deepEqual(
+    findDuplicateCases([a, b], [["b#decision-1", "a#decision-1"]]),
+    [],
+  );
+  // The pair does not exempt another decision pair's docket.
+  b.decisions.push({
+    id: "decision-2",
+    citation: "No. 3",
+    court: FIFTH,
+    docketNumber: "3:11-cv-39",
+  });
+  assert.deepEqual(
+    findDuplicateCases([a, b], [["b#decision-1", "a#decision-1"]]),
+    ["a and b: same docket number"],
+  );
+  // A shared reported citation is still a duplicate.
+  const c = page("c", "Alpha v. Beta", "495 F.3d 191", "1");
+  const d = page("d", "Alpha v. Beta", "495 F.3d 191", "2");
+  assert.deepEqual(
+    findDuplicateCases([c, d], [["c#decision-1", "d#decision-1"]]),
+    ["c and d: same citation"],
+  );
+});
+
+test("slip citations are the docket and the Supreme Court blank-page forms", () => {
+  assert.equal(isSlipCitation("No. 4:24-cv-00123 (E.D. Tex. 2025)"), true);
+  assert.equal(isSlipCitation("605 U.S. ___ (2025)"), true);
+  assert.equal(isSlipCitation("495 F.3d 191"), false);
 });
 
 test("one name typed two ways is a duplicate, even with a wrong docket", () => {
@@ -68,7 +130,10 @@ test("one name typed two ways is a duplicate, even with a wrong docket", () => {
     page("b", "Spiller v. Harris Cnty., Texas", "No. 21-20574", "21-20574"),
   ];
   assert.deepEqual(findDuplicateCases(pair), ["a and b: same case name"]);
-  assert.deepEqual(findDuplicateCases(pair, [["b", "a"]]), []);
+  assert.deepEqual(
+    findDuplicateCases(pair, [["b#decision-1", "a#decision-1"]]),
+    [],
+  );
 });
 
 test("one opinion under two names is a duplicate", () => {

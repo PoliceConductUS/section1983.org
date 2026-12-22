@@ -1,35 +1,38 @@
 ---
-title: "Thompson v. City of Galveston"
-citation: "979 F. Supp. 504 (S.D. Tex. 1997)"
-court: "United States District Court for the Southern District of Texas"
-dateDecided: 1997-09-19
-docketNumber: "G-97-246"
-holding: "A mother's no-contest plea barred her false arrest claims, and her 10-year-old son's claims over an alleged coerced confession were dismissed. The court also found the two detectives protected by qualified immunity and dismissed every claim against the city and county with prejudice."
+title: Thompson v. City of Galveston
+decisions:
+  - id: decision-1
+    citation: 979 F. Supp. 504 (S.D. Tex. 1997)
+    court: United States District Court for the Southern District of Texas
+    dateDecided: 1997-09-19
+    docketNumber: G-97-246
+    outcomes:
+      - dismissed
+      - qi-granted
+    holding: A mother's no-contest plea barred her false arrest claims, and her 10-year-old son's claims over an alleged coerced confession were dismissed. The court also found the two detectives protected by qualified immunity and dismissed every claim against the city and county with prejudice.
 officers:
-  - name: "Detective Norman Giles"
-  - name: "Detective Phillip Morris"
+  - name: Detective Norman Giles
+  - name: Detective Phillip Morris
 tags:
-  - "case-dismissed"
-  - "coerced-confession"
-  - "conspiracy"
-  - "excessive-force"
-  - "malicious-prosecution"
-  - "qi-granted"
-  - "qualified-immunity"
-  - "section-1983"
-  - "suing-the-city"
-  - "texas"
-  - "wrongful-arrest"
+  - coerced-confession
+  - conspiracy
+  - excessive-force
+  - malicious-prosecution
+  - qualified-immunity
+  - section-1983
+  - suing-the-city
+  - texas
+  - wrongful-arrest
 cites:
-  - "baker-v-mccollan"
-  - "brady-v-maryland"
-  - "graham-v-connor"
-  - "harlow-v-fitzgerald"
-  - "heck-v-humphrey"
-  - "hilliard-v-ferguson"
-  - "salas-v-carpenter"
+  - baker-v-mccollan
+  - brady-v-maryland
+  - graham-v-connor
+  - harlow-v-fitzgerald
+  - heck-v-humphrey
+  - hilliard-v-ferguson
+  - salas-v-carpenter
 citedBy:
-  - "collins-v-bauer"
+  - collins-v-bauer
 ---
 
 ## What This Case Is About

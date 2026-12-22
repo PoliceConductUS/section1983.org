@@ -1,28 +1,33 @@
 ---
-title: "Aguillard v. McGowen"
-citation: "207 F.3d 226 (5th Cir. 2000)"
-court: "United States Court of Appeals for the Fifth Circuit"
-dateDecided: 2000-03-15
-docketNumber: "97-20039"
-courtlistener: "https://www.courtlistener.com/opinion/20096/aguillard-v-mcgowen/"
-holding: "A criminal conviction reversed on appeal cannot bar the officer from contesting excessive force in the civil case, so the verdict against the deputy was vacated for a new trial. Harris County was dismissed because the deputy's record, including an alleged pistol-whipping, did not make a killing the plainly obvious consequence of hiring him under Bryan County."
+title: Aguillard v. McGowen
+decisions:
+  - id: decision-1
+    citation: 207 F.3d 226 (5th Cir. 2000)
+    court: United States Court of Appeals for the Fifth Circuit
+    dateDecided: 2000-03-15
+    docketNumber: 97-20039
+    outcomes:
+      - dismissed
+    published: true
+    holding: A criminal conviction reversed on appeal cannot bar the officer from contesting excessive force in the civil case, so the verdict against the deputy was vacated for a new trial. Harris County was dismissed because the deputy's record, including an alleged pistol-whipping, did not make a killing the plainly obvious consequence of hiring him under Bryan County.
+    opinionUrl: https://www.courtlistener.com/opinion/20096/aguillard-v-mcgowen/
+    sourceKind: opinion
 officers:
-  - name: "Deputy Joseph K. McGowen"
+  - name: Deputy Joseph K. McGowen
 tags:
-  - "louisiana"
-  - "mississippi"
-  - "texas"
-  - "killed-by-police"
-  - "police-shooting"
-  - "lied-to-get-warrant"
-  - "suing-the-city"
-  - "monell-liability"
-  - "case-dismissed"
-  - "bd-of-comm-rs-of-bryan-cnty-v-brown-brown"
+  - louisiana
+  - mississippi
+  - texas
+  - killed-by-police
+  - police-shooting
+  - lied-to-get-warrant
+  - suing-the-city
+  - monell-liability
+  - bd-of-comm-rs-of-bryan-cnty-v-brown-brown
 cites:
-  - "bd-of-comm-rs-of-bryan-cnty-v-brown-brown"
+  - bd-of-comm-rs-of-bryan-cnty-v-brown-brown
 citedBy:
-  - "gros-v-city-of-grand-prairie"
+  - gros-v-city-of-grand-prairie
 ---
 
 ## What Happened

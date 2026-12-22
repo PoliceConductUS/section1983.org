@@ -2314,22 +2314,36 @@ test("checkCrossPage: each failing check gives one message", () => {
   assert.deepEqual(checkCrossPage(sameDate), []);
 });
 
-// Content checks over real cases/. They skip while any case still has the old
-// single-decision shape, and run once every case has `decisions`.
+// Content checks over real cases/.
 const casePages = readdirSync(casesDir)
   .filter((file) => file.endsWith(".md"))
   .map((file) => ({ slug: file.slice(0, -3), ...frontMatter(file) }));
-const oldShapeCases = casePages.filter((p) => !Array.isArray(p.decisions));
 
-test(
-  "cases/: every cross-page laterTreatment reference holds",
-  { skip: oldShapeCases.length > 0 && "cases/ still has old-shape cases" },
-  () => {
-    assert.deepEqual(
-      checkCrossPage(
-        casePages.map(({ slug, decisions }) => ({ slug, decisions })),
-      ),
-      [],
-    );
-  },
-);
+test("cases/: every case has decisions", () => {
+  assert.ok(casePages.length > 0);
+  assert.deepEqual(
+    casePages.filter((p) => !Array.isArray(p.decisions)).map((p) => p.slug),
+    [],
+  );
+});
+
+test("cases/: every laterTreatment.case names an existing case file", () => {
+  const slugs = new Set(casePages.map((p) => p.slug));
+  const missing = casePages.flatMap((p) =>
+    (p.decisions ?? []).flatMap((d) =>
+      (d.laterTreatment ?? [])
+        .filter((t) => t.case !== undefined && !slugs.has(t.case))
+        .map((t) => `${p.slug}#${d.id}: ${t.case}`),
+    ),
+  );
+  assert.deepEqual(missing, []);
+});
+
+test("cases/: every cross-page laterTreatment reference holds", () => {
+  assert.deepEqual(
+    checkCrossPage(
+      casePages.map(({ slug, decisions }) => ({ slug, decisions })),
+    ),
+    [],
+  );
+});

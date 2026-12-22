@@ -1,31 +1,35 @@
 ---
-title: "Whitley v. Hanna"
-citation: "726 F.3d 631 (5th Cir. 2013)"
-court: "United States Court of Appeals for the Fifth Circuit"
-dateDecided: 2013-08-08
-docketNumber: "12-10312"
-holding: "The Fifth Circuit affirmed dismissal of a suit against officials who kept gathering evidence while a police sergeant was sexually abusing a teenager. It held that she stated no deliberate indifference or bystander liability claim, and that amending her complaint would be futile."
+title: Whitley v. Hanna
+decisions:
+  - id: decision-1
+    citation: 726 F.3d 631 (5th Cir. 2013)
+    court: United States Court of Appeals for the Fifth Circuit
+    dateDecided: 2013-08-08
+    docketNumber: 12-10312
+    outcomes:
+      - qi-granted
+      - dismissed
+    published: true
+    holding: The Fifth Circuit affirmed dismissal of a suit against officials who kept gathering evidence while a police sergeant was sexually abusing a teenager. It held that she stated no deliberate indifference or bystander liability claim, and that amending her complaint would be futile.
 officers:
-  - name: "Sergeant Vincent Ariaz"
-  - name: "Texas Ranger John Hanna"
-  - name: "Lieutenant Robert Bullock"
+  - name: Sergeant Vincent Ariaz
+  - name: Texas Ranger John Hanna
+  - name: Lieutenant Robert Bullock
 tags:
-  - "louisiana"
-  - "mississippi"
-  - "texas"
-  - "sexual-assault"
-  - "failure-to-intervene"
-  - "due-process"
-  - "fourteenth-amendment"
-  - "qualified-immunity"
-  - "qi-granted"
-  - "case-dismissed"
+  - louisiana
+  - mississippi
+  - texas
+  - sexual-assault
+  - failure-to-intervene
+  - due-process
+  - fourteenth-amendment
+  - qualified-immunity
 cites: []
 citedBy:
-  - "escalante-v-hammel"
-  - "hughes-v-garcia"
-  - "morris-v-mekdessie"
-  - "westfall-v-luna"
+  - escalante-v-hammel
+  - hughes-v-garcia
+  - morris-v-mekdessie
+  - westfall-v-luna
 ---
 
 ## What This Case Is About

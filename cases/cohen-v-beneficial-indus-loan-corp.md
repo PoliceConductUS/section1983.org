@@ -1,19 +1,22 @@
 ---
-title: "Cohen v. Beneficial Industrial Loan Corp."
-citation: "337 U.S. 541 (1949)"
-court: "U.S. Supreme Court"
-dateDecided: 1949-06-20
-docketNumber: "442"
-courtlistener: "https://www.courtlistener.com/c/U.S./337/541/"
-holding: "A small class of orders that finally decide claims of right separate from and collateral to the merits, too important to be denied review and too independent of the case to wait for final judgment, can be appealed immediately as final decisions under 28 U.S.C. § 1291. This is the collateral order doctrine."
+title: Cohen v. Beneficial Industrial Loan Corp.
+decisions:
+  - id: decision-1
+    citation: 337 U.S. 541 (1949)
+    court: U.S. Supreme Court
+    dateDecided: 1949-06-20
+    docketNumber: "442"
+    holding: A small class of orders that finally decide claims of right separate from and collateral to the merits, too important to be denied review and too independent of the case to wait for final judgment, can be appealed immediately as final decisions under 28 U.S.C. § 1291. This is the collateral order doctrine.
+    opinionUrl: https://www.courtlistener.com/c/U.S./337/541/
+    sourceKind: opinion
 tags:
-  - "national"
-  - "landmark"
+  - national
+  - landmark
 cites: []
 citedBy:
-  - "behrens-v-pelletier"
-  - "johnson-v-jones"
-  - "mitchell-v-forsyth"
+  - behrens-v-pelletier
+  - johnson-v-jones
+  - mitchell-v-forsyth
 ---
 
 ## What Happened

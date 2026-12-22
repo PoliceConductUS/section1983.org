@@ -1,31 +1,33 @@
 ---
-title: "Hartman v. Moore"
-citation: "547 U.S. 250 (2006)"
-court: "U.S. Supreme Court"
-dateDecided: 2006-04-26
-docketNumber: "04-1495"
-holding: "A plaintiff alleging retaliatory prosecution in violation of the First Amendment must plead and prove that the underlying criminal charge was not supported by probable cause."
+title: Hartman v. Moore
+decisions:
+  - id: decision-1
+    citation: 547 U.S. 250 (2006)
+    court: U.S. Supreme Court
+    dateDecided: 2006-04-26
+    docketNumber: 04-1495
+    holding: A plaintiff alleging retaliatory prosecution in violation of the First Amendment must plead and prove that the underlying criminal charge was not supported by probable cause.
 tags:
-  - "national"
-  - "landmark"
-  - "retaliation"
-  - "first-amendment"
-  - "probable-cause"
-  - "federal-agents"
+  - national
+  - landmark
+  - retaliation
+  - first-amendment
+  - probable-cause
+  - federal-agents
 cites:
-  - "baker-v-mccollan"
-  - "bivens-v-six-unknown-named-agents"
-  - "heck-v-humphrey"
-  - "imbler-v-pachtman"
-  - "keenan-v-tejeda"
+  - baker-v-mccollan
+  - bivens-v-six-unknown-named-agents
+  - heck-v-humphrey
+  - imbler-v-pachtman
+  - keenan-v-tejeda
 citedBy:
-  - "allen-v-cisneros"
-  - "ashcroft-v-iqbal"
-  - "degenhardt-v-bintliff"
-  - "gonzalez-v-trevino"
-  - "hernandez-v-mesa"
-  - "lozman-v-city-of-riviera-beach"
-  - "nieves-v-bartlett"
+  - allen-v-cisneros
+  - ashcroft-v-iqbal
+  - degenhardt-v-bintliff
+  - gonzalez-v-trevino
+  - hernandez-v-mesa
+  - lozman-v-city-of-riviera-beach
+  - nieves-v-bartlett
 ---
 
 ## What Happened

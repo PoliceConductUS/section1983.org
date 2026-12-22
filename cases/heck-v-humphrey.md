@@ -1,36 +1,40 @@
 ---
-title: "Heck v. Humphrey"
-citation: "512 U.S. 477 (1994)"
-court: "U.S. Supreme Court"
-dateDecided: 1994-06-24
-docketNumber: "93-6188"
-courtlistener: "https://www.courtlistener.com/c/U.S./512/477/"
-holding: "A § 1983 claim for damages is barred if success on that claim would necessarily imply the invalidity of an existing criminal conviction — the conviction must first be reversed or invalidated."
+title: Heck v. Humphrey
+decisions:
+  - id: decision-1
+    citation: 512 U.S. 477 (1994)
+    court: U.S. Supreme Court
+    dateDecided: 1994-06-24
+    docketNumber: 93-6188
+    outcomes:
+      - dismissed
+    holding: A § 1983 claim for damages is barred if success on that claim would necessarily imply the invalidity of an existing criminal conviction — the conviction must first be reversed or invalidated.
+    opinionUrl: https://www.courtlistener.com/c/U.S./512/477/
+    sourceKind: opinion
 tags:
-  - "national"
-  - "case-dismissed"
-  - "destroyed-evidence"
-  - "landmark"
-  - "prisoner-case"
-  - "section-1983"
+  - national
+  - destroyed-evidence
+  - landmark
+  - prisoner-case
+  - section-1983
 cites: []
 citedBy:
-  - "chiaverini-v-city-of-napoleon"
-  - "curran-v-aleshire"
-  - "deleon-v-city-of-corpus-christi"
-  - "hartman-v-moore"
-  - "hicks-v-stahl"
-  - "hughes-v-lott"
-  - "kleinman-v-city-of-cedar-park"
-  - "lozman-v-city-of-riviera-beach"
-  - "mcdonough-v-smith"
-  - "morris-v-mekdessie"
-  - "nieves-v-bartlett"
-  - "thompson-v-city-of-galveston"
-  - "thompson-v-clark"
-  - "vega-v-tekoh"
-  - "wafer-v-molina"
-  - "wallace-v-kato"
+  - chiaverini-v-city-of-napoleon
+  - curran-v-aleshire
+  - deleon-v-city-of-corpus-christi
+  - hartman-v-moore
+  - hicks-v-stahl
+  - hughes-v-lott
+  - kleinman-v-city-of-cedar-park
+  - lozman-v-city-of-riviera-beach
+  - mcdonough-v-smith
+  - morris-v-mekdessie
+  - nieves-v-bartlett
+  - thompson-v-city-of-galveston
+  - thompson-v-clark
+  - vega-v-tekoh
+  - wafer-v-molina
+  - wallace-v-kato
 ---
 
 ## What Happened

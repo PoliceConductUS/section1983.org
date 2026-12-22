@@ -1,28 +1,32 @@
 ---
-title: "Swilley v. City of Houston"
-citation: "457 F. App'x 400 (5th Cir. 2012)"
-court: "United States Court of Appeals for the Fifth Circuit"
-dateDecided: 2012-01-06
-docketNumber: "11-20374"
-holding: "A fired Houston police officer lost her discrimination, retaliation, § 1983, and § 1985 conspiracy claims on summary judgment. The Fifth Circuit held that the City is a single legal entity whose employees cannot conspire among themselves. The opinion is unpublished."
+title: Swilley v. City of Houston
+decisions:
+  - id: decision-1
+    citation: 457 F. App'x 400 (5th Cir. 2012)
+    court: United States Court of Appeals for the Fifth Circuit
+    dateDecided: 2012-01-06
+    docketNumber: 11-20374
+    outcomes:
+      - dismissed
+    published: false
+    holding: A fired Houston police officer lost her discrimination, retaliation, § 1983, and § 1985 conspiracy claims on summary judgment. The Fifth Circuit held that the City is a single legal entity whose employees cannot conspire among themselves. The opinion is unpublished.
 officers:
-  - name: "Acting Chief Charles McClelland, Jr."
+  - name: Acting Chief Charles McClelland, Jr.
 tags:
-  - "louisiana"
-  - "mississippi"
-  - "texas"
-  - "case-dismissed"
-  - "conspiracy"
-  - "due-process"
-  - "equal-protection"
-  - "first-amendment"
-  - "retaliation"
-  - "section-1983"
-  - "suing-the-city"
-  - "summary-judgment"
+  - louisiana
+  - mississippi
+  - texas
+  - conspiracy
+  - due-process
+  - equal-protection
+  - first-amendment
+  - retaliation
+  - section-1983
+  - suing-the-city
+  - summary-judgment
 cites:
-  - "benningfield-v-city-of-houston"
-  - "piotrowski-v-city-of-houston"
+  - benningfield-v-city-of-houston
+  - piotrowski-v-city-of-houston
 citedBy: []
 ---
 

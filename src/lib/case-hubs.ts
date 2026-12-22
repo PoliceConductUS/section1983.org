@@ -6,6 +6,8 @@
  * collections at build time, so a stale slug degrades to "no link" rather
  * than a broken one.
  */
+import { OUTCOMES } from "./case-decisions.ts";
+import { courtInfo } from "./courts.ts";
 
 export const STATE_LABELS: Record<string, string> = {
   alabama: "Alabama",
@@ -129,155 +131,97 @@ export const CIRCUITS: Record<string, CircuitMeta> = {
     label: "U.S. Supreme Court",
     shortLabel: "Supreme Court",
     description:
-      "Supreme Court decisions bind every federal and state court. These are the cases that define Section 1983 itself: qualified immunity, Monell, probable cause, excessive force, and the pleading standard.",
+      "On questions of federal law, Supreme Court decisions bind every federal and state court. These are the cases that define Section 1983 itself: qualified immunity, Monell, probable cause, excessive force, and the pleading standard.",
   },
   first: {
     slug: "first",
     label: "First Circuit",
     shortLabel: "1st Cir.",
     description:
-      "The First Circuit covers Maine, Massachusetts, New Hampshire, Rhode Island, and Puerto Rico. Its published decisions bind the federal district courts in those places.",
+      "The First Circuit covers Maine, Massachusetts, New Hampshire, Rhode Island, and Puerto Rico. Its published decisions bind the federal district courts in those places. District court rulings listed here do not bind any court in another case.",
   },
   second: {
     slug: "second",
     label: "Second Circuit",
     shortLabel: "2d Cir.",
     description:
-      "The Second Circuit covers Connecticut, New York, and Vermont. Its published decisions bind the federal district courts in those states.",
+      "The Second Circuit covers Connecticut, New York, and Vermont. Its published decisions bind the federal district courts in those states. District court rulings listed here do not bind any court in another case.",
   },
   third: {
     slug: "third",
     label: "Third Circuit",
     shortLabel: "3d Cir.",
     description:
-      "The Third Circuit covers Delaware, New Jersey, Pennsylvania, and the Virgin Islands. Its published decisions bind the federal district courts in those places.",
+      "The Third Circuit covers Delaware, New Jersey, Pennsylvania, and the Virgin Islands. Its published decisions bind the federal district courts in those places. District court rulings listed here do not bind any court in another case.",
   },
   fourth: {
     slug: "fourth",
     label: "Fourth Circuit",
     shortLabel: "4th Cir.",
     description:
-      "The Fourth Circuit covers Maryland, North Carolina, South Carolina, Virginia, and West Virginia. Its published decisions bind the federal district courts in those states.",
+      "The Fourth Circuit covers Maryland, North Carolina, South Carolina, Virginia, and West Virginia. Its published decisions bind the federal district courts in those states. District court rulings listed here do not bind any court in another case.",
   },
   fifth: {
     slug: "fifth",
     label: "Fifth Circuit",
     shortLabel: "5th Cir.",
     description:
-      "The Fifth Circuit covers Texas, Louisiana, and Mississippi. Its published decisions bind every federal district court in those three states, and it is the circuit that decides most of the cases in this library. It reads qualified immunity strictly and requires a complaint to plead specific facts that would defeat the immunity. The plaintiff names the cases in the response to a motion to dismiss.",
+      "The Fifth Circuit covers Texas, Louisiana, and Mississippi. Its published decisions bind every federal district court in those three states, and it is the circuit that decides more of the cases in the case library than any other court. It reads qualified immunity strictly and requires a complaint to plead specific facts that would defeat the immunity. The plaintiff names the cases in the response to a motion to dismiss. District court rulings listed here do not bind any court in another case.",
   },
   sixth: {
     slug: "sixth",
     label: "Sixth Circuit",
     shortLabel: "6th Cir.",
     description:
-      "The Sixth Circuit covers Kentucky, Michigan, Ohio, and Tennessee. Its published decisions bind the federal district courts in those states.",
+      "The Sixth Circuit covers Kentucky, Michigan, Ohio, and Tennessee. Its published decisions bind the federal district courts in those states. District court rulings listed here do not bind any court in another case.",
   },
   seventh: {
     slug: "seventh",
     label: "Seventh Circuit",
     shortLabel: "7th Cir.",
     description:
-      "The Seventh Circuit covers Illinois, Indiana, and Wisconsin. Its published decisions bind the federal district courts in those states.",
+      "The Seventh Circuit covers Illinois, Indiana, and Wisconsin. Its published decisions bind the federal district courts in those states. District court rulings listed here do not bind any court in another case.",
   },
   eighth: {
     slug: "eighth",
     label: "Eighth Circuit",
     shortLabel: "8th Cir.",
     description:
-      "The Eighth Circuit covers Arkansas, Iowa, Minnesota, Missouri, Nebraska, North Dakota, and South Dakota. Its published decisions bind the federal district courts in those states.",
+      "The Eighth Circuit covers Arkansas, Iowa, Minnesota, Missouri, Nebraska, North Dakota, and South Dakota. Its published decisions bind the federal district courts in those states. District court rulings listed here do not bind any court in another case.",
   },
   ninth: {
     slug: "ninth",
     label: "Ninth Circuit",
     shortLabel: "9th Cir.",
     description:
-      "The Ninth Circuit covers Alaska, Arizona, California, Hawaii, Idaho, Montana, Nevada, Oregon, Washington, Guam, and the Northern Mariana Islands. Its published decisions bind the federal district courts in those places.",
+      "The Ninth Circuit covers Alaska, Arizona, California, Hawaii, Idaho, Montana, Nevada, Oregon, Washington, Guam, and the Northern Mariana Islands. Its published decisions bind the federal district courts in those places. District court rulings listed here do not bind any court in another case.",
   },
   tenth: {
     slug: "tenth",
     label: "Tenth Circuit",
     shortLabel: "10th Cir.",
     description:
-      "The Tenth Circuit covers Colorado, Kansas, New Mexico, Oklahoma, Utah, and Wyoming. Its published decisions bind the federal district courts in those states.",
+      "The Tenth Circuit covers Colorado, Kansas, New Mexico, Oklahoma, Utah, and Wyoming. Its published decisions bind the federal district courts in those states. District court rulings listed here do not bind any court in another case.",
   },
   eleventh: {
     slug: "eleventh",
     label: "Eleventh Circuit",
     shortLabel: "11th Cir.",
     description:
-      "The Eleventh Circuit covers Alabama, Florida, and Georgia. Its published decisions bind the federal district courts in those states.",
+      "The Eleventh Circuit covers Alabama, Florida, and Georgia. Its published decisions bind the federal district courts in those states. District court rulings listed here do not bind any court in another case.",
   },
   dc: {
     slug: "dc",
     label: "D.C. Circuit",
     shortLabel: "D.C. Cir.",
     description:
-      "The D.C. Circuit covers the District of Columbia. Its published decisions bind the federal district court there.",
+      "The D.C. Circuit covers the District of Columbia. Its published decisions bind the federal district court there. District court rulings listed here do not bind any court in another case.",
   },
 };
 
-const ORDINAL_TO_SLUG: Record<string, string> = {
-  first: "first",
-  second: "second",
-  third: "third",
-  fourth: "fourth",
-  fifth: "fifth",
-  sixth: "sixth",
-  seventh: "seventh",
-  eighth: "eighth",
-  ninth: "ninth",
-  tenth: "tenth",
-  eleventh: "eleventh",
-  "d.c.": "dc",
-  dc: "dc",
-};
-
-const DISTRICT_STATE_PATTERNS: [RegExp, string][] = [
-  [/\bTex(as|\.)\b/i, "texas"],
-  [/\bLouisiana\b|\bLa\.\b/i, "louisiana"],
-  [/\bMississippi\b|\bMiss\.\b/i, "mississippi"],
-  [/\bNew York\b|\bN\.Y\.\b/i, "new-york"],
-  [/\bMaryland\b|\bMd\.\b/i, "maryland"],
-  [/\bSouth Carolina\b|\bS\.C\.\b/i, "south-carolina"],
-  [/\bCalifornia\b|\bCal\.\b/i, "california"],
-  [/\bIllinois\b|\bIll\.\b/i, "illinois"],
-  [/\bFlorida\b|\bFla\.\b/i, "florida"],
-  [/\bGeorgia\b|\bGa\.\b/i, "georgia"],
-  [/\bOhio\b/i, "ohio"],
-  [/\bMichigan\b|\bMich\.\b/i, "michigan"],
-  [/\bPennsylvania\b|\bPa\.\b/i, "pennsylvania"],
-  [/\bVirginia\b|\bVa\.\b/i, "virginia"],
-  [/\bColorado\b|\bColo\.\b/i, "colorado"],
-  [/\bArizona\b|\bAriz\.\b/i, "arizona"],
-];
-
-/**
- * Resolve a case to a circuit-hub slug from its court string.
- * Returns undefined for state courts and anything unrecognized.
- */
+/** Circuit-hub slug for a court, from the court table; undefined for state courts. */
 export function circuitForCourt(court: string): string | undefined {
-  const c = court.trim();
-  if (
-    /^(u\.s\.|united states) supreme court$/i.test(c) ||
-    /^supreme court of the united states$/i.test(c)
-  ) {
-    return "supreme-court";
-  }
-  const circuitMatch = c.match(
-    /\b(First|Second|Third|Fourth|Fifth|Sixth|Seventh|Eighth|Ninth|Tenth|Eleventh|D\.C\.)\s+Circuit\b/i,
-  );
-  if (circuitMatch) {
-    return ORDINAL_TO_SLUG[circuitMatch[1].toLowerCase()];
-  }
-  if (/district (court|of)/i.test(c) && !/court of appeals,/i.test(c)) {
-    // A federal district court. Skip Texas state "Court of Appeals, First District".
-    if (/court of appeals/i.test(c)) return undefined;
-    for (const [pattern, state] of DISTRICT_STATE_PATTERNS) {
-      if (pattern.test(c)) return STATE_CIRCUIT[state];
-    }
-  }
-  return undefined;
+  return courtInfo(court)?.circuit;
 }
 
 export interface TopicMeta {
@@ -287,6 +231,10 @@ export interface TopicMeta {
   description: string;
   intro: string;
   tags: string[];
+  /** In-force outcomes that also place a case on this hub. */
+  outcomes?: string[];
+  /** Show the cases in the Rulings for the Plaintiff groups. */
+  grouped?: boolean;
   articles: string[];
 }
 
@@ -490,10 +438,11 @@ export const TOPICS: TopicMeta[] = [
     label: "Qualified Immunity Denied",
     title: "Cases Where Qualified Immunity Was Denied",
     description:
-      "Section 1983 cases where officers lost qualified immunity: the facts that made the violation obvious or the law clearly established, from the Supreme Court and the Fifth Circuit.",
+      "Section 1983 cases where a court denied qualified immunity, and the facts or earlier cases that defeated it.",
     intro:
-      "These are the cases plaintiffs cite. Each one is a set of facts on which a court held that a reasonable officer would have known the conduct was unlawful. When your facts resemble one of these, you have your lead case for prong two. Read the facts, not just the holding, and be ready to explain the differences as well as the similarities.",
-    tags: ["qi-defeated"],
+      "These rulings denied qualified immunity, the defense that protects an officer unless the law, usually through earlier cases, had already made clear that what the officer did violated your constitutional rights. A Supreme Court decision, or a published decision from your circuit's federal appeals court, can help you show this. If neither exists, a strong consensus of decisions from other circuits can sometimes be enough, and some violations are so obvious that no earlier case is needed. The earlier case must have come out before the officer acted, and it helps most when its facts are close to yours. A district court denial lets that case move forward, but the officer can usually appeal it right away. A district court ruling does not bind any court in another case. Before you cite a case, check its date, its court label, and its later history.",
+    tags: [],
+    outcomes: ["qi-denied"],
     articles: [
       "how-to-research-clearly-established-law-in-a-section-1983-case",
       "how-to-plead-clearly-established-law-in-a-section-1983-complaint",
@@ -502,13 +451,19 @@ export const TOPICS: TopicMeta[] = [
   },
   {
     slug: "dismissed-cases",
-    label: "Dismissed Cases",
-    title: "Section 1983 Cases That Were Dismissed",
+    label: "Claims Dismissed or Lost",
+    title: "Section 1983 Cases With Claims Dismissed or Lost",
     description:
-      "Section 1983 cases dismissed at the pleading stage or on summary judgment, and why: group pleading, missing elements, probable cause, qualified immunity, and Monell failures.",
+      "Section 1983 cases where claims were dismissed or lost, in whole or in part, at the pleading stage, on summary judgment, at trial, or on appeal, and why: defendants lumped together, missing elements, probable cause, qualified immunity, and claims against the city with no policy or custom behind them.",
     intro:
-      "Losing cases teach as much as winning ones. Each of these was dismissed for a reason a court wrote down: a complaint that lumped defendants together, a missing element, probable cause for some offense, a right that was not clearly established, or a Monell theory with no policy behind it. Read them to see what the court needed and did not get.",
-    tags: ["case-dismissed"],
+      "Use these cases to see why claims fail. Each one had at least one claim dismissed or lost. The ruling usually says why: a complaint that lumped defendants together, a missing element, probable cause for any offense (even one the officer did not name), a right that was not clearly established, or a claim against the city (a Monell claim) with no city policy, custom, or decision by a final policymaker behind it.",
+    tags: [],
+    outcomes: [
+      "dismissed",
+      "summary-judgment-for-defense",
+      "judgment-for-defense",
+      "qi-granted",
+    ],
     articles: [
       "how-to-write-a-section-1983-complaint",
       "how-the-defense-will-try-to-shrink-reframe-or-kill-your-section-1983-case",
@@ -518,13 +473,17 @@ export const TOPICS: TopicMeta[] = [
   },
   {
     slug: "plaintiff-won",
-    label: "Plaintiff Victories",
-    title: "Section 1983 Cases the Plaintiff Won",
+    label: "Rulings for the Plaintiff",
+    title: "Section 1983 Rulings for the Plaintiff",
     description:
-      "Section 1983 cases where the plaintiff prevailed: verdicts, reversals, and rulings that sent the case forward, with the facts and pleading that made the difference.",
+      "Section 1983 rulings in the case library that went the plaintiff's way: final wins, appeals won, and motions won or survived.",
     intro:
-      "Plaintiffs do win Section 1983 cases. These are the ones in this library where the court ruled for the plaintiff on the merits, reversed a dismissal, or let a jury verdict stand. Look at what the record contained and how the claims were framed. The pattern repeats: specific facts, one officer at a time, tied to an element.",
-    tags: ["plaintiff-won"],
+      "Use these cases to see what it takes to get past each stage of a Section 1983 case. Each case is listed once, under its strongest ruling for the plaintiff. A ruling stops counting here once a later ruling shown on its case page undoes it. Some of these cases had later rulings for the defense. Open the case to see the later rulings it lists.",
+    tags: [],
+    outcomes: OUTCOMES.filter((o) => o.side === "plaintiff").map(
+      (o) => o.value,
+    ),
+    grouped: true,
     articles: [
       "you-will-probably-lose-you-might-sue-anyway-heres-why-that-still-matters",
       "damages-and-how-to-document-them-in-a-section-1983-case",
@@ -534,12 +493,13 @@ export const TOPICS: TopicMeta[] = [
   {
     slug: "survived-dismissal",
     label: "Survived Dismissal",
-    title: "Complaints That Survived a Motion to Dismiss",
+    title: "Section 1983 Claims That Survived Dismissal",
     description:
-      "Section 1983 cases where the complaint survived Rule 12: what the pleading contained, how the court applied Iqbal and Twombly, and how qualified immunity was handled at the pleading stage.",
+      "Section 1983 rulings in the case library that let claims go forward past a motion to dismiss or the court's first review of the complaint, or held on appeal that the complaint described enough facts to go forward.",
     intro:
-      "Surviving the motion to dismiss is the first real test of a Section 1983 case, and in the Fifth Circuit it means pleading specific facts for each officer that would defeat qualified immunity. These cases show complaints that met that bar. They are the best models for how to structure your own.",
-    tags: ["survived-mtd"],
+      "These rulings let claims go forward. Some came on a motion to dismiss, some when the court first reviewed the complaint, and some on appeal. Getting past this stage keeps a claim alive; the plaintiff still has to win at summary judgment or trial. Read how each complaint pleaded specific facts for each defendant, then open the case to see the later rulings it lists.",
+    tags: [],
+    outcomes: ["survived-dismissal"],
     articles: [
       "how-to-write-a-section-1983-complaint",
       "sample-response-to-a-motion-to-dismiss-in-a-section-1983-case",
@@ -686,10 +646,15 @@ export const CASE_TAG_TO_TERMS: Record<string, string[]> = {
   "prisoner-case": ["eighth-amendment", "plra", "deliberate-indifference"],
   "held-too-long": ["pretrial-detention", "false-imprisonment"],
   "qualified-immunity": ["qualified-immunity", "clearly-established-law"],
-  "qi-defeated": ["qualified-immunity", "clearly-established-law"],
+  "qi-denied": ["qualified-immunity", "clearly-established-law"],
   "qi-granted": ["qualified-immunity", "clearly-established-law"],
-  "case-dismissed": ["motion-to-dismiss", "plausibility-pleading"],
-  "survived-mtd": ["motion-to-dismiss", "plausibility-pleading"],
+  dismissed: ["motion-to-dismiss", "plausibility-pleading"],
+  "summary-judgment-for-defense": [
+    "motion-to-dismiss",
+    "plausibility-pleading",
+  ],
+  "judgment-for-defense": ["motion-to-dismiss", "plausibility-pleading"],
+  "survived-dismissal": ["motion-to-dismiss", "plausibility-pleading"],
   "how-to-plead": ["plausibility-pleading", "amended-complaint"],
   "suing-the-city": ["monell-liability", "custom", "final-policymaker"],
   "monell-liability": ["monell-liability", "moving-force-causation"],
@@ -747,10 +712,12 @@ export const CASE_TAG_TO_ARTICLE_TAGS: Record<string, string[]> = {
     "retaliatory-arrest",
   ],
   "suing-the-city": ["monell", "municipal-liability"],
-  "qi-defeated": ["qualified-immunity", "clearly-established-law"],
+  "qi-denied": ["qualified-immunity", "clearly-established-law"],
   "qi-granted": ["qualified-immunity", "clearly-established-law"],
-  "case-dismissed": ["motion-to-dismiss", "filing", "drafting"],
-  "survived-mtd": ["motion-to-dismiss", "drafting"],
+  dismissed: ["motion-to-dismiss", "filing", "drafting"],
+  "summary-judgment-for-defense": ["motion-to-dismiss", "filing", "drafting"],
+  "judgment-for-defense": ["motion-to-dismiss", "filing", "drafting"],
+  "survived-dismissal": ["motion-to-dismiss", "drafting"],
   "how-to-plead": ["drafting", "complaint", "filing"],
   "prisoner-case": ["jail", "pretrial-detention"],
   "ignored-medical-needs": ["jail", "deliberate-indifference"],
@@ -761,12 +728,3 @@ export const CASE_TAG_TO_ARTICLE_TAGS: Record<string, string[]> = {
   "traffic-stop": ["terry-stop"],
   "searched-illegally": ["fourth-amendment"],
 };
-
-export function topicsForTags(tags: string[]): TopicMeta[] {
-  const set = new Set(tags);
-  return TOPICS.filter((topic) => topic.tags.some((tag) => set.has(tag)));
-}
-
-export function statesForTags(tags: string[]): string[] {
-  return tags.filter((tag) => tag in STATE_LABELS);
-}

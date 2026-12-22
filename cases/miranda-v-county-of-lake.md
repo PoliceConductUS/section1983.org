@@ -1,37 +1,41 @@
 ---
-title: "Miranda v. County of Lake"
-citation: "900 F.3d 335 (7th Cir. 2018)"
-court: "United States Court of Appeals for the Seventh Circuit"
-dateDecided: 2018-08-10
-docketNumber: "17-1603"
-courtlistener: "https://www.courtlistener.com/c/F.3d/900/335/"
-holding: "Pretrial detainees suing over medical care must show the care was objectively unreasonable, not that staff knew of and ignored a serious risk. The Seventh Circuit ordered a new trial against two jail doctors over a detainee's death by starvation and dehydration, and affirmed judgment for the county defendants."
+title: Miranda v. County of Lake
+decisions:
+  - id: decision-1
+    citation: 900 F.3d 335 (7th Cir. 2018)
+    court: United States Court of Appeals for the Seventh Circuit
+    dateDecided: 2018-08-10
+    docketNumber: 17-1603
+    outcomes:
+      - qi-granted
+    published: true
+    holding: Pretrial detainees suing over medical care must show the care was objectively unreasonable, not that staff knew of and ignored a serious risk. The Seventh Circuit ordered a new trial against two jail doctors over a detainee's death by starvation and dehydration, and affirmed judgment for the county defendants.
+    opinionUrl: https://www.courtlistener.com/c/F.3d/900/335/
+    sourceKind: opinion
 tags:
-  - "illinois"
-  - "indiana"
-  - "wisconsin"
-  - "due-process"
-  - "fourteenth-amendment"
-  - "ignored-medical-needs"
-  - "mental-health-crisis"
-  - "prisoner-case"
-  - "section-1983"
-  - "landmark"
-  - "plaintiff-won"
-  - "qi-granted"
-  - "suing-the-city"
+  - illinois
+  - indiana
+  - wisconsin
+  - due-process
+  - fourteenth-amendment
+  - ignored-medical-needs
+  - mental-health-crisis
+  - prisoner-case
+  - section-1983
+  - landmark
+  - suing-the-city
 officers:
-  - name: "Sheriff Mark Curran"
-  - name: "Acting Jail Chief Wayne Hunter"
-  - name: "Jail Liaison Scott Fitch"
+  - name: Sheriff Mark Curran
+  - name: Acting Jail Chief Wayne Hunter
+  - name: Jail Liaison Scott Fitch
 cites:
-  - "monell-v-dep-t-of-soc-servs"
-  - "city-of-canton-v-harris"
-  - "pearson-v-callahan"
-  - "kingsley-v-hendrickson"
+  - monell-v-dep-t-of-soc-servs
+  - city-of-canton-v-harris
+  - pearson-v-callahan
+  - kingsley-v-hendrickson
 citedBy:
-  - "brawner-v-scott-county"
-  - "short-v-hartman"
+  - brawner-v-scott-county
+  - short-v-hartman
 ---
 
 ## What Happened

@@ -1,27 +1,30 @@
 ---
-title: "Lozman v. City of Riviera Beach"
-citation: "585 U.S. 87 (2018)"
-court: "U.S. Supreme Court"
-dateDecided: 2018-06-18
-docketNumber: "17-21"
-courtlistener: "https://www.courtlistener.com/opinion/4508137/lozman-v-riviera-beach/"
-holding: "When a plaintiff alleges that a city itself, through an official municipal policy, ordered his arrest to retaliate for protected speech, probable cause for the arrest does not bar the First Amendment claim. The Mt. Healthy causation test applies instead. The ruling is limited to that kind of official-policy claim."
+title: Lozman v. City of Riviera Beach
+decisions:
+  - id: decision-1
+    citation: 585 U.S. 87 (2018)
+    court: U.S. Supreme Court
+    dateDecided: 2018-06-18
+    docketNumber: 17-21
+    holding: When a plaintiff alleges that a city itself, through an official municipal policy, ordered his arrest to retaliate for protected speech, probable cause for the arrest does not bar the First Amendment claim. The Mt. Healthy causation test applies instead. The ruling is limited to that kind of official-policy claim.
+    opinionUrl: https://www.courtlistener.com/opinion/4508137/lozman-v-riviera-beach/
+    sourceKind: opinion
 tags:
-  - "national"
-  - "landmark"
-  - "arrested-for-speech"
-  - "first-amendment"
-  - "probable-cause"
-  - "retaliation"
-  - "suing-the-city"
+  - national
+  - landmark
+  - arrested-for-speech
+  - first-amendment
+  - probable-cause
+  - retaliation
+  - suing-the-city
 cites:
-  - "monell-v-dep-t-of-soc-servs"
-  - "hartman-v-moore"
-  - "devenpeck-v-alford"
-  - "heck-v-humphrey"
+  - monell-v-dep-t-of-soc-servs
+  - hartman-v-moore
+  - devenpeck-v-alford
+  - heck-v-humphrey
 citedBy:
-  - "gonzalez-v-trevino"
-  - "nieves-v-bartlett"
+  - gonzalez-v-trevino
+  - nieves-v-bartlett
 ---
 
 ## What Happened

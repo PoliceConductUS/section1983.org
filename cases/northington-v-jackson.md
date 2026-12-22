@@ -1,36 +1,40 @@
 ---
-title: "Northington v. Jackson"
-citation: "973 F.2d 1518 (10th Cir. 1992)"
-court: "United States Court of Appeals for the Tenth Circuit"
-dateDecided: 1992-08-17
-docketNumber: "92-1068"
-courtlistener: "https://www.courtlistener.com/opinion/9009812/northington-v-jackson/"
-holding: "A prisoner's allegations that an officer held a gun to his head and a guard labeled him a snitch to get him beaten may state Eighth Amendment claims. A court may not dismiss a complaint under Rule 12(b)(6) because it disbelieves the plaintiff's facts."
+title: Northington v. Jackson
+decisions:
+  - id: decision-1
+    citation: 973 F.2d 1518 (10th Cir. 1992)
+    court: United States Court of Appeals for the Tenth Circuit
+    dateDecided: 1992-08-17
+    docketNumber: 92-1068
+    outcomes:
+      - survived-dismissal
+    published: true
+    holding: A prisoner's allegations that an officer held a gun to his head and a guard labeled him a snitch to get him beaten may state Eighth Amendment claims. A court may not dismiss a complaint under Rule 12(b)(6) because it disbelieves the plaintiff's facts.
+    opinionUrl: https://www.courtlistener.com/opinion/9009812/northington-v-jackson/
+    sourceKind: opinion
 tags:
-  - "colorado"
-  - "kansas"
-  - "new-mexico"
-  - "oklahoma"
-  - "utah"
-  - "wyoming"
-  - "excessive-force"
-  - "section-1983"
-  - "landmark"
-  - "beaten-by-police"
-  - "fourteenth-amendment"
-  - "eighth-amendment"
-  - "plaintiff-won"
-  - "prisoner-case"
-  - "pro-se"
-  - "survived-mtd"
+  - colorado
+  - kansas
+  - new-mexico
+  - oklahoma
+  - utah
+  - wyoming
+  - excessive-force
+  - section-1983
+  - landmark
+  - beaten-by-police
+  - fourteenth-amendment
+  - eighth-amendment
+  - prisoner-case
+  - pro-se
 officers:
-  - name: "Captain Carlos Jackson"
-  - name: "Sergeant Motley"
-  - name: "Deputy Marin"
-  - name: "Deputy Sheriff Dee Badley"
+  - name: Captain Carlos Jackson
+  - name: Sergeant Motley
+  - name: Deputy Marin
+  - name: Deputy Sheriff Dee Badley
 cites:
-  - "graham-v-connor"
-  - "will-v-michigan-department-of-state-police"
+  - graham-v-connor
+  - will-v-michigan-department-of-state-police
 citedBy: []
 ---
 

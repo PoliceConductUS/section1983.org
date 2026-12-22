@@ -1,21 +1,24 @@
 ---
-title: "Mathews v. Eldridge"
-citation: "424 U.S. 319 (1976)"
-court: "U.S. Supreme Court"
-dateDecided: 1976-02-24
-docketNumber: "74-204"
-courtlistener: "https://www.courtlistener.com/opinion/109382/mathews-v-eldridge/"
-holding: "The existing Social Security procedures satisfied due process without an evidentiary hearing before disability benefits were cut off. The Court set out a three-factor balancing test for deciding what procedures due process requires: the private interest, the risk of error and value of added safeguards, and the government's interest."
+title: Mathews v. Eldridge
+decisions:
+  - id: decision-1
+    citation: 424 U.S. 319 (1976)
+    court: U.S. Supreme Court
+    dateDecided: 1976-02-24
+    docketNumber: 74-204
+    holding: "The existing Social Security procedures satisfied due process without an evidentiary hearing before disability benefits were cut off. The Court set out a three-factor balancing test for deciding what procedures due process requires: the private interest, the risk of error and value of added safeguards, and the government's interest."
+    opinionUrl: https://www.courtlistener.com/opinion/109382/mathews-v-eldridge/
+    sourceKind: opinion
 tags:
-  - "national"
-  - "landmark"
-  - "due-process"
-  - "fifth-amendment"
+  - national
+  - landmark
+  - due-process
+  - fifth-amendment
 cites:
-  - "goldberg-v-kelly"
+  - goldberg-v-kelly
 citedBy:
-  - "kaley-v-united-states"
-  - "vincent-v-city-of-sulphur"
+  - kaley-v-united-states
+  - vincent-v-city-of-sulphur
 ---
 
 ## What Happened

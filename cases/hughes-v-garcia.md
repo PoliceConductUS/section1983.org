@@ -1,35 +1,38 @@
 ---
-title: "Hughes v. Garcia"
-citation: "101 F.4th 373 (5th Cir. 2024)"
-court: "United States Court of Appeals for the Fifth Circuit"
-dateDecided: 2024-05-03
-docketNumber: "22-20621"
-holding: "Officers accused of using reckless falsehoods and omissions to get a warrant for a Good Samaritan were denied qualified immunity at the pleading stage. The complaint alleged a clearly established Franks violation after they let a drunk driver go and had the man who stopped him charged with impersonating an officer."
+title: Hughes v. Garcia
+decisions:
+  - id: decision-1
+    citation: 101 F.4th 373 (5th Cir. 2024)
+    court: United States Court of Appeals for the Fifth Circuit
+    dateDecided: 2024-05-03
+    docketNumber: 22-20621
+    outcomes:
+      - qi-denied
+      - survived-dismissal
+    published: true
+    holding: Officers accused of using reckless falsehoods and omissions to get a warrant for a Good Samaritan were denied qualified immunity at the pleading stage. The complaint alleged a clearly established Franks violation after they let a drunk driver go and had the man who stopped him charged with impersonating an officer.
 officers:
-  - name: "Officer Michael Garcia"
-  - name: "Officer Joshua Few"
+  - name: Officer Michael Garcia
+  - name: Officer Joshua Few
 tags:
-  - "louisiana"
-  - "mississippi"
-  - "texas"
-  - "fourth-amendment"
-  - "lied-in-report"
-  - "lied-to-get-warrant"
-  - "failure-to-intervene"
-  - "malicious-prosecution"
-  - "plaintiff-won"
-  - "probable-cause"
-  - "qualified-immunity"
-  - "qi-defeated"
-  - "survived-mtd"
-  - "wrongful-arrest"
+  - louisiana
+  - mississippi
+  - texas
+  - fourth-amendment
+  - lied-in-report
+  - lied-to-get-warrant
+  - failure-to-intervene
+  - malicious-prosecution
+  - probable-cause
+  - qualified-immunity
+  - wrongful-arrest
 cites:
-  - "ashcroft-v-iqbal"
-  - "malley-v-briggs"
-  - "franks-v-delaware"
-  - "thompson-v-clark"
-  - "whitley-v-hanna"
-  - "winfrey-v-rogers"
+  - ashcroft-v-iqbal
+  - malley-v-briggs
+  - franks-v-delaware
+  - thompson-v-clark
+  - whitley-v-hanna
+  - winfrey-v-rogers
 citedBy: []
 ---
 

@@ -1,15 +1,17 @@
 ---
-title: "James v. Harris County"
-citation: "No. 07-20725 (5th Cir. 2009)"
-court: "United States Court of Appeals for the Fifth Circuit"
-dateDecided: 2009-08-04
-docketNumber: "07-20725"
-holding: "Harris County won judgment because the evidence failed to connect its alleged inadequate investigation practices to the deputy's decision to use force."
+title: James v. Harris County
+decisions:
+  - id: decision-1
+    citation: No. 07-20725 (5th Cir. 2009)
+    court: United States Court of Appeals for the Fifth Circuit
+    dateDecided: 2009-08-04
+    docketNumber: 07-20725
+    holding: Harris County won judgment because the evidence failed to connect its alleged inadequate investigation practices to the deputy's decision to use force.
 officers:
-  - name: "Deputy Sheriff William Wilkinson"
+  - name: Deputy Sheriff William Wilkinson
 tags: []
 cites:
-  - "monell-v-dep-t-of-soc-servs"
+  - monell-v-dep-t-of-soc-servs
 citedBy: []
 ---
 

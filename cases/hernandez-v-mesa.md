@@ -1,23 +1,26 @@
 ---
-title: "Hernandez v. Mesa"
-citation: "589 U.S. 93 (2020)"
-court: "U.S. Supreme Court"
-dateDecided: 2020-02-25
-docketNumber: "17-1678"
-holding: "The Court refused to extend Bivens to a cross-border shooting claim, leaving the family without a damages remedy against the federal officer."
+title: Hernandez v. Mesa
+decisions:
+  - id: decision-1
+    citation: 589 U.S. 93 (2020)
+    court: U.S. Supreme Court
+    dateDecided: 2020-02-25
+    docketNumber: 17-1678
+    outcomes:
+      - dismissed
+    holding: The Court refused to extend Bivens to a cross-border shooting claim, leaving the family without a damages remedy against the federal officer.
 tags:
-  - "national"
-  - "bivens"
-  - "federal-officer"
-  - "case-dismissed"
-  - "killed-by-police"
-  - "police-shooting"
+  - national
+  - bivens
+  - federal-officer
+  - killed-by-police
+  - police-shooting
 cites:
-  - "ashcroft-v-iqbal"
-  - "bivens-v-six-unknown-named-agents"
-  - "hartman-v-moore"
-  - "tennessee-v-garner"
-  - "ziglar-v-abbasi"
+  - ashcroft-v-iqbal
+  - bivens-v-six-unknown-named-agents
+  - hartman-v-moore
+  - tennessee-v-garner
+  - ziglar-v-abbasi
 citedBy: []
 ---
 

@@ -1,32 +1,36 @@
 ---
-title: "Kelson v. Clark"
-citation: "1 F.4th 411 (5th Cir. 2021)"
-court: "United States Court of Appeals for the Fifth Circuit"
-dateDecided: 2021-06-17
-docketNumber: "20-10764"
-holding: "Paramedics accused of laughing at a detained man and refusing to treat his visible head injuries were denied qualified immunity on a motion to dismiss. He died in custody from the head trauma."
+title: Kelson v. Clark
+decisions:
+  - id: decision-1
+    citation: 1 F.4th 411 (5th Cir. 2021)
+    court: United States Court of Appeals for the Fifth Circuit
+    dateDecided: 2021-06-17
+    docketNumber: 20-10764
+    outcomes:
+      - qi-denied
+      - survived-dismissal
+    published: true
+    holding: Paramedics accused of laughing at a detained man and refusing to treat his visible head injuries were denied qualified immunity on a motion to dismiss. He died in custody from the head trauma.
 officers:
-  - name: "Paramedic Kyle Clark"
-  - name: "Paramedic Brad Cox"
-  - name: "Officer George Morales"
+  - name: Paramedic Kyle Clark
+  - name: Paramedic Brad Cox
+  - name: Officer George Morales
 tags:
-  - "louisiana"
-  - "mississippi"
-  - "texas"
-  - "ignored-medical-needs"
-  - "mental-health-crisis"
-  - "prisoner-case"
-  - "qi-defeated"
-  - "qualified-immunity"
-  - "survived-mtd"
+  - louisiana
+  - mississippi
+  - texas
+  - ignored-medical-needs
+  - mental-health-crisis
+  - prisoner-case
+  - qualified-immunity
 cites:
-  - "ashcroft-v-iqbal"
-  - "bell-atlantic-corp-v-twombly"
-  - "morgan-v-swanson"
-  - "ashcroft-v-al-kidd"
-  - "anderson-v-creighton"
-  - "mullenix-v-luna"
-  - "terry-v-ohio"
+  - ashcroft-v-iqbal
+  - bell-atlantic-corp-v-twombly
+  - morgan-v-swanson
+  - ashcroft-v-al-kidd
+  - anderson-v-creighton
+  - mullenix-v-luna
+  - terry-v-ohio
 citedBy: []
 ---
 

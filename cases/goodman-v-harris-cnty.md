@@ -1,35 +1,38 @@
 ---
-title: "Goodman v. Harris County"
-citation: "571 F.3d 388 (5th Cir. 2009)"
-court: "United States Court of Appeals for the Fifth Circuit"
-dateDecided: 2009-06-09
-docketNumber: "07-20816"
-holding: "The Fifth Circuit upheld a $5 million verdict against a deputy constable who shot and killed a bicyclist after releasing a police dog on him. It also affirmed summary judgment for the county and the constable on the training and supervision claims."
+title: Goodman v. Harris County
+decisions:
+  - id: decision-1
+    citation: 571 F.3d 388 (5th Cir. 2009)
+    court: United States Court of Appeals for the Fifth Circuit
+    dateDecided: 2009-06-09
+    docketNumber: 07-20816
+    outcomes:
+      - qi-denied
+    published: true
+    holding: The Fifth Circuit upheld a $5 million verdict against a deputy constable who shot and killed a bicyclist after releasing a police dog on him. It also affirmed summary judgment for the county and the constable on the training and supervision claims.
 officers:
-  - name: "Deputy Constable Terry Ashabranner"
+  - name: Deputy Constable Terry Ashabranner
 tags:
-  - "louisiana"
-  - "mississippi"
-  - "texas"
-  - "beaten-by-police"
-  - "excessive-force"
-  - "fourth-amendment"
-  - "killed-by-police"
-  - "plaintiff-won"
-  - "police-shooting"
-  - "punitive-damages"
-  - "qi-defeated"
-  - "qualified-immunity"
-  - "suing-the-city"
+  - louisiana
+  - mississippi
+  - texas
+  - beaten-by-police
+  - excessive-force
+  - fourth-amendment
+  - killed-by-police
+  - police-shooting
+  - punitive-damages
+  - qualified-immunity
+  - suing-the-city
 cites:
-  - "graham-v-connor"
-  - "city-of-canton-v-harris"
-  - "monell-v-dep-t-of-soc-servs"
-  - "kentucky-v-graham"
-  - "harlow-v-fitzgerald"
-  - "texas-dps-v-petta"
+  - graham-v-connor
+  - city-of-canton-v-harris
+  - monell-v-dep-t-of-soc-servs
+  - kentucky-v-graham
+  - harlow-v-fitzgerald
+  - texas-dps-v-petta
 citedBy:
-  - "hicks-v-stahl"
+  - hicks-v-stahl
 ---
 
 ## What This Case Is About

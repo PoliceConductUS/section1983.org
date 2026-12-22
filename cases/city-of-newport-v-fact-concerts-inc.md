@@ -1,25 +1,27 @@
 ---
-title: "City of Newport v. Fact Concerts, Inc."
-citation: "453 U.S. 247 (1981)"
-court: "U.S. Supreme Court"
-dateDecided: 1981-06-26
-docketNumber: "80-396"
-holding: "A municipality is immune from punitive damages under 42 U.S.C. § 1983, as neither the retributive nor deterrence objectives of punitive damages would be significantly advanced by holding municipalities liable for such damages."
+title: City of Newport v. Fact Concerts, Inc.
+decisions:
+  - id: decision-1
+    citation: 453 U.S. 247 (1981)
+    court: U.S. Supreme Court
+    dateDecided: 1981-06-26
+    docketNumber: 80-396
+    holding: A municipality is immune from punitive damages under 42 U.S.C. § 1983, as neither the retributive nor deterrence objectives of punitive damages would be significantly advanced by holding municipalities liable for such damages.
 tags:
-  - "national"
-  - "landmark"
-  - "punitive-damages"
-  - "section-1983"
-  - "suing-the-city"
+  - national
+  - landmark
+  - punitive-damages
+  - section-1983
+  - suing-the-city
 cites:
-  - "monell-v-dep-t-of-soc-servs"
-  - "owen-v-city-of-independence"
-  - "monroe-v-pape"
-  - "pierson-v-ray"
-  - "imbler-v-pachtman"
+  - monell-v-dep-t-of-soc-servs
+  - owen-v-city-of-independence
+  - monroe-v-pape
+  - pierson-v-ray
+  - imbler-v-pachtman
 citedBy:
-  - "city-of-st-louis-v-praprotnik"
-  - "skyy-v-city-of-arlington"
+  - city-of-st-louis-v-praprotnik
+  - skyy-v-city-of-arlington
 ---
 
 ## What This Case Is About

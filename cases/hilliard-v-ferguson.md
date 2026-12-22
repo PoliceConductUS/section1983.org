@@ -1,27 +1,31 @@
 ---
-title: "Hilliard v. Ferguson"
-citation: "30 F.3d 649 (5th Cir. 1994)"
-court: "United States Court of Appeals for the Fifth Circuit"
-dateDecided: 1994-09-08
-docketNumber: "94-30070"
-holding: "A school board's policy of individually reviewing the circumstances of each applicant's felony conviction before making employment decisions was rationally related to the legitimate interest of protecting schoolchildren and did not violate equal protection; a school board cannot conspire with its own employees under § 1985(3)."
+title: Hilliard v. Ferguson
+decisions:
+  - id: decision-1
+    citation: 30 F.3d 649 (5th Cir. 1994)
+    court: United States Court of Appeals for the Fifth Circuit
+    dateDecided: 1994-09-08
+    docketNumber: 94-30070
+    outcomes:
+      - dismissed
+    published: true
+    holding: A school board's policy of individually reviewing the circumstances of each applicant's felony conviction before making employment decisions was rationally related to the legitimate interest of protecting schoolchildren and did not violate equal protection; a school board cannot conspire with its own employees under § 1985(3).
 tags:
-  - "louisiana"
-  - "mississippi"
-  - "texas"
-  - "case-dismissed"
-  - "conspiracy"
-  - "equal-protection"
-  - "school-case"
-  - "summary-judgment"
+  - louisiana
+  - mississippi
+  - texas
+  - conspiracy
+  - equal-protection
+  - school-case
+  - summary-judgment
 cites:
-  - "monell-v-dep-t-of-soc-servs"
-  - "burns-toole-v-byrne"
-  - "nelson-radio-supply-co-v-motorola-inc"
-  - "salas-v-carpenter"
+  - monell-v-dep-t-of-soc-servs
+  - burns-toole-v-byrne
+  - nelson-radio-supply-co-v-motorola-inc
+  - salas-v-carpenter
 citedBy:
-  - "collins-v-bauer"
-  - "thompson-v-city-of-galveston"
+  - collins-v-bauer
+  - thompson-v-city-of-galveston
 ---
 
 ## What This Case Is About

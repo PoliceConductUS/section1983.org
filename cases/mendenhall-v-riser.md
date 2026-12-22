@@ -1,43 +1,47 @@
 ---
-title: "Mendenhall v. Riser"
-citation: "213 F.3d 226 (5th Cir. 2000)"
-court: "United States Court of Appeals for the Fifth Circuit"
-dateDecided: 2000-05-30
-docketNumber: "99-30158"
-holding: "Officers who had arguable probable cause to arrest a suspect for murder were entitled to qualified immunity, even though the suspect was later exonerated at a preliminary hearing when another person confessed."
+title: Mendenhall v. Riser
+decisions:
+  - id: decision-1
+    citation: 213 F.3d 226 (5th Cir. 2000)
+    court: United States Court of Appeals for the Fifth Circuit
+    dateDecided: 2000-05-30
+    docketNumber: 99-30158
+    outcomes:
+      - dismissed
+      - qi-granted
+    published: true
+    holding: Officers who had arguable probable cause to arrest a suspect for murder were entitled to qualified immunity, even though the suspect was later exonerated at a preliminary hearing when another person confessed.
 officers:
-  - name: "Officer Jimmy Wayne White"
-  - name: "Sheriff Theodore Riser"
-  - name: "Deputy Steve Cropper"
-  - name: "Deputy James Bell"
-  - name: "Deputy Alva Null"
-  - name: "Deputy Wayne Newton"
-  - name: "Deputy Shaw"
-  - name: "Deputy Ashley"
+  - name: Officer Jimmy Wayne White
+  - name: Sheriff Theodore Riser
+  - name: Deputy Steve Cropper
+  - name: Deputy James Bell
+  - name: Deputy Alva Null
+  - name: Deputy Wayne Newton
+  - name: Deputy Shaw
+  - name: Deputy Ashley
 tags:
-  - "louisiana"
-  - "mississippi"
-  - "texas"
-  - "case-dismissed"
-  - "lied-to-get-warrant"
-  - "probable-cause"
-  - "qi-granted"
-  - "qualified-immunity"
-  - "wrongful-arrest"
+  - louisiana
+  - mississippi
+  - texas
+  - lied-to-get-warrant
+  - probable-cause
+  - qualified-immunity
+  - wrongful-arrest
 cites:
-  - "anderson-v-creighton"
-  - "babb-v-dorman"
-  - "beck-v-ohio"
-  - "franks-v-delaware"
-  - "graham-v-connor"
-  - "harlow-v-fitzgerald"
-  - "illinois-v-gates"
-  - "malley-v-briggs"
+  - anderson-v-creighton
+  - babb-v-dorman
+  - beck-v-ohio
+  - franks-v-delaware
+  - graham-v-connor
+  - harlow-v-fitzgerald
+  - illinois-v-gates
+  - malley-v-briggs
 citedBy:
-  - "club-retro-v-hilton"
-  - "kostic-v-texas-am"
-  - "michalik-v-hermann"
-  - "spencer-v-rau"
+  - club-retro-v-hilton
+  - kostic-v-texas-am
+  - michalik-v-hermann
+  - spencer-v-rau
 ---
 
 ## What This Case Is About

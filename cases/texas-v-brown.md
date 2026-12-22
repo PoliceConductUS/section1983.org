@@ -1,20 +1,22 @@
 ---
-title: "Texas v. Brown"
-citation: "460 U.S. 730 (1983)"
-court: "U.S. Supreme Court"
-dateDecided: 1983-04-19
-docketNumber: "81-419"
-holding: "Police may seize an item in plain view if they have probable cause to link it to a crime; near certainty is not required. A four-Justice plurality wrote the lead opinion, and all nine Justices agreed on the result."
+title: Texas v. Brown
+decisions:
+  - id: decision-1
+    citation: 460 U.S. 730 (1983)
+    court: U.S. Supreme Court
+    dateDecided: 1983-04-19
+    docketNumber: 81-419
+    holding: Police may seize an item in plain view if they have probable cause to link it to a crime; near certainty is not required. A four-Justice plurality wrote the lead opinion, and all nine Justices agreed on the result.
 officers:
-  - name: "Officer Tom Maples"
+  - name: Officer Tom Maples
 tags:
-  - "national"
-  - "fourth-amendment"
-  - "probable-cause"
+  - national
+  - fourth-amendment
+  - probable-cause
 cites:
-  - "terry-v-ohio"
+  - terry-v-ohio
 citedBy:
-  - "piazza-v-mayne"
+  - piazza-v-mayne
 ---
 
 ## What This Case Is About

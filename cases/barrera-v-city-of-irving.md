@@ -1,14 +1,17 @@
 ---
-title: "Barrera v. City of Irving"
-citation: "No. 3:25-cv-3160-N (N.D. Tex. Mar. 13, 2026)"
-court: "United States District Court for the Northern District of Texas"
-dateDecided: 2026-03-13
-docketNumber: "3:25-cv-03160-N"
-holding: "The court dismissed a pro se case against the City of Irving because the plaintiff filed her complaint in Spanish and missed the deadline to translate it."
+title: Barrera v. City of Irving
+decisions:
+  - id: decision-1
+    citation: No. 3:25-cv-3160-N (N.D. Tex. Mar. 13, 2026)
+    court: United States District Court for the Northern District of Texas
+    dateDecided: 2026-03-13
+    docketNumber: 3:25-cv-03160-N
+    outcomes:
+      - dismissed
+    holding: The court dismissed a pro se case against the City of Irving because the plaintiff filed her complaint in Spanish and missed the deadline to translate it.
 tags:
-  - "texas"
-  - "case-dismissed"
-  - "pro-se"
+  - texas
+  - pro-se
 cites: []
 citedBy: []
 ---

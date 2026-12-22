@@ -1,35 +1,38 @@
 ---
-title: "Keenan v. Tejeda"
-citation: "290 F.3d 252 (5th Cir. 2002)"
-court: "United States Court of Appeals for the Fifth Circuit"
-dateDecided: 2002-04-23
-docketNumber: "01-50360"
-holding: "Two men who exposed a constable to the DA and a TV station can sue him and a deputy for a retaliatory gunpoint stop and prosecution. The county is not liable, and qualified immunity depends on disputed facts about probable cause."
+title: Keenan v. Tejeda
+decisions:
+  - id: decision-1
+    citation: 290 F.3d 252 (5th Cir. 2002)
+    court: United States Court of Appeals for the Fifth Circuit
+    dateDecided: 2002-04-23
+    docketNumber: 01-50360
+    outcomes:
+      - qi-denied
+    published: true
+    holding: Two men who exposed a constable to the DA and a TV station can sue him and a deputy for a retaliatory gunpoint stop and prosecution. The county is not liable, and qualified immunity depends on disputed facts about probable cause.
 officers:
-  - name: "Constable Ruben Tejeda"
-  - name: "Deputy Constable Joseph Martinez"
+  - name: Constable Ruben Tejeda
+  - name: Deputy Constable Joseph Martinez
 tags:
-  - "louisiana"
-  - "mississippi"
-  - "texas"
-  - "arrested-for-filming"
-  - "arrested-for-speech"
-  - "first-amendment"
-  - "malicious-prosecution"
-  - "plaintiff-won"
-  - "qi-defeated"
-  - "qualified-immunity"
-  - "retaliation"
-  - "suing-the-city"
-  - "summary-judgment"
-  - "traffic-stop"
+  - louisiana
+  - mississippi
+  - texas
+  - arrested-for-filming
+  - arrested-for-speech
+  - first-amendment
+  - malicious-prosecution
+  - qualified-immunity
+  - retaliation
+  - suing-the-city
+  - summary-judgment
+  - traffic-stop
 cites:
-  - "monell-v-dep-t-of-soc-servs"
-  - "city-of-canton-v-harris"
-  - "bd-of-comm-rs-of-bryan-cnty-v-brown-brown"
+  - monell-v-dep-t-of-soc-servs
+  - city-of-canton-v-harris
+  - bd-of-comm-rs-of-bryan-cnty-v-brown-brown
 citedBy:
-  - "hartman-v-moore"
-  - "westfall-v-luna"
+  - hartman-v-moore
+  - westfall-v-luna
 ---
 
 ## What This Case Is About

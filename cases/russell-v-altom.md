@@ -1,27 +1,31 @@
 ---
-title: "Russell v. Altom"
-citation: "546 F. App'x 432 (5th Cir. 2013)"
-court: "United States Court of Appeals for the Fifth Circuit"
-dateDecided: 2013-10-04
-docketNumber: "12-20779"
-holding: "A grand jury indictment establishes probable cause sufficient to defeat both Fourth Amendment false arrest and First Amendment retaliation claims under § 1983, unless the plaintiff can show the grand jury's deliberations were tainted by law enforcement withholding relevant information."
+title: Russell v. Altom
+decisions:
+  - id: decision-1
+    citation: 546 F. App'x 432 (5th Cir. 2013)
+    court: United States Court of Appeals for the Fifth Circuit
+    dateDecided: 2013-10-04
+    docketNumber: 12-20779
+    outcomes:
+      - dismissed
+      - qi-granted
+    published: false
+    holding: A grand jury indictment establishes probable cause sufficient to defeat both Fourth Amendment false arrest and First Amendment retaliation claims under § 1983, unless the plaintiff can show the grand jury's deliberations were tainted by law enforcement withholding relevant information.
 officers:
-  - name: "Officer Wesley Altom"
+  - name: Officer Wesley Altom
 tags:
-  - "louisiana"
-  - "mississippi"
-  - "texas"
-  - "arrested-for-speech"
-  - "case-dismissed"
-  - "first-amendment"
-  - "fourth-amendment"
-  - "probable-cause"
-  - "qi-granted"
-  - "qualified-immunity"
-  - "wrongful-arrest"
+  - louisiana
+  - mississippi
+  - texas
+  - arrested-for-speech
+  - first-amendment
+  - fourth-amendment
+  - probable-cause
+  - qualified-immunity
+  - wrongful-arrest
 cites:
-  - "mesa-v-prejean"
-  - "ramirez-v-martinez"
+  - mesa-v-prejean
+  - ramirez-v-martinez
 citedBy: []
 ---
 

@@ -1,36 +1,40 @@
 ---
-title: "Zarnow v. City of Wichita Falls"
-citation: "614 F.3d 161 (5th Cir. 2010)"
-court: "United States Court of Appeals for the Fifth Circuit"
-dateDecided: 2010-08-09
-docketNumber: "09-10313"
-holding: "Affirmed summary judgment for the City where the police chief was found to be a policymaker but the plaintiff failed to establish a custom or policy of unconstitutional plain-view seizures; articulated standards for failure-to-train liability requiring specificity about how the training program was defective."
+title: Zarnow v. City of Wichita Falls
+decisions:
+  - id: decision-1
+    citation: 614 F.3d 161 (5th Cir. 2010)
+    court: United States Court of Appeals for the Fifth Circuit
+    dateDecided: 2010-08-09
+    docketNumber: 09-10313
+    outcomes:
+      - dismissed
+    published: true
+    holding: Affirmed summary judgment for the City where the police chief was found to be a policymaker but the plaintiff failed to establish a custom or policy of unconstitutional plain-view seizures; articulated standards for failure-to-train liability requiring specificity about how the training program was defective.
 officers:
-  - name: "Chief Ken Coughlin"
+  - name: Chief Ken Coughlin
 tags:
-  - "louisiana"
-  - "mississippi"
-  - "texas"
-  - "case-dismissed"
-  - "fourth-amendment"
-  - "suing-the-city"
+  - louisiana
+  - mississippi
+  - texas
+  - fourth-amendment
+  - suing-the-city
 cites:
-  - "monell-v-dep-t-of-soc-servs"
-  - "piotrowski-v-city-of-houston"
-  - "webster-v-city-of-houston"
-  - "bennett-v-city-of-slidell"
-  - "city-of-canton-v-harris"
-  - "peterson-v-city-of-fort-worth"
+  - monell-v-dep-t-of-soc-servs
+  - piotrowski-v-city-of-houston
+  - webster-v-city-of-houston
+  - bennett-v-city-of-slidell
+  - city-of-canton-v-harris
+  - peterson-v-city-of-fort-worth
 citedBy:
-  - "brown-v-tarrant-county"
-  - "fuentes-v-nueces-county"
-  - "graham-v-city-of-irving"
-  - "pinedo-v-city-of-dallas"
-  - "ratliff-v-aransas-county"
-  - "tamborello-v-town-of-highland-park"
-  - "westfall-v-luna"
-  - "winegarner-v-city-of-irving"
-  - "young-v-city-of-irving"
+  - brown-v-tarrant-county
+  - fuentes-v-nueces-county
+  - graham-v-city-of-irving
+  - pinedo-v-city-of-dallas
+  - ratliff-v-aransas-county
+  - tamborello-v-town-of-highland-park
+  - westfall-v-luna
+  - winegarner-v-city-of-irving
+  - young-v-city-of-irving
 ---
 
 ## What This Case Is About

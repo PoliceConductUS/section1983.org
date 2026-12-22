@@ -1,0 +1,31 @@
+---
+import type { Source } from "../lib/case-decisions";
+
+interface Props {
+  source: Source;
+}
+
+const { source } = Astro.props;
+const linkClass =
+  "focus-ring surface-link text-navy underline decoration-gold decoration-2 underline-offset-2";
+---
+
+{"unknown" in source ? (
+  <p class="text-sm text-slate-600">
+    We have not found a public copy of this ruling.{" "}
+    <a
+      href="https://policeconduct.org/about/contact/"
+      target="_blank"
+      rel="noopener"
+      class={linkClass}
+    >
+      {source.contactText} ↗<span class="sr-only"> (opens in a new tab)</span>
+    </a>
+  </p>
+) : (
+  <p class="text-sm">
+    <a href={source.href} target="_blank" rel="noopener" class={linkClass}>
+      {source.label} ↗<span class="sr-only"> (opens in a new tab)</span>
+    </a>
+  </p>
+)}

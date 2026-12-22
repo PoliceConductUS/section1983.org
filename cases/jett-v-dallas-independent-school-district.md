@@ -1,25 +1,28 @@
 ---
-title: "Jett v. Dallas Independent School District"
-citation: "491 U.S. 701 (1989)"
-court: "U.S. Supreme Court"
-dateDecided: 1989-06-22
-docketNumber: "87-2084"
-courtlistener: "https://www.courtlistener.com/c/U.S./491/701/"
-holding: "Section 1983 supplies the exclusive federal damages remedy for the alleged § 1981 violation by state actors, with municipal liability governed by the policy-or-custom requirement."
+title: Jett v. Dallas Independent School District
+decisions:
+  - id: decision-1
+    citation: 491 U.S. 701 (1989)
+    court: U.S. Supreme Court
+    dateDecided: 1989-06-22
+    docketNumber: 87-2084
+    holding: Section 1983 supplies the exclusive federal damages remedy for the alleged § 1981 violation by state actors, with municipal liability governed by the policy-or-custom requirement.
+    opinionUrl: https://www.courtlistener.com/c/U.S./491/701/
+    sourceKind: opinion
 tags:
-  - "national"
-  - "respondeat-superior"
-  - "school-case"
-  - "suing-the-city"
+  - national
+  - respondeat-superior
+  - school-case
+  - suing-the-city
 cites:
-  - "monell-v-dep-t-of-soc-servs"
-  - "city-of-st-louis-v-praprotnik"
+  - monell-v-dep-t-of-soc-servs
+  - city-of-st-louis-v-praprotnik
 citedBy:
-  - "culbertson-v-lykos"
-  - "davenport-v-city-of-garland-tex"
-  - "peterson-v-city-of-fort-worth"
-  - "piotrowski-v-city-of-houston"
-  - "valle-v-city-of-houston"
+  - culbertson-v-lykos
+  - davenport-v-city-of-garland-tex
+  - peterson-v-city-of-fort-worth
+  - piotrowski-v-city-of-houston
+  - valle-v-city-of-houston
 ---
 
 ## What This Case Is About

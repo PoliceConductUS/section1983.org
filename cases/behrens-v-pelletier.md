@@ -1,25 +1,28 @@
 ---
-title: "Behrens v. Pelletier"
-citation: "516 U.S. 299 (1996)"
-court: "U.S. Supreme Court"
-dateDecided: 1996-02-21
-docketNumber: "94-1244"
-courtlistener: "https://www.courtlistener.com/c/U.S./516/299/"
-holding: "A defendant who appealed a qualified-immunity ruling on a motion to dismiss may take a second interlocutory appeal after summary judgment is denied. A summary judgment denial is appealable when the defendant raises a legal issue, even if the district court also found disputed facts. The Court noted that district courts in several circuits may certify a frivolous appeal and keep the case moving."
+title: Behrens v. Pelletier
+decisions:
+  - id: decision-1
+    citation: 516 U.S. 299 (1996)
+    court: U.S. Supreme Court
+    dateDecided: 1996-02-21
+    docketNumber: 94-1244
+    holding: A defendant who appealed a qualified-immunity ruling on a motion to dismiss may take a second interlocutory appeal after summary judgment is denied. A summary judgment denial is appealable when the defendant raises a legal issue, even if the district court also found disputed facts. The Court noted that district courts in several circuits may certify a frivolous appeal and keep the case moving.
+    opinionUrl: https://www.courtlistener.com/c/U.S./516/299/
+    sourceKind: opinion
 officers:
-  - name: "Supervisory Agent John W. Behrens"
+  - name: Supervisory Agent John W. Behrens
 tags:
-  - "national"
-  - "federal-agents"
-  - "qualified-immunity"
-  - "summary-judgment"
+  - national
+  - federal-agents
+  - qualified-immunity
+  - summary-judgment
 cites:
-  - "anderson-v-creighton"
-  - "bivens-v-six-unknown-named-agents"
-  - "cohen-v-beneficial-indus-loan-corp"
-  - "harlow-v-fitzgerald"
-  - "johnson-v-jones"
-  - "mitchell-v-forsyth"
+  - anderson-v-creighton
+  - bivens-v-six-unknown-named-agents
+  - cohen-v-beneficial-indus-loan-corp
+  - harlow-v-fitzgerald
+  - johnson-v-jones
+  - mitchell-v-forsyth
 citedBy: []
 ---
 

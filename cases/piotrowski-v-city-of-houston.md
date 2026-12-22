@@ -1,58 +1,63 @@
 ---
-title: "Piotrowski v. City of Houston"
-citation: "237 F.3d 567 (5th Cir. 2001)"
-court: "United States Court of Appeals for the Fifth Circuit"
-dateDecided: 2001-01-17
-docketNumber: "98-21032"
-courtlistener: "https://www.courtlistener.com/c/F.3d/237/567/"
-holding: "The Fifth Circuit threw out a verdict of over $20 million because no Houston policy or custom was the moving force behind the plaintiff's shooting. Municipal liability requires a policymaker, an official policy or custom, and a constitutional violation whose moving force is that policy or custom."
+title: Piotrowski v. City of Houston
+decisions:
+  - id: decision-1
+    citation: 237 F.3d 567 (5th Cir. 2001)
+    court: United States Court of Appeals for the Fifth Circuit
+    dateDecided: 2001-01-17
+    docketNumber: 98-21032
+    outcomes:
+      - dismissed
+    published: true
+    holding: The Fifth Circuit threw out a verdict of over $20 million because no Houston policy or custom was the moving force behind the plaintiff's shooting. Municipal liability requires a policymaker, an official policy or custom, and a constitutional violation whose moving force is that policy or custom.
+    opinionUrl: https://www.courtlistener.com/c/F.3d/237/567/
+    sourceKind: opinion
 officers:
-  - name: "Detective 'Spider' Fincher"
-  - name: "Detective Charles Wells"
-  - name: "Officer John Liles"
-  - name: "Lieutenant Reece"
-  - name: "Captain Adams"
-  - name: "Detective Kenneth Ray Williamson"
+  - name: Detective 'Spider' Fincher
+  - name: Detective Charles Wells
+  - name: Officer John Liles
+  - name: Lieutenant Reece
+  - name: Captain Adams
+  - name: Detective Kenneth Ray Williamson
 tags:
-  - "louisiana"
-  - "mississippi"
-  - "texas"
-  - "landmark"
-  - "case-dismissed"
-  - "suing-the-city"
+  - louisiana
+  - mississippi
+  - texas
+  - landmark
+  - suing-the-city
 cites:
-  - "city-of-st-louis-v-praprotnik"
-  - "monell-v-dep-t-of-soc-servs"
-  - "bd-of-comm-rs-of-bryan-cnty-v-brown-brown"
-  - "bennett-v-city-of-slidell"
-  - "webster-v-city-of-houston"
-  - "snyder-v-trepagnier"
-  - "city-of-canton-v-harris"
-  - "jett-v-dallas-independent-school-district"
+  - city-of-st-louis-v-praprotnik
+  - monell-v-dep-t-of-soc-servs
+  - bd-of-comm-rs-of-bryan-cnty-v-brown-brown
+  - bennett-v-city-of-slidell
+  - webster-v-city-of-houston
+  - snyder-v-trepagnier
+  - city-of-canton-v-harris
+  - jett-v-dallas-independent-school-district
 citedBy:
-  - "brown-v-tarrant-county"
-  - "burge-v-st-tammany-parish"
-  - "culbertson-v-lykos"
-  - "davenport-v-city-of-garland-tex"
-  - "deville-v-marcantel"
-  - "fuentes-v-nueces-county"
-  - "hicks-v-stahl"
-  - "livingston-v-desoto-indep-sch-dist"
-  - "maxwell-v-mesquite-isd"
-  - "morris-v-mekdessie"
-  - "peterson-v-city-of-fort-worth"
-  - "pineda-v-city-of-houston"
-  - "pinedo-v-city-of-dallas"
-  - "ratliff-v-aransas-county"
-  - "sanchez-v-young-county"
-  - "skyy-v-city-of-arlington"
-  - "swilley-v-city-of-houston"
-  - "tamborello-v-town-of-highland-park"
-  - "valle-v-city-of-houston"
-  - "wafer-v-molina"
-  - "winegarner-v-city-of-irving"
-  - "young-v-city-of-irving"
-  - "zarnow-v-city-of-wichita-falls"
+  - brown-v-tarrant-county
+  - burge-v-st-tammany-parish
+  - culbertson-v-lykos
+  - davenport-v-city-of-garland-tex
+  - deville-v-marcantel
+  - fuentes-v-nueces-county
+  - hicks-v-stahl
+  - livingston-v-desoto-indep-sch-dist
+  - maxwell-v-mesquite-isd
+  - morris-v-mekdessie
+  - peterson-v-city-of-fort-worth
+  - pineda-v-city-of-houston
+  - pinedo-v-city-of-dallas
+  - ratliff-v-aransas-county
+  - sanchez-v-young-county
+  - skyy-v-city-of-arlington
+  - swilley-v-city-of-houston
+  - tamborello-v-town-of-highland-park
+  - valle-v-city-of-houston
+  - wafer-v-molina
+  - winegarner-v-city-of-irving
+  - young-v-city-of-irving
+  - zarnow-v-city-of-wichita-falls
 ---
 
 ## What Happened

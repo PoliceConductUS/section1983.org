@@ -1,25 +1,27 @@
 ---
-title: "Whren v. United States"
-citation: "517 U.S. 806 (1996)"
-court: "U.S. Supreme Court"
-dateDecided: 1996-06-10
-docketNumber: "95-5841"
-holding: "The temporary detention of a motorist upon probable cause to believe he has violated traffic laws does not violate the Fourth Amendment's prohibition against unreasonable seizures, even if a reasonable officer would not have stopped the motorist absent some additional law enforcement objective. Subjective intentions play no role in ordinary probable-cause Fourth Amendment analysis."
+title: Whren v. United States
+decisions:
+  - id: decision-1
+    citation: 517 U.S. 806 (1996)
+    court: U.S. Supreme Court
+    dateDecided: 1996-06-10
+    docketNumber: 95-5841
+    holding: The temporary detention of a motorist upon probable cause to believe he has violated traffic laws does not violate the Fourth Amendment's prohibition against unreasonable seizures, even if a reasonable officer would not have stopped the motorist absent some additional law enforcement objective. Subjective intentions play no role in ordinary probable-cause Fourth Amendment analysis.
 officers:
-  - name: "Officer Ephraim Soto"
+  - name: Officer Ephraim Soto
 tags:
-  - "national"
-  - "fourth-amendment"
-  - "landmark"
-  - "probable-cause"
-  - "reasonable-suspicion"
-  - "traffic-stop"
+  - national
+  - fourth-amendment
+  - landmark
+  - probable-cause
+  - reasonable-suspicion
+  - traffic-stop
 cites:
-  - "tennessee-v-garner"
+  - tennessee-v-garner
 citedBy:
-  - "atwater-v-city-of-lago-vista"
-  - "devenpeck-v-alford"
-  - "united-states-v-lopez-moreno"
+  - atwater-v-city-of-lago-vista
+  - devenpeck-v-alford
+  - united-states-v-lopez-moreno
 ---
 
 ## What This Case Is About

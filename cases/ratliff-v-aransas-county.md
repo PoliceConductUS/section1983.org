@@ -1,38 +1,42 @@
 ---
-title: "Ratliff v. Aransas County"
-citation: "948 F.3d 281 (5th Cir. 2020)"
-court: "United States Court of Appeals for the Fifth Circuit"
-dateDecided: 2020-01-15
-docketNumber: "19-40121"
-holding: "A deputy who shot a man holding a loaded pistol after he ignored five orders to drop it had qualified immunity, even if the gun was never pointed at him."
+title: Ratliff v. Aransas County
+decisions:
+  - id: decision-1
+    citation: 948 F.3d 281 (5th Cir. 2020)
+    court: United States Court of Appeals for the Fifth Circuit
+    dateDecided: 2020-01-15
+    docketNumber: 19-40121
+    outcomes:
+      - dismissed
+      - qi-granted
+    published: true
+    holding: A deputy who shot a man holding a loaded pistol after he ignored five orders to drop it had qualified immunity, even if the gun was never pointed at him.
 officers:
-  - name: "Deputy Colby Scudder"
-  - name: "Deputy Raymond Sheffield"
+  - name: Deputy Colby Scudder
+  - name: Deputy Raymond Sheffield
 tags:
-  - "louisiana"
-  - "mississippi"
-  - "texas"
-  - "beaten-by-police"
-  - "case-dismissed"
-  - "domestic-violence"
-  - "fourth-amendment"
-  - "police-shooting"
-  - "qualified-immunity"
-  - "suing-the-city"
-  - "qi-granted"
+  - louisiana
+  - mississippi
+  - texas
+  - beaten-by-police
+  - domestic-violence
+  - fourth-amendment
+  - police-shooting
+  - qualified-immunity
+  - suing-the-city
 cites:
-  - "monell-v-dep-t-of-soc-servs"
-  - "bell-atlantic-corp-v-twombly"
-  - "ashcroft-v-iqbal"
-  - "leatherman-v-tarrant-cnty"
-  - "graham-v-connor"
-  - "mullenix-v-luna"
-  - "tolan-v-cotton"
-  - "hope-v-pelzer"
-  - "pe-a-v-city-of-rio-grande"
-  - "piotrowski-v-city-of-houston"
-  - "zarnow-v-city-of-wichita-falls"
-  - "freeman-v-gore"
+  - monell-v-dep-t-of-soc-servs
+  - bell-atlantic-corp-v-twombly
+  - ashcroft-v-iqbal
+  - leatherman-v-tarrant-cnty
+  - graham-v-connor
+  - mullenix-v-luna
+  - tolan-v-cotton
+  - hope-v-pelzer
+  - pe-a-v-city-of-rio-grande
+  - piotrowski-v-city-of-houston
+  - zarnow-v-city-of-wichita-falls
+  - freeman-v-gore
 citedBy: []
 ---
 

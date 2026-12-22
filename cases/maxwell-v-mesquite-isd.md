@@ -1,23 +1,26 @@
 ---
-title: "Maxwell v. Mesquite ISD"
-citation: "No. 3:20-CV-3581-S (N.D. Tex. Sept. 19, 2021)"
-court: "United States District Court for the Northern District of Texas"
-dateDecided: 2021-09-19
-docketNumber: "3:20-CV-3581-S"
-holding: "The court dismissed an instructional aide's First Amendment retaliation complaint with leave to amend because it inadequately alleged municipal responsibility and the content of the speech claimed to address a public concern."
+title: Maxwell v. Mesquite ISD
+decisions:
+  - id: decision-1
+    citation: No. 3:20-CV-3581-S (N.D. Tex. Sept. 19, 2021)
+    court: United States District Court for the Northern District of Texas
+    dateDecided: 2021-09-19
+    docketNumber: 3:20-CV-3581-S
+    outcomes:
+      - dismissed
+    holding: The court dismissed an instructional aide's First Amendment retaliation complaint with leave to amend because it inadequately alleged municipal responsibility and the content of the speech claimed to address a public concern.
 tags:
-  - "case-dismissed"
-  - "first-amendment"
-  - "first-amendment-retaliation"
-  - "school-case"
-  - "suing-the-city"
-  - "texas"
+  - first-amendment
+  - first-amendment-retaliation
+  - school-case
+  - suing-the-city
+  - texas
 cites:
-  - "monell-v-dep-t-of-soc-servs"
-  - "piotrowski-v-city-of-houston"
-  - "webster-v-city-of-houston"
-  - "ashcroft-v-iqbal"
-  - "bell-atlantic-corp-v-twombly"
+  - monell-v-dep-t-of-soc-servs
+  - piotrowski-v-city-of-houston
+  - webster-v-city-of-houston
+  - ashcroft-v-iqbal
+  - bell-atlantic-corp-v-twombly
 citedBy: []
 ---
 

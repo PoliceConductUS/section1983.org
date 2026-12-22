@@ -1,43 +1,47 @@
 ---
-title: "Pineda v. City of Houston"
-citation: "291 F.3d 325 (5th Cir. 2002)"
-court: "United States Court of Appeals for the Fifth Circuit"
-dateDecided: 2002-05-09
-docketNumber: "01-20189"
-holding: "Houston was not liable for a fatal warrantless raid because the family could not prove a city custom of illegal searches or inadequate training. The Fifth Circuit affirmed summary judgment on the § 1983 claim and changed the dismissal of the state claims to one without prejudice."
+title: Pineda v. City of Houston
+decisions:
+  - id: decision-1
+    citation: 291 F.3d 325 (5th Cir. 2002)
+    court: United States Court of Appeals for the Fifth Circuit
+    dateDecided: 2002-05-09
+    docketNumber: 01-20189
+    outcomes:
+      - dismissed
+    published: true
+    holding: Houston was not liable for a fatal warrantless raid because the family could not prove a city custom of illegal searches or inadequate training. The Fifth Circuit affirmed summary judgment on the § 1983 claim and changed the dismissal of the state claims to one without prejudice.
 officers:
-  - name: "Officer Pete Herrada"
-  - name: "Officer J.R. Willis"
-  - name: "Sergeant Darrell Strouse"
-  - name: "Officer David Perkins"
-  - name: "Officer Lamont Tillery"
-  - name: "Officer David Barrera"
+  - name: Officer Pete Herrada
+  - name: Officer J.R. Willis
+  - name: Sergeant Darrell Strouse
+  - name: Officer David Perkins
+  - name: Officer Lamont Tillery
+  - name: Officer David Barrera
 tags:
-  - "louisiana"
-  - "mississippi"
-  - "texas"
-  - "case-dismissed"
-  - "fourth-amendment"
-  - "killed-by-police"
-  - "police-shooting"
-  - "suing-the-city"
+  - louisiana
+  - mississippi
+  - texas
+  - fourth-amendment
+  - killed-by-police
+  - police-shooting
+  - suing-the-city
 cites:
-  - "monell-v-dep-t-of-soc-servs"
-  - "piotrowski-v-city-of-houston"
-  - "owen-v-city-of-independence"
-  - "bennett-v-city-of-slidell"
-  - "webster-v-city-of-houston"
-  - "bd-of-comm-rs-of-bryan-cnty-v-brown-brown"
-  - "brown-v-bryan-county-bryan-county"
-  - "city-of-canton-v-harris"
+  - monell-v-dep-t-of-soc-servs
+  - piotrowski-v-city-of-houston
+  - owen-v-city-of-independence
+  - bennett-v-city-of-slidell
+  - webster-v-city-of-houston
+  - bd-of-comm-rs-of-bryan-cnty-v-brown-brown
+  - brown-v-bryan-county-bryan-county
+  - city-of-canton-v-harris
 citedBy:
-  - "burge-v-st-tammany-parish"
-  - "fuentes-v-nueces-county"
-  - "hutcheson-v-dallas-county"
-  - "peterson-v-city-of-fort-worth"
-  - "tamborello-v-town-of-highland-park"
-  - "valle-v-city-of-houston"
-  - "young-v-city-of-irving"
+  - burge-v-st-tammany-parish
+  - fuentes-v-nueces-county
+  - hutcheson-v-dallas-county
+  - peterson-v-city-of-fort-worth
+  - tamborello-v-town-of-highland-park
+  - valle-v-city-of-houston
+  - young-v-city-of-irving
 ---
 
 ## What This Case Is About

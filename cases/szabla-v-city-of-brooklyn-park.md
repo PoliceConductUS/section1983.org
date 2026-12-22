@@ -1,33 +1,38 @@
 ---
-title: "Szabla v. City of Brooklyn Park"
-citation: "486 F.3d 385 (8th Cir. 2007)"
-court: "United States Court of Appeals for the Eighth Circuit"
-dateDecided: 2007-05-18
-docketNumber: "04-2538"
-courtlistener: "https://www.courtlistener.com/opinion/797743/henry-szabla-v-city-of-brooklyn-park/"
-holding: "The full Eighth Circuit held that Brooklyn Park was not liable under § 1983 after a police dog bit a man sleeping in a park without warning. The city's dog policy was lawful on its face, and its silence about warnings did not show deliberate indifference because the right to a warning was not clearly established in August 2000."
+title: Szabla v. City of Brooklyn Park
+decisions:
+  - id: decision-1
+    citation: 486 F.3d 385 (8th Cir. 2007)
+    court: United States Court of Appeals for the Eighth Circuit
+    dateDecided: 2007-05-18
+    docketNumber: 04-2538
+    outcomes:
+      - dismissed
+    published: true
+    holding: The full Eighth Circuit held that Brooklyn Park was not liable under § 1983 after a police dog bit a man sleeping in a park without warning. The city's dog policy was lawful on its face, and its silence about warnings did not show deliberate indifference because the right to a warning was not clearly established in August 2000.
+    opinionUrl: https://www.courtlistener.com/opinion/797743/henry-szabla-v-city-of-brooklyn-park/
+    sourceKind: opinion
 tags:
-  - "arkansas"
-  - "iowa"
-  - "minnesota"
-  - "missouri"
-  - "nebraska"
-  - "north-dakota"
-  - "south-dakota"
-  - "excessive-force"
-  - "fourth-amendment"
-  - "section-1983"
-  - "landmark"
-  - "suing-the-city"
-  - "summary-judgment"
-  - "case-dismissed"
+  - arkansas
+  - iowa
+  - minnesota
+  - missouri
+  - nebraska
+  - north-dakota
+  - south-dakota
+  - excessive-force
+  - fourth-amendment
+  - section-1983
+  - landmark
+  - suing-the-city
+  - summary-judgment
 officers:
-  - name: "Officer Steven Baker"
-  - name: "Officer Justin Tourville"
-  - name: "Sergeant Stephen Holm"
+  - name: Officer Steven Baker
+  - name: Officer Justin Tourville
+  - name: Sergeant Stephen Holm
 citedBy: []
 cites:
-  - "kuha-v-city-of-minnetonka"
+  - kuha-v-city-of-minnetonka
 ---
 
 ## What Happened

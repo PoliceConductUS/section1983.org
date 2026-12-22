@@ -1,22 +1,26 @@
 ---
-title: "Siglar v. Hightower"
-citation: "112 F.3d 191 (5th Cir. 1997)"
-court: "United States Court of Appeals for the Fifth Circuit"
-dateDecided: 1997-05-08
-docketNumber: "96-11096"
-holding: "A bruised ear that was sore for three days was too minor an injury to support a prisoner's excessive force or emotional suffering claim. The Fifth Circuit affirmed dismissal and held that the Prison Litigation Reform Act requires a physical injury that is more than de minimis but need not be significant."
+title: Siglar v. Hightower
+decisions:
+  - id: decision-1
+    citation: 112 F.3d 191 (5th Cir. 1997)
+    court: United States Court of Appeals for the Fifth Circuit
+    dateDecided: 1997-05-08
+    docketNumber: 96-11096
+    outcomes:
+      - dismissed
+    published: true
+    holding: A bruised ear that was sore for three days was too minor an injury to support a prisoner's excessive force or emotional suffering claim. The Fifth Circuit affirmed dismissal and held that the Prison Litigation Reform Act requires a physical injury that is more than de minimis but need not be significant.
 officers:
-  - name: "Corrections Officer Ejike S. Nwose"
-  - name: "Corrections Officer James L. Alexander"
-  - name: "Corrections Officer Melissa K. Whitehead"
+  - name: Corrections Officer Ejike S. Nwose
+  - name: Corrections Officer James L. Alexander
+  - name: Corrections Officer Melissa K. Whitehead
 tags:
-  - "louisiana"
-  - "mississippi"
-  - "texas"
-  - "beaten-by-police"
-  - "case-dismissed"
-  - "eighth-amendment"
-  - "prisoner-case"
+  - louisiana
+  - mississippi
+  - texas
+  - beaten-by-police
+  - eighth-amendment
+  - prisoner-case
 cites: []
 citedBy: []
 ---

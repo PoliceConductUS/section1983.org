@@ -1,30 +1,34 @@
 ---
-title: "Johnson v. Jones"
-citation: "515 U.S. 304 (1995)"
-court: "U.S. Supreme Court"
-dateDecided: 1995-06-12
-docketNumber: "94-455"
-courtlistener: "https://www.courtlistener.com/c/U.S./515/304/"
-holding: "An officer who raises qualified immunity cannot immediately appeal a summary judgment order to the extent the order decides only that the pretrial record shows a genuine issue of fact for trial. That kind of evidence-sufficiency ruling is not a final decision under the collateral order doctrine."
+title: Johnson v. Jones
+decisions:
+  - id: decision-1
+    citation: 515 U.S. 304 (1995)
+    court: U.S. Supreme Court
+    dateDecided: 1995-06-12
+    docketNumber: 94-455
+    outcomes:
+      - qi-denied
+    holding: An officer who raises qualified immunity cannot immediately appeal a summary judgment order to the extent the order decides only that the pretrial record shows a genuine issue of fact for trial. That kind of evidence-sufficiency ruling is not a final decision under the collateral order doctrine.
+    opinionUrl: https://www.courtlistener.com/c/U.S./515/304/
+    sourceKind: opinion
 officers:
-  - name: "Officer Tyson Johnson"
+  - name: Officer Tyson Johnson
 tags:
-  - "national"
-  - "landmark"
-  - "beaten-by-police"
-  - "excessive-force"
-  - "fourth-amendment"
-  - "qualified-immunity"
-  - "qi-defeated"
-  - "section-1983"
-  - "summary-judgment"
+  - national
+  - landmark
+  - beaten-by-police
+  - excessive-force
+  - fourth-amendment
+  - qualified-immunity
+  - section-1983
+  - summary-judgment
 cites:
-  - "cohen-v-beneficial-indus-loan-corp"
-  - "harlow-v-fitzgerald"
-  - "mitchell-v-forsyth"
+  - cohen-v-beneficial-indus-loan-corp
+  - harlow-v-fitzgerald
+  - mitchell-v-forsyth
 citedBy:
-  - "behrens-v-pelletier"
-  - "plumhoff-v-rickard"
+  - behrens-v-pelletier
+  - plumhoff-v-rickard
 ---
 
 ## What Happened

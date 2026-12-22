@@ -1,37 +1,41 @@
 ---
-title: "Fraire v. City of Arlington"
-citation: "957 F.2d 1268 (5th Cir. 1992)"
-court: "United States Court of Appeals for the Fifth Circuit"
-dateDecided: 1992-04-10
-docketNumber: "91-1597"
-holding: "An officer who shot a driver speeding straight at him had qualified immunity, and the family showed no city policy that caused the shooting."
+title: Fraire v. City of Arlington
+decisions:
+  - id: decision-1
+    citation: 957 F.2d 1268 (5th Cir. 1992)
+    court: United States Court of Appeals for the Fifth Circuit
+    dateDecided: 1992-04-10
+    docketNumber: 91-1597
+    outcomes:
+      - qi-granted
+    published: true
+    holding: An officer who shot a driver speeding straight at him had qualified immunity, and the family showed no city policy that caused the shooting.
 officers:
-  - name: "Officer James W. Lowery, Jr."
+  - name: Officer James W. Lowery, Jr.
 tags:
-  - "louisiana"
-  - "mississippi"
-  - "texas"
-  - "killed-by-police"
-  - "police-shooting"
-  - "qualified-immunity"
-  - "suing-the-city"
-  - "qi-granted"
+  - louisiana
+  - mississippi
+  - texas
+  - killed-by-police
+  - police-shooting
+  - qualified-immunity
+  - suing-the-city
 cites:
-  - "graham-v-connor"
-  - "tennessee-v-garner"
-  - "monell-v-dep-t-of-soc-servs"
-  - "city-of-canton-v-harris"
-  - "anderson-v-creighton"
-  - "harlow-v-fitzgerald"
-  - "malley-v-briggs"
+  - graham-v-connor
+  - tennessee-v-garner
+  - monell-v-dep-t-of-soc-servs
+  - city-of-canton-v-harris
+  - anderson-v-creighton
+  - harlow-v-fitzgerald
+  - malley-v-briggs
 citedBy:
-  - "brown-v-bryan-county-bryan-county"
-  - "carnaby-v-city-of-houston"
-  - "davenport-v-city-of-garland-tex"
-  - "gonzales-v-westbrook"
-  - "harmon-v-city-of-arlington"
-  - "peterson-v-city-of-fort-worth"
-  - "tamborello-v-town-of-highland-park"
+  - brown-v-bryan-county-bryan-county
+  - carnaby-v-city-of-houston
+  - davenport-v-city-of-garland-tex
+  - gonzales-v-westbrook
+  - harmon-v-city-of-arlington
+  - peterson-v-city-of-fort-worth
+  - tamborello-v-town-of-highland-park
 ---
 
 ## What This Case Is About

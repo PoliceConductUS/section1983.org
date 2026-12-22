@@ -1,26 +1,30 @@
 ---
-title: "Prim v. Stein"
-citation: "6 F.4th 584 (5th Cir. 2021)"
-court: "United States Court of Appeals for the Fifth Circuit"
-dateDecided: 2021-07-27
-docketNumber: "20-20387"
-holding: "Officers had probable cause to arrest a couple for public intoxication, even if the wife's multiple sclerosis caused her to appear drunk."
+title: Prim v. Stein
+decisions:
+  - id: decision-1
+    citation: 6 F.4th 584 (5th Cir. 2021)
+    court: United States Court of Appeals for the Fifth Circuit
+    dateDecided: 2021-07-27
+    docketNumber: 20-20387
+    outcomes:
+      - dismissed
+      - qi-granted
+    published: true
+    holding: Officers had probable cause to arrest a couple for public intoxication, even if the wife's multiple sclerosis caused her to appear drunk.
 officers:
-  - name: "Deputy Stein"
-  - name: "Lieutenant Webb"
-  - name: "Detective Terrell"
+  - name: Deputy Stein
+  - name: Lieutenant Webb
+  - name: Detective Terrell
 tags:
-  - "louisiana"
-  - "mississippi"
-  - "texas"
-  - "case-dismissed"
-  - "fourth-amendment"
-  - "probable-cause"
-  - "qi-granted"
-  - "qualified-immunity"
+  - louisiana
+  - mississippi
+  - texas
+  - fourth-amendment
+  - probable-cause
+  - qualified-immunity
 cites:
-  - "harlow-v-fitzgerald"
-  - "illinois-v-gates"
+  - harlow-v-fitzgerald
+  - illinois-v-gates
 citedBy: []
 ---
 

@@ -1,25 +1,28 @@
 ---
-title: "Traylor v. Yorka"
-citation: "No. 22-10783 (5th Cir. 2024)"
-court: "United States Court of Appeals for the Fifth Circuit"
-dateDecided: 2024-01-19
-docketNumber: "22-10783"
-holding: "Off-duty Dallas officer Gideon Yorka had qualified immunity on every claim from a bar altercation. The Fifth Circuit affirmed on excessive force and unlawful arrest, and reversed the denial of immunity on fabrication of evidence because the right was not clearly established on these facts."
+title: Traylor v. Yorka
+decisions:
+  - id: decision-1
+    citation: No. 22-10783 (5th Cir. 2024)
+    court: United States Court of Appeals for the Fifth Circuit
+    dateDecided: 2024-01-19
+    docketNumber: 22-10783
+    outcomes:
+      - qi-granted
+    holding: Off-duty Dallas officer Gideon Yorka had qualified immunity on every claim from a bar altercation. The Fifth Circuit affirmed on excessive force and unlawful arrest, and reversed the denial of immunity on fabrication of evidence because the right was not clearly established on these facts.
 officers:
-  - name: "Officer Gideon Yorka"
+  - name: Officer Gideon Yorka
 tags:
-  - "louisiana"
-  - "mississippi"
-  - "texas"
-  - "beaten-by-police"
-  - "fourth-amendment"
-  - "lied-in-report"
-  - "qi-granted"
-  - "qualified-immunity"
-  - "wrongful-arrest"
+  - louisiana
+  - mississippi
+  - texas
+  - beaten-by-police
+  - fourth-amendment
+  - lied-in-report
+  - qualified-immunity
+  - wrongful-arrest
 cites:
-  - "graham-v-connor"
-  - "deville-v-marcantel"
+  - graham-v-connor
+  - deville-v-marcantel
 citedBy: []
 ---
 

@@ -1,29 +1,33 @@
 ---
-title: "Piazza v. Mayne"
-citation: "217 F.3d 239 (5th Cir. 2000)"
-court: "United States Court of Appeals for the Fifth Circuit"
-dateDecided: 2000-06-26
-docketNumber: "99-30019"
-holding: "A wildlife agent was entitled to qualified immunity because the plaintiff failed to show that he lacked probable cause to issue a citation. The Fifth Circuit found no constitutional violation, even though the Louisiana Supreme Court had reversed the resulting conviction."
+title: Piazza v. Mayne
+decisions:
+  - id: decision-1
+    citation: 217 F.3d 239 (5th Cir. 2000)
+    court: United States Court of Appeals for the Fifth Circuit
+    dateDecided: 2000-06-26
+    docketNumber: 99-30019
+    outcomes:
+      - dismissed
+      - qi-granted
+    published: true
+    holding: A wildlife agent was entitled to qualified immunity because the plaintiff failed to show that he lacked probable cause to issue a citation. The Fifth Circuit found no constitutional violation, even though the Louisiana Supreme Court had reversed the resulting conviction.
 officers:
-  - name: "Agent Jeff Mayne"
+  - name: Agent Jeff Mayne
 tags:
-  - "louisiana"
-  - "mississippi"
-  - "texas"
-  - "case-dismissed"
-  - "fourteenth-amendment"
-  - "fourth-amendment"
-  - "malicious-prosecution"
-  - "probable-cause"
-  - "qualified-immunity"
-  - "qi-granted"
+  - louisiana
+  - mississippi
+  - texas
+  - fourteenth-amendment
+  - fourth-amendment
+  - malicious-prosecution
+  - probable-cause
+  - qualified-immunity
 cites:
-  - "harlow-v-fitzgerald"
-  - "texas-v-brown"
+  - harlow-v-fitzgerald
+  - texas-v-brown
 citedBy:
-  - "club-retro-v-hilton"
-  - "wafer-v-molina"
+  - club-retro-v-hilton
+  - wafer-v-molina
 ---
 
 ## What This Case Is About

@@ -1,24 +1,27 @@
 ---
-title: "Pennsylvania v. Muniz"
-citation: "496 U.S. 582 (1990)"
-court: "U.S. Supreme Court"
-dateDecided: 1990-06-18
-docketNumber: "89-213"
-courtlistener: "https://www.courtlistener.com/c/U.S./496/582/"
-holding: "An unwarned suspect's answer about the date of his sixth birthday had to be suppressed, but his answers to seven booking questions were admissible. His slurred speech and the remarks he made during the sobriety and breath tests were also admissible."
+title: Pennsylvania v. Muniz
+decisions:
+  - id: decision-1
+    citation: 496 U.S. 582 (1990)
+    court: U.S. Supreme Court
+    dateDecided: 1990-06-18
+    docketNumber: 89-213
+    holding: An unwarned suspect's answer about the date of his sixth birthday had to be suppressed, but his answers to seven booking questions were admissible. His slurred speech and the remarks he made during the sobriety and breath tests were also admissible.
+    opinionUrl: https://www.courtlistener.com/c/U.S./496/582/
+    sourceKind: opinion
 officers:
-  - name: "Officer Hosterman"
+  - name: Officer Hosterman
 tags:
-  - "national"
-  - "fifth-amendment"
-  - "landmark"
-  - "miranda"
+  - national
+  - fifth-amendment
+  - landmark
+  - miranda
 cites:
-  - "miranda-v-arizona"
+  - miranda-v-arizona
 citedBy:
-  - "alford-v-state"
-  - "presley-v-city-of-benbrook"
-  - "united-states-v-lugo"
+  - alford-v-state
+  - presley-v-city-of-benbrook
+  - united-states-v-lugo
 ---
 
 ## What This Case Is About

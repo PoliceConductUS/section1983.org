@@ -1,32 +1,36 @@
 ---
-title: "Michalik v. Hermann"
-citation: "422 F.3d 252 (5th Cir. 2005)"
-court: "United States Court of Appeals for the Fifth Circuit"
-dateDecided: 2005-08-17
-docketNumber: "03-30780"
-holding: "Officers who neither prepared nor presented a search warrant application cannot be held liable under Malley v. Briggs for the warrant's lack of probable cause; only the affiant or the person who actually prepared the application may be liable."
+title: Michalik v. Hermann
+decisions:
+  - id: decision-1
+    citation: 422 F.3d 252 (5th Cir. 2005)
+    court: United States Court of Appeals for the Fifth Circuit
+    dateDecided: 2005-08-17
+    docketNumber: 03-30780
+    outcomes:
+      - dismissed
+      - qi-denied
+      - qi-granted
+    published: true
+    holding: Officers who neither prepared nor presented a search warrant application cannot be held liable under Malley v. Briggs for the warrant's lack of probable cause; only the affiant or the person who actually prepared the application may be liable.
 officers:
-  - name: "Deputy Sheriff Mike Hermann"
-  - name: "Officer Paul Toye"
-  - name: "Agent Eric Levis"
-  - name: "Trooper John Fitzpatrick"
-  - name: "Officer Kevin Guillot"
+  - name: Deputy Sheriff Mike Hermann
+  - name: Officer Paul Toye
+  - name: Agent Eric Levis
+  - name: Trooper John Fitzpatrick
+  - name: Officer Kevin Guillot
 tags:
-  - "louisiana"
-  - "mississippi"
-  - "texas"
-  - "case-dismissed"
-  - "fourth-amendment"
-  - "qi-defeated"
-  - "qi-granted"
-  - "qualified-immunity"
-  - "searched-illegally"
+  - louisiana
+  - mississippi
+  - texas
+  - fourth-amendment
+  - qualified-immunity
+  - searched-illegally
 cites:
-  - "franks-v-delaware"
-  - "malley-v-briggs"
-  - "mendenhall-v-riser"
+  - franks-v-delaware
+  - malley-v-briggs
+  - mendenhall-v-riser
 citedBy:
-  - "kostic-v-texas-am"
+  - kostic-v-texas-am
 ---
 
 ## What This Case Is About

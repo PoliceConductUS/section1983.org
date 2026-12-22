@@ -1,40 +1,43 @@
 ---
-title: "Winfrey v. Rogers"
-citation: "901 F.3d 483 (5th Cir. 2018)"
-court: "United States Court of Appeals for the Fifth Circuit"
-dateDecided: 2018-08-20
-docketNumber: "16-20702"
-holding: "Vacated summary judgment for a deputy who signed arrest warrant affidavits containing material omissions and misstatements, holding that the corrected affidavit would not have established probable cause and that the independent intermediary doctrine did not apply where the grand jury was not presented with all material facts."
+title: Winfrey v. Rogers
+decisions:
+  - id: decision-1
+    citation: 901 F.3d 483 (5th Cir. 2018)
+    court: United States Court of Appeals for the Fifth Circuit
+    dateDecided: 2018-08-20
+    docketNumber: 16-20702
+    outcomes:
+      - qi-denied
+    published: true
+    holding: Vacated summary judgment for a deputy who signed arrest warrant affidavits containing material omissions and misstatements, holding that the corrected affidavit would not have established probable cause and that the independent intermediary doctrine did not apply where the grand jury was not presented with all material facts.
 officers:
-  - name: "Deputy Sheriff Lenard Johnson"
-  - name: "Sheriff Lacy Rogers"
-  - name: "Texas Ranger Grover Huff"
-  - name: "Deputy Keith Pikett"
+  - name: Deputy Sheriff Lenard Johnson
+  - name: Sheriff Lacy Rogers
+  - name: Texas Ranger Grover Huff
+  - name: Deputy Keith Pikett
 tags:
-  - "louisiana"
-  - "mississippi"
-  - "texas"
-  - "fourth-amendment"
-  - "lied-to-get-warrant"
-  - "malicious-prosecution"
-  - "plaintiff-won"
-  - "prisoner-case"
-  - "probable-cause"
-  - "qualified-immunity"
-  - "wrongful-arrest"
-  - "qi-defeated"
+  - louisiana
+  - mississippi
+  - texas
+  - fourth-amendment
+  - lied-to-get-warrant
+  - malicious-prosecution
+  - prisoner-case
+  - probable-cause
+  - qualified-immunity
+  - wrongful-arrest
 cites:
-  - "franks-v-delaware"
-  - "ashcroft-v-al-kidd"
-  - "united-states-v-lopez-moreno"
-  - "mullenix-v-luna"
-  - "hope-v-pelzer"
-  - "illinois-v-gates"
-  - "malley-v-briggs"
-  - "tolan-v-cotton"
-  - "wallace-v-kato"
+  - franks-v-delaware
+  - ashcroft-v-al-kidd
+  - united-states-v-lopez-moreno
+  - mullenix-v-luna
+  - hope-v-pelzer
+  - illinois-v-gates
+  - malley-v-briggs
+  - tolan-v-cotton
+  - wallace-v-kato
 citedBy:
-  - "hughes-v-garcia"
+  - hughes-v-garcia
 ---
 
 ## What This Case Is About

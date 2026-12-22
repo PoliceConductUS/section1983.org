@@ -1,34 +1,37 @@
 ---
-title: "Brown v. Tarrant County"
-citation: "No. 19-10594 (5th Cir. 2021)"
-court: "United States Court of Appeals for the Fifth Circuit"
-dateDecided: 2021-01-18
-docketNumber: "19-10594"
-holding: "A civilly committed sexually violent predator's § 1983 claims against a county and its sheriff for failure to provide sex offender treatment during a twenty-day jail confinement were properly dismissed where the sheriff was entitled to qualified immunity and no municipal liability claim was stated."
+title: Brown v. Tarrant County
+decisions:
+  - id: decision-1
+    citation: No. 19-10594 (5th Cir. 2021)
+    court: United States Court of Appeals for the Fifth Circuit
+    dateDecided: 2021-01-18
+    docketNumber: 19-10594
+    outcomes:
+      - dismissed
+      - qi-granted
+    holding: A civilly committed sexually violent predator's § 1983 claims against a county and its sheriff for failure to provide sex offender treatment during a twenty-day jail confinement were properly dismissed where the sheriff was entitled to qualified immunity and no municipal liability claim was stated.
 officers:
-  - name: "Sheriff Dee Anderson"
+  - name: Sheriff Dee Anderson
 tags:
-  - "louisiana"
-  - "mississippi"
-  - "texas"
-  - "case-dismissed"
-  - "due-process"
-  - "jail-conditions"
-  - "prisoner-case"
-  - "qi-granted"
-  - "qualified-immunity"
-  - "suing-the-city"
+  - louisiana
+  - mississippi
+  - texas
+  - due-process
+  - jail-conditions
+  - prisoner-case
+  - qualified-immunity
+  - suing-the-city
 cites:
-  - "monell-v-dep-t-of-soc-servs"
-  - "piotrowski-v-city-of-houston"
-  - "zarnow-v-city-of-wichita-falls"
-  - "city-of-st-louis-v-praprotnik"
-  - "anderson-v-creighton"
-  - "ashcroft-v-al-kidd"
-  - "pearson-v-callahan"
-  - "bell-atlantic-corp-v-twombly"
+  - monell-v-dep-t-of-soc-servs
+  - piotrowski-v-city-of-houston
+  - zarnow-v-city-of-wichita-falls
+  - city-of-st-louis-v-praprotnik
+  - anderson-v-creighton
+  - ashcroft-v-al-kidd
+  - pearson-v-callahan
+  - bell-atlantic-corp-v-twombly
 citedBy:
-  - "escalante-v-hammel"
+  - escalante-v-hammel
 ---
 
 ## What This Case Is About

@@ -1,22 +1,25 @@
 ---
-title: "Davis v. Passman"
-citation: "442 U.S. 228 (1979)"
-court: "U.S. Supreme Court"
-dateDecided: 1979-06-05
-docketNumber: "78-5072"
-courtlistener: "https://www.courtlistener.com/opinion/110097/davis-v-passman/"
-holding: "A congressional employee fired because of her sex could sue the Congressman for damages directly under the equal protection component of the Fifth Amendment's Due Process Clause. The Court left open whether the Speech or Debate Clause shielded him and did not decide the merits."
+title: Davis v. Passman
+decisions:
+  - id: decision-1
+    citation: 442 U.S. 228 (1979)
+    court: U.S. Supreme Court
+    dateDecided: 1979-06-05
+    docketNumber: 78-5072
+    holding: A congressional employee fired because of her sex could sue the Congressman for damages directly under the equal protection component of the Fifth Amendment's Due Process Clause. The Court left open whether the Speech or Debate Clause shielded him and did not decide the merits.
+    opinionUrl: https://www.courtlistener.com/opinion/110097/davis-v-passman/
+    sourceKind: opinion
 tags:
-  - "national"
-  - "landmark"
-  - "federal-agents"
-  - "fifth-amendment"
-  - "equal-protection"
+  - national
+  - landmark
+  - federal-agents
+  - fifth-amendment
+  - equal-protection
 cites:
-  - "bivens-v-six-unknown-named-agents"
+  - bivens-v-six-unknown-named-agents
 citedBy:
-  - "carlson-v-green"
-  - "ziglar-v-abbasi"
+  - carlson-v-green
+  - ziglar-v-abbasi
 ---
 
 ## What Happened

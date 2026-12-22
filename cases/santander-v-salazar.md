@@ -1,41 +1,46 @@
 ---
-title: "Santander v. Salazar"
-citation: "133 F.4th 471 (5th Cir. 2025)"
-court: "United States Court of Appeals for the Fifth Circuit"
-dateDecided: 2025-04-04
-docketNumber: "24-10275"
-courtlistener: "https://www.courtlistener.com/opinion/10373064/santander-v-salazar/"
-holding: "A district court may not dismiss a § 1983 complaint because it cites no cases showing clearly established law. Qualified immunity adds no heightened pleading standard; the complaint must plead facts that, if proved, defeat the immunity. The excessive force claim survived. The false arrest and malicious prosecution claims failed on the clearly established prong."
+title: Santander v. Salazar
+decisions:
+  - id: decision-1
+    citation: 133 F.4th 471 (5th Cir. 2025)
+    court: United States Court of Appeals for the Fifth Circuit
+    dateDecided: 2025-04-04
+    docketNumber: 24-10275
+    outcomes:
+      - qi-denied
+      - qi-granted
+      - survived-dismissal
+    published: true
+    holding: A district court may not dismiss a § 1983 complaint because it cites no cases showing clearly established law. Qualified immunity adds no heightened pleading standard; the complaint must plead facts that, if proved, defeat the immunity. The excessive force claim survived. The false arrest and malicious prosecution claims failed on the clearly established prong.
+    opinionUrl: https://www.courtlistener.com/opinion/10373064/santander-v-salazar/
+    sourceKind: opinion
 officers:
-  - name: "Officer Jose Salazar"
+  - name: Officer Jose Salazar
 tags:
-  - "louisiana"
-  - "mississippi"
-  - "texas"
-  - "beaten-by-police"
-  - "excessive-force"
-  - "fourth-amendment"
-  - "how-to-plead"
-  - "malicious-prosecution"
-  - "not-resisting"
-  - "probable-cause"
-  - "qi-defeated"
-  - "qi-granted"
-  - "qualified-immunity"
-  - "section-1983"
-  - "survived-mtd"
-  - "wrongful-arrest"
+  - louisiana
+  - mississippi
+  - texas
+  - beaten-by-police
+  - excessive-force
+  - fourth-amendment
+  - how-to-plead
+  - malicious-prosecution
+  - not-resisting
+  - probable-cause
+  - qualified-immunity
+  - section-1983
+  - wrongful-arrest
 cites:
-  - "arnold-v-williams"
-  - "ashcroft-v-al-kidd"
-  - "ashcroft-v-iqbal"
-  - "bell-atlantic-corp-v-twombly"
-  - "carroll-v-ellington"
-  - "deville-v-marcantel"
-  - "mullenix-v-luna"
-  - "ramirez-v-martinez"
-  - "spiller-v-harris-county"
-  - "thompson-v-clark"
+  - arnold-v-williams
+  - ashcroft-v-al-kidd
+  - ashcroft-v-iqbal
+  - bell-atlantic-corp-v-twombly
+  - carroll-v-ellington
+  - deville-v-marcantel
+  - mullenix-v-luna
+  - ramirez-v-martinez
+  - spiller-v-harris-county
+  - thompson-v-clark
 citedBy: []
 ---
 

@@ -1,54 +1,57 @@
 ---
-title: "Young v. City of Irving"
-citation: "No. 3:23-CV-1423-D (N.D. Tex. 2024)"
-court: "United States District Court for the Northern District of Texas"
-dateDecided: 2024-09-12
-docketNumber: "3:23-CV-1423-D"
-holding: "Granted motions to dismiss pro se plaintiff's § 1983 claims against the City of Irving and police officers but granted leave to replead; held that video evidence contradicting the plaintiff's allegations of unlawful arrest and excessive force entitled officers to qualified immunity, and that municipal liability claims based on conclusory allegations of policy or custom failed."
+title: Young v. City of Irving
+decisions:
+  - id: decision-1
+    citation: No. 3:23-CV-1423-D (N.D. Tex. 2024)
+    court: United States District Court for the Northern District of Texas
+    dateDecided: 2024-09-12
+    docketNumber: 3:23-CV-1423-D
+    outcomes:
+      - dismissed
+      - qi-denied
+      - qi-granted
+    holding: Granted motions to dismiss pro se plaintiff's § 1983 claims against the City of Irving and police officers but granted leave to replead; held that video evidence contradicting the plaintiff's allegations of unlawful arrest and excessive force entitled officers to qualified immunity, and that municipal liability claims based on conclusory allegations of policy or custom failed.
 officers:
-  - name: "Officer Adam Landry"
-  - name: "Officer Andrew Hammett"
-  - name: "Officer John Phillips"
-  - name: "Chief Jeff Spivey"
+  - name: Officer Adam Landry
+  - name: Officer Andrew Hammett
+  - name: Officer John Phillips
+  - name: Chief Jeff Spivey
 tags:
-  - "beaten-by-police"
-  - "case-dismissed"
-  - "conspiracy"
-  - "held-too-long"
-  - "malicious-prosecution"
-  - "pro-se"
-  - "qualified-immunity"
-  - "suing-the-city"
-  - "tased"
-  - "texas"
-  - "traffic-stop"
-  - "video-evidence"
-  - "wrongful-arrest"
-  - "qi-defeated"
-  - "qi-granted"
+  - beaten-by-police
+  - conspiracy
+  - held-too-long
+  - malicious-prosecution
+  - pro-se
+  - qualified-immunity
+  - suing-the-city
+  - tased
+  - texas
+  - traffic-stop
+  - video-evidence
+  - wrongful-arrest
 cites:
-  - "graham-v-connor"
-  - "ashcroft-v-iqbal"
-  - "bell-atlantic-corp-v-twombly"
-  - "ashcroft-v-al-kidd"
-  - "monell-v-dep-t-of-soc-servs"
-  - "valle-v-city-of-houston"
-  - "webster-v-city-of-houston"
-  - "bennett-v-city-of-slidell"
-  - "zarnow-v-city-of-wichita-falls"
-  - "united-states-v-lopez-moreno"
-  - "piotrowski-v-city-of-houston"
-  - "in-re-katrina-canal-breaches-litig"
-  - "peterson-v-city-of-fort-worth"
-  - "bevill-v-fletcher"
-  - "kentucky-v-graham"
-  - "city-of-canton-v-harris"
-  - "hanks-v-rogers"
-  - "carroll-v-ellington"
-  - "pearson-v-callahan"
-  - "pineda-v-city-of-houston"
+  - graham-v-connor
+  - ashcroft-v-iqbal
+  - bell-atlantic-corp-v-twombly
+  - ashcroft-v-al-kidd
+  - monell-v-dep-t-of-soc-servs
+  - valle-v-city-of-houston
+  - webster-v-city-of-houston
+  - bennett-v-city-of-slidell
+  - zarnow-v-city-of-wichita-falls
+  - united-states-v-lopez-moreno
+  - piotrowski-v-city-of-houston
+  - in-re-katrina-canal-breaches-litig
+  - peterson-v-city-of-fort-worth
+  - bevill-v-fletcher
+  - kentucky-v-graham
+  - city-of-canton-v-harris
+  - hanks-v-rogers
+  - carroll-v-ellington
+  - pearson-v-callahan
+  - pineda-v-city-of-houston
 citedBy:
-  - "winegarner-v-city-of-irving"
+  - winegarner-v-city-of-irving
 ---
 
 ## What This Case Is About

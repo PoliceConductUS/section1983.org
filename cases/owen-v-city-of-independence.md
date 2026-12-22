@@ -1,37 +1,40 @@
 ---
-title: "Owen v. City of Independence"
-citation: "445 U.S. 622 (1980)"
-court: "U.S. Supreme Court"
-dateDecided: 1980-04-16
-docketNumber: "78-1779"
-courtlistener: "https://www.courtlistener.com/c/U.S./445/622/"
-holding: "Municipalities have no qualified immunity in § 1983 actions — a local government may not assert the good faith of its officers or agents as a defense to liability."
+title: Owen v. City of Independence
+decisions:
+  - id: decision-1
+    citation: 445 U.S. 622 (1980)
+    court: U.S. Supreme Court
+    dateDecided: 1980-04-16
+    docketNumber: 78-1779
+    outcomes:
+      - qi-denied
+    holding: Municipalities have no qualified immunity in § 1983 actions — a local government may not assert the good faith of its officers or agents as a defense to liability.
+    opinionUrl: https://www.courtlistener.com/c/U.S./445/622/
+    sourceKind: opinion
 tags:
-  - "qi-defeated"
-  - "plaintiff-won"
-  - "national"
-  - "due-process"
-  - "landmark"
-  - "qualified-immunity"
-  - "suing-the-city"
+  - national
+  - due-process
+  - landmark
+  - qualified-immunity
+  - suing-the-city
 cites:
-  - "monell-v-dep-t-of-soc-servs"
-  - "monroe-v-pape"
-  - "pierson-v-ray"
-  - "imbler-v-pachtman"
+  - monell-v-dep-t-of-soc-servs
+  - monroe-v-pape
+  - pierson-v-ray
+  - imbler-v-pachtman
 citedBy:
-  - "babb-v-dorman"
-  - "carlson-v-green"
-  - "city-of-newport-v-fact-concerts-inc"
-  - "city-of-st-louis-v-praprotnik"
-  - "johnson-v-city-of-shelby"
-  - "kentucky-v-graham"
-  - "leatherman-v-tarrant-cnty"
-  - "lynch-v-cannatella"
-  - "malley-v-briggs"
-  - "pineda-v-city-of-houston"
-  - "roberts-v-city-of-forest-acres"
-  - "wyatt-v-cole"
+  - babb-v-dorman
+  - carlson-v-green
+  - city-of-newport-v-fact-concerts-inc
+  - city-of-st-louis-v-praprotnik
+  - johnson-v-city-of-shelby
+  - kentucky-v-graham
+  - leatherman-v-tarrant-cnty
+  - lynch-v-cannatella
+  - malley-v-briggs
+  - pineda-v-city-of-houston
+  - roberts-v-city-of-forest-acres
+  - wyatt-v-cole
 ---
 
 ## What Happened

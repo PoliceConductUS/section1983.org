@@ -2,19 +2,17 @@
 import { getCollection } from "astro:content";
 import CaseHub from "../../../layouts/CaseHub.astro";
 import { CIRCUITS, STATE_CIRCUIT, STATE_LABELS } from "../../../lib/case-hubs";
-import { buildHubIndex } from "../../../lib/case-hub-index";
+import {
+  buildHubIndex,
+  hubCaseFromEntry,
+  hubSummaryFromEntry,
+} from "../../../lib/case-hub-index";
 import { limitationsFor } from "../../../lib/sol-data";
 import { plural } from "../../../lib/plural";
 
 export async function getStaticPaths() {
   const cases = await getCollection("cases");
-  const index = buildHubIndex(
-    cases.map((c) => ({
-      id: c.id,
-      tags: c.data.tags ?? [],
-      court: c.data.court,
-    })),
-  );
+  const index = buildHubIndex(cases.map(hubCaseFromEntry));
   const byId = new Map(cases.map((c) => [c.id, c]));
   const allStates = [...index.states.entries()].map(([slug, ids]) => ({
     slug,
@@ -43,9 +41,13 @@ const circuitMeta = CIRCUITS[STATE_CIRCUIT[state]];
 const canonicalUrl = `https://www.section1983.org/cases/state/${state}/`;
 
 const title = `${label} Section 1983 Cases`;
-const description = `Section 1983 police misconduct cases from ${label}: excessive force, false arrest, qualified immunity, and Monell decisions from the ${circuitMeta?.label ?? "federal courts"} and the courts in ${label}, explained in plain language.`;
-const intro = `These are the cases in the library that arose in ${label} or bind courts there. Federal district courts in ${label} sit in the ${circuitMeta?.label ?? "federal circuit"}, so published ${circuitMeta?.label ?? "circuit"} decisions and Supreme Court decisions control. State-court decisions are included where they decide a probable-cause or offense-element question that a Section 1983 court will look to.`;
-const note = `A case is tagged to a state when it arose there or when it is binding precedent for federal courts there. Circuit decisions are tagged to every state in the circuit.${sol ? ` The Section 1983 limitations period in ${label} is ${plural(sol.years, { one: "# year", other: "# years" })}. See the ${label} statute of limitations page.` : ""}`;
+const description = `Section 1983 police misconduct cases from ${label}: excessive force, false arrest, qualified immunity, and Monell decisions from the ${circuitMeta.label} and the courts in ${label}, explained in plain language.`;
+const intro = `These are the cases in the case library that arose in ${label}, plus cases whose main ruling came from the ${circuitMeta.label}, the federal appeals court that covers ${label}. A published ${circuitMeta.label} decision binds the federal district courts in ${label} and later ${circuitMeta.label} panels (the groups of judges that hear each appeal). Each decision's court label shows which court decided it and, for an appeals court, whether the opinion was published. On questions of federal law, U.S. Supreme Court decisions apply in every state.`;
+const introLink = {
+  href: "/cases/circuit/supreme-court/",
+  label: "See the U.S. Supreme Court decisions in the case library",
+};
+const note = `A case is listed under a state when it arose there. A case whose main ruling came from a federal appeals court is also listed under every state that court covers.${sol ? ` The Section 1983 limitations period in ${label} is ${plural(sol.years, { one: "# year", other: "# years" })}. See the ${label} statute of limitations page.` : ""}`;
 
 const articles = await getCollection("articles", ({ data }) => !data.draft);
 const pick = (slugs: string[]) =>
@@ -110,17 +112,10 @@ const siblings = {
   description={description}
   intro={intro}
   note={note}
+  introLink={introLink}
   canonicalUrl={canonicalUrl}
   crumbs={crumbs}
-  cases={cases.map((c) => ({
-    id: c.id,
-    title: c.data.title,
-    citation: c.data.citation,
-    court: c.data.court,
-    dateDecided: c.data.dateDecided,
-    holding: c.data.holding,
-    tags: c.data.tags ?? [],
-  }))}
+  cases={cases.map(hubSummaryFromEntry)}
   relatedArticles={relatedArticles}
   siblings={siblings}
 />

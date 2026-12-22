@@ -1,37 +1,41 @@
 ---
-title: "Shaw v. Stroud"
-citation: "13 F.3d 791 (4th Cir. 1994)"
-court: "United States Court of Appeals for the Fourth Circuit"
-dateDecided: 1994-01-06
-docketNumber: "92-2029, 92-2109, 92-2252, 92-2253"
-courtlistener: "https://www.courtlistener.com/opinion/7027657/shaw-v-stroud/"
-holding: "A sergeant who laughed off reports of a trooper's beatings could face § 1983 supervisory liability for a fatal shooting 15 months after he transferred. The court denied him qualified immunity and affirmed summary judgment for the next supervisor, who had looked into complaints."
+title: Shaw v. Stroud
+decisions:
+  - id: decision-1
+    citation: 13 F.3d 791 (4th Cir. 1994)
+    court: United States Court of Appeals for the Fourth Circuit
+    dateDecided: 1994-01-06
+    docketNumber: 92-2029, 92-2109, 92-2252, 92-2253
+    outcomes:
+      - qi-denied
+      - qi-granted
+    published: true
+    holding: A sergeant who laughed off reports of a trooper's beatings could face § 1983 supervisory liability for a fatal shooting 15 months after he transferred. The court denied him qualified immunity and affirmed summary judgment for the next supervisor, who had looked into complaints.
+    opinionUrl: https://www.courtlistener.com/opinion/7027657/shaw-v-stroud/
+    sourceKind: opinion
 tags:
-  - "maryland"
-  - "north-carolina"
-  - "south-carolina"
-  - "virginia"
-  - "west-virginia"
-  - "beaten-by-police"
-  - "excessive-force"
-  - "fourth-amendment"
-  - "killed-by-police"
-  - "landmark"
-  - "plaintiff-won"
-  - "police-shooting"
-  - "qi-defeated"
-  - "qi-granted"
-  - "qualified-immunity"
-  - "section-1983"
-  - "summary-judgment"
+  - maryland
+  - north-carolina
+  - south-carolina
+  - virginia
+  - west-virginia
+  - beaten-by-police
+  - excessive-force
+  - fourth-amendment
+  - killed-by-police
+  - landmark
+  - police-shooting
+  - qualified-immunity
+  - section-1983
+  - summary-judgment
 officers:
-  - name: "Trooper Alfred E. Morris"
-  - name: "Sergeant C.I. Stroud"
-  - name: "Sergeant J.M. Smith"
+  - name: Trooper Alfred E. Morris
+  - name: Sergeant C.I. Stroud
+  - name: Sergeant J.M. Smith
 cites:
-  - "city-of-canton-v-harris"
-  - "harlow-v-fitzgerald"
-  - "tennessee-v-garner"
+  - city-of-canton-v-harris
+  - harlow-v-fitzgerald
+  - tennessee-v-garner
 citedBy: []
 ---
 

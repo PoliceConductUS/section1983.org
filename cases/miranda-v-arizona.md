@@ -1,25 +1,27 @@
 ---
-title: "Miranda v. Arizona"
-citation: "384 U.S. 436 (1966)"
-court: "U.S. Supreme Court"
-dateDecided: 1966-06-13
-docketNumber: "759"
-holding: "The prosecution generally must establish safeguards protecting the privilege against self-incrimination before using statements obtained through custodial interrogation."
+title: Miranda v. Arizona
+decisions:
+  - id: decision-1
+    citation: 384 U.S. 436 (1966)
+    court: U.S. Supreme Court
+    dateDecided: 1966-06-13
+    docketNumber: "759"
+    holding: The prosecution generally must establish safeguards protecting the privilege against self-incrimination before using statements obtained through custodial interrogation.
 tags:
-  - "national"
-  - "landmark"
-  - "fifth-amendment"
-  - "miranda"
+  - national
+  - landmark
+  - fifth-amendment
+  - miranda
 cites: []
 citedBy:
-  - "alford-v-state"
-  - "berkemer-v-mccarty"
-  - "gladden-v-roach"
-  - "new-york-v-quarles"
-  - "pennsylvania-v-muniz"
-  - "townsend-v-state"
-  - "united-states-v-lugo"
-  - "vega-v-tekoh"
+  - alford-v-state
+  - berkemer-v-mccarty
+  - gladden-v-roach
+  - new-york-v-quarles
+  - pennsylvania-v-muniz
+  - townsend-v-state
+  - united-states-v-lugo
+  - vega-v-tekoh
 ---
 
 ## What Happened

@@ -1,43 +1,48 @@
 ---
-title: "Kuha v. City of Minnetonka"
-citation: "365 F.3d 590 (8th Cir. 2004)"
-court: "United States Court of Appeals for the Eighth Circuit"
-dateDecided: 2004-04-27
-docketNumber: "02-1081"
-courtlistener: "https://www.courtlistener.com/opinion/785894/jeffrey-m-kuha-v-city-of-minnetonka-william-roth-kevin-anderson-dennis/"
-holding: "A jury could find it objectively unreasonable to use a police dog trained to bite and hold without first giving a warning and a chance to surrender. The officers got qualified immunity because that rule was not clearly established in 1999. The panel let the claim against the city go forward, but the full Eighth Circuit abandoned that city-liability section (Part II.C) in Szabla v. City of Brooklyn Park (2007)."
+title: Kuha v. City of Minnetonka
+decisions:
+  - id: decision-1
+    citation: 365 F.3d 590 (8th Cir. 2004)
+    court: United States Court of Appeals for the Eighth Circuit
+    dateDecided: 2004-04-27
+    docketNumber: 02-1081
+    outcomes:
+      - qi-granted
+    published: true
+    holding: A jury could find it objectively unreasonable to use a police dog trained to bite and hold without first giving a warning and a chance to surrender. The officers got qualified immunity because that rule was not clearly established in 1999. The panel let the claim against the city go forward, but the full Eighth Circuit abandoned that city-liability section (Part II.C) in Szabla v. City of Brooklyn Park (2007).
+    opinionUrl: https://www.courtlistener.com/opinion/785894/jeffrey-m-kuha-v-city-of-minnetonka-william-roth-kevin-anderson-dennis/
+    sourceKind: opinion
 officers:
-  - name: "Officer Kevin Anderson"
-  - name: "Officer Dennis Warosh"
+  - name: Officer Kevin Anderson
+  - name: Officer Dennis Warosh
 tags:
-  - "arkansas"
-  - "iowa"
-  - "minnesota"
-  - "missouri"
-  - "nebraska"
-  - "north-dakota"
-  - "south-dakota"
-  - "excessive-force"
-  - "fourth-amendment"
-  - "qualified-immunity"
-  - "qi-granted"
-  - "suing-the-city"
-  - "monell-liability"
-  - "summary-judgment"
-  - "overruled-precedent"
-  - "graham-v-connor"
-  - "monell-v-dep-t-of-soc-servs"
+  - arkansas
+  - iowa
+  - minnesota
+  - missouri
+  - nebraska
+  - north-dakota
+  - south-dakota
+  - excessive-force
+  - fourth-amendment
+  - qualified-immunity
+  - suing-the-city
+  - monell-liability
+  - summary-judgment
+  - overruled-precedent
+  - graham-v-connor
+  - monell-v-dep-t-of-soc-servs
 cites:
-  - "bd-of-comm-rs-of-bryan-cnty-v-brown-brown"
-  - "graham-v-connor"
-  - "harlow-v-fitzgerald"
-  - "malley-v-briggs"
-  - "monell-v-dep-t-of-soc-servs"
-  - "priester-v-city-of-riviera-beach"
-  - "tennessee-v-garner"
-  - "terry-v-ohio"
+  - bd-of-comm-rs-of-bryan-cnty-v-brown-brown
+  - graham-v-connor
+  - harlow-v-fitzgerald
+  - malley-v-briggs
+  - monell-v-dep-t-of-soc-servs
+  - priester-v-city-of-riviera-beach
+  - tennessee-v-garner
+  - terry-v-ohio
 citedBy:
-  - "szabla-v-city-of-brooklyn-park"
+  - szabla-v-city-of-brooklyn-park
 ---
 
 ## What Happened

@@ -1,45 +1,49 @@
 ---
-title: "Poole v. City of Shreveport"
-citation: "691 F.3d 624 (5th Cir. 2012)"
-court: "United States Court of Appeals for the Fifth Circuit"
-dateDecided: 2012-08-16
-docketNumber: "11-30158"
-holding: "Officers who dislocated a driver's elbow during an arrest had qualified immunity because their force matched his escalating resistance. The majority relied on patrol car video of the arrest. One judge dissented as to the officer who twisted the driver's arm."
+title: Poole v. City of Shreveport
+decisions:
+  - id: decision-1
+    citation: 691 F.3d 624 (5th Cir. 2012)
+    court: United States Court of Appeals for the Fifth Circuit
+    dateDecided: 2012-08-16
+    docketNumber: 11-30158
+    outcomes:
+      - dismissed
+      - qi-granted
+    published: true
+    holding: Officers who dislocated a driver's elbow during an arrest had qualified immunity because their force matched his escalating resistance. The majority relied on patrol car video of the arrest. One judge dissented as to the officer who twisted the driver's arm.
 officers:
-  - name: "Corporal James Creighton"
-  - name: "Sergeant John D. Stalnaker"
-  - name: "Chief Mike VanSant"
+  - name: Corporal James Creighton
+  - name: Sergeant John D. Stalnaker
+  - name: Chief Mike VanSant
 tags:
-  - "louisiana"
-  - "mississippi"
-  - "texas"
-  - "beaten-by-police"
-  - "case-dismissed"
-  - "fourth-amendment"
-  - "qi-granted"
-  - "qualified-immunity"
-  - "suing-the-city"
-  - "summary-judgment"
-  - "tased"
-  - "traffic-stop"
-  - "video-evidence"
+  - louisiana
+  - mississippi
+  - texas
+  - beaten-by-police
+  - fourth-amendment
+  - qualified-immunity
+  - suing-the-city
+  - summary-judgment
+  - tased
+  - traffic-stop
+  - video-evidence
 cites:
-  - "graham-v-connor"
-  - "scott-v-harris"
-  - "deville-v-marcantel"
-  - "carnaby-v-city-of-houston"
-  - "anderson-v-creighton"
-  - "city-of-canton-v-harris"
-  - "monell-v-dep-t-of-soc-servs"
+  - graham-v-connor
+  - scott-v-harris
+  - deville-v-marcantel
+  - carnaby-v-city-of-houston
+  - anderson-v-creighton
+  - city-of-canton-v-harris
+  - monell-v-dep-t-of-soc-servs
 citedBy:
-  - "carroll-v-ellington"
-  - "chacon-v-copeland"
-  - "curran-v-aleshire"
-  - "hanks-v-rogers"
-  - "ramirez-v-martinez"
-  - "sligh-v-city-of-conroe"
-  - "spiller-v-harris-county"
-  - "terrell-v-town-of-woodworth"
+  - carroll-v-ellington
+  - chacon-v-copeland
+  - curran-v-aleshire
+  - hanks-v-rogers
+  - ramirez-v-martinez
+  - sligh-v-city-of-conroe
+  - spiller-v-harris-county
+  - terrell-v-town-of-woodworth
 ---
 
 ## What This Case Is About

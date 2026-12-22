@@ -1,49 +1,52 @@
 ---
-title: "Tamborello v. Town of Highland Park"
-citation: "No. 3:24-cv-1356-E-BN (N.D. Tex. Feb. 14, 2025)"
-court: "United States District Court for the Northern District of Texas"
-dateDecided: 2025-02-14
-docketNumber: "3:24-cv-1356-E-BN"
-holding: "A pro se suit against a town and its officers was dismissed with prejudice. The complaint described only the plaintiff's own experience, which could not show a town policy, and he never answered the clearly established law part of qualified immunity."
+title: Tamborello v. Town of Highland Park
+decisions:
+  - id: decision-1
+    citation: No. 3:24-cv-1356-E-BN (N.D. Tex. Feb. 14, 2025)
+    court: United States District Court for the Northern District of Texas
+    dateDecided: 2025-02-14
+    docketNumber: 3:24-cv-1356-E-BN
+    outcomes:
+      - dismissed
+      - qi-granted
+    holding: A pro se suit against a town and its officers was dismissed with prejudice. The complaint described only the plaintiff's own experience, which could not show a town policy, and he never answered the clearly established law part of qualified immunity.
 tags:
-  - "case-dismissed"
-  - "how-to-plead"
-  - "monell-liability"
-  - "pro-se"
-  - "qi-granted"
-  - "qualified-immunity"
-  - "suing-the-city"
-  - "texas"
+  - how-to-plead
+  - monell-liability
+  - pro-se
+  - qualified-immunity
+  - suing-the-city
+  - texas
 cites:
-  - "anderson-v-creighton"
-  - "ashcroft-v-iqbal"
-  - "batyukova-v-doege"
-  - "bd-of-comm-rs-of-bryan-cnty-v-brown-brown"
-  - "bell-atlantic-corp-v-twombly"
-  - "brosseau-v-haugen"
-  - "burge-v-st-tammany-parish"
-  - "culbertson-v-lykos"
-  - "fraire-v-city-of-arlington"
-  - "harmon-v-city-of-arlington"
-  - "hope-v-pelzer"
-  - "in-re-katrina-canal-breaches-litig"
-  - "johnson-v-city-of-shelby"
-  - "littell-v-hous-indep-sch-dist"
-  - "monell-v-dep-t-of-soc-servs"
-  - "morgan-v-swanson"
-  - "mullenix-v-luna"
-  - "pe-a-v-city-of-rio-grande"
-  - "pearson-v-callahan"
-  - "peterson-v-city-of-fort-worth"
-  - "pineda-v-city-of-houston"
-  - "piotrowski-v-city-of-houston"
-  - "rich-v-palko"
-  - "roque-v-harvel"
-  - "sanchez-v-young-county"
-  - "snyder-v-trepagnier"
-  - "taylor-v-riojas"
-  - "westfall-v-luna"
-  - "zarnow-v-city-of-wichita-falls"
+  - anderson-v-creighton
+  - ashcroft-v-iqbal
+  - batyukova-v-doege
+  - bd-of-comm-rs-of-bryan-cnty-v-brown-brown
+  - bell-atlantic-corp-v-twombly
+  - brosseau-v-haugen
+  - burge-v-st-tammany-parish
+  - culbertson-v-lykos
+  - fraire-v-city-of-arlington
+  - harmon-v-city-of-arlington
+  - hope-v-pelzer
+  - in-re-katrina-canal-breaches-litig
+  - johnson-v-city-of-shelby
+  - littell-v-hous-indep-sch-dist
+  - monell-v-dep-t-of-soc-servs
+  - morgan-v-swanson
+  - mullenix-v-luna
+  - pe-a-v-city-of-rio-grande
+  - pearson-v-callahan
+  - peterson-v-city-of-fort-worth
+  - pineda-v-city-of-houston
+  - piotrowski-v-city-of-houston
+  - rich-v-palko
+  - roque-v-harvel
+  - sanchez-v-young-county
+  - snyder-v-trepagnier
+  - taylor-v-riojas
+  - westfall-v-luna
+  - zarnow-v-city-of-wichita-falls
 citedBy: []
 ---
 

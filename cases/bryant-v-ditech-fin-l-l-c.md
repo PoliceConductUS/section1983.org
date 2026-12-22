@@ -1,16 +1,18 @@
 ---
-title: "Bryant v. Ditech Financial, L.L.C."
-citation: "No. 23-10416 (5th Cir. 2024)"
-court: "United States Court of Appeals for the Fifth Circuit"
-dateDecided: 2024-03-01
-docketNumber: "23-10416"
-holding: "The district court erred in dismissing a quiet-title action where the plaintiff plausibly alleged that the defendant's foreclosure claim on a prior owner's mortgage was time-barred under Texas law."
+title: Bryant v. Ditech Financial, L.L.C.
+decisions:
+  - id: decision-1
+    citation: No. 23-10416 (5th Cir. 2024)
+    court: United States Court of Appeals for the Fifth Circuit
+    dateDecided: 2024-03-01
+    docketNumber: 23-10416
+    holding: The district court erred in dismissing a quiet-title action where the plaintiff plausibly alleged that the defendant's foreclosure claim on a prior owner's mortgage was time-barred under Texas law.
 tags: []
 cites:
-  - "bell-atlantic-corp-v-twombly"
-  - "ashcroft-v-iqbal"
+  - bell-atlantic-corp-v-twombly
+  - ashcroft-v-iqbal
 citedBy:
-  - "escalante-v-hammel"
+  - escalante-v-hammel
 ---
 
 ## What This Case Is About

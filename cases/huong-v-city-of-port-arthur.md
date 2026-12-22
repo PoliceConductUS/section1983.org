@@ -1,27 +1,30 @@
 ---
-title: "Huong v. City of Port Arthur"
-citation: "961 F. Supp. 1003 (E.D. Tex. 1997)"
-court: "United States District Court for the Eastern District of Texas"
-dateDecided: 1997-02-24
-docketNumber: "1:96-CV-0200"
-holding: "Shooting a mentally ill man who held a knife and moved to throw hot grease at a cornered officer was reasonable, so the city was not liable."
+title: Huong v. City of Port Arthur
+decisions:
+  - id: decision-1
+    citation: 961 F. Supp. 1003 (E.D. Tex. 1997)
+    court: United States District Court for the Eastern District of Texas
+    dateDecided: 1997-02-24
+    docketNumber: 1:96-CV-0200
+    outcomes:
+      - dismissed
+    holding: Shooting a mentally ill man who held a knife and moved to throw hot grease at a cornered officer was reasonable, so the city was not liable.
 officers:
-  - name: "Officer John Leger"
+  - name: Officer John Leger
 tags:
-  - "texas"
-  - "case-dismissed"
-  - "excessive-force"
-  - "fourth-amendment"
-  - "killed-by-police"
-  - "mental-health-crisis"
-  - "police-shooting"
-  - "suing-the-city"
-  - "summary-judgment"
+  - texas
+  - excessive-force
+  - fourth-amendment
+  - killed-by-police
+  - mental-health-crisis
+  - police-shooting
+  - suing-the-city
+  - summary-judgment
 cites:
-  - "graham-v-connor"
-  - "tennessee-v-garner"
-  - "city-of-canton-v-harris"
-  - "baker-v-putnal"
+  - graham-v-connor
+  - tennessee-v-garner
+  - city-of-canton-v-harris
+  - baker-v-putnal
 citedBy: []
 ---
 

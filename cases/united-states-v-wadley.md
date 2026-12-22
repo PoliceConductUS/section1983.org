@@ -1,21 +1,24 @@
 ---
-title: "United States v. Wadley"
-citation: "59 F.3d 510 (5th Cir. 1995)"
-court: "United States Court of Appeals for the Fifth Circuit"
-dateDecided: 1995-07-13
-docketNumber: "94-10573"
-holding: "Police had probable cause to arrest a man who ran from them in a known drug area, dodged capture, and reached into his jacket as if to discard something. The court affirmed the denial of his motion to suppress."
+title: United States v. Wadley
+decisions:
+  - id: decision-1
+    citation: 59 F.3d 510 (5th Cir. 1995)
+    court: United States Court of Appeals for the Fifth Circuit
+    dateDecided: 1995-07-13
+    docketNumber: 94-10573
+    published: true
+    holding: Police had probable cause to arrest a man who ran from them in a known drug area, dodged capture, and reached into his jacket as if to discard something. The court affirmed the denial of his motion to suppress.
 officers:
-  - name: "Officer Craig Adams"
+  - name: Officer Craig Adams
 tags:
-  - "louisiana"
-  - "mississippi"
-  - "texas"
-  - "fourth-amendment"
-  - "probable-cause"
-  - "wrongful-arrest"
+  - louisiana
+  - mississippi
+  - texas
+  - fourth-amendment
+  - probable-cause
+  - wrongful-arrest
 cites:
-  - "terry-v-ohio"
+  - terry-v-ohio
 citedBy: []
 ---
 

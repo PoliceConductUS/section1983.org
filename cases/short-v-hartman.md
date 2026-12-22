@@ -1,33 +1,38 @@
 ---
-title: "Short v. Hartman"
-citation: "87 F.4th 593 (4th Cir. 2023)"
-court: "United States Court of Appeals for the Fourth Circuit"
-dateDecided: 2023-12-08
-docketNumber: "21-1396"
-courtlistener: "https://www.courtlistener.com/opinion/9450747/charles-short-v-j-hartman/"
-holding: "Kingsley v. Hendrickson abrogated the Fourth Circuit's rule requiring pretrial detainees to prove a jailer actually knew of the risk. A detainee's medical-care claim needs only facts showing the official knew or should have known of the condition and the unjustifiably high risk. The Fourth Circuit reversed a pleading-stage dismissal of a claim over a detainee's jail suicide, holding the complaint stated a claim under either test."
+title: Short v. Hartman
+decisions:
+  - id: decision-1
+    citation: 87 F.4th 593 (4th Cir. 2023)
+    court: United States Court of Appeals for the Fourth Circuit
+    dateDecided: 2023-12-08
+    docketNumber: 21-1396
+    outcomes:
+      - survived-dismissal
+    published: true
+    holding: Kingsley v. Hendrickson abrogated the Fourth Circuit's rule requiring pretrial detainees to prove a jailer actually knew of the risk. A detainee's medical-care claim needs only facts showing the official knew or should have known of the condition and the unjustifiably high risk. The Fourth Circuit reversed a pleading-stage dismissal of a claim over a detainee's jail suicide, holding the complaint stated a claim under either test.
+    opinionUrl: https://www.courtlistener.com/opinion/9450747/charles-short-v-j-hartman/
+    sourceKind: opinion
 officers:
-  - name: "Sergeant Teresa Morgan"
+  - name: Sergeant Teresa Morgan
 tags:
-  - "maryland"
-  - "north-carolina"
-  - "south-carolina"
-  - "virginia"
-  - "west-virginia"
-  - "ignored-medical-needs"
-  - "jail-suicide"
-  - "due-process"
-  - "fourteenth-amendment"
-  - "prisoner-case"
-  - "survived-mtd"
-  - "section-1983"
+  - maryland
+  - north-carolina
+  - south-carolina
+  - virginia
+  - west-virginia
+  - ignored-medical-needs
+  - jail-suicide
+  - due-process
+  - fourteenth-amendment
+  - prisoner-case
+  - section-1983
 cites:
-  - "kingsley-v-hendrickson"
-  - "farmer-v-brennan"
-  - "darnell-v-pineiro"
-  - "miranda-v-county-of-lake"
-  - "gordon-v-county-of-orange"
-  - "brawner-v-scott-county"
+  - kingsley-v-hendrickson
+  - farmer-v-brennan
+  - darnell-v-pineiro
+  - miranda-v-county-of-lake
+  - gordon-v-county-of-orange
+  - brawner-v-scott-county
 citedBy: []
 ---
 

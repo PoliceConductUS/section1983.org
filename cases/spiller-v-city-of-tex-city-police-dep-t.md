@@ -1,31 +1,34 @@
 ---
-title: "Spiller v. City of Texas City Police Department"
-citation: "130 F.3d 162 (5th Cir. 1997)"
-court: "United States Court of Appeals for the Fifth Circuit"
-dateDecided: 1997-12-15
-docketNumber: "97-40081"
-holding: "A woman arrested after telling an officer out of uniform to move his damn truck stated a Fourth Amendment claim because he lacked probable cause. The court denied the officer qualified immunity and affirmed dismissal of the claims against the city and its police department."
+title: Spiller v. City of Texas City Police Department
+decisions:
+  - id: decision-1
+    citation: 130 F.3d 162 (5th Cir. 1997)
+    court: United States Court of Appeals for the Fifth Circuit
+    dateDecided: 1997-12-15
+    docketNumber: 97-40081
+    outcomes:
+      - qi-denied
+    published: true
+    holding: A woman arrested after telling an officer out of uniform to move his damn truck stated a Fourth Amendment claim because he lacked probable cause. The court denied the officer qualified immunity and affirmed dismissal of the claims against the city and its police department.
 officers:
-  - name: "Officer Mark Spurgeon"
+  - name: Officer Mark Spurgeon
 tags:
-  - "louisiana"
-  - "mississippi"
-  - "texas"
-  - "arrested-for-speech"
-  - "fourth-amendment"
-  - "plaintiff-won"
-  - "probable-cause"
-  - "qi-defeated"
-  - "qualified-immunity"
-  - "suing-the-city"
-  - "wrongful-arrest"
+  - louisiana
+  - mississippi
+  - texas
+  - arrested-for-speech
+  - fourth-amendment
+  - probable-cause
+  - qualified-immunity
+  - suing-the-city
+  - wrongful-arrest
 cites:
-  - "anderson-v-creighton"
-  - "lewis-v-city-of-new-orleans"
+  - anderson-v-creighton
+  - lewis-v-city-of-new-orleans
 citedBy:
-  - "hicks-v-stahl"
-  - "pe-a-v-city-of-rio-grande"
-  - "spencer-v-rau"
+  - hicks-v-stahl
+  - pe-a-v-city-of-rio-grande
+  - spencer-v-rau
 ---
 
 ## What This Case Is About

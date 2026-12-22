@@ -1,34 +1,38 @@
 ---
-title: "Priester v. City of Riviera Beach"
-citation: "208 F.3d 919 (11th Cir. 2000)"
-court: "United States Court of Appeals for the Eleventh Circuit"
-dateDecided: 2000-04-04
-docketNumber: "98-5227"
-courtlistener: "https://www.courtlistener.com/opinion/74531/priester-v-city-of-riviera-beach/"
-holding: "An officer who ordered a police dog to attack a compliant suspect, and a sergeant who watched and did nothing, had no qualified immunity. The Eleventh Circuit reinstated the jury's verdict against the sergeant and affirmed the verdict against the officer. The violation was so obvious that no closely similar prior case was needed."
+title: Priester v. City of Riviera Beach
+decisions:
+  - id: decision-1
+    citation: 208 F.3d 919 (11th Cir. 2000)
+    court: United States Court of Appeals for the Eleventh Circuit
+    dateDecided: 2000-04-04
+    docketNumber: 98-5227
+    outcomes:
+      - qi-denied
+    published: true
+    holding: An officer who ordered a police dog to attack a compliant suspect, and a sergeant who watched and did nothing, had no qualified immunity. The Eleventh Circuit reinstated the jury's verdict against the sergeant and affirmed the verdict against the officer. The violation was so obvious that no closely similar prior case was needed.
+    opinionUrl: https://www.courtlistener.com/opinion/74531/priester-v-city-of-riviera-beach/
+    sourceKind: opinion
 tags:
-  - "alabama"
-  - "florida"
-  - "georgia"
-  - "excessive-force"
-  - "beaten-by-police"
-  - "failure-to-intervene"
-  - "qi-defeated"
-  - "fourth-amendment"
-  - "section-1983"
-  - "landmark"
-  - "plaintiff-won"
-  - "qualified-immunity"
+  - alabama
+  - florida
+  - georgia
+  - excessive-force
+  - beaten-by-police
+  - failure-to-intervene
+  - fourth-amendment
+  - section-1983
+  - landmark
+  - qualified-immunity
 officers:
-  - name: "Officer James Wheeler"
-  - name: "Sergeant William Cushing"
+  - name: Officer James Wheeler
+  - name: Sergeant William Cushing
 cites:
-  - "graham-v-connor"
-  - "harlow-v-fitzgerald"
-  - "malley-v-briggs"
-  - "anderson-v-creighton"
+  - graham-v-connor
+  - harlow-v-fitzgerald
+  - malley-v-briggs
+  - anderson-v-creighton
 citedBy:
-  - "kuha-v-city-of-minnetonka"
+  - kuha-v-city-of-minnetonka
 ---
 
 On February 22, 1994, Riviera Beach, Florida police officers responded to a burglar alarm at a store. About $20 worth of snacks had been stolen. Officer Wheeler and his 94-pound German Shepherd tracked a scent to a canal where Willie Priester was hiding. The officers disputed much of what happened next, but the jury believed Priester, so the court accepted his account. Priester voluntarily stood up, said nothing, and put his hands in the air. Wheeler ordered Priester to lie down or he would release the dog. Priester asked why, then complied. Wheeler then ordered the dog to attack Priester anyway. When Priester kicked the dog to defend himself, Wheeler drew his gun, pointed it at Priester's head, and threatened to kill him. Both officers stood and watched as the dog mauled Priester. Sergeant Cushing admitted the attack could have lasted as long as two minutes. The dog inflicted fourteen puncture wounds on both legs.

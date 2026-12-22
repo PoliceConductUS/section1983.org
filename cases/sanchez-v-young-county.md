@@ -1,26 +1,28 @@
 ---
-title: "Sanchez v. Young County"
-citation: "956 F.3d 785 (5th Cir. 2020)"
-court: "United States Court of Appeals for the Fifth Circuit"
-dateDecided: 2020-04-22
-docketNumber: "19-10222"
-holding: "A jury must decide whether a jail's customs on screening and monitoring intoxicated detainees denied medical care to a woman who died of an overdose."
+title: Sanchez v. Young County
+decisions:
+  - id: decision-1
+    citation: 956 F.3d 785 (5th Cir. 2020)
+    court: United States Court of Appeals for the Fifth Circuit
+    dateDecided: 2020-04-22
+    docketNumber: 19-10222
+    published: true
+    holding: A jury must decide whether a jail's customs on screening and monitoring intoxicated detainees denied medical care to a woman who died of an overdose.
 tags:
-  - "louisiana"
-  - "mississippi"
-  - "texas"
-  - "fourteenth-amendment"
-  - "ignored-medical-needs"
-  - "jail-conditions"
-  - "mental-health-crisis"
-  - "plaintiff-won"
-  - "prisoner-case"
-  - "suing-the-city"
+  - louisiana
+  - mississippi
+  - texas
+  - fourteenth-amendment
+  - ignored-medical-needs
+  - jail-conditions
+  - mental-health-crisis
+  - prisoner-case
+  - suing-the-city
 cites:
-  - "monell-v-dep-t-of-soc-servs"
-  - "piotrowski-v-city-of-houston"
+  - monell-v-dep-t-of-soc-servs
+  - piotrowski-v-city-of-houston
 citedBy:
-  - "tamborello-v-town-of-highland-park"
+  - tamborello-v-town-of-highland-park
 ---
 
 ## What This Case Is About

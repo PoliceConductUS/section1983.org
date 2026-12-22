@@ -1,31 +1,35 @@
 ---
-title: "Brawner v. Scott County"
-citation: "14 F.4th 585 (6th Cir. 2021)"
-court: "United States Court of Appeals for the Sixth Circuit"
-dateDecided: 2021-09-22
-docketNumber: "19-5623"
-courtlistener: "https://www.courtlistener.com/opinion/5106013/tammy-brawner-v-scott-cnty-tenn/"
-holding: "After Kingsley v. Hendrickson, a pretrial detainee's medical-care claim in the Sixth Circuit requires proof that the official acted deliberately and recklessly in the face of a risk that was known or so obvious it should have been known. The Sixth Circuit reversed judgment for a Tennessee county because a jury could find that two county policies, a ban on controlled substances and a 14-day wait for a medical exam, caused a detainee's seizures."
+title: Brawner v. Scott County
+decisions:
+  - id: decision-1
+    citation: 14 F.4th 585 (6th Cir. 2021)
+    court: United States Court of Appeals for the Sixth Circuit
+    dateDecided: 2021-09-22
+    docketNumber: 19-5623
+    published: true
+    holding: After Kingsley v. Hendrickson, a pretrial detainee's medical-care claim in the Sixth Circuit requires proof that the official acted deliberately and recklessly in the face of a risk that was known or so obvious it should have been known. The Sixth Circuit reversed judgment for a Tennessee county because a jury could find that two county policies, a ban on controlled substances and a 14-day wait for a medical exam, caused a detainee's seizures.
+    opinionUrl: https://www.courtlistener.com/opinion/5106013/tammy-brawner-v-scott-cnty-tenn/
+    sourceKind: opinion
 tags:
-  - "kentucky"
-  - "michigan"
-  - "ohio"
-  - "tennessee"
-  - "ignored-medical-needs"
-  - "due-process"
-  - "fourteenth-amendment"
-  - "suing-the-city"
-  - "prisoner-case"
-  - "section-1983"
+  - kentucky
+  - michigan
+  - ohio
+  - tennessee
+  - ignored-medical-needs
+  - due-process
+  - fourteenth-amendment
+  - suing-the-city
+  - prisoner-case
+  - section-1983
 cites:
-  - "kingsley-v-hendrickson"
-  - "farmer-v-brennan"
-  - "darnell-v-pineiro"
-  - "miranda-v-county-of-lake"
-  - "gordon-v-county-of-orange"
-  - "monell-v-dep-t-of-soc-servs"
+  - kingsley-v-hendrickson
+  - farmer-v-brennan
+  - darnell-v-pineiro
+  - miranda-v-county-of-lake
+  - gordon-v-county-of-orange
+  - monell-v-dep-t-of-soc-servs
 citedBy:
-  - "short-v-hartman"
+  - short-v-hartman
 ---
 
 ## What Happened

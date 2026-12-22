@@ -1,41 +1,44 @@
 ---
-title: "Hicks v. Stahl"
-citation: "No. 3:11-CV-02703-P (N.D. Tex. 2012)"
-court: "United States District Court for the Northern District of Texas"
-dateDecided: 2012-11-13
+title: Hicks v. Stahl
+decisions:
+  - id: decision-1
+    citation: No. 3:11-CV-02703-P (N.D. Tex. 2012)
+    court: United States District Court for the Northern District of Texas
+    dateDecided: 2012-11-13
+    docketNumber: 3:11-CV-02703-P
+    outcomes:
+      - dismissed
+    holding: The court dismissed Hicks' claims against Irving and its officers. The city claims lacked facts identifying a municipal policy and its connection to her injuries; the officers' federal claims were dismissed with prejudice until the Heck requirements were satisfied. Separate grounds defeated the criminal-statute, state-law, and Eighth Amendment claims.
 updatedDate: 2026-11-18
-docketNumber: "3:11-CV-02703-P"
-holding: "The court dismissed Hicks' claims against Irving and its officers. The city claims lacked facts identifying a municipal policy and its connection to her injuries; the officers' federal claims were dismissed with prejudice until the Heck requirements were satisfied. Separate grounds defeated the criminal-statute, state-law, and Eighth Amendment claims."
 officers:
-  - name: "Officer Brian Stahl"
-  - name: "Sergeant Kirk LeCroy"
-  - name: "Officer Jonathan T. Rowan"
-  - name: "Officer Robert R. Turner"
-  - name: "Officer Jonathan Long"
-  - name: "Officer Douglas Holbert"
-  - name: "Officer Jay Montanez"
+  - name: Officer Brian Stahl
+  - name: Sergeant Kirk LeCroy
+  - name: Officer Jonathan T. Rowan
+  - name: Officer Robert R. Turner
+  - name: Officer Jonathan Long
+  - name: Officer Douglas Holbert
+  - name: Officer Jay Montanez
 tags:
-  - "fourth-amendment"
-  - "heck-bar"
-  - "monell-liability"
-  - "case-dismissed"
-  - "pro-se"
-  - "suing-the-city"
-  - "texas"
+  - fourth-amendment
+  - heck-bar
+  - monell-liability
+  - pro-se
+  - suing-the-city
+  - texas
 cites:
-  - "ashcroft-v-iqbal"
-  - "bd-of-comm-rs-of-bryan-cnty-v-brown-brown"
-  - "bell-atlantic-corp-v-twombly"
-  - "bennett-v-city-of-slidell"
-  - "city-of-canton-v-harris"
-  - "erickson-v-pardus"
-  - "foman-v-davis"
-  - "goodman-v-harris-cnty"
-  - "heck-v-humphrey"
-  - "monell-v-dep-t-of-soc-servs"
-  - "piotrowski-v-city-of-houston"
-  - "spiller-v-city-of-tex-city-police-dep-t"
-  - "texas-dps-v-petta"
+  - ashcroft-v-iqbal
+  - bd-of-comm-rs-of-bryan-cnty-v-brown-brown
+  - bell-atlantic-corp-v-twombly
+  - bennett-v-city-of-slidell
+  - city-of-canton-v-harris
+  - erickson-v-pardus
+  - foman-v-davis
+  - goodman-v-harris-cnty
+  - heck-v-humphrey
+  - monell-v-dep-t-of-soc-servs
+  - piotrowski-v-city-of-houston
+  - spiller-v-city-of-tex-city-police-dep-t
+  - texas-dps-v-petta
 citedBy: []
 ---
 

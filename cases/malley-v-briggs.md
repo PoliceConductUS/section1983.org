@@ -1,54 +1,56 @@
 ---
-title: "Malley v. Briggs"
-citation: "475 U.S. 335 (1986)"
-court: "U.S. Supreme Court"
-dateDecided: 1986-03-05
-docketNumber: "84-1586"
-courtlistener: "https://www.courtlistener.com/c/U.S./475/335/"
-holding: "An officer who obtains an arrest warrant by submitting an affidavit so lacking in probable cause that no reasonably competent officer would have relied on it is not shielded by qualified immunity — the shield protects all but the plainly incompetent or those who knowingly violate the law."
+title: Malley v. Briggs
+decisions:
+  - id: decision-1
+    citation: 475 U.S. 335 (1986)
+    court: U.S. Supreme Court
+    dateDecided: 1986-03-05
+    docketNumber: 84-1586
+    holding: An officer who obtains an arrest warrant by submitting an affidavit so lacking in probable cause that no reasonably competent officer would have relied on it is not shielded by qualified immunity — the shield protects all but the plainly incompetent or those who knowingly violate the law.
+    opinionUrl: https://www.courtlistener.com/c/U.S./475/335/
+    sourceKind: opinion
 officers:
-  - name: "Trooper Malley"
+  - name: Trooper Malley
 tags:
-  - "national"
-  - "fourth-amendment"
-  - "landmark"
-  - "plaintiff-won"
-  - "probable-cause"
-  - "qualified-immunity"
-  - "wrongful-arrest"
+  - national
+  - fourth-amendment
+  - landmark
+  - probable-cause
+  - qualified-immunity
+  - wrongful-arrest
 cites:
-  - "harlow-v-fitzgerald"
-  - "imbler-v-pachtman"
-  - "monroe-v-pape"
-  - "owen-v-city-of-independence"
-  - "pierson-v-ray"
-  - "tower-v-glover"
+  - harlow-v-fitzgerald
+  - imbler-v-pachtman
+  - monroe-v-pape
+  - owen-v-city-of-independence
+  - pierson-v-ray
+  - tower-v-glover
 citedBy:
-  - "allen-v-cisneros"
-  - "anderson-v-creighton"
-  - "babb-v-dorman"
-  - "baker-v-putnal"
-  - "baxter-v-bracey"
-  - "campbell-v-city-of-san-antonio"
-  - "collins-v-bauer"
-  - "estate-of-davis-ex-rel-mccully-v-city-of-n-richland-hills"
-  - "fraire-v-city-of-arlington"
-  - "harmon-v-city-of-arlington"
-  - "hughes-v-garcia"
-  - "kostic-v-texas-am"
-  - "kuha-v-city-of-minnetonka"
-  - "mendenhall-v-riser"
-  - "michalik-v-hermann"
-  - "mullenix-v-luna"
-  - "padilla-v-mason"
-  - "presley-v-city-of-benbrook"
-  - "priester-v-city-of-riviera-beach"
-  - "rich-v-palko"
-  - "tarver-v-city-of-edna"
-  - "vincent-v-city-of-sulphur"
-  - "winfrey-v-rogers"
-  - "wyatt-v-cole"
-  - "ziglar-v-abbasi"
+  - allen-v-cisneros
+  - anderson-v-creighton
+  - babb-v-dorman
+  - baker-v-putnal
+  - baxter-v-bracey
+  - campbell-v-city-of-san-antonio
+  - collins-v-bauer
+  - estate-of-davis-ex-rel-mccully-v-city-of-n-richland-hills
+  - fraire-v-city-of-arlington
+  - harmon-v-city-of-arlington
+  - hughes-v-garcia
+  - kostic-v-texas-am
+  - kuha-v-city-of-minnetonka
+  - mendenhall-v-riser
+  - michalik-v-hermann
+  - mullenix-v-luna
+  - padilla-v-mason
+  - presley-v-city-of-benbrook
+  - priester-v-city-of-riviera-beach
+  - rich-v-palko
+  - tarver-v-city-of-edna
+  - vincent-v-city-of-sulphur
+  - winfrey-v-rogers
+  - wyatt-v-cole
+  - ziglar-v-abbasi
 ---
 
 ## What Happened

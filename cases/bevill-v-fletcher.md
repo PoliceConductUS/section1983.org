@@ -1,40 +1,43 @@
 ---
-title: "Bevill v. Fletcher"
-citation: "26 F.4th 270 (5th Cir. 2022)"
-court: "United States Court of Appeals for the Fifth Circuit"
-dateDecided: 2022-02-11
-docketNumber: "20-40250"
-holding: "A police captain may sue a judge, DA, and sheriff for allegedly conspiring to get him fired over an affidavit he signed. The court denied qualified immunity at the motion-to-dismiss stage."
+title: Bevill v. Fletcher
+decisions:
+  - id: decision-1
+    citation: 26 F.4th 270 (5th Cir. 2022)
+    court: United States Court of Appeals for the Fifth Circuit
+    dateDecided: 2022-02-11
+    docketNumber: 20-40250
+    outcomes:
+      - qi-denied
+      - survived-dismissal
+    published: true
+    holding: A police captain may sue a judge, DA, and sheriff for allegedly conspiring to get him fired over an affidavit he signed. The court denied qualified immunity at the motion-to-dismiss stage.
 officers:
-  - name: "Sheriff Tom Castloo"
-  - name: "Chief Kelly Cole"
+  - name: Sheriff Tom Castloo
+  - name: Chief Kelly Cole
 tags:
-  - "louisiana"
-  - "mississippi"
-  - "texas"
-  - "arrested-for-speech"
-  - "conspiracy"
-  - "how-to-plead"
-  - "first-amendment"
-  - "plaintiff-won"
-  - "qi-defeated"
-  - "qualified-immunity"
-  - "retaliation"
-  - "section-1983"
-  - "survived-mtd"
+  - louisiana
+  - mississippi
+  - texas
+  - arrested-for-speech
+  - conspiracy
+  - how-to-plead
+  - first-amendment
+  - qualified-immunity
+  - retaliation
+  - section-1983
 cites:
-  - "ashcroft-v-iqbal"
-  - "bell-atlantic-corp-v-twombly"
-  - "culbertson-v-lykos"
-  - "hale-v-townley"
-  - "jabary-v-city-of-allen"
-  - "kinney-v-weaver"
-  - "mckinley-v-city-of-eloy"
-  - "morgan-v-swanson"
-  - "mullenix-v-luna"
+  - ashcroft-v-iqbal
+  - bell-atlantic-corp-v-twombly
+  - culbertson-v-lykos
+  - hale-v-townley
+  - jabary-v-city-of-allen
+  - kinney-v-weaver
+  - mckinley-v-city-of-eloy
+  - morgan-v-swanson
+  - mullenix-v-luna
 citedBy:
-  - "bevill-v-wheeler"
-  - "young-v-city-of-irving"
+  - bevill-v-wheeler
+  - young-v-city-of-irving
 ---
 
 ## What This Case Is About

@@ -1,19 +1,21 @@
 ---
-title: "Torrez v. Barron"
-citation: "No. 3:25-CV-0106-X (N.D. Tex. 2025)"
-court: "United States District Court for the Northern District of Texas"
-dateDecided: 2025-10-15
-docketNumber: "3:25-CV-0106-X"
-holding: "Motion to dismiss granted in part; court ordered plaintiffs to properly serve Officer Barron individually within 21 days, finding that service on the city secretary of Irving was insufficient for an individual defendant under Rule 4(e)(2)(A); court declined to reach Rule 12(b)(6) arguments until jurisdiction was established through proper service."
+title: Torrez v. Barron
+decisions:
+  - id: decision-1
+    citation: No. 3:25-CV-0106-X (N.D. Tex. 2025)
+    court: United States District Court for the Northern District of Texas
+    dateDecided: 2025-10-15
+    docketNumber: 3:25-CV-0106-X
+    holding: Motion to dismiss granted in part; court ordered plaintiffs to properly serve Officer Barron individually within 21 days, finding that service on the city secretary of Irving was insufficient for an individual defendant under Rule 4(e)(2)(A); court declined to reach Rule 12(b)(6) arguments until jurisdiction was established through proper service.
 officers:
-  - name: "Officer Jacoby Barron"
+  - name: Officer Jacoby Barron
 tags:
-  - "beaten-by-police"
-  - "excessive-force"
-  - "fourth-amendment"
-  - "section-1983"
-  - "service-of-process"
-  - "texas"
+  - beaten-by-police
+  - excessive-force
+  - fourth-amendment
+  - section-1983
+  - service-of-process
+  - texas
 cites: []
 citedBy: []
 ---

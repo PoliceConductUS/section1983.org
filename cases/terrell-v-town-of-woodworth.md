@@ -1,28 +1,31 @@
 ---
-title: "Terrell v. Town of Woodworth"
-citation: "No. 23-30510 (5th Cir. 2024)"
-court: "United States Court of Appeals for the Fifth Circuit"
-dateDecided: 2024-02-19
-docketNumber: "23-30510"
-holding: "Affirmed dismissal of every § 1983 claim after an officer shot a driver who grabbed a handgun and ran from a traffic stop. Both officers had qualified immunity because body-camera video showed the officer reasonably believed the driver was still armed, and the stop and search were lawful."
+title: Terrell v. Town of Woodworth
+decisions:
+  - id: decision-1
+    citation: No. 23-30510 (5th Cir. 2024)
+    court: United States Court of Appeals for the Fifth Circuit
+    dateDecided: 2024-02-19
+    docketNumber: 23-30510
+    outcomes:
+      - qi-granted
+    holding: Affirmed dismissal of every § 1983 claim after an officer shot a driver who grabbed a handgun and ran from a traffic stop. Both officers had qualified immunity because body-camera video showed the officer reasonably believed the driver was still armed, and the stop and search were lawful.
 tags:
-  - "louisiana"
-  - "mississippi"
-  - "texas"
-  - "body-camera"
-  - "deadly-force"
-  - "fourth-amendment"
-  - "probable-cause"
-  - "qi-granted"
-  - "qualified-immunity"
-  - "traffic-stop"
+  - louisiana
+  - mississippi
+  - texas
+  - body-camera
+  - deadly-force
+  - fourth-amendment
+  - probable-cause
+  - qualified-immunity
+  - traffic-stop
 cites:
-  - "graham-v-connor"
-  - "scott-v-harris"
-  - "tennessee-v-garner"
-  - "poole-v-city-of-shreveport"
+  - graham-v-connor
+  - scott-v-harris
+  - tennessee-v-garner
+  - poole-v-city-of-shreveport
 citedBy:
-  - "winegarner-v-city-of-irving"
+  - winegarner-v-city-of-irving
 ---
 
 ## What This Case Is About

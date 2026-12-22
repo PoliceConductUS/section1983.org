@@ -89,8 +89,13 @@ function sameName(titleA, titleB) {
   );
 }
 
+/** A citation that names a docket or a blank U.S. Reports page, not a reporter. */
+export function isSlipCitation(citation) {
+  return /^No\. |U\.S\. ___/.test(citation);
+}
+
 /** Each docket number on the page. Ignores the judge's initials and padding. */
-function dockets(docketNumber) {
+export function dockets(docketNumber) {
   return docketNumber
     .toLowerCase()
     .replace(/\b(?:civil action|civ\. ?a\.|case|nos?\.) ?/g, "")
@@ -123,16 +128,20 @@ function divisionsConflict(a, b) {
   return /\d/.test(a) === /\d/.test(b);
 }
 
+/** True when two parsed docket parts name the same docket. */
+export function samePart(x, y) {
+  return (
+    x.number === y.number &&
+    (!x.type || !y.type || x.type === y.type) &&
+    !divisionsConflict(x.division, y.division)
+  );
+}
+
 function sameDocket(a, b) {
   // Supreme Court docket numbers repeat from one term to the next.
   if (a.court !== b.court || a.court === "U.S. Supreme Court") return false;
   return dockets(a.docketNumber).some((x) =>
-    dockets(b.docketNumber).some(
-      (y) =>
-        x.number === y.number &&
-        (!x.type || !y.type || x.type === y.type) &&
-        !divisionsConflict(x.division, y.division),
-    ),
+    dockets(b.docketNumber).some((y) => samePart(x, y)),
   );
 }
 
@@ -142,20 +151,33 @@ function sameCitation(a, b) {
 }
 
 /**
- * @param {{id: string, title: string, citation: string, court: string, docketNumber: string}[]} cases
- * @param {string[][]} separateRulings pairs of ids confirmed to be different rulings
- * @returns {string[]} one message for each pair that looks like the same ruling
+ * @param {{id: string, title: string, decisions: {id: string, citation: string, court: string, docketNumber: string}[]}[]} cases
+ * @param {[string, string][]} separateRulings pairs of "<slug>#<decision id>"
+ *   confirmed to be different rulings; a pair exempts its two decisions'
+ *   docket comparison and its two pages' case-name comparison
+ * @returns {string[]} one message for each page pair that looks like the same ruling
  */
 export function findDuplicateCases(cases, separateRulings = []) {
   const pairKey = (pair) => pair.toSorted().join();
   const allowed = new Set(separateRulings.map(pairKey));
+  const exemptPages = new Set(
+    separateRulings.map((pair) =>
+      pairKey(pair.map((ref) => ref.split("#")[0])),
+    ),
+  );
   return cases.flatMap((a, index) =>
     cases.slice(index + 1).flatMap((b) => {
-      if (allowed.has(pairKey([a.id, b.id]))) return [];
+      const pairs = a.decisions.flatMap((x) => b.decisions.map((y) => [x, y]));
       const reasons = [
-        sameCitation(a, b) && "citation",
-        sameDocket(a, b) && "docket number",
-        sameName(a.title, b.title) && "case name",
+        pairs.some(([x, y]) => sameCitation(x, y)) && "citation",
+        pairs.some(
+          ([x, y]) =>
+            !allowed.has(pairKey([`${a.id}#${x.id}`, `${b.id}#${y.id}`])) &&
+            sameDocket(x, y),
+        ) && "docket number",
+        !exemptPages.has(pairKey([a.id, b.id])) &&
+          sameName(a.title, b.title) &&
+          "case name",
       ].filter(Boolean);
       return reasons.length
         ? [`${a.id} and ${b.id}: same ${reasons.join(", ")}`]

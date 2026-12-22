@@ -1,30 +1,33 @@
 ---
-title: "Pierson v. Ray"
-citation: "386 U.S. 547 (1967)"
-court: "U.S. Supreme Court"
-dateDecided: 1967-04-11
-docketNumber: "79"
-courtlistener: "https://www.courtlistener.com/c/U.S./386/547/"
-holding: "Police officers sued under § 1983 may raise the defense of good faith and probable cause — the origin of what would later become qualified immunity."
+title: Pierson v. Ray
+decisions:
+  - id: decision-1
+    citation: 386 U.S. 547 (1967)
+    court: U.S. Supreme Court
+    dateDecided: 1967-04-11
+    docketNumber: "79"
+    holding: Police officers sued under § 1983 may raise the defense of good faith and probable cause — the origin of what would later become qualified immunity.
+    opinionUrl: https://www.courtlistener.com/c/U.S./386/547/
+    sourceKind: opinion
 tags:
-  - "national"
-  - "absolute-immunity"
-  - "landmark"
-  - "qualified-immunity"
-  - "wrongful-arrest"
+  - national
+  - absolute-immunity
+  - landmark
+  - qualified-immunity
+  - wrongful-arrest
 cites:
-  - "monroe-v-pape"
+  - monroe-v-pape
 citedBy:
-  - "baxter-v-bracey"
-  - "city-of-newport-v-fact-concerts-inc"
-  - "esquivel-v-eastburn"
-  - "gladden-v-roach"
-  - "harlow-v-fitzgerald"
-  - "malley-v-briggs"
-  - "mitchell-v-forsyth"
-  - "owen-v-city-of-independence"
-  - "tower-v-glover"
-  - "wyatt-v-cole"
+  - baxter-v-bracey
+  - city-of-newport-v-fact-concerts-inc
+  - esquivel-v-eastburn
+  - gladden-v-roach
+  - harlow-v-fitzgerald
+  - malley-v-briggs
+  - mitchell-v-forsyth
+  - owen-v-city-of-independence
+  - tower-v-glover
+  - wyatt-v-cole
 ---
 
 ## What Happened

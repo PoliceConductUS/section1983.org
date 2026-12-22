@@ -1,40 +1,43 @@
 ---
-title: "Terry v. Ohio"
-citation: "392 U.S. 1 (1968)"
-court: "U.S. Supreme Court"
-dateDecided: 1968-06-10
-docketNumber: "67"
-courtlistener: "https://www.courtlistener.com/c/U.S./392/1/"
-holding: "A police officer may briefly stop and pat down a person for weapons if the officer has reasonable, articulable suspicion that the person is engaged in criminal activity and may be armed and dangerous."
+title: Terry v. Ohio
+decisions:
+  - id: decision-1
+    citation: 392 U.S. 1 (1968)
+    court: U.S. Supreme Court
+    dateDecided: 1968-06-10
+    docketNumber: "67"
+    holding: A police officer may briefly stop and pat down a person for weapons if the officer has reasonable, articulable suspicion that the person is engaged in criminal activity and may be armed and dangerous.
+    opinionUrl: https://www.courtlistener.com/c/U.S./392/1/
+    sourceKind: opinion
 tags:
-  - "national"
-  - "fourth-amendment"
-  - "held-too-long"
-  - "landmark"
-  - "reasonable-suspicion"
-  - "stopped-for-no-reason"
+  - national
+  - fourth-amendment
+  - held-too-long
+  - landmark
+  - reasonable-suspicion
+  - stopped-for-no-reason
 cites:
-  - "sibron-v-new-york"
+  - sibron-v-new-york
 citedBy:
-  - "alexander-v-city-of-round-rock"
-  - "allen-v-cisneros"
-  - "ashcroft-v-al-kidd"
-  - "carroll-v-ellington"
-  - "club-retro-v-hilton"
-  - "degenhardt-v-bintliff"
-  - "escalante-v-hammel"
-  - "graham-v-connor"
-  - "kelson-v-clark"
-  - "kuha-v-city-of-minnetonka"
-  - "padilla-v-mason"
-  - "sibron-v-new-york"
-  - "tarver-v-city-of-edna"
-  - "tennessee-v-garner"
-  - "texas-v-brown"
-  - "townsend-v-state"
-  - "united-states-v-lopez-moreno"
-  - "united-states-v-tinkle"
-  - "united-states-v-wadley"
+  - alexander-v-city-of-round-rock
+  - allen-v-cisneros
+  - ashcroft-v-al-kidd
+  - carroll-v-ellington
+  - club-retro-v-hilton
+  - degenhardt-v-bintliff
+  - escalante-v-hammel
+  - graham-v-connor
+  - kelson-v-clark
+  - kuha-v-city-of-minnetonka
+  - padilla-v-mason
+  - sibron-v-new-york
+  - tarver-v-city-of-edna
+  - tennessee-v-garner
+  - texas-v-brown
+  - townsend-v-state
+  - united-states-v-lopez-moreno
+  - united-states-v-tinkle
+  - united-states-v-wadley
 ---
 
 ## What Happened

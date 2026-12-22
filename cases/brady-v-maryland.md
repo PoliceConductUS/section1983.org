@@ -1,27 +1,30 @@
 ---
-title: "Brady v. Maryland"
-citation: "373 U.S. 83 (1963)"
-court: "U.S. Supreme Court"
-dateDecided: 1963-05-13
-docketNumber: "490"
-courtlistener: "https://www.courtlistener.com/c/U.S./373/83/"
-holding: "The prosecution violates due process when it suppresses evidence favorable to the accused that is material to guilt or punishment, regardless of the prosecutor's good faith or bad faith."
+title: Brady v. Maryland
+decisions:
+  - id: decision-1
+    citation: 373 U.S. 83 (1963)
+    court: U.S. Supreme Court
+    dateDecided: 1963-05-13
+    docketNumber: "490"
+    holding: The prosecution violates due process when it suppresses evidence favorable to the accused that is material to guilt or punishment, regardless of the prosecutor's good faith or bad faith.
+    opinionUrl: https://www.courtlistener.com/c/U.S./373/83/
+    sourceKind: opinion
 tags:
-  - "national"
-  - "brady-violation"
-  - "due-process"
-  - "fourteenth-amendment"
-  - "landmark"
-  - "section-1983"
+  - national
+  - brady-violation
+  - due-process
+  - fourteenth-amendment
+  - landmark
+  - section-1983
 cites: []
 citedBy:
-  - "burge-v-st-tammany-parish"
-  - "cole-v-carson"
-  - "connick-v-thompson"
-  - "giglio-v-united-states"
-  - "kyles-v-whitley"
-  - "strickler-v-greene"
-  - "thompson-v-city-of-galveston"
+  - burge-v-st-tammany-parish
+  - cole-v-carson
+  - connick-v-thompson
+  - giglio-v-united-states
+  - kyles-v-whitley
+  - strickler-v-greene
+  - thompson-v-city-of-galveston
 ---
 
 ## What Happened

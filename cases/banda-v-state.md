@@ -1,10 +1,12 @@
 ---
-title: "Banda v. State"
-citation: "No. 13-17-00528-CR (Tex. App.—Corpus Christi 2018)"
-court: "Texas Court of Appeals, Thirteenth District (Corpus Christi–Edinburg)"
-dateDecided: 2018-11-20
-docketNumber: "13-17-00528-CR"
-holding: "The court affirmed appellant's conviction for aggravated robbery after conducting an independent Anders review and finding no arguable grounds for appeal."
+title: Banda v. State
+decisions:
+  - id: decision-1
+    citation: No. 13-17-00528-CR (Tex. App.—Corpus Christi 2018)
+    court: Texas Court of Appeals, Thirteenth District (Corpus Christi–Edinburg)
+    dateDecided: 2018-11-20
+    docketNumber: 13-17-00528-CR
+    holding: The court affirmed appellant's conviction for aggravated robbery after conducting an independent Anders review and finding no arguable grounds for appeal.
 tags: []
 cites: []
 citedBy: []

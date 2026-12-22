@@ -1,23 +1,26 @@
 ---
-title: "United States v. Tinkle"
-citation: "655 F.2d 617 (5th Cir. 1981)"
-court: "United States Court of Appeals for the Fifth Circuit"
-dateDecided: 1981-09-08
-docketNumber: "80-1877"
-holding: "Federal agents had probable cause to arrest two men who trailed a witness for 18 miles, so their guns and statements stay in evidence."
+title: United States v. Tinkle
+decisions:
+  - id: decision-1
+    citation: 655 F.2d 617 (5th Cir. 1981)
+    court: United States Court of Appeals for the Fifth Circuit
+    dateDecided: 1981-09-08
+    docketNumber: 80-1877
+    published: true
+    holding: Federal agents had probable cause to arrest two men who trailed a witness for 18 miles, so their guns and statements stay in evidence.
 officers:
-  - name: "ATF Agent Randy Cunningham"
+  - name: ATF Agent Randy Cunningham
 tags:
-  - "louisiana"
-  - "mississippi"
-  - "texas"
-  - "fourth-amendment"
-  - "federal-agents"
-  - "probable-cause"
-  - "reasonable-suspicion"
+  - louisiana
+  - mississippi
+  - texas
+  - fourth-amendment
+  - federal-agents
+  - probable-cause
+  - reasonable-suspicion
 cites:
-  - "beck-v-ohio"
-  - "terry-v-ohio"
+  - beck-v-ohio
+  - terry-v-ohio
 citedBy: []
 ---
 

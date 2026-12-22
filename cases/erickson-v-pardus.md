@@ -1,22 +1,23 @@
 ---
-title: "Erickson v. Pardus"
-citation: "551 U.S. 89 (2007)"
-court: "U.S. Supreme Court"
-dateDecided: 2007-06-04
-docketNumber: "06-7317"
-holding: "Rule 8(a)(2) requires only a short and plain statement of the claim, not specific facts, and a pro se complaint must be liberally construed and held to less stringent standards than a pleading drafted by a lawyer."
+title: Erickson v. Pardus
+decisions:
+  - id: decision-1
+    citation: 551 U.S. 89 (2007)
+    court: U.S. Supreme Court
+    dateDecided: 2007-06-04
+    docketNumber: 06-7317
+    holding: Rule 8(a)(2) requires only a short and plain statement of the claim, not specific facts, and a pro se complaint must be liberally construed and held to less stringent standards than a pleading drafted by a lawyer.
 tags:
-  - "national"
-  - "landmark"
-  - "prisoner-case"
-  - "ignored-medical-needs"
-  - "pro-se"
-  - "how-to-plead"
-  - "plaintiff-won"
+  - national
+  - landmark
+  - prisoner-case
+  - ignored-medical-needs
+  - pro-se
+  - how-to-plead
 cites:
-  - "bell-atlantic-corp-v-twombly"
+  - bell-atlantic-corp-v-twombly
 citedBy:
-  - "hicks-v-stahl"
+  - hicks-v-stahl
 ---
 
 ## What Happened

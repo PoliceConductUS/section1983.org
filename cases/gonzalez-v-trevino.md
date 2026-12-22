@@ -1,30 +1,32 @@
 ---
-title: "Gonzalez v. Trevino"
-citation: "602 U.S. 653 (2024)"
-court: "U.S. Supreme Court"
-dateDecided: 2024-06-20
-docketNumber: "22-1025"
-courtlistener: "https://www.courtlistener.com/opinion/9598786/gonzalez-v-trevino/"
-holding: "A retaliatory-arrest plaintiff can use objective evidence other than specific comparators to invoke the Nieves exception to the probable-cause rule. The Court sent the case back to decide whether a survey of past charges was enough to meet the exception."
+title: Gonzalez v. Trevino
+decisions:
+  - id: decision-1
+    citation: 602 U.S. 653 (2024)
+    court: U.S. Supreme Court
+    dateDecided: 2024-06-20
+    docketNumber: 22-1025
+    holding: A retaliatory-arrest plaintiff can use objective evidence other than specific comparators to invoke the Nieves exception to the probable-cause rule. The Court sent the case back to decide whether a survey of past charges was enough to meet the exception.
+    opinionUrl: https://www.courtlistener.com/opinion/9598786/gonzalez-v-trevino/
+    sourceKind: opinion
 officers:
-  - name: "Special Detective Alex Wright"
+  - name: Special Detective Alex Wright
 tags:
-  - "national"
-  - "arrested-for-speech"
-  - "first-amendment"
-  - "landmark"
-  - "plaintiff-won"
-  - "probable-cause"
-  - "qualified-immunity"
-  - "retaliation"
+  - national
+  - arrested-for-speech
+  - first-amendment
+  - landmark
+  - probable-cause
+  - qualified-immunity
+  - retaliation
 cites:
-  - "nieves-v-bartlett"
-  - "hartman-v-moore"
-  - "lozman-v-city-of-riviera-beach"
+  - nieves-v-bartlett
+  - hartman-v-moore
+  - lozman-v-city-of-riviera-beach
 citedBy:
-  - "bailey-v-ramos"
-  - "degenhardt-v-bintliff"
-  - "spiller-v-harris-county"
+  - bailey-v-ramos
+  - degenhardt-v-bintliff
+  - spiller-v-harris-county
 ---
 
 ## What Happened

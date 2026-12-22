@@ -1,45 +1,48 @@
 ---
-title: "Hale v. Townley"
-citation: "45 F.3d 914 (5th Cir. 1995)"
-court: "United States Court of Appeals for the Fifth Circuit"
-dateDecided: 1995-02-09
-docketNumber: "92-5208, 93-4090"
-holding: "Officers alleged to have beaten a man, or stood by while it happened, had to keep facing his excessive force claims. The Fifth Circuit granted qualified immunity on his claim that officers retaliated against him for winning an earlier lawsuit, and the related conspiracy claim failed with it."
+title: Hale v. Townley
+decisions:
+  - id: decision-1
+    citation: 45 F.3d 914 (5th Cir. 1995)
+    court: United States Court of Appeals for the Fifth Circuit
+    dateDecided: 1995-02-09
+    docketNumber: 92-5208, 93-4090
+    outcomes:
+      - qi-denied
+      - qi-granted
+    published: true
+    holding: Officers alleged to have beaten a man, or stood by while it happened, had to keep facing his excessive force claims. The Fifth Circuit granted qualified immunity on his claim that officers retaliated against him for winning an earlier lawsuit, and the related conspiracy claim failed with it.
 officers:
-  - name: "Officer E. Keith Fox"
-  - name: "Officer Russell Stroud"
-  - name: "Deputy R.M. Fant"
-  - name: "Deputy Carl Townley"
-  - name: "Deputy P.M. Plummer"
-  - name: "Officer Larry Townley"
-  - name: "Officer R.E. Scaife"
-  - name: "Officer C.A. Lewis"
+  - name: Officer E. Keith Fox
+  - name: Officer Russell Stroud
+  - name: Deputy R.M. Fant
+  - name: Deputy Carl Townley
+  - name: Deputy P.M. Plummer
+  - name: Officer Larry Townley
+  - name: Officer R.E. Scaife
+  - name: Officer C.A. Lewis
 tags:
-  - "louisiana"
-  - "mississippi"
-  - "texas"
-  - "beaten-by-police"
-  - "conspiracy"
-  - "excessive-force"
-  - "failure-to-intervene"
-  - "first-amendment"
-  - "fourth-amendment"
-  - "plaintiff-won"
-  - "qi-defeated"
-  - "qi-granted"
-  - "qualified-immunity"
-  - "retaliation"
+  - louisiana
+  - mississippi
+  - texas
+  - beaten-by-police
+  - conspiracy
+  - excessive-force
+  - failure-to-intervene
+  - first-amendment
+  - fourth-amendment
+  - qualified-immunity
+  - retaliation
 cites:
-  - "anderson-v-creighton"
-  - "pfannstiel-v-city-of-marion"
+  - anderson-v-creighton
+  - pfannstiel-v-city-of-marion
 citedBy:
-  - "bevill-v-fletcher"
-  - "carroll-v-ellington"
-  - "collins-v-bauer"
-  - "jabary-v-city-of-allen"
-  - "smith-v-brenoettsy"
-  - "snyder-v-trepagnier"
-  - "spencer-v-rau"
+  - bevill-v-fletcher
+  - carroll-v-ellington
+  - collins-v-bauer
+  - jabary-v-city-of-allen
+  - smith-v-brenoettsy
+  - snyder-v-trepagnier
+  - spencer-v-rau
 ---
 
 ## What This Case Is About

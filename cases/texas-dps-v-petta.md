@@ -1,26 +1,29 @@
 ---
-title: "Texas DPS v. Petta"
-citation: "44 S.W.3d 575 (Tex. 2001)"
-court: "Supreme Court of Texas"
-dateDecided: 2001-04-12
-docketNumber: "99-0204"
-holding: "A driver convicted of fleeing a trooper lost her assault claims because the criminal jury had already rejected her claim that his conduct justified flight. Sovereign immunity barred her tort claims against the Texas Department of Public Safety, and neither the Department nor the trooper in his official capacity could be sued under § 1983."
+title: Texas DPS v. Petta
+decisions:
+  - id: decision-1
+    citation: 44 S.W.3d 575 (Tex. 2001)
+    court: Supreme Court of Texas
+    dateDecided: 2001-04-12
+    docketNumber: 99-0204
+    outcomes:
+      - dismissed
+    holding: A driver convicted of fleeing a trooper lost her assault claims because the criminal jury had already rejected her claim that his conduct justified flight. Sovereign immunity barred her tort claims against the Texas Department of Public Safety, and neither the Department nor the trooper in his official capacity could be sued under § 1983.
 officers:
-  - name: "Trooper Adrian Rivera"
+  - name: Trooper Adrian Rivera
 tags:
-  - "case-dismissed"
-  - "official-capacity"
-  - "police-shooting"
-  - "police-chase"
-  - "section-1983"
-  - "sovereign-immunity"
-  - "texas"
+  - official-capacity
+  - police-shooting
+  - police-chase
+  - section-1983
+  - sovereign-immunity
+  - texas
 cites:
-  - "will-v-michigan-department-of-state-police"
+  - will-v-michigan-department-of-state-police
 citedBy:
-  - "goodman-v-harris-cnty"
-  - "hicks-v-stahl"
-  - "spencer-v-rau"
+  - goodman-v-harris-cnty
+  - hicks-v-stahl
+  - spencer-v-rau
 ---
 
 ## What This Case Is About

@@ -1,23 +1,26 @@
 ---
-title: "Jackson v. Procunier"
-citation: "789 F.2d 307 (5th Cir. 1986)"
-court: "United States Court of Appeals for the Fifth Circuit"
-dateDecided: 1986-05-09
-docketNumber: "84-2239"
-holding: "A prisoner can sue under § 1983 for a deliberate delay of his legal mail that cost him a civil appeal. The court reversed dismissal of his access-to-courts claim."
+title: Jackson v. Procunier
+decisions:
+  - id: decision-1
+    citation: 789 F.2d 307 (5th Cir. 1986)
+    court: United States Court of Appeals for the Fifth Circuit
+    dateDecided: 1986-05-09
+    docketNumber: 84-2239
+    outcomes:
+      - survived-dismissal
+    published: true
+    holding: A prisoner can sue under § 1983 for a deliberate delay of his legal mail that cost him a civil appeal. The court reversed dismissal of his access-to-courts claim.
 tags:
-  - "louisiana"
-  - "mississippi"
-  - "texas"
-  - "due-process"
-  - "first-amendment"
-  - "plaintiff-won"
-  - "prisoner-case"
-  - "pro-se"
-  - "survived-mtd"
+  - louisiana
+  - mississippi
+  - texas
+  - due-process
+  - first-amendment
+  - prisoner-case
+  - pro-se
 cites:
-  - "baker-v-mccollan"
-  - "monell-v-dep-t-of-soc-servs"
+  - baker-v-mccollan
+  - monell-v-dep-t-of-soc-servs
 citedBy: []
 ---
 

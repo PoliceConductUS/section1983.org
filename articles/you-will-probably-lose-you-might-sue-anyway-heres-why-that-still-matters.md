@@ -162,7 +162,7 @@ Each complaint above is freely readable on [CourtListener](https://www.courtlist
 
 ## You may decide not to sue. You should still document it.
 
-Want to know how hard it is to win a § 1983 case pro se? Search our [Case Law Library for pro se plaintiff wins](/cases?tags=plaintiff-won%2Cpro-se). As of this writing, that search returns no results.
+Want to see what it takes to get past each stage? Read [Rulings for the Plaintiff](/cases/topic/plaintiff-won/). It lists each case once, under its strongest ruling for the plaintiff.
 
 Most people shouldn't file a § 1983 lawsuit. The deck is stacked, the cost is enormous, and the odds are terrible. That's the honest truth.
 

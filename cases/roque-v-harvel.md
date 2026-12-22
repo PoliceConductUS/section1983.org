@@ -1,33 +1,36 @@
 ---
-title: "Roque v. Harvel"
-citation: "993 F.3d 325 (5th Cir. 2021)"
-court: "United States Court of Appeals for the Fifth Circuit"
-dateDecided: 2021-04-01
-docketNumber: "20-50277"
-holding: "An officer was not entitled to qualified immunity where he shot and killed a suicidal man during a mental health crisis, because a jury could find the officer's continued firing after the initial shot was objectively unreasonable."
+title: Roque v. Harvel
+decisions:
+  - id: decision-1
+    citation: 993 F.3d 325 (5th Cir. 2021)
+    court: United States Court of Appeals for the Fifth Circuit
+    dateDecided: 2021-04-01
+    docketNumber: 20-50277
+    outcomes:
+      - qi-denied
+    published: true
+    holding: An officer was not entitled to qualified immunity where he shot and killed a suicidal man during a mental health crisis, because a jury could find the officer's continued firing after the initial shot was objectively unreasonable.
 officers:
-  - name: "Officer James Harvel"
+  - name: Officer James Harvel
 tags:
-  - "louisiana"
-  - "mississippi"
-  - "texas"
-  - "beaten-by-police"
-  - "fourth-amendment"
-  - "killed-by-police"
-  - "mental-health-crisis"
-  - "plaintiff-won"
-  - "police-shooting"
-  - "qi-defeated"
-  - "qualified-immunity"
+  - louisiana
+  - mississippi
+  - texas
+  - beaten-by-police
+  - fourth-amendment
+  - killed-by-police
+  - mental-health-crisis
+  - police-shooting
+  - qualified-immunity
 cites:
-  - "brosseau-v-haugen"
-  - "cole-v-carson"
-  - "graham-v-connor"
-  - "mullenix-v-luna"
-  - "tennessee-v-garner"
-  - "tolan-v-cotton"
+  - brosseau-v-haugen
+  - cole-v-carson
+  - graham-v-connor
+  - mullenix-v-luna
+  - tennessee-v-garner
+  - tolan-v-cotton
 citedBy:
-  - "tamborello-v-town-of-highland-park"
+  - tamborello-v-town-of-highland-park
 ---
 
 ## What This Case Is About

@@ -1,27 +1,31 @@
 ---
-title: "Adams v. Metiva"
-citation: "31 F.3d 375 (6th Cir. 1994)"
-court: "United States Court of Appeals for the Sixth Circuit"
-dateDecided: 1994-08-01
-docketNumber: "93-1615"
-courtlistener: "https://www.courtlistener.com/c/F.3d/31/375/"
-holding: "The Sixth Circuit reversed summary judgment for an officer accused of macing a blinded, incapacitated passenger and arresting him without probable cause. Disputed facts on the arrest, the force, qualified immunity, and the state-law claims had to go to a jury."
+title: Adams v. Metiva
+decisions:
+  - id: decision-1
+    citation: 31 F.3d 375 (6th Cir. 1994)
+    court: United States Court of Appeals for the Sixth Circuit
+    dateDecided: 1994-08-01
+    docketNumber: 93-1615
+    outcomes:
+      - qi-denied
+    published: true
+    holding: The Sixth Circuit reversed summary judgment for an officer accused of macing a blinded, incapacitated passenger and arresting him without probable cause. Disputed facts on the arrest, the force, qualified immunity, and the state-law claims had to go to a jury.
+    opinionUrl: https://www.courtlistener.com/c/F.3d/31/375/
+    sourceKind: opinion
 tags:
-  - "kentucky"
-  - "michigan"
-  - "ohio"
-  - "tennessee"
-  - "excessive-force"
-  - "qi-defeated"
-  - "fourth-amendment"
-  - "section-1983"
-  - "landmark"
-  - "plaintiff-won"
-  - "qualified-immunity"
-  - "wrongful-arrest"
-  - "traffic-stop"
+  - kentucky
+  - michigan
+  - ohio
+  - tennessee
+  - excessive-force
+  - fourth-amendment
+  - section-1983
+  - landmark
+  - qualified-immunity
+  - wrongful-arrest
+  - traffic-stop
 officers:
-  - name: "Officer Paul Metiva"
+  - name: Officer Paul Metiva
 citedBy: []
 ---
 

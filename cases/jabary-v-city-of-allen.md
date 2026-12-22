@@ -1,31 +1,33 @@
 ---
-title: "Jabary v. City of Allen"
-citation: "No. 12-41054 (5th Cir. 2013)"
-court: "United States Court of Appeals for the Fifth Circuit"
-dateDecided: 2013-11-25
-docketNumber: "12-41054"
-holding: "The Fifth Circuit revived a procedural due process claim against a mayor and a building official who allegedly revoked a business certificate without a hearing. It denied them qualified immunity at the pleading stage and affirmed dismissal of the equal protection, substantive due process, and conspiracy claims."
+title: Jabary v. City of Allen
+decisions:
+  - id: decision-1
+    citation: No. 12-41054 (5th Cir. 2013)
+    court: United States Court of Appeals for the Fifth Circuit
+    dateDecided: 2013-11-25
+    docketNumber: 12-41054
+    outcomes:
+      - qi-denied
+      - survived-dismissal
+    holding: The Fifth Circuit revived a procedural due process claim against a mayor and a building official who allegedly revoked a business certificate without a hearing. It denied them qualified immunity at the pleading stage and affirmed dismissal of the equal protection, substantive due process, and conspiracy claims.
 officers:
-  - name: "Sergeant Jon Felty"
-  - name: "Chief William Rushing"
+  - name: Sergeant Jon Felty
+  - name: Chief William Rushing
 tags:
-  - "louisiana"
-  - "mississippi"
-  - "texas"
-  - "due-process"
-  - "fourteenth-amendment"
-  - "how-to-plead"
-  - "plaintiff-won"
-  - "qi-defeated"
-  - "qualified-immunity"
-  - "survived-mtd"
+  - louisiana
+  - mississippi
+  - texas
+  - due-process
+  - fourteenth-amendment
+  - how-to-plead
+  - qualified-immunity
 cites:
-  - "ashcroft-v-iqbal"
-  - "bell-atlantic-corp-v-twombly"
-  - "hale-v-townley"
-  - "harlow-v-fitzgerald"
+  - ashcroft-v-iqbal
+  - bell-atlantic-corp-v-twombly
+  - hale-v-townley
+  - harlow-v-fitzgerald
 citedBy:
-  - "bevill-v-fletcher"
+  - bevill-v-fletcher
 ---
 
 ## What This Case Is About

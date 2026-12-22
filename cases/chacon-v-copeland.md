@@ -1,33 +1,36 @@
 ---
-title: "Chacon v. Copeland"
-citation: "577 F. App'x 355 (5th Cir. 2014)"
-court: "United States Court of Appeals for the Fifth Circuit"
-dateDecided: 2014-08-11
-docketNumber: "13-50521"
-holding: "Two Austin officers were denied qualified immunity because disputed facts about their punches and Taser use had to go to a jury."
+title: Chacon v. Copeland
+decisions:
+  - id: decision-1
+    citation: 577 F. App'x 355 (5th Cir. 2014)
+    court: United States Court of Appeals for the Fifth Circuit
+    dateDecided: 2014-08-11
+    docketNumber: 13-50521
+    outcomes:
+      - qi-denied
+    published: false
+    holding: Two Austin officers were denied qualified immunity because disputed facts about their punches and Taser use had to go to a jury.
 officers:
-  - name: "Officer Russell Rose"
-  - name: "Officer Eric Copeland"
+  - name: Officer Russell Rose
+  - name: Officer Eric Copeland
 tags:
-  - "louisiana"
-  - "mississippi"
-  - "texas"
-  - "beaten-by-police"
-  - "fourth-amendment"
-  - "plaintiff-won"
-  - "qi-defeated"
-  - "qualified-immunity"
-  - "tased"
+  - louisiana
+  - mississippi
+  - texas
+  - beaten-by-police
+  - fourth-amendment
+  - qualified-immunity
+  - tased
 cites:
-  - "graham-v-connor"
-  - "anderson-v-creighton"
-  - "scott-v-harris"
-  - "tolan-v-cotton"
-  - "hope-v-pelzer"
-  - "pearson-v-callahan"
-  - "brosseau-v-haugen"
-  - "ramirez-v-martinez"
-  - "poole-v-city-of-shreveport"
+  - graham-v-connor
+  - anderson-v-creighton
+  - scott-v-harris
+  - tolan-v-cotton
+  - hope-v-pelzer
+  - pearson-v-callahan
+  - brosseau-v-haugen
+  - ramirez-v-martinez
+  - poole-v-city-of-shreveport
 citedBy: []
 ---
 

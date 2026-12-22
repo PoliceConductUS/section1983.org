@@ -1,31 +1,35 @@
 ---
-title: "Connick v. Thompson"
-citation: "563 U.S. 51 (2011)"
-court: "U.S. Supreme Court"
-dateDecided: 2011-03-29
-docketNumber: "09-571"
-courtlistener: "https://www.courtlistener.com/opinion/7343085/connick-v-thompson/"
-holding: "A district attorney's office may not be held liable under § 1983 for failure to train prosecutors based on a single Brady violation — absent a pattern of similar violations, a single incident is generally insufficient to prove deliberate indifference."
+title: Connick v. Thompson
+decisions:
+  - id: decision-1
+    citation: 563 U.S. 51 (2011)
+    court: U.S. Supreme Court
+    dateDecided: 2011-03-29
+    docketNumber: 09-571
+    outcomes:
+      - dismissed
+    holding: A district attorney's office may not be held liable under § 1983 for failure to train prosecutors based on a single Brady violation — absent a pattern of similar violations, a single incident is generally insufficient to prove deliberate indifference.
+    opinionUrl: https://www.courtlistener.com/opinion/7343085/connick-v-thompson/
+    sourceKind: opinion
 tags:
-  - "national"
-  - "brady-violation"
-  - "case-dismissed"
-  - "landmark"
-  - "prisoner-case"
-  - "suing-the-city"
+  - national
+  - brady-violation
+  - landmark
+  - prisoner-case
+  - suing-the-city
 cites:
-  - "monell-v-dep-t-of-soc-servs"
-  - "city-of-canton-v-harris"
-  - "bd-of-comm-rs-of-bryan-cnty-v-brown-brown"
-  - "brady-v-maryland"
-  - "kyles-v-whitley"
+  - monell-v-dep-t-of-soc-servs
+  - city-of-canton-v-harris
+  - bd-of-comm-rs-of-bryan-cnty-v-brown-brown
+  - brady-v-maryland
+  - kyles-v-whitley
 citedBy:
-  - "barrios-barrios-v-clipps"
-  - "case-v-city-of-new-york"
-  - "hutcheson-v-dallas-county"
-  - "littell-v-hous-indep-sch-dist"
-  - "pe-a-v-city-of-rio-grande"
-  - "sligh-v-city-of-conroe"
+  - barrios-barrios-v-clipps
+  - case-v-city-of-new-york
+  - hutcheson-v-dallas-county
+  - littell-v-hous-indep-sch-dist
+  - pe-a-v-city-of-rio-grande
+  - sligh-v-city-of-conroe
 ---
 
 ## What Happened

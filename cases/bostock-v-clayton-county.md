@@ -1,14 +1,16 @@
 ---
-title: "Bostock v. Clayton County"
-citation: "590 U.S. 644 (2020)"
-court: "U.S. Supreme Court"
-dateDecided: 2020-06-15
-docketNumber: "17-1618"
-holding: "When Congress writes a statute broadly, courts must apply the written words as enacted. Firing someone for being gay or transgender is discrimination because of sex under Title VII."
+title: Bostock v. Clayton County
+decisions:
+  - id: decision-1
+    citation: 590 U.S. 644 (2020)
+    court: U.S. Supreme Court
+    dateDecided: 2020-06-15
+    docketNumber: 17-1618
+    holding: When Congress writes a statute broadly, courts must apply the written words as enacted. Firing someone for being gay or transgender is discrimination because of sex under Title VII.
 tags:
-  - "national"
-  - "textualism"
-  - "statutory-interpretation"
+  - national
+  - textualism
+  - statutory-interpretation
 cites: []
 citedBy: []
 ---

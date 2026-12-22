@@ -1,28 +1,32 @@
 ---
-title: "Presley v. City of Benbrook"
-citation: "4 F.3d 405 (5th Cir. 1993)"
-court: "United States Court of Appeals for the Fifth Circuit"
-dateDecided: 1993-10-14
-docketNumber: "92-1202"
-holding: "A jury's finding that officers' conduct was objectively unreasonable did not preclude a simultaneous finding that the officers were entitled to qualified immunity; the jury may decide disputed factual issues relating to immunity when properly instructed."
+title: Presley v. City of Benbrook
+decisions:
+  - id: decision-1
+    citation: 4 F.3d 405 (5th Cir. 1993)
+    court: United States Court of Appeals for the Fifth Circuit
+    dateDecided: 1993-10-14
+    docketNumber: 92-1202
+    outcomes:
+      - dismissed
+      - qi-granted
+    published: true
+    holding: A jury's finding that officers' conduct was objectively unreasonable did not preclude a simultaneous finding that the officers were entitled to qualified immunity; the jury may decide disputed factual issues relating to immunity when properly instructed.
 officers:
-  - name: "Lieutenant Sam Horan"
-  - name: "Officer David Wallace"
+  - name: Lieutenant Sam Horan
+  - name: Officer David Wallace
 tags:
-  - "louisiana"
-  - "mississippi"
-  - "texas"
-  - "case-dismissed"
-  - "fourth-amendment"
-  - "qualified-immunity"
-  - "qi-granted"
+  - louisiana
+  - mississippi
+  - texas
+  - fourth-amendment
+  - qualified-immunity
 cites:
-  - "anderson-v-creighton"
-  - "malley-v-briggs"
-  - "pennsylvania-v-muniz"
+  - anderson-v-creighton
+  - malley-v-briggs
+  - pennsylvania-v-muniz
 citedBy:
-  - "mesa-v-prejean"
-  - "snyder-v-trepagnier"
+  - mesa-v-prejean
+  - snyder-v-trepagnier
 ---
 
 ## What This Case Is About

@@ -1,41 +1,43 @@
 ---
-title: "Case v. City of New York"
-citation: "233 F. Supp. 3d 372 (S.D.N.Y. 2017)"
-court: "United States District Court for the Southern District of New York"
-dateDecided: 2017-02-10
-docketNumber: "14 Civ. 9148 (AT) (RLE)"
-holding: "Occupy Wall Street protesters could pursue claims against NYPD officers and the City over their arrests and detention, but not excessive force. One protester's false arrest claim, three protesters' retaliation claims, and all four protesters' detention and fabricated-evidence claims survived a motion to dismiss, along with a failure-to-train claim against the City."
+title: Case v. City of New York
+decisions:
+  - id: decision-1
+    citation: 233 F. Supp. 3d 372 (S.D.N.Y. 2017)
+    court: United States District Court for the Southern District of New York
+    dateDecided: 2017-02-10
+    docketNumber: 14 Civ. 9148 (AT) (RLE)
+    outcomes:
+      - qi-denied
+      - survived-dismissal
+    holding: Occupy Wall Street protesters could pursue claims against NYPD officers and the City over their arrests and detention, but not excessive force. One protester's false arrest claim, three protesters' retaliation claims, and all four protesters' detention and fabricated-evidence claims survived a motion to dismiss, along with a failure-to-train claim against the City.
 officers:
-  - name: "Chief of Department Joseph Esposito"
-  - name: "Deputy Chief Brian McCarthy"
-  - name: "Lieutenant David Groht"
-  - name: "Sergeant Lawrence Papola"
-  - name: "Officer Benjamin Almonte"
-  - name: "Officer Daniel Conforti"
-  - name: "Officer Downes"
-  - name: "Officer Dmitry Tverdokhleb"
-  - name: "Officer Michael Maldonado"
+  - name: Chief of Department Joseph Esposito
+  - name: Deputy Chief Brian McCarthy
+  - name: Lieutenant David Groht
+  - name: Sergeant Lawrence Papola
+  - name: Officer Benjamin Almonte
+  - name: Officer Daniel Conforti
+  - name: Officer Downes
+  - name: Officer Dmitry Tverdokhleb
+  - name: Officer Michael Maldonado
 tags:
-  - "arrested-for-speech"
-  - "beaten-by-police"
-  - "first-amendment"
-  - "held-too-long"
-  - "lied-in-report"
-  - "new-york"
-  - "plaintiff-won"
-  - "qi-defeated"
-  - "retaliation"
-  - "suing-the-city"
-  - "survived-mtd"
-  - "wrongful-arrest"
+  - arrested-for-speech
+  - beaten-by-police
+  - first-amendment
+  - held-too-long
+  - lied-in-report
+  - new-york
+  - retaliation
+  - suing-the-city
+  - wrongful-arrest
 cites:
-  - "amnesty-america-v-town-of-west-hartford"
-  - "ashcroft-v-iqbal"
-  - "bell-atlantic-corp-v-twombly"
-  - "city-of-canton-v-harris"
-  - "connick-v-thompson"
-  - "graham-v-connor"
-  - "monell-v-dep-t-of-soc-servs"
+  - amnesty-america-v-town-of-west-hartford
+  - ashcroft-v-iqbal
+  - bell-atlantic-corp-v-twombly
+  - city-of-canton-v-harris
+  - connick-v-thompson
+  - graham-v-connor
+  - monell-v-dep-t-of-soc-servs
 citedBy: []
 ---
 

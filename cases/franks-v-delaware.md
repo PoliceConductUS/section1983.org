@@ -1,29 +1,32 @@
 ---
-title: "Franks v. Delaware"
-citation: "438 U.S. 154 (1978)"
-court: "U.S. Supreme Court"
-dateDecided: 1978-06-26
-docketNumber: "77-5176"
-courtlistener: "https://www.courtlistener.com/c/U.S./438/154/"
-holding: "When a defendant shows by a preponderance of the evidence that a police officer knowingly, intentionally, or with reckless disregard for the truth included a false statement in a warrant affidavit, and the false statement was necessary to the finding of probable cause, the warrant must be voided and the fruits of the search excluded."
+title: Franks v. Delaware
+decisions:
+  - id: decision-1
+    citation: 438 U.S. 154 (1978)
+    court: U.S. Supreme Court
+    dateDecided: 1978-06-26
+    docketNumber: 77-5176
+    holding: When a defendant shows by a preponderance of the evidence that a police officer knowingly, intentionally, or with reckless disregard for the truth included a false statement in a warrant affidavit, and the false statement was necessary to the finding of probable cause, the warrant must be voided and the fruits of the search excluded.
+    opinionUrl: https://www.courtlistener.com/c/U.S./438/154/
+    sourceKind: opinion
 officers:
-  - name: "Officer Robert McClements"
-  - name: "Detective Ronald R. Brooks"
-  - name: "Detective Larry D. Gray"
-  - name: "Detective Boyce Failing"
+  - name: Officer Robert McClements
+  - name: Detective Ronald R. Brooks
+  - name: Detective Larry D. Gray
+  - name: Detective Boyce Failing
 tags:
-  - "national"
-  - "fourth-amendment"
-  - "landmark"
-  - "lied-to-get-warrant"
-  - "probable-cause"
+  - national
+  - fourth-amendment
+  - landmark
+  - lied-to-get-warrant
+  - probable-cause
 cites: []
 citedBy:
-  - "hughes-v-garcia"
-  - "illinois-v-gates"
-  - "mendenhall-v-riser"
-  - "michalik-v-hermann"
-  - "winfrey-v-rogers"
+  - hughes-v-garcia
+  - illinois-v-gates
+  - mendenhall-v-riser
+  - michalik-v-hermann
+  - winfrey-v-rogers
 ---
 
 ## What Happened

@@ -1,38 +1,41 @@
 ---
-title: "Collins v. Bauer"
-citation: "No. 3:11-CV-00887-B (N.D. Tex. 2012)"
-court: "United States District Court for the Northern District of Texas"
-dateDecided: 2012-02-10
-docketNumber: "3:11-CV-00887-B"
-holding: "Three Dallas officers failed to end a motorcyclist's § 1983 claims early. The bystander claim overcame qualified immunity, and the conspiracy claim fit exceptions to the rule that coworkers cannot conspire with each other."
+title: Collins v. Bauer
+decisions:
+  - id: decision-1
+    citation: No. 3:11-CV-00887-B (N.D. Tex. 2012)
+    court: United States District Court for the Northern District of Texas
+    dateDecided: 2012-02-10
+    docketNumber: 3:11-CV-00887-B
+    outcomes:
+      - qi-denied
+    holding: Three Dallas officers failed to end a motorcyclist's § 1983 claims early. The bystander claim overcame qualified immunity, and the conspiracy claim fit exceptions to the rule that coworkers cannot conspire with each other.
 officers:
-  - name: "Officer Paul Bauer"
-  - name: "Officer Kevin Randolph"
-  - name: "Officer Henry Duetsch"
+  - name: Officer Paul Bauer
+  - name: Officer Kevin Randolph
+  - name: Officer Henry Duetsch
 tags:
-  - "beaten-by-police"
-  - "conspiracy"
-  - "failure-to-intervene"
-  - "not-resisting"
-  - "police-chase"
-  - "qi-defeated"
-  - "qualified-immunity"
-  - "texas"
+  - beaten-by-police
+  - conspiracy
+  - failure-to-intervene
+  - not-resisting
+  - police-chase
+  - qualified-immunity
+  - texas
 cites:
-  - "ashcroft-v-iqbal"
-  - "baker-v-putnal"
-  - "bell-atlantic-corp-v-twombly"
-  - "benningfield-v-city-of-houston"
-  - "club-retro-v-hilton"
-  - "hale-v-townley"
-  - "harlow-v-fitzgerald"
-  - "hilliard-v-ferguson"
-  - "malley-v-briggs"
-  - "nelson-radio-supply-co-v-motorola-inc"
-  - "pearson-v-callahan"
-  - "pfannstiel-v-city-of-marion"
-  - "thompson-v-city-of-galveston"
-  - "walters-v-mcmahen"
+  - ashcroft-v-iqbal
+  - baker-v-putnal
+  - bell-atlantic-corp-v-twombly
+  - benningfield-v-city-of-houston
+  - club-retro-v-hilton
+  - hale-v-townley
+  - harlow-v-fitzgerald
+  - hilliard-v-ferguson
+  - malley-v-briggs
+  - nelson-radio-supply-co-v-motorola-inc
+  - pearson-v-callahan
+  - pfannstiel-v-city-of-marion
+  - thompson-v-city-of-galveston
+  - walters-v-mcmahen
 citedBy: []
 ---
 

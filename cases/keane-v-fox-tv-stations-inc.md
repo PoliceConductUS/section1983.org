@@ -1,16 +1,19 @@
 ---
-title: "Keane v. Fox Television Stations, Inc."
-citation: "297 F. Supp. 2d 921 (S.D. Tex. 2004)"
-court: "United States District Court for the Southern District of Texas"
-dateDecided: 2004-01-08
-docketNumber: "CIV.A.H-03-1642"
-holding: "The court dismissed all claims that American Idol was stolen, finding the plaintiff's own exhibits contradicted his complaint. An idea for a show is not protected by trademark law, and his state law claims also failed and were preempted by copyright law."
+title: Keane v. Fox Television Stations, Inc.
+decisions:
+  - id: decision-1
+    citation: 297 F. Supp. 2d 921 (S.D. Tex. 2004)
+    court: United States District Court for the Southern District of Texas
+    dateDecided: 2004-01-08
+    docketNumber: CIV.A.H-03-1642
+    outcomes:
+      - dismissed
+    holding: The court dismissed all claims that American Idol was stolen, finding the plaintiff's own exhibits contradicted his complaint. An idea for a show is not protected by trademark law, and his state law claims also failed and were preempted by copyright law.
 tags:
-  - "case-dismissed"
-  - "how-to-plead"
+  - how-to-plead
 cites:
-  - "blackburn-v-city-of-marshall"
-  - "campbell-v-city-of-san-antonio"
+  - blackburn-v-city-of-marshall
+  - campbell-v-city-of-san-antonio
 citedBy: []
 ---
 

@@ -1,27 +1,31 @@
 ---
-title: "Gros v. City of Grand Prairie"
-citation: "209 F.3d 431 (5th Cir. 2000)"
-court: "United States Court of Appeals for the Fifth Circuit"
-dateDecided: 2000-04-25
-docketNumber: "99-10232"
-holding: "A police chief had qualified immunity for hiring an officer accused of sexual assault because the officer's file did not make that harm plainly obvious. Mixed reviews and reprimands showed negligence at most."
+title: Gros v. City of Grand Prairie
+decisions:
+  - id: decision-1
+    citation: 209 F.3d 431 (5th Cir. 2000)
+    court: United States Court of Appeals for the Fifth Circuit
+    dateDecided: 2000-04-25
+    docketNumber: 99-10232
+    outcomes:
+      - qi-granted
+    published: true
+    holding: A police chief had qualified immunity for hiring an officer accused of sexual assault because the officer's file did not make that harm plainly obvious. Mixed reviews and reprimands showed negligence at most.
 officers:
-  - name: "Chief Harry Crum"
-  - name: "Lieutenant Bender"
+  - name: Chief Harry Crum
+  - name: Lieutenant Bender
 tags:
-  - "louisiana"
-  - "mississippi"
-  - "texas"
-  - "beaten-by-police"
-  - "qi-granted"
-  - "qualified-immunity"
-  - "sexual-assault"
+  - louisiana
+  - mississippi
+  - texas
+  - beaten-by-police
+  - qualified-immunity
+  - sexual-assault
 cites:
-  - "aguillard-v-mcgowen"
-  - "bd-of-comm-rs-of-bryan-cnty-v-brown-brown"
-  - "snyder-v-trepagnier"
+  - aguillard-v-mcgowen
+  - bd-of-comm-rs-of-bryan-cnty-v-brown-brown
+  - snyder-v-trepagnier
 citedBy:
-  - "estate-of-davis-ex-rel-mccully-v-city-of-n-richland-hills"
+  - estate-of-davis-ex-rel-mccully-v-city-of-n-richland-hills
 ---
 
 ## What This Case Is About

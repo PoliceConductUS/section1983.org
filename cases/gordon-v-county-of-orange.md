@@ -1,34 +1,38 @@
 ---
-title: "Gordon v. County of Orange"
-citation: "888 F.3d 1118 (9th Cir. 2018)"
-court: "United States Court of Appeals for the Ninth Circuit"
-dateDecided: 2018-04-30
-docketNumber: "16-56005"
-courtlistener: "https://www.courtlistener.com/opinion/4493836/mary-gordon-v-county-of-orange/"
-holding: "Pretrial detainees' medical-care claims in the Ninth Circuit use an objective deliberate-indifference test. The detainee must show the official did not take reasonable available measures to address a risk that a reasonable official would have appreciated. The Ninth Circuit vacated summary judgment for jail staff and the county over a detainee's death from opiate withdrawal and remanded."
+title: Gordon v. County of Orange
+decisions:
+  - id: decision-1
+    citation: 888 F.3d 1118 (9th Cir. 2018)
+    court: United States Court of Appeals for the Ninth Circuit
+    dateDecided: 2018-04-30
+    docketNumber: 16-56005
+    published: true
+    holding: Pretrial detainees' medical-care claims in the Ninth Circuit use an objective deliberate-indifference test. The detainee must show the official did not take reasonable available measures to address a risk that a reasonable official would have appreciated. The Ninth Circuit vacated summary judgment for jail staff and the county over a detainee's death from opiate withdrawal and remanded.
+    opinionUrl: https://www.courtlistener.com/opinion/4493836/mary-gordon-v-county-of-orange/
+    sourceKind: opinion
 tags:
-  - "alaska"
-  - "arizona"
-  - "california"
-  - "hawaii"
-  - "idaho"
-  - "montana"
-  - "nevada"
-  - "oregon"
-  - "washington"
-  - "ignored-medical-needs"
-  - "due-process"
-  - "fourteenth-amendment"
-  - "suing-the-city"
-  - "prisoner-case"
-  - "section-1983"
+  - alaska
+  - arizona
+  - california
+  - hawaii
+  - idaho
+  - montana
+  - nevada
+  - oregon
+  - washington
+  - ignored-medical-needs
+  - due-process
+  - fourteenth-amendment
+  - suing-the-city
+  - prisoner-case
+  - section-1983
 cites:
-  - "kingsley-v-hendrickson"
-  - "estelle-v-gamble"
-  - "monell-v-dep-t-of-soc-servs"
+  - kingsley-v-hendrickson
+  - estelle-v-gamble
+  - monell-v-dep-t-of-soc-servs
 citedBy:
-  - "brawner-v-scott-county"
-  - "short-v-hartman"
+  - brawner-v-scott-county
+  - short-v-hartman
 ---
 
 ## What Happened
