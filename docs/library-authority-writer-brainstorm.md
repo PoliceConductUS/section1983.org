@@ -1,5 +1,7 @@
 # Brainstorm: Library authority writer
 
+Not yet an OpenSpec change: create it with `npm run openspec -- new change library-authority-writer` when work starts.
+
 Split out of `improve-legal-authority-verification` on 2026-12-20, after seven design review rounds. The site work converged; the library writer drew new Blocker and Major findings in every round from 4 to 7, because existing records vary widely. This change carries the writer forward on its own.
 
 ## The owner's decisions (carried over)
@@ -26,13 +28,13 @@ The parent's `courts.ts` table had library columns (`libraryCourt`, `libraryJuri
 
 A folder is promoted when all five checks pass:
 
-| Check | Rule | Done by |
-| --- | --- | --- |
-| identity | The PDF is the latest decision the site cites. | Agent readings of the PDF's text. |
-| citation | The confirmed citation (`citation.value`) is that decision's citation, checked against the opinion or an official reporter. | Agent readings. |
-| caption | The case name in `metadata.title` (the text before the first comma) matches the opinion's caption. | Agent readings. |
-| pdf | `$PDFTOTEXT_BIN <pdf> -` returns at least 200 characters of text. | Writer. |
-| retrieval | The source URI resolves without credentials other than the CourtListener API token, and the agent confirms it serves this opinion. | Writer fetches; agent confirms. |
+| Check     | Rule                                                                                                                               | Done by                           |
+| --------- | ---------------------------------------------------------------------------------------------------------------------------------- | --------------------------------- |
+| identity  | The PDF is the latest decision the site cites.                                                                                     | Agent readings of the PDF's text. |
+| citation  | The confirmed citation (`citation.value`) is that decision's citation, checked against the opinion or an official reporter.        | Agent readings.                   |
+| caption   | The case name in `metadata.title` (the text before the first comma) matches the opinion's caption.                                 | Agent readings.                   |
+| pdf       | `$PDFTOTEXT_BIN <pdf> -` returns at least 200 characters of text.                                                                  | Writer.                           |
+| retrieval | The source URI resolves without credentials other than the CourtListener API token, and the agent confirms it serves this opinion. | Writer fetches; agent confirms.   |
 
 **Readings.** Each judgment check (identity, citation, caption, and the agent's half of retrieval) is recorded in the checks file as a list of readings, `{ model, prompt, textSha256, result }`, where `result` is `pass` or `fail` and `textSha256` is the sha256 of the `pdftotext` output the reading was given. The writer recomputes that text and refuses (exit 2) a reading whose hash differs. Each check takes exactly two readings with distinct models and distinct prompts that agree, or exactly three with three distinct models and prompts, decided by majority; any other set is refused (exit 2). The writer copies each reading's model, prompt, hash, and result into the journal. The writer checks the readings' form and the text they read; that the readings were made independently is attested by the agent.
 
@@ -59,6 +61,7 @@ Library changes are written directly, without a review stop, by `scripts/authori
   - appends a note.
 
   It refuses (exit 2) a folder that does not exist, is not in `verified/cases`, is already labeled `verified`, or is not resolved for a site case.
+
 - `cite <folder> --checks <file> [--source-uri <url>]`: for a folder in `verified/cases` labeled `verified`. The checks file holds `citation` readings, `citation.value`, and, with `--source-uri`, `retrieval` readings. When the checks pass, the writer replaces the citation value, and the source URI when given, and appends a note; otherwise it writes nothing and exits 1.
 - `add <folder> --input <file> [--map <slug>]`: creates a folder in `verified/cases` (see "New folder record") only when all five checks pass; otherwise it writes nothing and exits 1. It refuses (exit 2) when a folder of that name exists in either tier directory, or when `--map` names a slug that already has a `folder` in the map. With `--map`, after the post-write check passes, it sets `folder` for that slug.
 - `rollback <journal-id>`: undoes one journal entry whose `status` is `done`, whose command is `add`, `promote`, or `cite`, and that no later rollback line names. For `add`, it archives and then removes the created folder, and deletes the slug's `folder` from the map. For `promote` and `cite`, it restores the folder from its archive, which also removes an added `authority.pdf`. It refuses (exit 2) any other entry, and an entry whose `SOURCE.yaml` hash differs from the hash the journal recorded after the write; `--force` overrides the hash check only.
@@ -108,37 +111,36 @@ The writer copies the PDF to `authority.pdf` and writes `authority.md` from `$PD
 
 The folder holds the latest decision's opinion. Earlier decisions rely on their `opinionUrl`. A case whose opinion has no public source, or whose checks fail, keeps the No folder status, and the report lists it.
 
-
 #### Court table with library columns (from the parent's Decision 4)
 
-| Court | Level | Short name | Circuit | Library court | Library jurisdiction | Folder token |
-| --- | --- | --- | --- | --- | --- | --- |
-| U.S. Supreme Court | `supreme-court` | U.S. | `supreme-court` | `supreme-court` | `supreme-court` | `us` |
-| United States Court of Appeals for the First Circuit | `circuit` | 1st Cir. | `first` | `1st-circuit` | `1st-circuit` | `1st-cir` |
-| United States Court of Appeals for the Second Circuit | `circuit` | 2d Cir. | `second` | `2d-circuit` | `2d-circuit` | `2d-cir` |
-| United States Court of Appeals for the Third Circuit | `circuit` | 3d Cir. | `third` | `3d-circuit` | `3d-circuit` | `3d-cir` |
-| United States Court of Appeals for the Fourth Circuit | `circuit` | 4th Cir. | `fourth` | `4th-circuit` | `4th-circuit` | `4th-cir` |
-| United States Court of Appeals for the Fifth Circuit | `circuit` | 5th Cir. | `fifth` | `fifth-circuit` | `fifth-circuit` | `5th-cir` |
-| United States Court of Appeals for the Sixth Circuit | `circuit` | 6th Cir. | `sixth` | `6th-circuit` | `6th-circuit` | `6th-cir` |
-| United States Court of Appeals for the Seventh Circuit | `circuit` | 7th Cir. | `seventh` | `7th-circuit` | `7th-circuit` | `7th-cir` |
-| United States Court of Appeals for the Eighth Circuit | `circuit` | 8th Cir. | `eighth` | `8th-circuit` | `8th-circuit` | `8th-cir` |
-| United States Court of Appeals for the Ninth Circuit | `circuit` | 9th Cir. | `ninth` | `9th-circuit` | `9th-circuit` | `9th-cir` |
-| United States Court of Appeals for the Tenth Circuit | `circuit` | 10th Cir. | `tenth` | `10th-circuit` | `10th-circuit` | `10th-cir` |
-| United States Court of Appeals for the Eleventh Circuit | `circuit` | 11th Cir. | `eleventh` | `11th-circuit` | `11th-circuit` | `11th-cir` |
-| United States District Court for the Northern District of Texas | `district` | N.D. Tex. | `fifth` | `txnd` | `fifth-circuit` | `nd-tex` |
-| United States District Court for the Western District of Texas | `district` | W.D. Tex. | `fifth` | `txwd` | `fifth-circuit` | `wd-tex` |
-| United States District Court for the Southern District of Texas | `district` | S.D. Tex. | `fifth` | `txsd` | `fifth-circuit` | `sd-tex` |
-| United States District Court for the Eastern District of Texas | `district` | E.D. Tex. | `fifth` | `txed` | `fifth-circuit` | `ed-tex` |
-| United States District Court for the Southern District of New York | `district` | S.D.N.Y. | `second` | `nysd` | `2d-circuit` | `sd-ny` |
-| United States District Court for the Eastern District of Louisiana | `district` | E.D. La. | `fifth` | `laed` | `fifth-circuit` | `ed-la` |
-| United States District Court for the District of South Carolina | `district` | D.S.C. | `fourth` | `scd` | `4th-circuit` | `d-sc` |
-| United States District Court for the District of Maryland | `district` | D. Md. | `fourth` | `mdd` | `4th-circuit` | `d-md` |
-| Texas Court of Criminal Appeals | `state-high` | Tex. Crim. App. | none | `texas-court-of-criminal-appeals` | `texas` | `tex-crim-app` |
-| Supreme Court of Texas | `state-high` | Tex. | none | `texas-supreme-court` | `texas` | `tex` |
-| Texas Court of Appeals, First District, Houston | `state-intermediate` | Tex. App. (Houston [1st Dist.]) | none | `texas-first-court-of-appeals` | `texas` | `tex-app-1st` |
-| Texas Court of Appeals, Thirteenth District (Corpus Christi–Edinburg) | `state-intermediate` | Tex. App. (Corpus Christi–Edinburg) | none | `texas-thirteenth-court-of-appeals` | `texas` | `tex-app-13th` |
-| Texas Court of Appeals, Fourteenth District, Houston | `state-intermediate` | Tex. App. (Houston [14th Dist.]) | none | `texas-fourteenth-court-of-appeals` | `texas` | `tex-app-14th` |
-| Texas Court of Appeals | `state-intermediate` | Tex. App. | none | `texas-court-of-appeals` | `texas` | `tex-app` |
+| Court                                                                 | Level                | Short name                          | Circuit         | Library court                       | Library jurisdiction | Folder token   |
+| --------------------------------------------------------------------- | -------------------- | ----------------------------------- | --------------- | ----------------------------------- | -------------------- | -------------- |
+| U.S. Supreme Court                                                    | `supreme-court`      | U.S.                                | `supreme-court` | `supreme-court`                     | `supreme-court`      | `us`           |
+| United States Court of Appeals for the First Circuit                  | `circuit`            | 1st Cir.                            | `first`         | `1st-circuit`                       | `1st-circuit`        | `1st-cir`      |
+| United States Court of Appeals for the Second Circuit                 | `circuit`            | 2d Cir.                             | `second`        | `2d-circuit`                        | `2d-circuit`         | `2d-cir`       |
+| United States Court of Appeals for the Third Circuit                  | `circuit`            | 3d Cir.                             | `third`         | `3d-circuit`                        | `3d-circuit`         | `3d-cir`       |
+| United States Court of Appeals for the Fourth Circuit                 | `circuit`            | 4th Cir.                            | `fourth`        | `4th-circuit`                       | `4th-circuit`        | `4th-cir`      |
+| United States Court of Appeals for the Fifth Circuit                  | `circuit`            | 5th Cir.                            | `fifth`         | `fifth-circuit`                     | `fifth-circuit`      | `5th-cir`      |
+| United States Court of Appeals for the Sixth Circuit                  | `circuit`            | 6th Cir.                            | `sixth`         | `6th-circuit`                       | `6th-circuit`        | `6th-cir`      |
+| United States Court of Appeals for the Seventh Circuit                | `circuit`            | 7th Cir.                            | `seventh`       | `7th-circuit`                       | `7th-circuit`        | `7th-cir`      |
+| United States Court of Appeals for the Eighth Circuit                 | `circuit`            | 8th Cir.                            | `eighth`        | `8th-circuit`                       | `8th-circuit`        | `8th-cir`      |
+| United States Court of Appeals for the Ninth Circuit                  | `circuit`            | 9th Cir.                            | `ninth`         | `9th-circuit`                       | `9th-circuit`        | `9th-cir`      |
+| United States Court of Appeals for the Tenth Circuit                  | `circuit`            | 10th Cir.                           | `tenth`         | `10th-circuit`                      | `10th-circuit`       | `10th-cir`     |
+| United States Court of Appeals for the Eleventh Circuit               | `circuit`            | 11th Cir.                           | `eleventh`      | `11th-circuit`                      | `11th-circuit`       | `11th-cir`     |
+| United States District Court for the Northern District of Texas       | `district`           | N.D. Tex.                           | `fifth`         | `txnd`                              | `fifth-circuit`      | `nd-tex`       |
+| United States District Court for the Western District of Texas        | `district`           | W.D. Tex.                           | `fifth`         | `txwd`                              | `fifth-circuit`      | `wd-tex`       |
+| United States District Court for the Southern District of Texas       | `district`           | S.D. Tex.                           | `fifth`         | `txsd`                              | `fifth-circuit`      | `sd-tex`       |
+| United States District Court for the Eastern District of Texas        | `district`           | E.D. Tex.                           | `fifth`         | `txed`                              | `fifth-circuit`      | `ed-tex`       |
+| United States District Court for the Southern District of New York    | `district`           | S.D.N.Y.                            | `second`        | `nysd`                              | `2d-circuit`         | `sd-ny`        |
+| United States District Court for the Eastern District of Louisiana    | `district`           | E.D. La.                            | `fifth`         | `laed`                              | `fifth-circuit`      | `ed-la`        |
+| United States District Court for the District of South Carolina       | `district`           | D.S.C.                              | `fourth`        | `scd`                               | `4th-circuit`        | `d-sc`         |
+| United States District Court for the District of Maryland             | `district`           | D. Md.                              | `fourth`        | `mdd`                               | `4th-circuit`        | `d-md`         |
+| Texas Court of Criminal Appeals                                       | `state-high`         | Tex. Crim. App.                     | none            | `texas-court-of-criminal-appeals`   | `texas`              | `tex-crim-app` |
+| Supreme Court of Texas                                                | `state-high`         | Tex.                                | none            | `texas-supreme-court`               | `texas`              | `tex`          |
+| Texas Court of Appeals, First District, Houston                       | `state-intermediate` | Tex. App. (Houston [1st Dist.])     | none            | `texas-first-court-of-appeals`      | `texas`              | `tex-app-1st`  |
+| Texas Court of Appeals, Thirteenth District (Corpus Christi–Edinburg) | `state-intermediate` | Tex. App. (Corpus Christi–Edinburg) | none            | `texas-thirteenth-court-of-appeals` | `texas`              | `tex-app-13th` |
+| Texas Court of Appeals, Fourteenth District, Houston                  | `state-intermediate` | Tex. App. (Houston [14th Dist.])    | none            | `texas-fourteenth-court-of-appeals` | `texas`              | `tex-app-14th` |
+| Texas Court of Appeals                                                | `state-intermediate` | Tex. App.                           | none            | `texas-court-of-appeals`            | `texas`              | `tex-app`      |
 
 ## Scope moved here from improve-legal-authority-verification (2026-12-21)
 
