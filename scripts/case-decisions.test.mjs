@@ -2313,3 +2313,23 @@ test("checkCrossPage: each failing check gives one message", () => {
   ];
   assert.deepEqual(checkCrossPage(sameDate), []);
 });
+
+// Content checks over real cases/. They skip while any case still has the old
+// single-decision shape, and run once every case has `decisions`.
+const casePages = readdirSync(casesDir)
+  .filter((file) => file.endsWith(".md"))
+  .map((file) => ({ slug: file.slice(0, -3), ...frontMatter(file) }));
+const oldShapeCases = casePages.filter((p) => !Array.isArray(p.decisions));
+
+test(
+  "cases/: every cross-page laterTreatment reference holds",
+  { skip: oldShapeCases.length > 0 && "cases/ still has old-shape cases" },
+  () => {
+    assert.deepEqual(
+      checkCrossPage(
+        casePages.map(({ slug, decisions }) => ({ slug, decisions })),
+      ),
+      [],
+    );
+  },
+);
